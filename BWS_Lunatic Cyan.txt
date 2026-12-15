@@ -134,7 +134,9 @@
 
 // Vengeful went from 3% to 5% by hp lost
 
-// Weapon break chance are 1% between 25 and 12 durability, 2% between 12 and 1 durability, 100% at 1 durability
+// Flourish and Imbue are always available
+
+// Weapon break chance are 1% on yellow durability, 2% on orange durability, 100% at 1 durability
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 // "_R" are for when the unit is mounted. Christine unmounted is ArrowKnight, Christine mounted is ArrowKnight_R
@@ -1170,7 +1172,7 @@ set christine skill parry
 set adel skill canto
 set adel skill pursuit 
 set adel skill adept
-set adel skill parry
+//set adel skill parry
 set adel skill flourish
 set adel skill guard
 set adel skill hurry
@@ -1186,7 +1188,7 @@ set adel skill desperation
 set adel skill maim
 set adel skill robbery
 set adel skill hide
-set adel skill windsweep
+//set adel skill windsweep
 //set adel skill fortune
 //set adel skill armsthrift
 //set adel skill counter
@@ -1215,9 +1217,9 @@ set leon skill robbery
 set leon skill hide
 set leon skill adept
 set leon skill pursuit
-set leon skill windsweep
+//set leon skill windsweep
 //set leon skill fortune
-set leon skill parry
+//set leon skill parry
 set leon skill sunder
 //set leon skill critical
 //unset leon skill cavalry
@@ -1241,7 +1243,7 @@ set sherlock skill huntsman
 set sherlock skill hide
 set sherlock skill robbery
 set sherlock skill guard
-set sherlock skill windsweep
+//set sherlock skill windsweep
 set sherlock skill fortune
 set sherlock skill pursuit
 set sherlock skill adept
@@ -1610,7 +1612,7 @@ set sylvis skill scotopic
 set sylvis skill huntsman
 set sylvis skill robbery
 //set sylvis skill tripleshot
-set sylvis skill windsweep
+//set sylvis skill windsweep
 set sylvis skill fortune
 set sylvis skill pursuit
 //set sylvis skill armsthrift
@@ -1880,7 +1882,7 @@ set larentia skill maim
 set larentia skill robbery
 set larentia skill hide
 set larentia skill pursuit
-set larentia skill windsweep
+unset larentia skill windsweep
 //set larentia skill fortune
 //set larentia skill vantage
 set larentia skill sunder
@@ -7840,11 +7842,11 @@ set ImperialGunner skill Parry
 set ImperialHeavyGunner skill Parry
 set ImperialMarksman skill Parry
 set LadyKnight skill Parry
-set LadyKnight_R skill Parry
-set LanceKnight skill Parry
-set LanceKnight2 skill Parry
-set LanceKnight2_R skill Parry
-set LanceKnight_R skill Parry
+//set LadyKnight_R skill Parry
+//set LanceKnight skill Parry
+//set LanceKnight2 skill Parry
+//set LanceKnight2_R skill Parry
+//set LanceKnight_R skill Parry
 set Marksman skill Parry
 set Mercenary skill Parry
 set Myrmidon skill Parry
@@ -7872,8 +7874,8 @@ set Thief_F skill Parry
 set Thief_M skill Parry
 set WarMonk skill Parry
 set Warrior skill Parry
-set WyvernKnightLarentia skill Parry
-set WyvernKnightLarentia_R skill Parry
+//set WyvernKnightLarentia skill Parry
+//set WyvernKnightLarentia_R skill Parry
 
 // knockaway to Unit
 //set Captain skill knockaway
@@ -8395,6 +8397,7 @@ set Arrow++ stat might 8
 // Adding too many bag will bug the bag. Your item will start dissapearing. It happened when I had 72 Bags total in game.
 // Elbert Class is Cavalier & Paladin_M 
 // All Class name which finish by "_R" are for when unit are mounted, so elbert become Paladin_M_R when mounted
+// remove deadeye on mage
 
 // To delete, This is for updating my playthrough without restarting the game from chap 1.
 set WindMage skill scotopic
