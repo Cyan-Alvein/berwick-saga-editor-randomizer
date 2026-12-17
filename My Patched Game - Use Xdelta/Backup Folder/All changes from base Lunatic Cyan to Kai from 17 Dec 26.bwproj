@@ -1,0 +1,1578 @@
+{
+  "format": "Berwick Workshop project",
+  "formatVersion": 4,
+  "edition": "Modified English v2.3",
+  "editionSha256": "42397f32961e34b127dd539687ebf6e52df234cfdd2a994beb8c7e7eb2381153",
+  "appVersion": "0.127.0",
+  "changes": [
+    {
+      "table": "items",
+      "id": 200,
+      "name": "Pascanion",
+      "field": "level",
+      "original": 20,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 209,
+      "name": "Pascanion (2)",
+      "field": "level",
+      "original": 1,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 333,
+      "name": "Metal Shield",
+      "field": "price",
+      "original": 8000,
+      "value": 4000
+    },
+    {
+      "table": "items",
+      "id": 338,
+      "name": "Perseid",
+      "field": "level",
+      "original": 13,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 354,
+      "name": "Imp. Soldier MShd",
+      "field": "price",
+      "original": 500,
+      "value": 1700
+    },
+    {
+      "table": "items",
+      "id": 368,
+      "name": "Imp. Soldier MShd\u002B",
+      "field": "price",
+      "original": 1000,
+      "value": 3000
+    },
+    {
+      "table": "items",
+      "id": 370,
+      "name": "Imp. Officer MShd",
+      "field": "price",
+      "original": 1000,
+      "value": 4000
+    },
+    {
+      "table": "items",
+      "id": 371,
+      "name": "Imp. Knight MShd",
+      "field": "price",
+      "original": 1500,
+      "value": 5000
+    },
+    {
+      "table": "characters",
+      "id": 84,
+      "name": "Ward",
+      "field": "agilityBonus",
+      "original": 5,
+      "value": 3
+    },
+    {
+      "table": "characters",
+      "id": 84,
+      "name": "Ward",
+      "field": "defenseBonus",
+      "original": 5,
+      "value": 3
+    },
+    {
+      "table": "characters",
+      "id": 84,
+      "name": "Ward",
+      "field": "hpBonus",
+      "original": 13,
+      "value": 9
+    },
+    {
+      "table": "characters",
+      "id": 84,
+      "name": "Ward",
+      "field": "largeshieldLevel",
+      "original": 66,
+      "value": 450
+    },
+    {
+      "table": "characters",
+      "id": 84,
+      "name": "Ward",
+      "field": "mindBonus",
+      "original": 5,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 84,
+      "name": "Ward",
+      "field": "smallshieldLevel",
+      "original": 66,
+      "value": 450
+    },
+    {
+      "table": "characters",
+      "id": 84,
+      "name": "Ward",
+      "field": "strengthBonus",
+      "original": 5,
+      "value": 4
+    },
+    {
+      "table": "characters",
+      "id": 86,
+      "name": "Marcel",
+      "field": "defenseBonus",
+      "original": 3,
+      "value": 1
+    },
+    {
+      "table": "characters",
+      "id": 86,
+      "name": "Marcel",
+      "field": "hpBonus",
+      "original": 12,
+      "value": 6
+    },
+    {
+      "table": "characters",
+      "id": 86,
+      "name": "Marcel",
+      "field": "mindBonus",
+      "original": 5,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 86,
+      "name": "Marcel",
+      "field": "strengthBonus",
+      "original": 3,
+      "value": 1
+    },
+    {
+      "table": "characters",
+      "id": 116,
+      "name": "Derrick",
+      "field": "agilityBonus",
+      "original": 3,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 116,
+      "name": "Derrick",
+      "field": "hpBonus",
+      "original": 10,
+      "value": 9
+    },
+    {
+      "table": "characters",
+      "id": 116,
+      "name": "Derrick",
+      "field": "mindBonus",
+      "original": 6,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 116,
+      "name": "Derrick",
+      "field": "strengthBonus",
+      "original": 5,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 144,
+      "name": "Volo",
+      "field": "hpBonus",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "characters",
+      "id": 144,
+      "name": "Volo",
+      "field": "strengthBonus",
+      "original": 5,
+      "value": 3
+    },
+    {
+      "table": "characters",
+      "id": 147,
+      "name": "Axel",
+      "field": "agilityBonus",
+      "original": 7,
+      "value": 2
+    },
+    {
+      "table": "characters",
+      "id": 147,
+      "name": "Axel",
+      "field": "defenseBonus",
+      "original": 2,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 147,
+      "name": "Axel",
+      "field": "hpBonus",
+      "original": 6,
+      "value": 5
+    },
+    {
+      "table": "characters",
+      "id": 147,
+      "name": "Axel",
+      "field": "mindBonus",
+      "original": 2,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 147,
+      "name": "Axel",
+      "field": "skill16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "characters",
+      "id": 147,
+      "name": "Axel",
+      "field": "strengthBonus",
+      "original": 7,
+      "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 18,
+      "name": "Swordfighter (male)",
+      "field": "hp",
+      "original": 26,
+      "value": 27
+    },
+    {
+      "table": "classes",
+      "id": 18,
+      "name": "Swordfighter (male)",
+      "field": "strength",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 19,
+      "name": "Lady Knight (mounted)",
+      "field": "skill39",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 19,
+      "name": "Lady Knight (mounted)",
+      "field": "skill77",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 20,
+      "name": "Lady Knight",
+      "field": "skill39",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 20,
+      "name": "Lady Knight",
+      "field": "skill77",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 27,
+      "name": "Lance Knight (mounted) (2)",
+      "field": "mediumshieldCap",
+      "original": 0,
+      "value": 50
+    },
+    {
+      "table": "classes",
+      "id": 27,
+      "name": "Lance Knight (mounted) (2)",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 28,
+      "name": "Lance Knight (2)",
+      "field": "mediumshieldCap",
+      "original": 0,
+      "value": 50
+    },
+    {
+      "table": "classes",
+      "id": 28,
+      "name": "Lance Knight (2)",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 29,
+      "name": "Guardian",
+      "field": "defense",
+      "original": 8,
+      "value": 10
+    },
+    {
+      "table": "classes",
+      "id": 29,
+      "name": "Guardian",
+      "field": "hp",
+      "original": 28,
+      "value": 31
+    },
+    {
+      "table": "classes",
+      "id": 29,
+      "name": "Guardian",
+      "field": "mind",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 29,
+      "name": "Guardian",
+      "field": "skill19",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 29,
+      "name": "Guardian",
+      "field": "strength",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
+      "field": "agility",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
+      "field": "defense",
+      "original": 7,
+      "value": 9
+    },
+    {
+      "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
+      "field": "hp",
+      "original": 30,
+      "value": 31
+    },
+    {
+      "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
+      "field": "mind",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
+      "field": "shieldSmall",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
+      "field": "smallshieldCap",
+      "original": 0,
+      "value": 50
+    },
+    {
+      "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
+      "field": "strength",
+      "original": 7,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
+      "field": "agility",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
+      "field": "defense",
+      "original": 7,
+      "value": 9
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
+      "field": "hp",
+      "original": 30,
+      "value": 31
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
+      "field": "mind",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
+      "field": "shieldSmall",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
+      "field": "smallshieldCap",
+      "original": 0,
+      "value": 50
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
+      "field": "strength",
+      "original": 7,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 49,
+      "name": "General",
+      "field": "skill19",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 49,
+      "name": "General",
+      "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 52,
+      "name": "Wyvern Knight (Larentia) (mounted)",
+      "field": "mediumshieldCap",
+      "original": 0,
+      "value": 50
+    },
+    {
+      "table": "classes",
+      "id": 52,
+      "name": "Wyvern Knight (Larentia) (mounted)",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 52,
+      "name": "Wyvern Knight (Larentia) (mounted)",
+      "field": "swordCap",
+      "original": 50,
+      "value": 40
+    },
+    {
+      "table": "classes",
+      "id": 53,
+      "name": "Wyvern Knight (Larentia)",
+      "field": "mediumshieldCap",
+      "original": 0,
+      "value": 50
+    },
+    {
+      "table": "classes",
+      "id": 53,
+      "name": "Wyvern Knight (Larentia)",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 53,
+      "name": "Wyvern Knight (Larentia)",
+      "field": "swordCap",
+      "original": 50,
+      "value": 40
+    },
+    {
+      "table": "classes",
+      "id": 63,
+      "name": "Armor Knight",
+      "field": "agility",
+      "original": 4,
+      "value": 7
+    },
+    {
+      "table": "classes",
+      "id": 63,
+      "name": "Armor Knight",
+      "field": "hp",
+      "original": 30,
+      "value": 31
+    },
+    {
+      "table": "classes",
+      "id": 63,
+      "name": "Armor Knight",
+      "field": "mind",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "classes",
+      "id": 63,
+      "name": "Armor Knight",
+      "field": "strength",
+      "original": 6,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 79,
+      "name": "Mercenary",
+      "field": "skill53",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 80,
+      "name": "Highlander",
+      "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 81,
+      "name": "Hero",
+      "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 81,
+      "name": "Hero",
+      "field": "skill53",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
+      "field": "skill1",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
+      "field": "skill14",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
+      "field": "skill21",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
+      "field": "skill24",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
+      "field": "skill26",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
+      "field": "skill29",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
+      "field": "skill40",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
+      "field": "skill55",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
+      "field": "skill58",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
+      "field": "skill59",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
+      "field": "skill81",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
+      "field": "skill86",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
+      "field": "skill93",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 83,
+      "name": "Sniper",
+      "field": "crossbowCap",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "classes",
+      "id": 83,
+      "name": "Sniper",
+      "field": "skill1",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 83,
+      "name": "Sniper",
+      "field": "skill2",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 83,
+      "name": "Sniper",
+      "field": "skill21",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 83,
+      "name": "Sniper",
+      "field": "skill24",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 83,
+      "name": "Sniper",
+      "field": "skill33",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 83,
+      "name": "Sniper",
+      "field": "skill34",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 83,
+      "name": "Sniper",
+      "field": "skill38",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 83,
+      "name": "Sniper",
+      "field": "skill4",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 83,
+      "name": "Sniper",
+      "field": "skill70",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 87,
+      "name": "Burglar (male)",
+      "field": "skill70",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 111,
+      "name": "Bishop",
+      "field": "skill86",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 114,
+      "name": "Priestess",
+      "field": "skill86",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 116,
+      "name": "Thunder Mage",
+      "field": "skill86",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 117,
+      "name": "Wind Mage",
+      "field": "skill86",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 118,
+      "name": "Thunder Sage",
+      "field": "skill86",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 119,
+      "name": "Wind Sage",
+      "field": "skill86",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 121,
+      "name": "Flame Fencer",
+      "field": "skill86",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 134,
+      "name": "Ballistician",
+      "field": "skill43",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 135,
+      "name": "Raze War Monk",
+      "field": "skill43",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 136,
+      "name": "Rogue Guard",
+      "field": "skill53",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 154,
+      "name": "Berserker",
+      "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 225,
+      "name": "Bow Knight (mounted)",
+      "field": "skill77",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 226,
+      "name": "Bow Knight",
+      "field": "skill77",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 227,
+      "name": "High Hunter",
+      "field": "movementType",
+      "original": 11,
+      "value": 6
+    },
+    {
+      "table": "classes",
+      "id": 229,
+      "name": "Pirate",
+      "field": "agility",
+      "original": 5,
+      "value": 10
+    },
+    {
+      "table": "classes",
+      "id": 229,
+      "name": "Pirate",
+      "field": "hp",
+      "original": 30,
+      "value": 31
+    },
+    {
+      "table": "classes",
+      "id": 229,
+      "name": "Pirate",
+      "field": "mind",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "classes",
+      "id": 229,
+      "name": "Pirate",
+      "field": "skill19",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 229,
+      "name": "Pirate",
+      "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 229,
+      "name": "Pirate",
+      "field": "strength",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 236,
+      "name": "Raze Monk (Owen)",
+      "field": "skill86",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "rules",
+      "id": 13,
+      "name": "Critical hit bonus damage",
+      "field": "criticalBonus",
+      "original": 2580,
+      "value": 3855
+    },
+    {
+      "table": "rules",
+      "id": 40,
+      "name": "Iaido base chance",
+      "field": "iaidoBase",
+      "original": 40,
+      "value": 70
+    },
+    {
+      "table": "rules",
+      "id": 53,
+      "name": "Sunder critical bonus",
+      "field": "sunderCritical",
+      "original": 25,
+      "value": 70
+    },
+    {
+      "table": "rules",
+      "id": 56,
+      "name": "Deadeye hit change",
+      "field": "deadeyeHit",
+      "original": -15,
+      "value": -50
+    },
+    {
+      "table": "rules",
+      "id": 61,
+      "name": "Deadeye after moving",
+      "field": "deadeyeAfterMoving",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 65,
+      "name": "Overwatch after moving",
+      "field": "overwatchAfterMoving",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 66,
+      "name": "Axe Guard after moving",
+      "field": "axeGuardAfterMoving",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 69,
+      "name": "Steal after moving",
+      "field": "stealAfterMoving",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 70,
+      "name": "Provoke after moving",
+      "field": "provokeAfterMoving",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 71,
+      "name": "Evasion after moving",
+      "field": "evasionAfterMoving",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 72,
+      "name": "Silence after moving",
+      "field": "silenceAfterMoving",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 73,
+      "name": "Imbue after moving",
+      "field": "imbueAfterMoving",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 86,
+      "name": "Astra wait",
+      "field": "astraWait",
+      "original": 6,
+      "value": 4
+    },
+    {
+      "table": "rules",
+      "id": 87,
+      "name": "Focus Chant wait",
+      "field": "focusChantWait",
+      "original": 6,
+      "value": 4
+    },
+    {
+      "table": "rules",
+      "id": 90,
+      "name": "Evasion wait",
+      "field": "evasionWait",
+      "original": 4,
+      "value": 1
+    },
+    {
+      "table": "rules",
+      "id": 91,
+      "name": "Imbue wait",
+      "field": "imbueWait",
+      "original": 3,
+      "value": 1
+    },
+    {
+      "table": "rules",
+      "id": 92,
+      "name": "Flourish wait",
+      "field": "flourishWait",
+      "original": 3,
+      "value": 1
+    },
+    {
+      "table": "rules",
+      "id": 93,
+      "name": "Swimmer while mounted",
+      "field": "swimmerMounted",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "rules",
+      "id": 94,
+      "name": "Steal limit",
+      "field": "stealLimit",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "rules",
+      "id": 114,
+      "name": "Supporter hit",
+      "field": "supporterHit",
+      "original": 20,
+      "value": 30
+    },
+    {
+      "table": "rules",
+      "id": 115,
+      "name": "Supporter critical bonus",
+      "field": "supporterCritical",
+      "original": 3,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 126,
+      "name": "One-Two wait",
+      "field": "oneTwoWait",
+      "original": 6,
+      "value": 4
+    },
+    {
+      "table": "rules",
+      "id": 127,
+      "name": "Silence wait",
+      "field": "silenceWait",
+      "original": 10,
+      "value": 1
+    },
+    {
+      "table": "rules",
+      "id": 132,
+      "name": "Safe Zone range",
+      "field": "safeZoneRange",
+      "original": 3,
+      "value": 5
+    },
+    {
+      "table": "rules",
+      "id": 133,
+      "name": "Charisma range",
+      "field": "charismaRange",
+      "original": 5,
+      "value": 4
+    },
+    {
+      "table": "rules",
+      "id": 134,
+      "name": "Supporter range",
+      "field": "supporterRange",
+      "original": 3,
+      "value": 10
+    },
+    {
+      "table": "rules",
+      "id": 138,
+      "name": "Throw hit bonus",
+      "field": "throwHit",
+      "original": 10,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 144,
+      "name": "Mug\u002B steals per map",
+      "field": "mug2Count",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "rules",
+      "id": 145,
+      "name": "Maim uses per map",
+      "field": "maimUses",
+      "original": 5,
+      "value": 15
+    },
+    {
+      "table": "rules",
+      "id": 148,
+      "name": "Iaido counter critical bonus",
+      "field": "iaidoCounterCrit",
+      "original": 3,
+      "value": 33
+    },
+    {
+      "table": "rules",
+      "id": 152,
+      "name": "Flourish injury bonus",
+      "field": "flourishInjury",
+      "original": 33,
+      "value": 100
+    },
+    {
+      "table": "rules",
+      "id": 155,
+      "name": "Desperation defense",
+      "field": "desperationDefense",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "rules",
+      "id": 159,
+      "name": "Blessing most healing",
+      "field": "blessingHeal",
+      "original": 3,
+      "value": 10
+    },
+    {
+      "table": "rules",
+      "id": 165,
+      "name": "Axe Guard block bonus",
+      "field": "axeGuardChance",
+      "original": 25,
+      "value": 100
+    },
+    {
+      "table": "rules",
+      "id": 167,
+      "name": "Pulverize defense",
+      "field": "pulverizeDefense",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "rules",
+      "id": 168,
+      "name": "Focus Chant attack bonus",
+      "field": "focusChantAttack",
+      "original": 2590,
+      "value": 5140
+    },
+    {
+      "table": "rules",
+      "id": 169,
+      "name": "Vengeful chance",
+      "field": "vengefulChance",
+      "original": 2,
+      "value": 4
+    },
+    {
+      "table": "rules",
+      "id": 170,
+      "name": "Vengeful weapon",
+      "field": "vengefulWeapon",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "rules",
+      "id": 180,
+      "name": "Deadeye, Double-Shot and Triple-Shot weapon",
+      "field": "bowShotsWeapon",
+      "original": 0,
+      "value": 17
+    },
+    {
+      "table": "rules",
+      "id": 185,
+      "name": "Flourish and Desperation weapon",
+      "field": "flourishWeapon",
+      "original": 0,
+      "value": 17
+    },
+    {
+      "table": "rules",
+      "id": 202,
+      "name": "Partner range",
+      "field": "partnerRange",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "rules",
+      "id": 205,
+      "name": "Robbery range",
+      "field": "robberyRange",
+      "original": 1,
+      "value": 10
+    },
+    {
+      "table": "rules",
+      "id": 209,
+      "name": "Guard\u0027s own defense and avoid",
+      "field": "guardHalving",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "rules",
+      "id": 226,
+      "name": "Break chance, band 41 to 60",
+      "field": "breakChance2",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 227,
+      "name": "Break chance, band 21 to 40",
+      "field": "breakChance3",
+      "original": 2,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 228,
+      "name": "Break chance, band 1 to 20",
+      "field": "breakChance4",
+      "original": 4,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 235,
+      "name": "Luck from an empty level up",
+      "field": "luckLevelUp",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "stablePrices",
+      "id": 517,
+      "field": "stablePrice",
+      "original": 1000,
+      "value": 1500
+    },
+    {
+      "table": "stablePrices",
+      "id": 519,
+      "field": "stablePrice",
+      "original": 5000,
+      "value": 4000
+    },
+    {
+      "table": "stablePrices",
+      "id": 520,
+      "field": "stablePrice",
+      "original": 8000,
+      "value": 6000
+    },
+    {
+      "table": "stablePrices",
+      "id": 521,
+      "field": "stablePrice",
+      "original": 15000,
+      "value": 9000
+    },
+    {
+      "table": "stablePrices",
+      "id": 524,
+      "field": "stablePrice",
+      "original": 18000,
+      "value": 15000
+    },
+    {
+      "table": "stablePrices",
+      "id": 525,
+      "field": "stablePrice",
+      "original": 20000,
+      "value": 15000
+    },
+    {
+      "table": "stablePrices",
+      "id": 526,
+      "field": "stablePrice",
+      "original": 24000,
+      "value": 15000
+    },
+    {
+      "table": "stablePrices",
+      "id": 527,
+      "field": "stablePrice",
+      "original": 10000,
+      "value": 12000
+    },
+    {
+      "table": "scriptValues",
+      "id": 9043998,
+      "name": "Event 138, number 31",
+      "field": "value",
+      "original": 2,
+      "value": 1
+    },
+    {
+      "table": "scriptValues",
+      "id": 9043999,
+      "name": "Event 138, number 32",
+      "field": "value",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "scriptValues",
+      "id": 9044005,
+      "name": "Event 138, number 38",
+      "field": "value",
+      "original": 25,
+      "value": 60
+    },
+    {
+      "table": "scriptValues",
+      "id": 9044009,
+      "name": "Event 138, number 42",
+      "field": "value",
+      "original": 20,
+      "value": 40
+    }
+  ],
+  "scripts": [
+    {
+      "event": 659,
+      "originalSha256": "26de42c00c319bb691db4e94e265bceea9ae6571e71288ced2c7a459c416c7f9",
+      "script": "iAYAAAUAAAAAAAAABQAAAHQGAAAoAAAAfwQAAAwAAAAMAAAADAAAAAEAAAAAAAAADAAAAAEAAABYAQAAKAAAAAQAAAAAAAAAGAAAABgAAAAYAAAADAAAAAwAAAABAAAAiAIAACQGAAAGAAAADAAAAKQFAABgAAAADAAAAAMAAAAAAAAAOAAAAAQAAAABAAAAKAAAACgAAABaAAAADAAAAAwAAAAMAAAAAQAAABAAAAAMAAAAAQAAAAMAAAAoAAAAgwQAAAwAAAAMAAAADAAAAAEAAAABAAAADAAAAAMAAAABAAAAOAAAAAQAAAACAAAAKAAAACgAAABRAQAADAAAAAwAAAAMAAAAAQAAAAEAAAAMAAAAAQAAAAAAAABIAAAABAAAAAAAAAA4AAAAOAAAAHIBAAAMAAAADAAAAAwAAAAMAAAAAwAAAAIAAAAMAAAAAQAAAAAAAAAMAAAAAQAAAAEAAADEBAAABgAAAAwAAACkBAAAAAAAAAwAAAADAAAAAAAAACgAAAAEAAAAAQAAABgAAAAYAAAAoQEAAAwAAAAMAAAAAwAAAAAAAAB8BAAABgAAACgAAAA0AAAADAQAACgAAAAQAAAADAAAAAwAAAAMAAAAAwAAAAEAAAAMAAAAAQAAAAAAAAAcAAAABAAAAP////8MAAAADAAAAAMAAAAAAAAAGAAAABgAAAAMAAAADAAAAAEAAACNAgAAKAAAAIUEAAAMAAAADAAAAAwAAAABAAAAAgAAAAwAAAABAAAAWAEAACgAAAB/BAAADAAAAAwAAAAMAAAAAQAAAAIAAAAMAAAAAQAAAFgBAAAoAAAAXAAAAAwAAAAMAAAADAAAAAEAAAAAAAAADAAAAAMAAAAAAAAAOAAAAAQAAAACAAAAKAAAACgAAABaAAAADAAAAAwAAAAMAAAAAQAAABAAAAAMAAAAAQAAAAQAAAAoAAAAgwQAAAwAAAAMAAAADAAAAAEAAAABAAAADAAAAAMAAAACAAAAOAAAACsBAAAMAAAADAAAAAwAAAAMAAAAAQAAAAEAAAAMAAAAAQAAACwBAAAMAAAAAQAAAGgBAAAoAAAABAAAAAEAAAAYAAAAGAAAABgAAAAMAAAADAAAAAEAAACJAgAA1AIAAAYAAAAoAAAAkAIAAAgAAAAoAAAAEAAAAAwAAAAMAAAADAAAAAMAAAABAAAADAAAAAEAAAAAAAAAOAAAAAQAAAACAAAAKAAAACgAAABaAAAADAAAAAwAAAAMAAAAAQAAABAAAAAMAAAAAQAAAAgAAAAoAAAAhAQAAAwAAAAMAAAADAAAAAEAAAABAAAADAAAAAMAAAACAAAACAAAACwBAAA4AAAABAAAAAMAAAAoAAAAKAAAAKABAAAMAAAADAAAAAwAAAADAAAAAAAAAAwAAAADAAAAAQAAACgAAACFBAAADAAAAAwAAAAMAAAAAQAAAAAAAAAMAAAAAwAAAAAAAAAcAAAABAAAAP////8MAAAADAAAAAMAAAAAAAAAVAAAAAYAAAAoAAAAGAAAAAAAAAAoAAAADwAAAAwAAAAMAAAADAAAAAMAAAADAAAADAAAAAEAAAAAAAAAGAAAABgAAAAMAAAADAAAAAEAAACKAgAAVAAAAAYAAAAoAAAAGAAAAAAAAAAoAAAADwAAAAwAAAAMAAAADAAAAAMAAAADAAAADAAAAAEAAAABAAAAGAAAABgAAAAMAAAADAAAAAEAAACLAgAAVAAAAAYAAAAoAAAAGAAAAAAAAAAoAAAADwAAAAwAAAAMAAAADAAAAAMAAAADAAAADAAAAAEAAAACAAAAGAAAABgAAAAMAAAADAAAAAEAAACMAgAAOAAAAIcEAAAMAAAADAAAAAwAAAAMAAAAAwAAAAAAAAAMAAAAAwAAAAEAAAAMAAAAAwAAAAMAAAAYAAAALAAAAAwAAAAMAAAAAQAAADwAAAAYAAAARQAAAAwAAAAMAAAAAQAAAAAAAAAYAAAAYgQAAAwAAAAMAAAAAwAAAAAAAAAYAAAALAAAAAwAAAAMAAAAAQAAAB4AAAAYAAAARQAAAAwAAAAMAAAAAQAAAAEAAAAIAAAALAEAADgAAAAEAAAAAQAAACgAAAAoAAAAWgAAAAwAAAAMAAAADAAAAAEAAAAQAAAADAAAAAEAAAAKAAAAKAAAAIMEAAAMAAAADAAAAAwAAAABAAAAAQAAAAwAAAADAAAAAQAAAA=="
+    }
+  ],
+  "texts": [
+    {
+      "name": "skill011_exp",
+      "originalSha256": "f2d582ede9aadbd7e9018edc49d0f1fb46eb0fef4e61c4e3f597d57a3dfa1376",
+      "glyphs": "AwAeABoAJQBQABoAUAApACgAMAAeACsAHwAuACUAUAAcACgALgAnAC0AHgArAFAAMAAiAC0AIQBQABoAJwBQABoAMQAeAFAAKAArAFAALAAwACgAKwAdAA=="
+    },
+    {
+      "name": "skill026_exp",
+      "originalSha256": "505bf21ebe9c858e2b0d16ef1edea2b73e532a488fb8dc630cf2a1933f042b2c",
+      "glyphs": "BwAeABoAJQBQAC4AKQBQAC0AKABQADQAPQBQAAcADwBQAC0AKABQACcAHgAaACsAGwAyAFAAGgAlACUAIgAeACwAUAAeABoAHAAhAFAALQAuACsAJwA\u002BAA=="
+    },
+    {
+      "name": "skill027_exp",
+      "originalSha256": "094c0a681b1a3dee55faf9434bf06a5d1a3c643a74219ac0c14c3899dc88a950",
+      "glyphs": "AAAtAC0AGgAcACQAUAAwACIALQAhAFAASgA6AD0AUAACACsAIgAtAD4A"
+    },
+    {
+      "name": "skill028_exp",
+      "originalSha256": "1132edc5879159282f37f4f627ee2ac235ab8a65795115e69745478eaa9e4380",
+      "glyphs": "SgA2AFAABwAiAC0AUAAtACgAUAAaACUAJQAiAB4ALABQADAAIgAtACEAIgAnAFAANwBQACEAHgAxAB4ALAA\u002BAA=="
+    },
+    {
+      "name": "skill032_exp",
+      "originalSha256": "7a26299aa6f365e4a7f300d2dbe78682e3defcd9ad9d09d7a4179c4cb7322e01",
+      "glyphs": "AQAoADAAUAAaAC0ALQAaABwAJABQADAAIgAtACEAUABKADQAUAARABoAJwAgAB4APwBQAEYAOAA9AFAABwAiAC0APgA="
+    },
+    {
+      "name": "skill041_exp",
+      "originalSha256": "9d5537af06eb328d038d2cdb292b082464672bd7fadb09f3b6304fb7f60aeca3",
+      "glyphs": "AwAoAB4ALABQACcAKAAtACEAIgAnACAAUAAiACcAUAAtACEAIgAsAFAAKQAaAC0AHAAhAA=="
+    },
+    {
+      "name": "skill052_exp",
+      "originalSha256": "911a0a95b69a9c5c0c76ad2de93e52f74a6b4e575fc90c669dccc8e3e2d8ca0f",
+      "glyphs": "SgA2ADYAUAAHACIALQA/AFAASgA2ADYAUAACACsAIgAtAFAAMAAhAB4AJwBQABwAKAAuACcALQAeACsAIgAnACAAUAAwACIALQAhAFAALAAwACgAKwAdAD4A"
+    },
+    {
+      "name": "skill053_exp",
+      "originalSha256": "8b8a8332e465c6fcf170df4d5e303c9284c0c2a6af9159ae427d116b03605461",
+      "glyphs": "AgAaACcAUAAdACgALgAbACUAHgBQACkAKAAwAB4AKwBQAA=="
+    },
+    {
+      "name": "skill061_exp01",
+      "originalSha256": "bcdde03551d0d1601515fc7310dad42c3f8ecd8e64a2cc52a02557b3b6369b30",
+      "glyphs": "CAAsACEALABQABIALQAaACUAJQAiACgAJwBCAFAAEgApAB0AUABKADgAUAAAAC0ALQBKADQAUAADAB4AHwBQAEoANABQAFAADAAaACAASgA0AA=="
+    },
+    {
+      "name": "skill061_exp02",
+      "originalSha256": "8a7786a114b14730212424c60a90c708c71c07accf45f717f1ec9c36e26def1f",
+      "glyphs": "EgAiACcAKAAnAFAAEgAtABoAJQAlACIAKAAnAEIAUAASACkAHQBQAEoANwBQAAAALQAtAEoANABQAAMAHgAfAFAASgA0AFAAUAAMABoAIABKADQA"
+    },
+    {
+      "name": "skill061_exp03",
+      "originalSha256": "bd69ef0f898d23ee537e4fc8c175eb6d9afcfcc3d81ab75db6457e183c4821b6",
+      "glyphs": "CwAiACAAGgBQAAMAHgAsAC0AKwAiAB4AKwBCAFAAEgApAB0AUABKADUAUAAAAC0ALQBKADYAUAADAB4AHwBQAEoANABQAFAADAAaACAASgA0AA=="
+    },
+    {
+      "name": "skill061_exp04",
+      "originalSha256": "fb9a1a3ba35624c4f7d8e73f36cb05a81d844b09412e9da497526c4e7b0085e3",
+      "glyphs": "CwAiAD4AAgAoAEIAUAASACkAHQBQAEoANQBQAAAALQAtAEoANABQAAMAHgAfAFAASgA0AFAAUAAMABoAIABKADQAUAAMACgALwBQAEoANAA="
+    },
+    {
+      "name": "skill061_exp05",
+      "originalSha256": "5a80ef8456443f6a41036bb030dea8891718cc8dd6b948146dbcd8d80123f9f2",
+      "glyphs": "DAAoACsAGgAcACEAUAAHACgAKwAsAB4AQgBQABIAKQAdAFAASgA1AFAAAAAtAC0ASgA0AFAAAwAeAB8AUABKADYAUABQAAwAGgAgAEoANAA="
+    },
+    {
+      "name": "skill061_exp06",
+      "originalSha256": "12dcc266cb96d1ecacae1b4fae1d53e85649e4010ab8ff13ce3ac07e4068dfa9",
+      "glyphs": "CAAsAD4AAgAoAEIAUAASACkAHQBQAEoANQBQAAAALQAtAEoANABQAAMAHgAfAFAASgA0AFAAUAAMABoAIABKADQAUAAMACgALwBQAEoANAA="
+    },
+    {
+      "name": "skill061_exp07",
+      "originalSha256": "267c1717c8b7a8532c89a5313b0a32c1d1f1c8795a91e4a5735ab12e2518d082",
+      "glyphs": "EwAiABwAKABCAFAAEgApAB0AUABKADgAUAAAAC0ALQBKADQAUAADAB4AHwBQAEoANABQAFAADAAaACAASgA0AFAADAAoAC8ASgA0AA=="
+    },
+    {
+      "name": "horse_eff01",
+      "originalSha256": "bed331d38bdd0f1a53e2ca03dea7c80bc49018d89b0b14311deaf1ba51e6fc1b",
+      "glyphs": "EgApAB0AUABKADgAUAAAAC0ALQBKADQAUAADAB4AHwBQAEoANABQAFAADAAaACAASgA0AA=="
+    },
+    {
+      "name": "horse_eff02",
+      "originalSha256": "f43d3408d11dced4f4ca1ee0378f09edeb3a7bb74dbcc4f793a24c874f87c7df",
+      "glyphs": "EgApAB0AUABKADcAUAAAAC0ALQBKADQAUAADAB4AHwBQAEoANABQAFAADAAaACAASgA0AA=="
+    },
+    {
+      "name": "horse_eff03",
+      "originalSha256": "4083728168ddb5bff61814c43fc3fa1f1d636848b4a1289c0108363e09582741",
+      "glyphs": "EgApAB0AUABKADUAUAAAAC0ALQBKADYAUAADAB4AHwBQAEoANABQAFAADAAaACAASgA0AA=="
+    },
+    {
+      "name": "horse_eff04",
+      "originalSha256": "f49e91b87783ca85f35bd0faa7b805634df48f596e0f2e42c7f4550779813ab9",
+      "glyphs": "EgApAB0AUABKADUAUAAAAC0ALQBKADQAUAADAB4AHwBQAEoANABQAFAADAAaACAASgA0AFAADAAoAC8AUABKADQA"
+    },
+    {
+      "name": "horse_eff05",
+      "originalSha256": "a4e7c848a8252ad3d7f7f35b453a13410b5e4784955daf723903cafd2d55becf",
+      "glyphs": "EgApAB0AUABKADUAUAAAAC0ALQBKADQAUAADAB4AHwBQAEoANgBQAFAADAAaACAASgA0AA=="
+    },
+    {
+      "name": "horse_eff06",
+      "originalSha256": "f49e91b87783ca85f35bd0faa7b805634df48f596e0f2e42c7f4550779813ab9",
+      "glyphs": "EgApAB0AUABKADUAUAAAAC0ALQBKADQAUAADAB4AHwBQAEoANABQAFAADAAaACAASgA0AFAADAAoAC8AUABKADQA"
+    },
+    {
+      "name": "horse_eff07",
+      "originalSha256": "a4e7c848a8252ad3d7f7f35b453a13410b5e4784955daf723903cafd2d55becf",
+      "glyphs": "EgApAB0AUABKADUAUAAAAC0ALQBKADQAUAADAB4AHwBQAEoANgBQAFAADAAaACAASgA0AA=="
+    },
+    {
+      "name": "skill083_exp",
+      "originalSha256": "90a54db1bbb7a0076c7ff420eb699c2ee46dbd64f96bad8f7a86ce60fd23b09b",
+      "glyphs": "BwAaACUALwAeAFAAAAAtACQAPwBQABsALgAtAFAASgA0AD0APQBQAAgAJwAjAC4AKwAyAFAAKwAaAC0AHgA\u002BAA=="
+    },
+    {
+      "name": "skill086_exp",
+      "originalSha256": "a36caa69f8d303c674e3cfc18239fdbe3fc08483e3ee0ce86a1f1c0ead066c76",
+      "glyphs": "AgAaACcAUAArAB4AHAAoAC8AHgArAFAAKAAwACcAUAAHAA8A"
+    }
+  ]
+}
