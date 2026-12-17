@@ -124,7 +124,7 @@
 
 // Astra Focus_Chant OneTwo Silence 4 turn wait
 
-// Charisma 5 hit to unit
+// Charisma 3 hit to unit
 
 // Supporter 30 hit
 
@@ -151,16 +151,10 @@ set Scoundrel attribute movement lt-infantry
 set Barbarian attribute movement lt-infantry
 set Bandit attribute movement lt-infantry
 set Hunter attribute movement thief
-set HighHunter attribute movement thief
-set LanceKnight2_R attribute movement lt-cavalry
-set LanceKnight2 attribute movement infantry
-set LanceKnight_R attribute movement lt-cavalry
-set LanceKnight attribute movement infantry
 set BowKnight attribute movement lt-infantry
 set Horseman attribute movement lt-infantry
 set BowKnight_R attribute movement lt-cavalry
 set Horseman_R attribute movement lt-cavalry
-set WyvernKnightLarentia attribute movement infantry
 set ArrowKnight_R attribute movement Lt-cavalry
 set ArrowKnight attribute movement infantry
 set LadyKnight_R attribute movement Lt-cavalry
@@ -215,13 +209,13 @@ set Ensorcel effect numerical-durability
 set Empower effect numerical-durability
 set Enarmor effect numerical-durability
 
-set Warp stat durability 6
-set Again stat durability 6
-set Barrier stat durability 6
-set Silence stat durability 6
-set Ensorcel stat durability 6
-set Empower stat durability 6
-set Enarmor stat durability 6
+set Warp stat durability 30
+set Again stat durability 30
+set Barrier stat durability 30
+set Silence stat durability 30
+set Ensorcel stat durability 30
+set Empower stat durability 30
+set Enarmor stat durability 30
 
 set Again stat max-range 3
 set Barrier stat max-range 3
@@ -1166,7 +1160,6 @@ set christine skill adept
 set christine skill deathmatch
 //set christine skill magicbane
 set christine skill charisma
-set christine skill parry
 //unset christine skill cavalry
 
 set adel skill canto
@@ -1193,7 +1186,6 @@ set adel skill hide
 //set adel skill armsthrift
 //set adel skill counter
 set adel skill sunder
-//set adel skill provoke
 set adel skill deathmatch
 //set adel skill critical
 //unset adel skill cavalry
@@ -1223,7 +1215,6 @@ set leon skill pursuit
 set leon skill sunder
 //set leon skill critical
 //unset leon skill cavalry
-//set leon skill provoke
 
 set sherlock skill aim 
 set sherlock skill canto
@@ -1250,7 +1241,6 @@ set sherlock skill adept
 //set sherlock skill sunder
 //set sherlock skill magicbane
 set sherlock skill celerity
-set sherlock skill parry
 set sherlock skill deathmatch
 //set sherlock skill counter
 //set sherlock skill critical
@@ -1261,11 +1251,11 @@ set izerna skill canto
 set izerna skill celerity
 set izerna skill expert
 set izerna skill hurry
-set izerna skill imbue 
+set Priestess skill imbue 
 set izerna skill maim
-set izerna skill miracle 
+set Priestess skill miracle 
 set izerna skill paragon
-set izerna skill resistor
+set Priestess skill resistor
 set izerna skill prepared
 //set izerna skill vantage
 set izerna skill mercy
@@ -1273,16 +1263,15 @@ set izerna skill hide
 set izerna skill watchful
 set izerna skill guard
 set izerna skill fortune
-set izerna skill focuschant
+set Priestess skill focuschant
 set izerna skill adept
 set izerna skill charisma
 set izerna skill Windsweep
 //set izerna skill sunder
-set izerna skill silence
+set Priestess skill silence
 //set izerna skill critical
 
 set czene skill adept
-set czene skill critical
 set czene skill pursuit
 set czene skill camouflage 
 set czene skill canto
@@ -1345,12 +1334,12 @@ set enid skill paragon
 set enid skill prepared
 set enid skill guard
 //set enid skill vantage
-set enid skill miracle
+set FlameFencer skill miracle
 //set enid skill battlecry
 set enid skill maim
 set enid skill robbery
 set enid skill hide
-set enid skill watchful
+set FlameFencer skill watchful
 set enid skill flourish
 set enid skill adept
 set enid skill fortune
@@ -1363,7 +1352,7 @@ set enid skill parry
 set enid skill mug
 set enid skill mug2
 set enid skill steal
-set enid skill scotopic
+set FlameFencer skill scotopic
 
 set aegina skill canto
 set aegina skill focuschant
@@ -1740,13 +1729,11 @@ set faramir skill aim
 set faramir skill canto
 set faramir skill celerity
 set faramir skill desperation
-set faramir skill deadeye
 set faramir skill flourish
 set faramir skill guard
 set faramir skill hurry
 set faramir skill iaido
 set faramir skill mercy
-set faramir skill overwatch
 set faramir skill parry
 set faramir skill prepared
 set faramir skill scotopic 
@@ -1759,7 +1746,7 @@ set faramir skill hide
 set faramir skill watchful
 set faramir skill pulverize
 set faramir skill pursuit
-//set faramir skill battlecry
+set faramir skill battlecry
 set faramir skill adept
 set faramir skill deathmatch
 //set faramir skill magicbane
@@ -1867,7 +1854,6 @@ set axel skill adept
 set axel skill parry
 
 set larentia skill adept
-set larentia skill parry
 set larentia skill canto
 set larentia skill flourish
 set larentia skill guard 
@@ -1888,7 +1874,6 @@ unset larentia skill windsweep
 set larentia skill sunder
 set larentia skill critical
 set larentia skill charisma
-//set larentia skill provoke
 
 set owen skill adept
 set owen skill blessing
@@ -2571,7 +2556,7 @@ set Scorpio stat min-range 1
 
 // prfs
 set Pascanion2 stat level 1
-set Pascanion stat level 1
+set Pascanion stat level 20
 
 set Bhuj stat level 20
 set Brymranger stat level 20
@@ -2582,8 +2567,8 @@ set RazeEtoile stat level 12
 set Cutlass+ stat level 16
 set Cutlass stat level 12
 set Balmung stat level 20
-set Balmung2 stat level 20
-set Balmung3 stat level 20
+set Balmung2 stat level 1
+set Balmung3 stat level 1
 set Vajra stat level 20
 set Vritra stat level 20
 set Hawkeye stat level 20
@@ -2612,7 +2597,7 @@ set PallasRiana stat level 16
 //set PallasRiana stat uses 60
 set AirBlade stat accuracy 60
 set Windstorm stat accuracy 60
-set Blizzard stat accuracy 40
+set Blizzard stat accuracy 60
 set Windstorm stat level 8
 set Blizzard stat level 1
 set Blizzard stat might 20
@@ -2720,10 +2705,10 @@ set holy stat min-range 0
 unset holy effect holy-vantage
 set Barrier stat min-range 0
 set Barrier stat max-range 2
-set Barrier stat uses 5
+set Barrier stat uses 30
 set Again stat min-range 0
 set Again stat max-range 2
-set Again stat uses 5
+set Again stat uses 30
 set Fortify stat level 15
 set Again stat level 8
 set Barrier stat level 8
@@ -4285,6 +4270,7 @@ set ShiningShield stat might 18
 set LadyShield stat might 10
 set Perseid stat might 10
 set Aiantos stat might 18
+set Aiantos stat mind 10
 
 Set VerianSShd Stat might 4
 set OldImpSShd stat might 2
@@ -4305,11 +4291,11 @@ Set Buckler Stat wind_res 2
 Set Buckler Stat holy_res 2
 Set Buckler Stat dark_res 2
 
-Set PrototypeSShd Stat fire_res 4
-Set PrototypeSShd Stat thunder_res 4
-Set PrototypeSShd Stat wind_res 4
-Set PrototypeSShd Stat holy_res 4
-Set PrototypeSShd Stat dark_res 4
+Set PrototypeSShd Stat fire_res 5
+Set PrototypeSShd Stat thunder_res 5
+Set PrototypeSShd Stat wind_res 5
+Set PrototypeSShd Stat holy_res 5
+Set PrototypeSShd Stat dark_res 5
 
 Set Aspis Stat fire_res 3
 Set Aspis Stat thunder_res 3
@@ -4323,47 +4309,47 @@ Set RoundShield Stat wind_res 4
 Set RoundShield Stat holy_res 4
 Set RoundShield Stat dark_res 4
 
-set FireShield stat fire_res 23
-Set FireShield Stat thunder_res 3
-Set FireShield Stat wind_res 3
-Set FireShield Stat holy_res 3
-Set FireShield Stat dark_res 3
+set FireShield stat fire_res 30
+Set FireShield Stat thunder_res 10
+Set FireShield Stat wind_res 10
+Set FireShield Stat holy_res 10
+Set FireShield Stat dark_res 10
 
-Set Windshield Stat fire_res 3
-Set Windshield Stat thunder_res 3
-Set Windshield Stat wind_res 23
-Set Windshield Stat holy_res 3
-Set Windshield Stat dark_res 3
+Set Windshield Stat fire_res 10
+Set Windshield Stat thunder_res 10
+Set Windshield Stat wind_res 30
+Set Windshield Stat holy_res 10
+Set Windshield Stat dark_res 10
 
-Set ThunderShield Stat fire_res 3
-set ThunderShield stat thunder_res 23
-Set ThunderShield Stat wind_res 3
-Set ThunderShield Stat holy_res 3
-Set ThunderShield Stat dark_res 3
+Set ThunderShield Stat fire_res 10
+set ThunderShield stat thunder_res 30
+Set ThunderShield Stat wind_res 10
+Set ThunderShield Stat holy_res 10
+Set ThunderShield Stat dark_res 10
 
-set LightShield stat fire_res 3
-Set LightShield Stat thunder_res 3
-Set LightShield Stat wind_res 3
-Set LightShield Stat holy_res 23
-Set LightShield Stat dark_res 23
+set LightShield stat fire_res 10
+Set LightShield Stat thunder_res 10
+Set LightShield Stat wind_res 10
+Set LightShield Stat holy_res 30
+Set LightShield Stat dark_res 30
 
-Set DarkShield Stat fire_res 4
-Set DarkShield Stat thunder_res 4
-Set DarkShield Stat wind_res 4
-Set DarkShield Stat holy_res 24
-Set DarkShield Stat dark_res 24
+Set DarkShield Stat fire_res 10
+Set DarkShield Stat thunder_res 10
+Set DarkShield Stat wind_res 10
+Set DarkShield Stat holy_res 30
+Set DarkShield Stat dark_res 30
 
-Set MetalShield Stat fire_res 4
-Set MetalShield Stat thunder_res 4
-Set MetalShield Stat wind_res 4
-Set MetalShield Stat holy_res 4
-Set MetalShield Stat dark_res 4
+Set MetalShield Stat fire_res 5
+Set MetalShield Stat thunder_res 5
+Set MetalShield Stat wind_res 5
+Set MetalShield Stat holy_res 5
+Set MetalShield Stat dark_res 5
 
-Set MithrilShield Stat fire_res 4
-Set MithrilShield Stat thunder_res 4
-Set MithrilShield Stat wind_res 4
-Set MithrilShield Stat holy_res 4
-Set MithrilShield Stat dark_res 4
+Set MithrilShield Stat fire_res 5
+Set MithrilShield Stat thunder_res 5
+Set MithrilShield Stat wind_res 5
+Set MithrilShield Stat holy_res 5
+Set MithrilShield Stat dark_res 5
 
 Set Vollenden Stat mind 0
 Set Vollenden Stat fire_res 4
@@ -4378,23 +4364,23 @@ Set ShiningShield Stat wind_res 4
 Set ShiningShield Stat holy_res 4
 Set ShiningShield Stat dark_res 4
 
-Set LadyShield Stat fire_res 4
-Set LadyShield Stat thunder_res 4
-Set LadyShield Stat wind_res 4
-Set LadyShield Stat holy_res 4
-Set LadyShield Stat dark_res 4
+Set LadyShield Stat fire_res 5
+Set LadyShield Stat thunder_res 5
+Set LadyShield Stat wind_res 5
+Set LadyShield Stat holy_res 5
+Set LadyShield Stat dark_res 5
 
-Set Perseid Stat fire_res 4
-Set Perseid Stat thunder_res 4
-Set Perseid Stat wind_res 4
-Set Perseid Stat holy_res 4
-Set Perseid Stat dark_res 4
+Set Perseid Stat fire_res 5
+Set Perseid Stat thunder_res 5
+Set Perseid Stat wind_res 5
+Set Perseid Stat holy_res 5
+Set Perseid Stat dark_res 5
 
-Set VerianSShd Stat fire_res 1
-Set VerianSShd Stat thunder_res 1
-Set VerianSShd Stat wind_res 1
-Set VerianSShd Stat holy_res 1
-Set VerianSShd Stat dark_res 1
+Set VerianSShd Stat fire_res 2
+Set VerianSShd Stat thunder_res 2
+Set VerianSShd Stat wind_res 2
+Set VerianSShd Stat holy_res 2
+Set VerianSShd Stat dark_res 2
 
 Set OldImpSShd Stat fire_res 1
 Set OldImpSShd Stat thunder_res 1
@@ -4402,79 +4388,79 @@ Set OldImpSShd Stat wind_res 1
 Set OldImpSShd Stat holy_res 1
 Set OldImpSShd Stat dark_res 1
 
-Set ImpSoldierSShd Stat fire_res 1
-Set ImpSoldierSShd Stat thunder_res 1
-Set ImpSoldierSShd Stat wind_res 1
-Set ImpSoldierSShd Stat holy_res 1
-Set ImpSoldierSShd Stat dark_res 1
+Set ImpSoldierSShd Stat fire_res 2
+Set ImpSoldierSShd Stat thunder_res 2
+Set ImpSoldierSShd Stat wind_res 2
+Set ImpSoldierSShd Stat holy_res 2
+Set ImpSoldierSShd Stat dark_res 2
 
-Set ImpSoldierSShd++ Stat fire_res 2
-Set ImpSoldierSShd++ Stat thunder_res 2
-Set ImpSoldierSShd++ Stat wind_res 2
-Set ImpSoldierSShd++ Stat holy_res 2
-Set ImpSoldierSShd++ Stat dark_res 2
+Set ImpSoldierSShd++ Stat fire_res 3
+Set ImpSoldierSShd++ Stat thunder_res 3
+Set ImpSoldierSShd++ Stat wind_res 3
+Set ImpSoldierSShd++ Stat holy_res 3
+Set ImpSoldierSShd++ Stat dark_res 3
 
-Set ImpOfficerSShd Stat fire_res 3
-Set ImpOfficerSShd Stat thunder_res 3
-Set ImpOfficerSShd Stat wind_res 3
-Set ImpOfficerSShd Stat holy_res 3
-Set ImpOfficerSShd Stat dark_res 3
+Set ImpOfficerSShd Stat fire_res 4
+Set ImpOfficerSShd Stat thunder_res 4
+Set ImpOfficerSShd Stat wind_res 4
+Set ImpOfficerSShd Stat holy_res 4
+Set ImpOfficerSShd Stat dark_res 4
 
-Set ImpKnightSShd Stat fire_res 4
-Set ImpKnightSShd Stat thunder_res 4
-Set ImpKnightSShd Stat wind_res 4
-Set ImpKnightSShd Stat holy_res 4
-Set ImpKnightSShd Stat dark_res 4
+Set ImpKnightSShd Stat fire_res 5
+Set ImpKnightSShd Stat thunder_res 5
+Set ImpKnightSShd Stat wind_res 5
+Set ImpKnightSShd Stat holy_res 5
+Set ImpKnightSShd Stat dark_res 5
 
 set LeatherSShd stat Weight 1
 set Buckler stat Weight 2
-set PrototypeSShd stat Weight 2
+set PrototypeSShd stat Weight 3
 set Aspis stat Weight 3
 set RoundShield stat Weight 4
-set Windshield stat Weight 1
-set FireShield stat Weight 1
-set ThunderShield stat Weight 1
-set LightShield stat Weight 1
-set DarkShield stat Weight 2
-set MetalShield stat weight 4
-set MithrilShield stat weight 2
+set Windshield stat Weight 2
+set FireShield stat Weight 2
+set ThunderShield stat Weight 2
+set LightShield stat Weight 2
+set DarkShield stat Weight 1
+set MetalShield stat weight 5
+set MithrilShield stat weight 3
 set Perseid stat weight 1
-set LadyShield stat weight 2
-set Vollenden stat weight 1
-set ShiningShield stat Weight 2
-set Aiantos stat Weight 2
+set LadyShield stat weight 3
+set Vollenden stat weight 7
+set ShiningShield stat Weight 7
+set Aiantos stat Weight 5
 
-Set VerianSShd Stat Weight 1
-set OldImpSShd stat Weight 2
-set ImpSoldierSShd stat Weight 1
-set ImpSoldierSShd++ stat Weight 2
-set ImpOfficerSShd stat weight 3
-set ImpKnightSShd stat weight 4
+Set VerianSShd Stat Weight 2
+set OldImpSShd stat Weight 3
+set ImpSoldierSShd stat Weight 2
+set ImpSoldierSShd++ stat Weight 3
+set ImpOfficerSShd stat weight 4
+set ImpKnightSShd stat weight 5
 
 set LeatherSShd stat cost 540
 set Buckler stat cost 1000
 set PrototypeSShd stat cost 3000
 set Aspis stat cost 2000
 set RoundShield stat cost 3000
-set Windshield stat cost 3000
-set FireShield stat cost 3000
-set ThunderShield stat cost 3000
-set LightShield stat cost 3000
-set DarkShield stat cost 7000
-set MetalShield stat cost 6000
-set MithrilShield stat cost 7000
-set Perseid stat cost 8000
-set LadyShield stat cost 3000
-set Vollenden stat cost 8000
-set ShiningShield stat cost 7000
-set Aiantos stat cost 11000
+set Windshield stat cost 4000
+set FireShield stat cost 4000
+set ThunderShield stat cost 4000
+set LightShield stat cost 4000
+set DarkShield stat cost 10000
+set MetalShield stat cost 8000
+set MithrilShield stat cost 9000
+set Perseid stat cost 10000
+set LadyShield stat cost 5000
+set Vollenden stat cost 16000
+set ShiningShield stat cost 16000
+set Aiantos stat cost 17000
 
-Set VerianSShd Stat cost 540
-set OldImpSShd stat cost 150
-set ImpSoldierSShd stat cost 540
-set ImpSoldierSShd++ stat cost 1000
-set ImpOfficerSShd stat cost 1600
-set ImpKnightSShd stat cost 2000
+Set VerianSShd Stat cost 1100
+set OldImpSShd stat cost 550
+set ImpSoldierSShd stat cost 1100
+set ImpSoldierSShd++ stat cost 1700
+set ImpOfficerSShd stat cost 2300
+set ImpKnightSShd stat cost 3000
 
 set LeatherSShd stat accuracy 100
 set Buckler stat accuracy 100
@@ -4506,17 +4492,17 @@ set Buckler stat durability B
 set PrototypeSShd stat durability B
 set Aspis stat durability A
 set RoundShield stat durability A
-set Windshield stat durability B
-set FireShield stat durability B
-set ThunderShield stat durability B
-set LightShield stat durability B
+set Windshield stat durability A
+set FireShield stat durability A
+set ThunderShield stat durability A
+set LightShield stat durability A
 set DarkShield stat durability S
-set MetalShield stat durability S
+set MetalShield stat durability A
 set MithrilShield stat durability S
 set Aiantos stat durability S
 set ShiningShield stat durability S
 set Vollenden stat durability S
-set LadyShield stat durability B
+set LadyShield stat durability A
 set Perseid stat durability S
 
 set VerianSShd stat durability B
@@ -4526,62 +4512,54 @@ set ImpSoldierSShd++ stat durability B
 set ImpOfficerSShd stat durability B
 set ImpKnightSShd stat durability B
 
-//set FireShield stat level 4
 set FireShield stat level 1
-//set ThunderShield stat level 4
 set ThunderShield stat level 1
-//set LightShield stat level 4
 set LightShield stat level 1
-//set Windshield stat level 4
 set Windshield stat level 1
-//set DarkShield stat level 7
 set DarkShield stat level 1
-//set Vollenden stat level 7
 set Vollenden stat level 1
 
 set Buckler stat level 1
-set PrototypeSShd stat level 5
+set PrototypeSShd stat level 7
 set Aspis stat level 4
 set RoundShield stat level 7
-set MetalShield stat level 7
-set MithrilShield stat level 10
-//set Aiantos stat level 10
+set MetalShield stat level 10
+set MithrilShield stat level 13
 set Aiantos stat level 1
 set ShiningShield stat level 1
-//set LadyShield stat level 1
 
 Set VerianSShd Stat level 1
 set OldImpSShd stat level 1
 set ImpSoldierSShd stat level 1
 set ImpSoldierSShd++ stat level 4
-set ImpOfficerSShd stat level 4
-set ImpKnightSShd stat level 7
+set ImpOfficerSShd stat level 7
+set ImpKnightSShd stat level 10
 
 
 //mshield Stuff
 
 Set LeatherMShd stat Weight 3
-Set Kiteshield stat Weight 4
-Set SquareShield stat Weight 5
-Set KnightShield stat Weight 6
-Set LimitShield stat Weight 4
-Set Hestia stat Weight 4
-Set WyrmskinShield stat Weight 3
-Set LadyMShd stat Weight 4
-Set PaladinShield stat Weight 4
-Set BlackShield stat Weight 6
+Set Kiteshield stat Weight 5
+Set SquareShield stat Weight 7
+Set KnightShield stat Weight 9
+Set LimitShield stat Weight 7
+Set Hestia stat Weight 7
+Set WyrmskinShield stat Weight 5
+Set LadyMShd stat Weight 7
+Set PaladinShield stat Weight 7
+Set BlackShield stat Weight 9
 
-set LightningShield stat Weight 3
-set RadiantShield stat Weight 3
-set ShadowShield stat Weight 3
-set BlazingShield stat Weight 3
-set GaleShield stat Weight 3
+set LightningShield stat Weight 5
+set RadiantShield stat Weight 5
+set ShadowShield stat Weight 5
+set BlazingShield stat Weight 5
+set GaleShield stat Weight 5
 
 Set VerianMShd stat Weight 3
 Set ImpSoldierMShd stat Weight 3
-Set ImpSoldierMShd+ stat Weight 4
-Set ImpOfficerMShd stat Weight 5
-Set ImpKnightMShd stat Weight 6
+Set ImpSoldierMShd+ stat Weight 5
+Set ImpOfficerMShd stat Weight 7
+Set ImpKnightMShd stat Weight 9
 
 Set LeatherMShd Stat fire_res 4
 Set LeatherMShd Stat thunder_res 4
@@ -4639,39 +4617,39 @@ Set BlackShield Stat holy_res 10
 Set BlackShield Stat dark_res 10
 
 Set LightningShield Stat magic 0
-Set LightningShield Stat fire_res 8
-Set LightningShield Stat thunder_res 28
-Set LightningShield Stat wind_res 8
-Set LightningShield Stat holy_res 8
-Set LightningShield Stat dark_res 8
+Set LightningShield Stat fire_res 10
+Set LightningShield Stat thunder_res 30
+Set LightningShield Stat wind_res 10
+Set LightningShield Stat holy_res 10
+Set LightningShield Stat dark_res 10
 
 Set RadiantShield Stat magic 0
-Set RadiantShield Stat fire_res 8
-Set RadiantShield Stat thunder_res 8
-Set RadiantShield Stat wind_res 8
-Set RadiantShield Stat holy_res 28
-Set RadiantShield Stat dark_res 28
+Set RadiantShield Stat fire_res 10
+Set RadiantShield Stat thunder_res 10
+Set RadiantShield Stat wind_res 10
+Set RadiantShield Stat holy_res 30
+Set RadiantShield Stat dark_res 30
 
 Set ShadowShield Stat magic 0
-Set ShadowShield Stat fire_res 8
-Set ShadowShield Stat thunder_res 8
-Set ShadowShield Stat wind_res 8
-Set ShadowShield Stat holy_res 28
-Set ShadowShield Stat dark_res 28
+Set ShadowShield Stat fire_res 10
+Set ShadowShield Stat thunder_res 10
+Set ShadowShield Stat wind_res 10
+Set ShadowShield Stat holy_res 30
+Set ShadowShield Stat dark_res 30
 
 Set BlazingShield Stat magic 0
-Set BlazingShield Stat fire_res 28
-Set BlazingShield Stat thunder_res 8
-Set BlazingShield Stat wind_res 8
-Set BlazingShield Stat holy_res 8
-Set BlazingShield Stat dark_res 8
+Set BlazingShield Stat fire_res 30
+Set BlazingShield Stat thunder_res 10
+Set BlazingShield Stat wind_res 10
+Set BlazingShield Stat holy_res 10
+Set BlazingShield Stat dark_res 10
 
 Set GaleShield Stat magic 0
-Set GaleShield Stat fire_res 8
-Set GaleShield Stat thunder_res 8
-Set GaleShield Stat wind_res 28
-Set GaleShield Stat holy_res 8
-Set GaleShield Stat dark_res 8
+Set GaleShield Stat fire_res 10
+Set GaleShield Stat thunder_res 10
+Set GaleShield Stat wind_res 30
+Set GaleShield Stat holy_res 10
+Set GaleShield Stat dark_res 10
 
 Set Hestia Stat magic 0
 Set Hestia Stat fire_res 30
@@ -4710,28 +4688,28 @@ Set ImpKnightMShd Stat wind_res 10
 Set ImpKnightMShd Stat holy_res 10
 Set ImpKnightMShd Stat dark_res 10
 
-Set LeatherMShd stat might 5
-Set Kiteshield stat might 8
-Set SquareShield stat might 11
-Set KnightShield stat might 14
-Set LimitShield stat might 14
-Set Hestia stat might 14
-Set WyrmskinShield stat might 14
-Set LadyMShd stat might 14
-Set PaladinShield stat might 14
-Set BlackShield stat might 14
+Set LeatherMShd stat might 6
+Set Kiteshield stat might 10
+Set SquareShield stat might 14
+Set KnightShield stat might 18
+Set LimitShield stat might 18
+Set Hestia stat might 18
+Set WyrmskinShield stat might 18
+Set LadyMShd stat might 18
+Set PaladinShield stat might 18
+Set BlackShield stat might 18
 
-set LightningShield stat might 11
-set RadiantShield stat might 11
-set ShadowShield stat might 11
-set BlazingShield stat might 11
-set GaleShield stat might 11
+set LightningShield stat might 14
+set RadiantShield stat might 14
+set ShadowShield stat might 14
+set BlazingShield stat might 14
+set GaleShield stat might 14
 
-Set VerianMShd stat might 5
-Set ImpSoldierMShd stat might 5
-Set ImpSoldierMShd+ stat might 8
-Set ImpOfficerMShd stat might 11
-Set ImpKnightMShd stat might 14
+Set VerianMShd stat might 6
+Set ImpSoldierMShd stat might 6
+Set ImpSoldierMShd+ stat might 10
+Set ImpOfficerMShd stat might 14
+Set ImpKnightMShd stat might 18
 
 set LightningShield effect cripple-rate 8
 set RadiantShield effect cripple-rate 8
@@ -4783,7 +4761,7 @@ set Kiteshield stat durability B
 set SquareShield stat durability A
 set KnightShield stat durability A
 set LimitShield stat durability B
-set LadyMShd stat durability B
+set LadyMShd stat durability A
 set WyrmskinShield Stat durability S
 set Hestia stat durability S
 set PaladinShield stat durability S
@@ -4795,16 +4773,16 @@ set ImpSoldierMShd+ stat durability B
 set ImpOfficerMShd stat durability B
 set ImpKnightMShd stat durability B
 
-set LeatherMShd stat cost 1000
-set Kiteshield stat cost 2000
-set SquareShield stat cost 4000
-set KnightShield stat cost 6000
-set LimitShield stat cost 5000
-set LadyMShd stat cost 5000
-set Hestia stat cost 12000
-set WyrmskinShield stat cost 13000
-set PaladinShield stat cost 12000
-set BlackShield stat cost 12000
+set LeatherMShd stat cost 1700
+set Kiteshield stat cost 3000
+set SquareShield stat cost 6000
+set KnightShield stat cost 8000
+set LimitShield stat cost 6000
+set LadyMShd stat cost 9000
+set Hestia stat cost 16000
+set WyrmskinShield stat cost 17000
+set PaladinShield stat cost 16000
+set BlackShield stat cost 16000
 
 set LightningShield stat cost 7000
 set RadiantShield stat cost 7000
@@ -4812,31 +4790,24 @@ set ShadowShield stat cost 7000
 set BlazingShield stat cost 7000
 set GaleShield stat cost 7000
 
-set VerianMShd stat cost 1000
-set ImpSoldierMShd cost 1000
-set ImpSoldierMShd+ cost 2000
-set ImpOfficerMShd cost 3000
-set ImpKnightMShd cost 4000
+set VerianMShd stat cost 1700
+set ImpSoldierMShd cost 1700
+set ImpSoldierMShd+ cost 3000
+set ImpOfficerMShd cost 4000
+set ImpKnightMShd cost 5000
 
-//set LightningShield stat level 12
 set LightningShield stat level 1
-//set RadiantShield stat level 12
 set RadiantShield stat level 1
-//set ShadowShield stat level 12
 set ShadowShield stat level 1
-//set BlazingShield stat level 12
 set BlazingShield stat level 1
-//set GaleShield stat level 12
 set GaleShield stat level 1
 set Kiteshield stat level 5
 set SquareShield stat level 10
 set KnightShield stat level 15
 set LimitShield stat level 15
 set PaladinShield stat level 20
-//set Hestia stat level 20
 set Hestia stat level 1
 set BlackShield stat level 20
-//set WyrmskinShield stat level 20
 set WyrmskinShield stat level 1
 
 Set VerianMShd stat level 1
@@ -4849,9 +4820,6 @@ Set ImpKnightMShd stat level 15
 
 set AmaterasuShield stat level 20
 set GeneralShield stat level 20
-//set KojinShield stat level 12
-//set FujinShield stat level 12
-//set RaijinShield stat level 12
 set KojinShield stat level 1
 set FujinShield stat level 1
 set RaijinShield stat level 1
@@ -4927,36 +4895,36 @@ set AmaterasuShield stat might 26
 set GeneralShield stat might 26
 
 set LeatherLShd stat cost 3000
-set WideShield stat cost 4000
-set IronShield stat cost 8000
-set Greatshield stat cost 10000
-set KojinShield stat cost 9000
-set FujinShield stat cost 9000
-set RaijinShield stat cost 9000
-set GeneralShield stat cost 22000
-set AmaterasuShield stat cost 22000
+set WideShield stat cost 4500
+set IronShield stat cost 9000
+set Greatshield stat cost 11000
+set KojinShield stat cost 10000
+set FujinShield stat cost 10000
+set RaijinShield stat cost 10000
+set GeneralShield stat cost 23000
+set AmaterasuShield stat cost 23000
 
 set ImpSoldierLShd stat cost 3000
-set ImpSoldierLShd+ stat cost 4000
+set ImpSoldierLShd+ stat cost 4500
 set VerianLShd stat cost 3000
 set ImpOfficerLShd stat cost 6000
-set ImpKnightLShd stat cost 7000
+set ImpKnightLShd stat cost 7500
 
 Set LeatherLShd Stat Weight 5
-Set WideShield Stat Weight 6
-Set IronShield Stat Weight 7
-Set Greatshield Stat Weight 8
-Set GeneralShield Stat Weight 6
-Set KojinShield Stat Weight 5
-Set FujinShield Stat Weight 5
-Set RaijinShield Stat Weight 5
-Set AmaterasuShield Stat Weight 8
+Set WideShield Stat Weight 7
+Set IronShield Stat Weight 9
+Set Greatshield Stat Weight 11
+Set GeneralShield Stat Weight 9
+Set KojinShield Stat Weight 7
+Set FujinShield Stat Weight 7
+Set RaijinShield Stat Weight 7
+Set AmaterasuShield Stat Weight 9
 
 Set VerianLShd Stat Weight 5
 Set ImpSoldierLShd Stat Weight 5
-Set ImpSoldierLShd+ Stat Weight 6
-Set ImpOfficerLShd Stat Weight 7
-Set ImpKnightLShd Stat Weight 8
+Set ImpSoldierLShd+ Stat Weight 7
+Set ImpOfficerLShd Stat Weight 9
+Set ImpKnightLShd Stat Weight 11
 
 Set LeatherLShd Stat fire_res 10
 Set LeatherLShd Stat thunder_res 10
@@ -6823,6 +6791,7 @@ set LadyKnight skill onetwo
 set LadyKnight_R skill onetwo
 set ArrowKnight skill onetwo
 set ArrowKnight_R skill onetwo
+set Sniper skill onetwo
 
 // Swimmer skill to ennemy
 set Grassrunner skill swimmer
@@ -7003,167 +6972,12 @@ set WyvernLord skill adept
 set WyvernLord_R skill adept
 
 //Counter to everyone
-//set Ballistician skill counter
-//set Acolyte skill counter
-//set Apostle skill counter
-//set Aristocrat skill counter
-//set ArmorKnight skill counter
-//set ArrowKnight skill counter
-//set ArrowKnight_R skill counter
-//set Assassin skill counter
-//set AxeGuard skill counter
-//set AxeSergeant skill counter
-//set AxeSoldier skill counter
-//set Axefighter skill counter
-//set Axeman skill counter
-//set Bandit skill counter
-//set Barbarian skill counter
-//set Berserker skill counter
-//set Bishop skill counter
-//set BlackRider skill counter
-//set BlackRider_R skill counter
-//set BowKnight skill counter
-//set BowKnight_R skill counter
-//set BowRider skill counter
-//set BowRider_R skill counter
-//set Bowman skill counter
-//set Burglar skill counter
-//set Captain skill counter
-//set Cavalier skill counter
-//set Cavalier_R skill counter
-//set Chevalire skill counter
-//set Chevalire_R skill counter
-//set Chief skill counter
-//set ChosenOne skill counter
-//set Cleric skill counter
-//set Corsair skill counter
-//set CourtPriest skill counter
-//set DarkMaster skill counter
-//set DragonKnight skill counter
-//set DragonKnight_R skill counter
-//set Duke skill counter
-//set DukeKnight skill counter
-//set DukeKnight_R skill counter
-//set Engineer skill counter
-//set FailedPoet skill counter
-//set Farmer skill counter
-//set Fencer skill counter
-//set FlameFencer skill counter
-//set Flamewyrm skill counter
-//set Friar skill counter
-//set General skill counter
-//set GigasKnight skill counter
-//set Grassrunner skill counter
-//set Grassrunner_R skill counter
-//set Guardian skill counter
-//set Gunner skill counter
-//set HeavyGunner skill counter
-//set Hero skill counter
-//set HighHunter skill counter
-//set HighKnight skill counter
-//set HighKnight2 skill counter
-//set HighKnight2_R skill counter
-//set HighKnight_R skill counter
-//set Highlander skill counter
-//set Horseman skill counter
-//set Horseman_R skill counter
-//set Hunter skill counter
-//set Huntress skill counter
-//set Icewyrm skill counter
-//set ImperialAxeman skill counter
-//set ImperialBowRider skill counter
-//set ImperialBowRider_R skill counter
-//set ImperialBowman skill counter
-//set ImperialGunner skill counter
-//set ImperialHeavyGunner skill counter
-//set ImperialKnight skill counter
-//set ImperialKnight_R skill counter
-//set ImperialMarksman skill counter
-//set ImperialPaladin skill counter
-//set ImperialPaladin_R skill counter
-//set ImperialSpearRider skill counter
-//set ImperialSpearRider_R skill counter
-//set ImperialSpearman skill counter
-//set King skill counter
-//set KnightLord skill counter
-//set KnightLord_R skill counter
-//set LadyKnight skill counter
-//set LadyKnight_R skill counter
-//set LanceKnight skill counter
-//set LanceKnight2 skill counter
-//set LanceKnight2_R skill counter
-//set LanceKnight_R skill counter
-//set Levinwyrm skill counter
-//set Lord skill counter
-//set Lord_R skill counter
-//set Marksman skill counter
-//set Mercenary skill counter
-//set Myrmidon skill counter
-//set Outlaw skill counter
-//set Paladin skill counter
-//set Paladin_F skill counter
-//set Paladin_F_R skill counter
-//set Paladin_M skill counter
-//set Paladin_M_R skill counter
-//set Paladin_R skill counter
-//set Pickpocket skill counter
-//set Pirate skill counter
-//set Priest skill counter
-//set Priestess skill counter
-//set Princess skill counter
-//set Ranger skill counter
-//set RazeBishop skill counter
-//set RazeBishop2 skill counter
-//set RazeMonk skill counter
-//set RazeMonkOwen skill counter
-//set RazePriest skill counter
-//set RazeWarMonk skill counter
-//set RazeWarMonk2 skill counter
-//set Rogue skill counter
-//set RogueArcher skill counter
-//set RogueGuard skill counter
-//set RogueGunner skill counter
-//set RogueWarrior skill counter
-//set Ruffian skill counter
-//set Ruffian_R skill counter
-//set Scoundrel skill counter
-//set ShiningKnight skill counter
-//set ShiningKnightParamythis skill counter
-//set ShiningKnightParamythis_R skill counter
-//set ShiningKnight_R skill counter
-//set Sniper skill counter
-//set SnowBandit skill counter
-//set SpearKnight skill counter
-//set SpearKnight_R skill counter
-//set SpearRider skill counter
-//set SpearRider_R skill counter
-//set Spearman skill counter
-//set SwordKnight skill counter
-//set SwordKnight_R skill counter
-//set Swordfighter_M skill counter
-//set Swordmaster skill counter
-//set Thief_F skill counter
-//set Thief_M skill counter
-//set ThunderMage skill counter
-//set ThunderSage skill counter
-//set Transporter skill counter
-//set VerianKnight skill counter
-//set VerianKnight2 skill counter
-//set VerianKnight2_R skill counter
-//set VerianKnight_R skill counter
-//set VeteranKnight skill counter
-//set VeteranKnight_R skill counter
-//set WarMonk skill counter
-//set Warrior skill counter
-//set WindMage skill counter
-//set WindSage skill counter
-//set Wyvern skill counter
-//set WyvernKnight skill counter
-//set WyvernKnightLarentia skill counter
-//set WyvernKnightLarentia_R skill counter
-//set WyvernKnight_R skill counter
-//set WyvernLord skill counter
-//set WyvernLord_R skill counter
+set Guardian skill fortune
+set General skill fortune
+set Highlander skill fortune
+set Hero skill fortune
+set Berserker skill fortune
+set Pirate skill fortune
 
 // Fortune for no shield unit
 //set Ballistician skill fortune
@@ -7595,10 +7409,15 @@ set WyvernKnightLarentia skill critical
 set WyvernKnightLarentia_R skill critical
 set WyvernKnight skill critical
 set WyvernKnight_R skill critical
+set LanceKnight2 skill critical
+set LanceKnight2_R skill critical
 
 //vengeful to class
 //set Axefighter skill vengeful
 set ArmorKnight skill vengeful
+set Highlander skill vengeful
+set Axefighter skill vengeful
+set Berserker skill vengeful
 //set AxeGuard skill vengeful
 //set Axeman skill vengeful
 set AxeSergeant skill vengeful
@@ -7630,12 +7449,11 @@ set Grassrunner skill arrowbane
 set Grassrunner_R skill arrowbane
 set RogueGuard skill arrowbane
 set Warrior skill arrowbane
+set RogueWarrior skill arrowbane
 set ThunderMage skill arrowbane
 set ThunderSage skill arrowbane
 
 // astra to class
-set Hero skill astra
-set Highlander skill astra
 set Swordfighter_M skill astra
 set Swordmaster skill astra
 set Ranger skill astra
@@ -7829,7 +7647,6 @@ set Mercenary skill Parry
 set Myrmidon skill Parry
 set Pickpocket skill Parry
 set Ranger skill Parry
-set RazeWarMonk skill Parry
 set RazeWarMonk2 skill Parry
 set Rogue skill Parry
 set RogueGuard skill Parry
@@ -8237,34 +8054,24 @@ set Tico stat strength 1
 set Tico stat defense 1
 set Tico stat magic 1
 
+set LigaDestrier stat uses 18
+set LigaCourser stat uses 18
+set MorachHorse stat uses 18
+set IshsCourser stat uses 12
+set IshsStallion stat uses 12
+
 // Changing horse cost doesn't work, so the code below is useless.
 set ThinHorse stat cost 1500
-set PlainHorse stat cost 1650
-set SpryHorse stat cost 2670
-set ToughHorse stat cost 4000
+set PlainHorse stat cost 2500
+set SpryHorse stat cost 4000
+set ToughHorse stat cost 6000
 set StrongHorse stat cost 9000
-set SinonStallion stat cost 6000
-set LigaCourser stat cost 12500
-set LigaDestrier stat cost 7500
-set IshsStallion stat cost 5000
-set IshsCourser stat cost 9000
-set MorachHorse stat cost 7500
-//set tico stat cost
-
-// this code too doesn't work
-set ThinHorseMap stat cost 1000
-set PlainHorseMap stat cost 1650
-set SpryHorseMap stat cost 2670
-set ToughHorseMap stat cost 4000
-set StrongHorseMap stat cost 6000
-set SinonStallionMap stat cost 6000
-set LigaCourserMap stat cost 10000
-set LigaDestrierMap stat cost 6000
-set IshsStallionMap stat cost 8300
-set IshsCourserMap stat cost 7600
-set MorachHorseMap stat cost 8000
-
-
+set SinonStallion stat cost 12000
+set LigaCourser stat cost 15000
+set LigaDestrier stat cost 15000
+set IshsStallion stat cost 15000
+set IshsCourser stat cost 12000
+set MorachHorse stat cost 15000
 
 Set Concoction stat uses 6
 Set Concoction stat cost 1000
@@ -8285,9 +8092,9 @@ Set SmellingSalts stat cost 600
 Set Sedative stat uses 6
 Set Sedative stat cost 600
 
-set Treasure stat price 40000
-Set Goldcoin stat price 4000
-Set Silvercoin stat price 1000
+//set Treasure stat price 10000
+//Set Goldcoin stat price 1000
+//Set Silvercoin stat price 250
 
 
 //////////////////////////////////////////////////////////////////////////////////
@@ -8367,6 +8174,7 @@ set Arrow++ stat might 8
 // Elbert Class is Cavalier & Paladin_M 
 // All Class name which finish by "_R" are for when unit are mounted, so elbert become Paladin_M_R when mounted
 // remove deadeye on mage
+// Reminder for myself: some class stat buff need the workshop, like armorknight, guardian, pirate ...
 
 // To delete, This is for updating my playthrough without restarting the game from chap 1.
 set WindMage skill scotopic
