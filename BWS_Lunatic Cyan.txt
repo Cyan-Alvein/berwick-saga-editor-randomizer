@@ -136,7 +136,7 @@
 
 // Flourish and Imbue are always available
 
-// Weapon break chance are 1% on yellow durability, 2% on orange durability, 100% at 1 durability
+// Weapon never break before durability 0
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 // "_R" are for when the unit is mounted. Christine unmounted is ArrowKnight, Christine mounted is ArrowKnight_R
@@ -1357,6 +1357,7 @@ set enid skill mug
 set enid skill mug2
 set enid skill steal
 set FlameFencer skill scotopic
+set FlameFencer skill imbue
 
 set aegina skill canto
 set aegina skill focuschant
@@ -1384,6 +1385,7 @@ set aegina skill Windsweep
 //set aegina skill counter
 set aegina skill scotopic
 set aegina skill flourish
+set WindSage skill imbue
 
 unset perceval skill arrowbane
 set perceval skill adept
@@ -1410,6 +1412,7 @@ set perceval skill Windsweep
 //set perceval skill counter
 set perceval skill scotopic
 set perceval skill flourish
+set ThunderSage skill imbue
 
 set marcel skill canto
 //set marcel skill counter
@@ -3288,7 +3291,7 @@ set Zanbato stat cost 3800
 set Zanbato stat crit 0
 set Zanbato stat durability C
 set Zanbato stat level 16
-set Zanbato stat might 5
+set Zanbato stat might 0
 set Zanbato stat weight 11
 set Zweihander stat cost 5000
 set Zweihander stat rounds 1
@@ -3694,7 +3697,7 @@ set Hammer stat accuracy 40
 set Hammer stat crit 0
 set Hammer stat durability D
 set Hammer stat level 16
-set Hammer stat might 6
+set Hammer stat might 1
 set HandAxe stat Weight 8
 set HandAxe stat accuracy 50
 set HandAxe stat cost 2000
@@ -4291,35 +4294,35 @@ set ImpSoldierSShd++ stat might 6
 set ImpOfficerSShd stat might 8
 set ImpKnightSShd stat might 10
 
-Set LeatherSShd Stat fire_res 1
-Set LeatherSShd Stat thunder_res 1
-Set LeatherSShd Stat wind_res 1
-Set LeatherSShd Stat holy_res 1
-Set LeatherSShd Stat dark_res 1
+Set LeatherSShd Stat fire_res 2
+Set LeatherSShd Stat thunder_res 2
+Set LeatherSShd Stat wind_res 2
+Set LeatherSShd Stat holy_res 2
+Set LeatherSShd Stat dark_res 2
 
-Set Buckler Stat fire_res 2
-Set Buckler Stat thunder_res 2
-Set Buckler Stat wind_res 2
-Set Buckler Stat holy_res 2
-Set Buckler Stat dark_res 2
+Set Buckler Stat fire_res 3
+Set Buckler Stat thunder_res 3
+Set Buckler Stat wind_res 3
+Set Buckler Stat holy_res 3
+Set Buckler Stat dark_res 3
 
-Set PrototypeSShd Stat fire_res 5
-Set PrototypeSShd Stat thunder_res 5
-Set PrototypeSShd Stat wind_res 5
-Set PrototypeSShd Stat holy_res 5
-Set PrototypeSShd Stat dark_res 5
+Set PrototypeSShd Stat fire_res 6
+Set PrototypeSShd Stat thunder_res 6
+Set PrototypeSShd Stat wind_res 6
+Set PrototypeSShd Stat holy_res 6
+Set PrototypeSShd Stat dark_res 6
 
-Set Aspis Stat fire_res 3
-Set Aspis Stat thunder_res 3
-Set Aspis Stat wind_res 3
-Set Aspis Stat holy_res 3
-Set Aspis Stat dark_res 3
+Set Aspis Stat fire_res 4
+Set Aspis Stat thunder_res 4
+Set Aspis Stat wind_res 4
+Set Aspis Stat holy_res 4
+Set Aspis Stat dark_res 4
 
-Set RoundShield Stat fire_res 4
-Set RoundShield Stat thunder_res 4
-Set RoundShield Stat wind_res 4
-Set RoundShield Stat holy_res 4
-Set RoundShield Stat dark_res 4
+Set RoundShield Stat fire_res 5
+Set RoundShield Stat thunder_res 5
+Set RoundShield Stat wind_res 5
+Set RoundShield Stat holy_res 5
+Set RoundShield Stat dark_res 5
 
 set FireShield stat fire_res 30
 Set FireShield Stat thunder_res 10
@@ -4351,78 +4354,78 @@ Set DarkShield Stat wind_res 10
 Set DarkShield Stat holy_res 30
 Set DarkShield Stat dark_res 30
 
-Set MetalShield Stat fire_res 5
-Set MetalShield Stat thunder_res 5
-Set MetalShield Stat wind_res 5
-Set MetalShield Stat holy_res 5
-Set MetalShield Stat dark_res 5
+Set MetalShield Stat fire_res 6
+Set MetalShield Stat thunder_res 6
+Set MetalShield Stat wind_res 6
+Set MetalShield Stat holy_res 6
+Set MetalShield Stat dark_res 6
 
-Set MithrilShield Stat fire_res 5
-Set MithrilShield Stat thunder_res 5
-Set MithrilShield Stat wind_res 5
-Set MithrilShield Stat holy_res 5
-Set MithrilShield Stat dark_res 5
+Set MithrilShield Stat fire_res 6
+Set MithrilShield Stat thunder_res 6
+Set MithrilShield Stat wind_res 6
+Set MithrilShield Stat holy_res 6
+Set MithrilShield Stat dark_res 6
 
 Set Vollenden Stat mind 0
-Set Vollenden Stat fire_res 4
-Set Vollenden Stat thunder_res 4
-Set Vollenden Stat wind_res 4
-Set Vollenden Stat holy_res 24
-Set Vollenden Stat dark_res 24
+Set Vollenden Stat fire_res 30
+Set Vollenden Stat thunder_res 30
+Set Vollenden Stat wind_res 30
+Set Vollenden Stat holy_res 30
+Set Vollenden Stat dark_res 30
 
-Set ShiningShield Stat fire_res 4
-Set ShiningShield Stat thunder_res 4
-Set ShiningShield Stat wind_res 4
-Set ShiningShield Stat holy_res 4
-Set ShiningShield Stat dark_res 4
+Set ShiningShield Stat fire_res 10
+Set ShiningShield Stat thunder_res 10
+Set ShiningShield Stat wind_res 10
+Set ShiningShield Stat holy_res 30
+Set ShiningShield Stat dark_res 30
 
-Set LadyShield Stat fire_res 5
-Set LadyShield Stat thunder_res 5
-Set LadyShield Stat wind_res 5
-Set LadyShield Stat holy_res 5
-Set LadyShield Stat dark_res 5
+Set LadyShield Stat fire_res 6
+Set LadyShield Stat thunder_res 6
+Set LadyShield Stat wind_res 6
+Set LadyShield Stat holy_res 6
+Set LadyShield Stat dark_res 6
 
-Set Perseid Stat fire_res 5
-Set Perseid Stat thunder_res 5
-Set Perseid Stat wind_res 5
-Set Perseid Stat holy_res 5
-Set Perseid Stat dark_res 5
+Set Perseid Stat fire_res 10
+Set Perseid Stat thunder_res 10
+Set Perseid Stat wind_res 10
+Set Perseid Stat holy_res 10
+Set Perseid Stat dark_res 10
 
-Set VerianSShd Stat fire_res 2
-Set VerianSShd Stat thunder_res 2
-Set VerianSShd Stat wind_res 2
-Set VerianSShd Stat holy_res 2
-Set VerianSShd Stat dark_res 2
+Set VerianSShd Stat fire_res 3
+Set VerianSShd Stat thunder_res 3
+Set VerianSShd Stat wind_res 3
+Set VerianSShd Stat holy_res 3
+Set VerianSShd Stat dark_res 3
 
-Set OldImpSShd Stat fire_res 1
-Set OldImpSShd Stat thunder_res 1
-Set OldImpSShd Stat wind_res 1
-Set OldImpSShd Stat holy_res 1
-Set OldImpSShd Stat dark_res 1
+Set OldImpSShd Stat fire_res 2
+Set OldImpSShd Stat thunder_res 2
+Set OldImpSShd Stat wind_res 2
+Set OldImpSShd Stat holy_res 2
+Set OldImpSShd Stat dark_res 2
 
-Set ImpSoldierSShd Stat fire_res 2
-Set ImpSoldierSShd Stat thunder_res 2
-Set ImpSoldierSShd Stat wind_res 2
-Set ImpSoldierSShd Stat holy_res 2
-Set ImpSoldierSShd Stat dark_res 2
+Set ImpSoldierSShd Stat fire_res 3
+Set ImpSoldierSShd Stat thunder_res 3
+Set ImpSoldierSShd Stat wind_res 3
+Set ImpSoldierSShd Stat holy_res 3
+Set ImpSoldierSShd Stat dark_res 3
 
-Set ImpSoldierSShd++ Stat fire_res 3
-Set ImpSoldierSShd++ Stat thunder_res 3
-Set ImpSoldierSShd++ Stat wind_res 3
-Set ImpSoldierSShd++ Stat holy_res 3
-Set ImpSoldierSShd++ Stat dark_res 3
+Set ImpSoldierSShd++ Stat fire_res 4
+Set ImpSoldierSShd++ Stat thunder_res 4
+Set ImpSoldierSShd++ Stat wind_res 4
+Set ImpSoldierSShd++ Stat holy_res 4
+Set ImpSoldierSShd++ Stat dark_res 4
 
-Set ImpOfficerSShd Stat fire_res 4
-Set ImpOfficerSShd Stat thunder_res 4
-Set ImpOfficerSShd Stat wind_res 4
-Set ImpOfficerSShd Stat holy_res 4
-Set ImpOfficerSShd Stat dark_res 4
+Set ImpOfficerSShd Stat fire_res 5
+Set ImpOfficerSShd Stat thunder_res 5
+Set ImpOfficerSShd Stat wind_res 5
+Set ImpOfficerSShd Stat holy_res 5
+Set ImpOfficerSShd Stat dark_res 5
 
-Set ImpKnightSShd Stat fire_res 5
-Set ImpKnightSShd Stat thunder_res 5
-Set ImpKnightSShd Stat wind_res 5
-Set ImpKnightSShd Stat holy_res 5
-Set ImpKnightSShd Stat dark_res 5
+Set ImpKnightSShd Stat fire_res 6
+Set ImpKnightSShd Stat thunder_res 6
+Set ImpKnightSShd Stat wind_res 6
+Set ImpKnightSShd Stat holy_res 6
+Set ImpKnightSShd Stat dark_res 6
 
 set LeatherSShd stat Weight 1
 set Buckler stat Weight 2
@@ -4603,11 +4606,11 @@ Set LimitShield Stat wind_res 10
 Set LimitShield Stat holy_res 10
 Set LimitShield Stat dark_res 10
 
-Set WyrmskinShield Stat fire_res 10
-Set WyrmskinShield Stat thunder_res 10
-Set WyrmskinShield Stat wind_res 10
-Set WyrmskinShield Stat holy_res 10
-Set WyrmskinShield Stat dark_res 10
+Set WyrmskinShield Stat fire_res 30
+Set WyrmskinShield Stat thunder_res 30
+Set WyrmskinShield Stat wind_res 30
+Set WyrmskinShield Stat holy_res 30
+Set WyrmskinShield Stat dark_res 30
 
 Set LadyMShd Stat fire_res 10
 Set LadyMShd Stat thunder_res 10
@@ -8193,7 +8196,7 @@ set Arrow++ stat might 8
 // How I did the balance. Character with critical skill Faye Leon ... got -7 stat compared to those without Arthur Dean
 // Injure 100% weapon stat = +5 weight -20% accuracy
 // Rapier effect = -8 might
-// Hammer Zanbato = -16 might, GreatAxe GreatSword stats were used
+// Hammer Zanbato = -16 might & -5 might (because all ennemy unit got +5 def for lunatic mode), GreatAxe GreatSword stats were used
 // Mithril and Rare weapon got -2 weight in general.
 // LanceKnight2 for class for Adel & Leon, not Ennemy Class.
 // Horse Prize doesn't change. Surely a bug. Money isn't important anyway
