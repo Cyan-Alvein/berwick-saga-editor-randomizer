@@ -7,11 +7,1883 @@
   "changes": [
     {
       "table": "items",
+      "id": 5,
+      "name": "Crotalus",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 7,
+      "name": "Dart",
+      "field": "might",
+      "original": 4,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 7,
+      "name": "Dart",
+      "field": "price",
+      "original": 500,
+      "value": 600
+    },
+    {
+      "table": "items",
+      "id": 10,
+      "name": "Shieldknife",
+      "field": "accuracy",
+      "original": 30,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 10,
+      "name": "Shieldknife",
+      "field": "critical",
+      "original": 40,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 10,
+      "name": "Shieldknife",
+      "field": "might",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 10,
+      "name": "Shieldknife",
+      "field": "price",
+      "original": 3000,
+      "value": 4000
+    },
+    {
+      "table": "items",
+      "id": 10,
+      "name": "Shieldknife",
+      "field": "weight",
+      "original": 8,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 12,
+      "name": "Main Gauche",
+      "field": "accuracy",
+      "original": 30,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 12,
+      "name": "Main Gauche",
+      "field": "defenseBonus",
+      "original": 6,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 12,
+      "name": "Main Gauche",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 12,
+      "name": "Main Gauche",
+      "field": "effectKind",
+      "original": 0,
+      "value": 112
+    },
+    {
+      "table": "items",
+      "id": 15,
+      "name": "Throwing Knife",
+      "field": "weight",
+      "original": 5,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 20,
+      "name": "Carnwenhau",
+      "field": "price",
+      "original": 5000,
+      "value": 5600
+    },
+    {
+      "table": "items",
+      "id": 20,
+      "name": "Carnwenhau",
+      "field": "weight",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 21,
+      "name": "Bolt Knife",
+      "field": "accuracy",
+      "original": 20,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 21,
+      "name": "Bolt Knife",
+      "field": "effect34",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 21,
+      "name": "Bolt Knife",
+      "field": "effect56",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 21,
+      "name": "Bolt Knife",
+      "field": "might",
+      "original": 2,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 21,
+      "name": "Bolt Knife",
+      "field": "weight",
+      "original": 10,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 22,
+      "name": "Assassin\u0027s Knife",
+      "field": "durability",
+      "original": 3,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 22,
+      "name": "Assassin\u0027s Knife",
+      "field": "price",
+      "original": 2000,
+      "value": 1000
+    },
+    {
+      "table": "items",
+      "id": 36,
+      "name": "Knight Sword",
+      "field": "might",
+      "original": 13,
+      "value": 17
+    },
+    {
+      "table": "items",
+      "id": 36,
+      "name": "Knight Sword",
+      "field": "price",
+      "original": 2600,
+      "value": 4500
+    },
+    {
+      "table": "items",
+      "id": 36,
+      "name": "Knight Sword",
+      "field": "weight",
+      "original": 7,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 37,
+      "name": "Broadsword",
+      "field": "might",
+      "original": 11,
+      "value": 13
+    },
+    {
+      "table": "items",
+      "id": 37,
+      "name": "Broadsword",
+      "field": "price",
+      "original": 1500,
+      "value": 1800
+    },
+    {
+      "table": "items",
+      "id": 37,
+      "name": "Broadsword",
+      "field": "weight",
+      "original": 6,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 40,
+      "name": "Altium Sword",
+      "field": "might",
+      "original": 13,
+      "value": 17
+    },
+    {
+      "table": "items",
+      "id": 40,
+      "name": "Altium Sword",
+      "field": "price",
+      "original": 1800,
+      "value": 2300
+    },
+    {
+      "table": "items",
+      "id": 40,
+      "name": "Altium Sword",
+      "field": "weight",
+      "original": 7,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 41,
+      "name": "Mithril Sword",
+      "field": "might",
+      "original": 13,
+      "value": 17
+    },
+    {
+      "table": "items",
+      "id": 41,
+      "name": "Mithril Sword",
+      "field": "price",
+      "original": 3000,
+      "value": 4400
+    },
+    {
+      "table": "items",
+      "id": 41,
+      "name": "Mithril Sword",
+      "field": "weight",
+      "original": 5,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 42,
+      "name": "Rapier",
+      "field": "accuracy",
+      "original": 70,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 42,
+      "name": "Rapier",
+      "field": "might",
+      "original": 5,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 42,
+      "name": "Rapier",
+      "field": "weight",
+      "original": 7,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 43,
+      "name": "Estoc",
+      "field": "accuracy",
+      "original": 70,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 43,
+      "name": "Estoc",
+      "field": "level",
+      "original": 8,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 43,
+      "name": "Estoc",
+      "field": "might",
+      "original": 3,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 43,
+      "name": "Estoc",
+      "field": "price",
+      "original": 3000,
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 43,
+      "name": "Estoc",
+      "field": "weight",
+      "original": 7,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 46,
+      "name": "Cutlass",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 46,
+      "name": "Cutlass",
+      "field": "might",
+      "original": 11,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 46,
+      "name": "Cutlass",
+      "field": "price",
+      "original": 4000,
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 49,
+      "name": "Holy Sword",
+      "field": "price",
+      "original": 4500,
+      "value": 4000
+    },
+    {
+      "table": "items",
+      "id": 50,
+      "name": "Bastard Sword",
+      "field": "accuracy",
+      "original": 70,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 55,
+      "name": "Brymranger",
+      "field": "durability",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 55,
+      "name": "Brymranger",
+      "field": "price",
+      "original": 7000,
+      "value": 11000
+    },
+    {
+      "table": "items",
+      "id": 57,
+      "name": "Gram",
+      "field": "might",
+      "original": 13,
+      "value": 17
+    },
+    {
+      "table": "items",
+      "id": 57,
+      "name": "Gram",
+      "field": "price",
+      "original": 5000,
+      "value": 7000
+    },
+    {
+      "table": "items",
+      "id": 57,
+      "name": "Gram",
+      "field": "weight",
+      "original": 4,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 58,
+      "name": "Vritra",
+      "field": "critical",
+      "original": 18,
+      "value": 33
+    },
+    {
+      "table": "items",
+      "id": 58,
+      "name": "Vritra",
+      "field": "might",
+      "original": 16,
+      "value": 17
+    },
+    {
+      "table": "items",
+      "id": 58,
+      "name": "Vritra",
+      "field": "price",
+      "original": 8000,
+      "value": 11000
+    },
+    {
+      "table": "items",
+      "id": 58,
+      "name": "Vritra",
+      "field": "weight",
+      "original": 5,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 59,
+      "name": "Balmung",
+      "field": "accuracy",
+      "original": 70,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 59,
+      "name": "Balmung",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 59,
+      "name": "Balmung",
+      "field": "effectKind",
+      "original": 0,
+      "value": 112
+    },
+    {
+      "table": "items",
+      "id": 59,
+      "name": "Balmung",
+      "field": "price",
+      "original": 9000,
+      "value": 8000
+    },
+    {
+      "table": "items",
+      "id": 59,
+      "name": "Balmung",
+      "field": "weight",
+      "original": 10,
+      "value": 11
+    },
+    {
+      "table": "items",
+      "id": 61,
+      "name": "Raze \u00C9toile",
+      "field": "might",
+      "original": 7,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 61,
+      "name": "Raze \u00C9toile",
+      "field": "weight",
+      "original": 5,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 62,
+      "name": "Nothung",
+      "field": "might",
+      "original": 13,
+      "value": 17
+    },
+    {
+      "table": "items",
+      "id": 62,
+      "name": "Nothung",
+      "field": "price",
+      "original": 8000,
+      "value": 7000
+    },
+    {
+      "table": "items",
+      "id": 62,
+      "name": "Nothung",
+      "field": "weight",
+      "original": 8,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 66,
+      "name": "Cutlass\u002B",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 66,
+      "name": "Cutlass\u002B",
+      "field": "might",
+      "original": 13,
+      "value": 17
+    },
+    {
+      "table": "items",
+      "id": 66,
+      "name": "Cutlass\u002B",
+      "field": "price",
+      "original": 5000,
+      "value": 7000
+    },
+    {
+      "table": "items",
+      "id": 70,
+      "name": "Zanbato",
+      "field": "accuracy",
+      "original": 50,
+      "value": 40
+    },
+    {
+      "table": "items",
       "id": 70,
       "name": "Zanbato",
       "field": "might",
       "original": 5,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 70,
+      "name": "Zanbato",
+      "field": "price",
+      "original": 3800,
+      "value": 4000
+    },
+    {
+      "table": "items",
+      "id": 70,
+      "name": "Zanbato",
+      "field": "weight",
+      "original": 11,
+      "value": 13
+    },
+    {
+      "table": "items",
+      "id": 73,
+      "name": "Wind Edge",
+      "field": "price",
+      "original": 1750,
+      "value": 1500
+    },
+    {
+      "table": "items",
+      "id": 75,
+      "name": "Balmung (2)",
+      "field": "accuracy",
+      "original": 70,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 75,
+      "name": "Balmung (2)",
+      "field": "durability",
+      "original": 2,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 75,
+      "name": "Balmung (2)",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 75,
+      "name": "Balmung (2)",
+      "field": "effectKind",
+      "original": 0,
+      "value": 112
+    },
+    {
+      "table": "items",
+      "id": 75,
+      "name": "Balmung (2)",
+      "field": "price",
+      "original": 9000,
+      "value": 8000
+    },
+    {
+      "table": "items",
+      "id": 75,
+      "name": "Balmung (2)",
+      "field": "weight",
+      "original": 10,
+      "value": 11
+    },
+    {
+      "table": "items",
+      "id": 76,
+      "name": "Balmung (3)",
+      "field": "accuracy",
+      "original": 70,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 76,
+      "name": "Balmung (3)",
+      "field": "durability",
+      "original": 2,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 76,
+      "name": "Balmung (3)",
+      "field": "price",
+      "original": 9000,
+      "value": 8000
+    },
+    {
+      "table": "items",
+      "id": 76,
+      "name": "Balmung (3)",
+      "field": "weight",
+      "original": 10,
+      "value": 11
+    },
+    {
+      "table": "items",
+      "id": 89,
+      "name": "Infernal Edge",
+      "field": "price",
+      "original": 4500,
+      "value": 4000
+    },
+    {
+      "table": "items",
+      "id": 90,
+      "name": "Colichemarde",
+      "field": "might",
+      "original": 5,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 90,
+      "name": "Colichemarde",
+      "field": "price",
+      "original": 5000,
+      "value": 8000
+    },
+    {
+      "table": "items",
+      "id": 92,
+      "name": "Harperia",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 92,
+      "name": "Harperia",
+      "field": "might",
+      "original": 13,
+      "value": 17
+    },
+    {
+      "table": "items",
+      "id": 92,
+      "name": "Harperia",
+      "field": "price",
+      "original": 5000,
+      "value": 7000
+    },
+    {
+      "table": "items",
+      "id": 93,
+      "name": "Adrasteia",
+      "field": "price",
+      "original": 5000,
+      "value": 7000
+    },
+    {
+      "table": "items",
+      "id": 97,
+      "name": "Pilum",
+      "field": "chargeMight",
+      "original": 1,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 97,
+      "name": "Pilum",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 97,
+      "name": "Pilum",
+      "field": "might",
+      "original": 12,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 97,
+      "name": "Pilum",
+      "field": "price",
+      "original": 1600,
+      "value": 950
+    },
+    {
+      "table": "items",
+      "id": 97,
+      "name": "Pilum",
+      "field": "weight",
+      "original": 8,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 98,
+      "name": "Verutum",
+      "field": "chargeMight",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 98,
+      "name": "Verutum",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 98,
+      "name": "Verutum",
+      "field": "might",
+      "original": 18,
+      "value": 17
+    },
+    {
+      "table": "items",
+      "id": 98,
+      "name": "Verutum",
+      "field": "price",
+      "original": 2400,
+      "value": 1750
+    },
+    {
+      "table": "items",
+      "id": 98,
+      "name": "Verutum",
+      "field": "weight",
+      "original": 11,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 99,
+      "name": "Javelin",
+      "field": "might",
+      "original": 24,
+      "value": 25
+    },
+    {
+      "table": "items",
+      "id": 99,
+      "name": "Javelin",
+      "field": "price",
+      "original": 3200,
+      "value": 2600
+    },
+    {
+      "table": "items",
+      "id": 100,
+      "name": "Iron Spear",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 100,
+      "name": "Iron Spear",
+      "field": "weight",
+      "original": 6,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 101,
+      "name": "Steel Spear",
+      "field": "might",
+      "original": 10,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 101,
+      "name": "Steel Spear",
+      "field": "price",
+      "original": 1600,
+      "value": 1500
+    },
+    {
+      "table": "items",
+      "id": 101,
+      "name": "Steel Spear",
+      "field": "weight",
+      "original": 7,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 102,
+      "name": "Longspear",
+      "field": "might",
+      "original": 12,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 102,
+      "name": "Longspear",
+      "field": "price",
+      "original": 1500,
+      "value": 2000
+    },
+    {
+      "table": "items",
+      "id": 102,
+      "name": "Longspear",
+      "field": "weight",
+      "original": 8,
+      "value": 11
+    },
+    {
+      "table": "items",
+      "id": 103,
+      "name": "Mithril Spear",
+      "field": "might",
+      "original": 12,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 103,
+      "name": "Mithril Spear",
+      "field": "price",
+      "original": 3000,
+      "value": 4400
+    },
+    {
+      "table": "items",
+      "id": 103,
+      "name": "Mithril Spear",
+      "field": "weight",
+      "original": 6,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 104,
+      "name": "Doru",
+      "field": "chargeMight",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 104,
+      "name": "Doru",
+      "field": "might",
+      "original": 20,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 104,
+      "name": "Doru",
+      "field": "weight",
+      "original": 12,
+      "value": 11
+    },
+    {
+      "table": "items",
+      "id": 106,
+      "name": "Iron Lance",
+      "field": "might",
+      "original": 5,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 106,
+      "name": "Iron Lance",
+      "field": "weight",
+      "original": 21,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 107,
+      "name": "Oxtongue",
+      "field": "might",
+      "original": 5,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 107,
+      "name": "Oxtongue",
+      "field": "weight",
+      "original": 22,
+      "value": 23
+    },
+    {
+      "table": "items",
+      "id": 108,
+      "name": "Xyston",
+      "field": "might",
+      "original": 5,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 108,
+      "name": "Xyston",
+      "field": "weight",
+      "original": 21,
+      "value": 23
+    },
+    {
+      "table": "items",
+      "id": 109,
+      "name": "Fauchard",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 109,
+      "name": "Fauchard",
+      "field": "might",
+      "original": 12,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 109,
+      "name": "Fauchard",
+      "field": "price",
+      "original": 4000,
+      "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 109,
+      "name": "Fauchard",
+      "field": "weight",
+      "original": 6,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 110,
+      "name": "Killer Spear",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 110,
+      "name": "Killer Spear",
+      "field": "might",
+      "original": 8,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 110,
+      "name": "Killer Spear",
+      "field": "price",
+      "original": 1600,
+      "value": 2000
+    },
+    {
+      "table": "items",
+      "id": 110,
+      "name": "Killer Spear",
+      "field": "weight",
+      "original": 8,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 111,
+      "name": "Drakelance",
+      "field": "might",
+      "original": 5,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 111,
+      "name": "Drakelance",
+      "field": "weight",
+      "original": 20,
+      "value": 25
+    },
+    {
+      "table": "items",
+      "id": 113,
+      "name": "Wind Spear",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 113,
+      "name": "Wind Spear",
+      "field": "chargeMight",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 113,
+      "name": "Wind Spear",
+      "field": "durability",
+      "original": 5,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 113,
+      "name": "Wind Spear",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 113,
+      "name": "Wind Spear",
+      "field": "might",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 113,
+      "name": "Wind Spear",
+      "field": "price",
+      "original": 2600,
+      "value": 4500
+    },
+    {
+      "table": "items",
+      "id": 113,
+      "name": "Wind Spear",
+      "field": "weight",
+      "original": 6,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 114,
+      "name": "Swift Spear",
+      "field": "additionalStrikes",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 114,
+      "name": "Swift Spear",
+      "field": "chargeMight",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 114,
+      "name": "Swift Spear",
+      "field": "effect2",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 114,
+      "name": "Swift Spear",
+      "field": "might",
+      "original": 24,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 114,
+      "name": "Swift Spear",
+      "field": "weight",
+      "original": 14,
+      "value": 13
+    },
+    {
+      "table": "items",
+      "id": 115,
+      "name": "Pike",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 115,
+      "name": "Pike",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 115,
+      "name": "Pike",
+      "field": "might",
+      "original": 12,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 115,
+      "name": "Pike",
+      "field": "price",
+      "original": 1500,
+      "value": 2000
+    },
+    {
+      "table": "items",
+      "id": 115,
+      "name": "Pike",
+      "field": "weight",
+      "original": 8,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 116,
+      "name": "Euthyphro",
+      "field": "chargeMight",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 116,
+      "name": "Euthyphro",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 116,
+      "name": "Euthyphro",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 116,
+      "name": "Euthyphro",
+      "field": "might",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 116,
+      "name": "Euthyphro",
+      "field": "price",
+      "original": 4000,
+      "value": 4500
+    },
+    {
+      "table": "items",
+      "id": 116,
+      "name": "Euthyphro",
+      "field": "weight",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 117,
+      "name": "Verian Spear",
+      "field": "weight",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 118,
+      "name": "Imperial Spear",
+      "field": "weight",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 119,
+      "name": "Partisan",
+      "field": "chargeMight",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 119,
+      "name": "Partisan",
+      "field": "might",
+      "original": 24,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 119,
+      "name": "Partisan",
+      "field": "weight",
+      "original": 14,
+      "value": 13
+    },
+    {
+      "table": "items",
+      "id": 120,
+      "name": "Pitchfork",
+      "field": "effect18",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 120,
+      "name": "Pitchfork",
+      "field": "effectAmount",
+      "original": 6,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 120,
+      "name": "Pitchfork",
+      "field": "effectKind",
+      "original": 121,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 120,
+      "name": "Pitchfork",
+      "field": "weight",
+      "original": 6,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 121,
+      "name": "Military Fork",
+      "field": "effect18",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 121,
+      "name": "Military Fork",
+      "field": "effectAmount",
+      "original": 8,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 121,
+      "name": "Military Fork",
+      "field": "effectKind",
+      "original": 121,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 121,
+      "name": "Military Fork",
+      "field": "weight",
+      "original": 6,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 122,
+      "name": "Firebrand",
+      "field": "chargeMight",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 122,
+      "name": "Firebrand",
+      "field": "effect18",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 122,
+      "name": "Firebrand",
+      "field": "might",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 122,
+      "name": "Firebrand",
+      "field": "price",
+      "original": 1600,
+      "value": 1500
+    },
+    {
+      "table": "items",
+      "id": 122,
+      "name": "Firebrand",
+      "field": "weight",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 123,
+      "name": "Harpoon",
+      "field": "chargeMight",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 123,
+      "name": "Harpoon",
+      "field": "might",
+      "original": 8,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 123,
+      "name": "Harpoon",
+      "field": "weight",
+      "original": 11,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 124,
+      "name": "Old Imp. Spear",
+      "field": "weight",
+      "original": 7,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 125,
+      "name": "Gore Fork",
+      "field": "effect18",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 125,
+      "name": "Gore Fork",
+      "field": "effectKind",
+      "original": 121,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 125,
+      "name": "Gore Fork",
+      "field": "price",
+      "original": 1600,
+      "value": 1800
+    },
+    {
+      "table": "items",
+      "id": 125,
+      "name": "Gore Fork",
+      "field": "weight",
+      "original": 6,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 126,
+      "name": "Slim Spear",
+      "field": "chargeMight",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 126,
+      "name": "Slim Spear",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 126,
+      "name": "Slim Spear",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 126,
+      "name": "Slim Spear",
+      "field": "might",
+      "original": 6,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 126,
+      "name": "Slim Spear",
+      "field": "price",
+      "original": 750,
+      "value": 1200
+    },
+    {
+      "table": "items",
+      "id": 127,
+      "name": "Prototype Spear",
+      "field": "weight",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 139,
+      "name": "Greatlance",
+      "field": "might",
+      "original": 5,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 139,
+      "name": "Greatlance",
+      "field": "weight",
+      "original": 21,
+      "value": 24
+    },
+    {
+      "table": "items",
+      "id": 141,
+      "name": "Angon",
+      "field": "chargeMight",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 141,
+      "name": "Angon",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 141,
+      "name": "Angon",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 141,
+      "name": "Angon",
+      "field": "might",
+      "original": 24,
+      "value": 25
+    },
+    {
+      "table": "items",
+      "id": 141,
+      "name": "Angon",
+      "field": "price",
+      "original": 3000,
+      "value": 4000
+    },
+    {
+      "table": "items",
+      "id": 142,
+      "name": "Brionac",
+      "field": "chargeMight",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 142,
+      "name": "Brionac",
+      "field": "durability",
+      "original": 3,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 142,
+      "name": "Brionac",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 142,
+      "name": "Brionac",
+      "field": "price",
+      "original": 4000,
+      "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 142,
+      "name": "Brionac",
+      "field": "weight",
+      "original": 9,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 145,
+      "name": "Hand Axe",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 145,
+      "name": "Hand Axe",
+      "field": "might",
+      "original": 14,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 145,
+      "name": "Hand Axe",
+      "field": "price",
+      "original": 2000,
+      "value": 1000
+    },
+    {
+      "table": "items",
+      "id": 145,
+      "name": "Hand Axe",
+      "field": "weight",
+      "original": 8,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 146,
+      "name": "Francisca",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 146,
+      "name": "Francisca",
+      "field": "might",
+      "original": 20,
+      "value": 18
+    },
+    {
+      "table": "items",
+      "id": 146,
+      "name": "Francisca",
+      "field": "price",
+      "original": 1500,
+      "value": 1750
+    },
+    {
+      "table": "items",
+      "id": 147,
+      "name": "Hatchet",
+      "field": "accuracy",
+      "original": 40,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 147,
+      "name": "Hatchet",
+      "field": "price",
+      "original": 2650,
+      "value": 2500
+    },
+    {
+      "table": "items",
+      "id": 147,
+      "name": "Hatchet",
+      "field": "weight",
+      "original": 14,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 148,
+      "name": "Tomahawk",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 148,
+      "name": "Tomahawk",
+      "field": "might",
+      "original": 20,
+      "value": 18
+    },
+    {
+      "table": "items",
+      "id": 148,
+      "name": "Tomahawk",
+      "field": "price",
+      "original": 2500,
+      "value": 2750
+    },
+    {
+      "table": "items",
+      "id": 149,
+      "name": "Bolt Axe",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 150,
+      "name": "Iron Axe",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 150,
+      "name": "Iron Axe",
+      "field": "price",
+      "original": 600,
+      "value": 1000
+    },
+    {
+      "table": "items",
+      "id": 151,
+      "name": "Log Splitter",
+      "field": "accuracy",
+      "original": 30,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 152,
+      "name": "Bandit Axe",
+      "field": "accuracy",
+      "original": 40,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 153,
+      "name": "Broadaxe",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 153,
+      "name": "Broadaxe",
+      "field": "might",
+      "original": 12,
+      "value": 14
+    },
+    {
+      "table": "items",
+      "id": 153,
+      "name": "Broadaxe",
+      "field": "price",
+      "original": 1200,
+      "value": 1400
+    },
+    {
+      "table": "items",
+      "id": 153,
+      "name": "Broadaxe",
+      "field": "weight",
+      "original": 7,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 154,
+      "name": "Battleaxe",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 154,
+      "name": "Battleaxe",
+      "field": "might",
+      "original": 14,
+      "value": 18
+    },
+    {
+      "table": "items",
+      "id": 154,
+      "name": "Battleaxe",
+      "field": "price",
+      "original": 1420,
+      "value": 1800
+    },
+    {
+      "table": "items",
+      "id": 154,
+      "name": "Battleaxe",
+      "field": "weight",
+      "original": 8,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 155,
+      "name": "Killer Axe",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 156,
+      "name": "War Pick",
+      "field": "might",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 156,
+      "name": "War Pick",
+      "field": "price",
+      "original": 2500,
+      "value": 2800
+    },
+    {
+      "table": "items",
+      "id": 156,
+      "name": "War Pick",
+      "field": "weight",
+      "original": 8,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 157,
+      "name": "Mithril Axe",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 157,
+      "name": "Mithril Axe",
+      "field": "might",
+      "original": 14,
+      "value": 18
+    },
+    {
+      "table": "items",
+      "id": 157,
+      "name": "Mithril Axe",
+      "field": "price",
+      "original": 1750,
+      "value": 3000
+    },
+    {
+      "table": "items",
+      "id": 157,
+      "name": "Mithril Axe",
+      "field": "weight",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 158,
+      "name": "Poleax",
+      "field": "price",
+      "original": 2000,
+      "value": 3000
     },
     {
       "table": "items",
@@ -19,7 +1891,295 @@
       "name": "Hammer",
       "field": "might",
       "original": 6,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 159,
+      "name": "Hammer",
+      "field": "weight",
+      "original": 12,
+      "value": 14
+    },
+    {
+      "table": "items",
+      "id": 160,
+      "name": "Breaker Axe",
+      "field": "accuracy",
+      "original": 30,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 160,
+      "name": "Breaker Axe",
+      "field": "level",
+      "original": 12,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 161,
+      "name": "Greataxe",
+      "field": "accuracy",
+      "original": 40,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 162,
+      "name": "K\u00F6nigswolf",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 162,
+      "name": "K\u00F6nigswolf",
+      "field": "might",
+      "original": 14,
+      "value": 18
+    },
+    {
+      "table": "items",
+      "id": 162,
+      "name": "K\u00F6nigswolf",
+      "field": "price",
+      "original": 6000,
+      "value": 10000
+    },
+    {
+      "table": "items",
+      "id": 163,
+      "name": "Shieldaxe",
+      "field": "accuracy",
+      "original": 30,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 163,
+      "name": "Shieldaxe",
+      "field": "effect47",
+      "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 164,
+      "name": "Gigas Axe",
+      "field": "accuracy",
+      "original": 30,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 165,
+      "name": "Verian Axe",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 166,
+      "name": "Imperial Axe",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 167,
+      "name": "Barbaric Axe",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 168,
+      "name": "Crooked Axe",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 169,
+      "name": "Bhuj",
+      "field": "accuracy",
+      "original": 40,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 169,
+      "name": "Bhuj",
+      "field": "durability",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 169,
+      "name": "Bhuj",
+      "field": "price",
+      "original": 6000,
+      "value": 7000
+    },
+    {
+      "table": "items",
+      "id": 170,
+      "name": "Battle Saw",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 171,
+      "name": "Old Imp. Axe",
+      "field": "accuracy",
+      "original": 40,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 172,
+      "name": "Dark Axe",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 173,
+      "name": "Volcano Axe",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 174,
+      "name": "Glacier Axe",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 175,
+      "name": "Nimbus Axe",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 176,
+      "name": "Pickaxe",
+      "field": "accuracy",
+      "original": 20,
+      "value": 30
+    },
+    {
+      "table": "items",
+      "id": 185,
+      "name": "Pulverizer",
+      "field": "accuracy",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 188,
+      "name": "Tabarzin",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 188,
+      "name": "Tabarzin",
+      "field": "durability",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 188,
+      "name": "Tabarzin",
+      "field": "might",
+      "original": 14,
+      "value": 18
+    },
+    {
+      "table": "items",
+      "id": 188,
+      "name": "Tabarzin",
+      "field": "price",
+      "original": 4000,
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 188,
+      "name": "Tabarzin",
+      "field": "weight",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 189,
+      "name": "Mj\u00F6llnir",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 189,
+      "name": "Mj\u00F6llnir",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 189,
+      "name": "Mj\u00F6llnir",
+      "field": "price",
+      "original": 5000,
+      "value": 4000
+    },
+    {
+      "table": "items",
+      "id": 190,
+      "name": "(Bronze Axe)",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 191,
+      "name": "Gullveig",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 191,
+      "name": "Gullveig",
+      "field": "weight",
+      "original": 8,
+      "value": 13
     },
     {
       "table": "items",
@@ -31,11 +2191,347 @@
     },
     {
       "table": "items",
+      "id": 206,
+      "name": "Swift Bow",
+      "field": "additionalStrikes",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 206,
+      "name": "Swift Bow",
+      "field": "effect2",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 208,
+      "name": "Triple-Fire Bow",
+      "field": "durability",
+      "original": 6,
+      "value": 1
+    },
+    {
+      "table": "items",
       "id": 209,
       "name": "Pascanion (2)",
       "field": "level",
       "original": 1,
       "value": 20
+    },
+    {
+      "table": "items",
+      "id": 218,
+      "name": "Gastraphetes",
+      "field": "weight",
+      "original": 13,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 219,
+      "name": "Heavy Crossbow",
+      "field": "weight",
+      "original": 14,
+      "value": 18
+    },
+    {
+      "table": "items",
+      "id": 220,
+      "name": "Arbalest",
+      "field": "weight",
+      "original": 15,
+      "value": 21
+    },
+    {
+      "table": "items",
+      "id": 221,
+      "name": "Brave Crossbow",
+      "field": "weight",
+      "original": 13,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 222,
+      "name": "Chu-ko-nu",
+      "field": "weight",
+      "original": 14,
+      "value": 18
+    },
+    {
+      "table": "items",
+      "id": 223,
+      "name": "Rapid Crossbow",
+      "field": "weight",
+      "original": 11,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 224,
+      "name": "Killer Crossbow",
+      "field": "weight",
+      "original": 14,
+      "value": 18
+    },
+    {
+      "table": "items",
+      "id": 229,
+      "name": "Hawkeye",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 229,
+      "name": "Hawkeye",
+      "field": "price",
+      "original": 5000,
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 229,
+      "name": "Hawkeye",
+      "field": "weight",
+      "original": 13,
+      "value": 17
+    },
+    {
+      "table": "items",
+      "id": 239,
+      "name": "Ollerus",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 239,
+      "name": "Ollerus",
+      "field": "price",
+      "original": 5000,
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 239,
+      "name": "Ollerus",
+      "field": "weight",
+      "original": 13,
+      "value": 17
+    },
+    {
+      "table": "items",
+      "id": 246,
+      "name": "Scorpio",
+      "field": "effect18",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 247,
+      "name": "Prototype Scorpio",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 100
+    },
+    {
+      "table": "items",
+      "id": 247,
+      "name": "Prototype Scorpio",
+      "field": "effectKind",
+      "original": 0,
+      "value": 131
+    },
+    {
+      "table": "items",
+      "id": 300,
+      "name": "Awaken",
+      "field": "might",
+      "original": 0,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 301,
+      "name": "Pacify",
+      "field": "might",
+      "original": 0,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 303,
+      "name": "Rehabilitate",
+      "field": "might",
+      "original": 0,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 305,
+      "name": "Detoxify",
+      "field": "might",
+      "original": 0,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 317,
+      "name": "(Barrier)",
+      "field": "durability",
+      "original": 7,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 317,
+      "name": "(Barrier)",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 317,
+      "name": "(Barrier)",
+      "field": "might",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 318,
+      "name": "(Silence)",
+      "field": "durability",
+      "original": 7,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 318,
+      "name": "(Silence)",
+      "field": "uses",
+      "original": 0,
+      "value": 30
+    },
+    {
+      "table": "items",
+      "id": 319,
+      "name": "(Again)",
+      "field": "durability",
+      "original": 7,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 321,
+      "name": "(Warp)",
+      "field": "durability",
+      "original": 7,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 321,
+      "name": "(Warp)",
+      "field": "uses",
+      "original": 0,
+      "value": 30
+    },
+    {
+      "table": "items",
+      "id": 322,
+      "name": "(Ensorcel?)",
+      "field": "durability",
+      "original": 7,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 322,
+      "name": "(Ensorcel?)",
+      "field": "might",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 322,
+      "name": "(Ensorcel?)",
+      "field": "uses",
+      "original": 0,
+      "value": 30
+    },
+    {
+      "table": "items",
+      "id": 323,
+      "name": "(Empower?)",
+      "field": "durability",
+      "original": 7,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 323,
+      "name": "(Empower?)",
+      "field": "maxRange",
+      "original": 1,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 323,
+      "name": "(Empower?)",
+      "field": "might",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 323,
+      "name": "(Empower?)",
+      "field": "uses",
+      "original": 0,
+      "value": 30
+    },
+    {
+      "table": "items",
+      "id": 324,
+      "name": "(Enarmor?)",
+      "field": "durability",
+      "original": 7,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 324,
+      "name": "(Enarmor?)",
+      "field": "maxRange",
+      "original": 1,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 324,
+      "name": "(Enarmor?)",
+      "field": "might",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 324,
+      "name": "(Enarmor?)",
+      "field": "uses",
+      "original": 0,
+      "value": 30
     },
     {
       "table": "items",
@@ -990,6 +3486,46 @@
       "value": 5
     },
     {
+      "table": "characters",
+      "id": 150,
+      "name": "Owen",
+      "field": "mindBonus",
+      "original": 8,
+      "value": 4
+    },
+    {
+      "table": "growths",
+      "id": 83,
+      "name": "Reese",
+      "field": "mindGrowth",
+      "original": 15,
+      "value": 30
+    },
+    {
+      "table": "growths",
+      "id": 84,
+      "name": "Ward",
+      "field": "mindGrowth",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "growths",
+      "id": 85,
+      "name": "Elbert",
+      "field": "mindGrowth",
+      "original": 14,
+      "value": 30
+    },
+    {
+      "table": "growths",
+      "id": 86,
+      "name": "Marcel",
+      "field": "mindGrowth",
+      "original": 0,
+      "value": 20
+    },
+    {
       "table": "growths",
       "id": 87,
       "name": "Adel",
@@ -1004,6 +3540,246 @@
       "field": "learned1Skill",
       "original": 6,
       "value": 255
+    },
+    {
+      "table": "growths",
+      "id": 87,
+      "name": "Adel",
+      "field": "mindGrowth",
+      "original": 20,
+      "value": 40
+    },
+    {
+      "table": "growths",
+      "id": 88,
+      "name": "Leon",
+      "field": "mindGrowth",
+      "original": 4,
+      "value": 10
+    },
+    {
+      "table": "growths",
+      "id": 89,
+      "name": "Sherlock",
+      "field": "mindGrowth",
+      "original": 2,
+      "value": 6
+    },
+    {
+      "table": "growths",
+      "id": 90,
+      "name": "Esteban",
+      "field": "mindGrowth",
+      "original": 2,
+      "value": 6
+    },
+    {
+      "table": "growths",
+      "id": 96,
+      "name": "Arthur",
+      "field": "mindGrowth",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "growths",
+      "id": 97,
+      "name": "Daoud",
+      "field": "mindGrowth",
+      "original": 5,
+      "value": 30
+    },
+    {
+      "table": "growths",
+      "id": 99,
+      "name": "Paramythis",
+      "field": "mindGrowth",
+      "original": 30,
+      "value": 60
+    },
+    {
+      "table": "growths",
+      "id": 109,
+      "name": "Dean",
+      "field": "mindGrowth",
+      "original": 2,
+      "value": 6
+    },
+    {
+      "table": "growths",
+      "id": 110,
+      "name": "Sherpa",
+      "field": "mindGrowth",
+      "original": 20,
+      "value": 6
+    },
+    {
+      "table": "growths",
+      "id": 111,
+      "name": "Faramir",
+      "field": "mindGrowth",
+      "original": 2,
+      "value": 20
+    },
+    {
+      "table": "growths",
+      "id": 113,
+      "name": "Perceval",
+      "field": "mindGrowth",
+      "original": 60,
+      "value": 120
+    },
+    {
+      "table": "growths",
+      "id": 116,
+      "name": "Derrick",
+      "field": "mindGrowth",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "growths",
+      "id": 124,
+      "name": "Christine",
+      "field": "mindGrowth",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "growths",
+      "id": 125,
+      "name": "Lynette",
+      "field": "mindGrowth",
+      "original": 60,
+      "value": 120
+    },
+    {
+      "table": "growths",
+      "id": 126,
+      "name": "Sylvis",
+      "field": "mindGrowth",
+      "original": 2,
+      "value": 6
+    },
+    {
+      "table": "growths",
+      "id": 127,
+      "name": "Aegina",
+      "field": "mindGrowth",
+      "original": 60,
+      "value": 120
+    },
+    {
+      "table": "growths",
+      "id": 128,
+      "name": "Alvina",
+      "field": "mindGrowth",
+      "original": 0,
+      "value": 26
+    },
+    {
+      "table": "growths",
+      "id": 129,
+      "name": "Faye",
+      "field": "mindGrowth",
+      "original": 2,
+      "value": 6
+    },
+    {
+      "table": "growths",
+      "id": 130,
+      "name": "Czene",
+      "field": "mindGrowth",
+      "original": 2,
+      "value": 6
+    },
+    {
+      "table": "growths",
+      "id": 131,
+      "name": "Izerna",
+      "field": "mindGrowth",
+      "original": 40,
+      "value": 80
+    },
+    {
+      "table": "growths",
+      "id": 132,
+      "name": "Enid",
+      "field": "mindGrowth",
+      "original": 60,
+      "value": 120
+    },
+    {
+      "table": "growths",
+      "id": 133,
+      "name": "Larentia",
+      "field": "mindGrowth",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "growths",
+      "id": 134,
+      "name": "Ruby",
+      "field": "mindGrowth",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "growths",
+      "id": 135,
+      "name": "Saphira",
+      "field": "mindGrowth",
+      "original": 40,
+      "value": 80
+    },
+    {
+      "table": "growths",
+      "id": 144,
+      "name": "Volo",
+      "field": "mindGrowth",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "growths",
+      "id": 147,
+      "name": "Axel",
+      "field": "mindGrowth",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "growths",
+      "id": 149,
+      "name": "Kramer",
+      "field": "mindGrowth",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "growths",
+      "id": 150,
+      "name": "Owen",
+      "field": "mindGrowth",
+      "original": 40,
+      "value": 120
+    },
+    {
+      "table": "growths",
+      "id": 152,
+      "name": "Clifford",
+      "field": "mindGrowth",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "growths",
+      "id": 153,
+      "name": "Thaddy",
+      "field": "mindGrowth",
+      "original": 2,
+      "value": 6
     },
     {
       "table": "classes",

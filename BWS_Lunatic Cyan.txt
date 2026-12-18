@@ -137,6 +137,10 @@
 // Flourish and Imbue are always available
 
 // Weapon never break before durability 0
+
+// Everyone can order food now in the pavillon, just speak to the maid, not the owner.
+
+// Balmung, ShieldAxe, MainGauche +20% parry activation (available from workshop)
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 // "_R" are for when the unit is mounted. Christine unmounted is ArrowKnight, Christine mounted is ArrowKnight_R
@@ -243,7 +247,7 @@ set reese growth strength 30
 set reese growth defense 30
 set reese growth speed 20
 set reese growth sword 100
-set reese growth magic 15
+set reese growth mind 30
 set reese growth sshield 100
 set reese growth mshield 100
 set reese base mshield 40
@@ -277,7 +281,7 @@ set ward growth mshield 50
 set ward growth Hp 40
 set ward growth strength 30
 set ward growth defense 20
-set ward growth magic 10
+set ward growth mind 20
 set ward growth speed 20
 set ward base mshield +20
 set ward base sword +30
@@ -303,7 +307,7 @@ set elbert item 7 Bag 0
 set elbert growth hp 30
 set elbert growth strength 40
 set elbert growth defense 30
-set elbert growth magic 15
+set elbert growth mind 30
 set elbert growth speed 10
 set elbert growth sword 100
 set elbert growth spear 100
@@ -355,7 +359,7 @@ set christine item 7 Bag 0
 set christine growth hp 25
 set christine growth strength 15
 set christine growth defense 20
-set christine growth magic 10
+set christine growth mind 20
 set christine growth speed 40
 set christine growth bow 100
 set christine growth crossbow 100
@@ -382,7 +386,7 @@ set adel base sword +30
 set adel growth hp 10
 set adel growth strength 40
 set adel growth defense 40
-set adel growth magic 20
+set adel growth mind 40
 set adel growth speed 20
 set adel growth spear 100
 set adel growth sword 100
@@ -408,7 +412,7 @@ set leon base sword +30
 set leon growth hp 20
 set leon growth strength 40
 set leon growth defense 10
-set leon growth magic 5
+set leon growth mind 10
 set leon growth speed 40
 set leon growth spear 100
 set leon growth sword 100
@@ -433,7 +437,7 @@ set sherlock growth crossbow 100
 set sherlock growth hp 15
 set sherlock growth strength 40
 set sherlock growth defense 5
-set sherlock growth magic 2
+set sherlock growth mind 5
 set sherlock growth speed 40
 set sherlock base sword +40
 set sherlock base bow +30
@@ -452,7 +456,7 @@ set izerna growth hp 10
 set izerna growth strength 0
 set izerna growth defense 0
 set izerna growth speed 15
-set izerna growth mind 40
+set izerna growth mind 80
 set izerna base holy +20
 set izerna base mind +2
 set izerna base speed +0
@@ -471,7 +475,7 @@ set czene growth hp 25
 set czene growth strength 30
 set czene growth defense 5
 set czene growth speed 40
-set czene growth magic 2
+set czene growth mind 5
 set czene base knife +30
 set czene base bow +30
 set czene base hp +2
@@ -493,7 +497,7 @@ set aegina growth hp 10
 set aegina growth strength 0
 set aegina growth defense 0
 set aegina growth speed 30
-set aegina growth mind 60
+set aegina growth mind 120
 set aegina base speed +3
 set aegina base fire +40
 set aegina base wind +40
@@ -502,7 +506,7 @@ set daoud growth hp 30
 set daoud growth strength 10
 set daoud growth defense 30
 set daoud growth speed 10
-set daoud growth magic 5
+set daoud growth mind 30
 set daoud growth axe 100
 set daoud growth sshield 100
 set daoud growth mshield 100
@@ -537,7 +541,7 @@ set Enid growth hp 10
 set Enid growth strength 15
 set Enid growth defense 5
 set Enid growth speed 30
-set Enid growth mind 60
+set Enid growth mind 120
 set FlameFencer cap fire 60
 set FlameFencer cap thunder 50
 set FlameFencer cap sword 40
@@ -550,9 +554,8 @@ set marcel growth Lshield 100
 set marcel growth hp 20
 set marcel growth strength 30
 set marcel growth defense 20
-set marcel growth magic 10
+set marcel growth mind 20
 set marcel growth speed 10
-set marcel growth magic 0
 //set Marcel item 0 VerianSword 101 lock
 //set Marcel item 1 VerianLShd 101 lock
 set Marcel item 0 Saber 101
@@ -582,9 +585,8 @@ set alvina growth mshield 90
 set alvina growth hp 25
 set alvina growth strength 25
 set alvina growth defense 25
-set alvina growth magic 12
+set alvina growth mind 25
 set alvina growth speed 35
-set alvina growth magic 0
 set alvina base sword +30
 set alvina base spear +30
 set alvina base sshield +30
@@ -609,9 +611,8 @@ set ruby growth mshield 90
 set ruby growth hp 25
 set ruby growth strength 25
 set ruby growth defense 20
-set ruby growth magic 10
+set ruby growth mind 20
 set ruby growth speed 40
-set ruby growth magic 0
 set ruby base sword +30
 set ruby base spear +30
 set ruby base sshield +20
@@ -643,9 +644,8 @@ set arthur growth spear 100
 set arthur growth hp 30
 set arthur growth strength 40
 set arthur growth defense 20
-set arthur growth magic 10
+set arthur growth mind 20
 set arthur growth speed 20
-set arthur growth magic 0
 set arthur base sword +30
 set arthur base sshield +20
 set arthur base mshield +20
@@ -669,7 +669,7 @@ set kramer growth sword 100
 set kramer growth hp 30
 set kramer growth strength 30
 set kramer growth defense 20
-set kramer growth magic 10
+set kramer growth mind 20
 set kramer growth speed 20
 set kramer base magic +1
 
@@ -684,7 +684,7 @@ set dean growth axe 100
 set dean growth hp 40
 set dean growth strength 30
 set dean growth defense 5
-set dean growth magic 2
+set dean growth mind 5
 set dean growth speed 25
 set dean base magic +2
 
@@ -695,12 +695,11 @@ set faye item 5 Scimitar 101
 set faye item 6 Vulnerary 6
 set faye item 7 Bag 0
 set faye growth sword 100
-set faye growth mind 0
 set faye growth hp 25
 set faye growth strength 40
 set faye growth defense 5
 set faye growth speed 30
-set faye growth magic 2
+set faye growth mind 5
 set faye base sword +30
 set faye base hp +1
 set faye base strength +0
@@ -723,7 +722,7 @@ set sylvis growth hp 15
 set sylvis growth strength 40
 set sylvis growth defense 5
 set sylvis growth speed 40
-set sylvis growth magic 2
+set sylvis growth mind 5
 set sylvis base hp +0
 set sylvis base strength +1
 set sylvis base defense +1
@@ -749,7 +748,7 @@ set perceval growth hp 10
 set perceval growth strength 0
 set perceval growth defense 0
 set perceval growth speed 30
-set perceval growth mind 60
+set perceval growth mind 120
 set perceval base thunder +40
 set perceval base wind +40
 set perceval base speed +2
@@ -766,7 +765,7 @@ set thaddy growth hp 25
 set thaddy growth strength 40
 set thaddy growth defense 5
 set thaddy growth speed 30
-set thaddy growth magic 2
+set thaddy growth mind 5
 set thaddy base knife +30
 set thaddy base bow +30
 set thaddy base hp +3
@@ -780,7 +779,7 @@ set esteban growth bow 100
 set esteban growth hp 15
 set esteban growth strength 40
 set esteban growth defense 5
-set esteban growth magic 2
+set esteban growth mind 5
 set esteban growth speed 40
 set esteban item 0 IronBow 101
 set esteban item 1 IronArrow+ 40
@@ -817,7 +816,7 @@ set faramir growth bow 100
 set faramir growth hp 0
 set faramir growth strength 40
 set faramir growth defense 20
-set faramir growth magic 2
+set faramir growth mind 20
 set faramir growth speed 40
 set faramir base sword +30
 set faramir base bow +30
@@ -838,9 +837,8 @@ set volo growth sword 100
 set volo growth hp 0
 set volo growth strength 40
 set volo growth defense 20
-set volo growth magic 10
+set volo growth mind 20
 set volo growth speed 40
-set volo growth magic 0
 set volo base sword +31
 set volo base hp +1
 set volo base strength +2
@@ -859,7 +857,7 @@ set Sherpa item 7 Bag 0
 set Sherpa growth sword 100
 set Sherpa growth hp 30
 set Sherpa growth strength 40
-set Sherpa growth magic 20
+set Sherpa growth mind 5
 set Sherpa growth defense 5
 set Sherpa growth speed 25
 set Sherpa base sword +20
@@ -881,7 +879,7 @@ set clifford growth mshield 100
 set clifford growth hp 30
 set clifford growth strength 40
 set clifford growth defense 20
-set clifford growth magic 10
+set clifford growth mind 20
 set clifford growth speed 20
 set clifford base sword +30
 set clifford base spear +30
@@ -906,9 +904,8 @@ set axel growth axe 100
 set axel growth hp 40
 set axel growth strength 30
 set axel growth defense 5
-set axel growth magic 2
+set axel growth mind 5
 set axel growth speed 25
-set axel growth magic 0
 set axel base hp +2
 set axel base strength +2
 set axel base defense +0
@@ -928,9 +925,8 @@ set larentia growth sshield 100
 set larentia growth hp 20
 set larentia growth strength 40
 set larentia growth defense 10
-set larentia growth magic 5
+set larentia growth mind 10
 set larentia growth speed 40
-set larentia growth magic 0
 set larentia base sword +30
 set larentia base spear +30
 set larentia base sshield +25
@@ -966,7 +962,7 @@ set Owen growth hp 10
 set Owen growth strength 0
 set Owen growth defense 0
 set Owen growth speed 15
-set Owen growth mind 40
+set Owen growth mind 80
 set Owen base fire +20
 set Owen base wind +30
 set Owen base thunder +30
@@ -989,7 +985,7 @@ set burroughs growth hp 20
 set burroughs growth strength 0
 set burroughs growth defense 20
 set burroughs growth speed 0
-set burroughs growth magic 20
+set burroughs growth mind 20
 set burroughs base crossbow +30
 
 set derrick growth axe 100
@@ -997,7 +993,7 @@ set derrick growth lshield 100
 set derrick growth hp 20
 set derrick growth strength 30
 set derrick growth defense 20
-set derrick growth magic 10
+set derrick growth mind 20
 set derrick growth speed 10
 //set Derrick item 0 IronAxe 101
 //set Derrick item 1 LeatherLShd 101
@@ -1027,7 +1023,7 @@ set saphira growth hp 10
 set saphira growth strength 0
 set saphira growth defense 0
 set saphira growth speed 15
-set saphira growth mind 40
+set saphira growth mind 80
 set saphira base holy +30
 set saphira base hp +0
 set saphira base speed +0
@@ -1048,7 +1044,7 @@ set lynette growth hp 10
 set lynette growth strength 15
 set lynette growth defense 5
 set lynette growth speed 30
-set lynette growth mind 60
+set lynette growth mind 120
 set ChosenOne cap thunder 60
 set ChosenOne cap bow 50
 set ChosenOne cap sword 40
@@ -1070,7 +1066,7 @@ set paramythis growth hp 10
 set paramythis growth strength 40
 set paramythis growth defense 30
 set paramythis growth speed 10
-set paramythis growth mind 30
+set paramythis growth mind 60
 set paramythis base sword +30
 set paramythis base holy +30
 
@@ -8207,6 +8203,8 @@ set Arrow++ stat might 8
 // All Class name which finish by "_R" are for when unit are mounted, so elbert become Paladin_M_R when mounted
 // remove deadeye on mage
 // Reminder for myself: some class stat buff need the workshop, like armorknight, guardian, pirate ...
+// You must always double the character's growth mind. Because this editor halves it. I discovered it after checking it up on the workshop.
+// Adding Vantage to all spear would be nice.
 
 // To delete, This is for updating my playthrough without restarting the game from chap 1.
 set WindMage skill scotopic
