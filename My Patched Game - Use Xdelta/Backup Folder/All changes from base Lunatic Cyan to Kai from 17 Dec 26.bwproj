@@ -2449,9 +2449,25 @@
       "table": "items",
       "id": 217,
       "name": "Iron Crossbow",
+      "field": "accuracy",
+      "original": 70,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 217,
+      "name": "Iron Crossbow",
       "field": "weight",
       "original": 12,
       "value": 7
+    },
+    {
+      "table": "items",
+      "id": 218,
+      "name": "Gastraphetes",
+      "field": "accuracy",
+      "original": 70,
+      "value": 50
     },
     {
       "table": "items",
@@ -2473,6 +2489,14 @@
       "table": "items",
       "id": 219,
       "name": "Heavy Crossbow",
+      "field": "accuracy",
+      "original": 70,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 219,
+      "name": "Heavy Crossbow",
       "field": "level",
       "original": 12,
       "value": 10
@@ -2489,6 +2513,14 @@
       "table": "items",
       "id": 220,
       "name": "Arbalest",
+      "field": "accuracy",
+      "original": 60,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 220,
+      "name": "Arbalest",
       "field": "level",
       "original": 16,
       "value": 15
@@ -2500,6 +2532,14 @@
       "field": "weight",
       "original": 15,
       "value": 16
+    },
+    {
+      "table": "items",
+      "id": 221,
+      "name": "Brave Crossbow",
+      "field": "accuracy",
+      "original": 70,
+      "value": 50
     },
     {
       "table": "items",
@@ -2532,6 +2572,14 @@
       "field": "weight",
       "original": 13,
       "value": 10
+    },
+    {
+      "table": "items",
+      "id": 222,
+      "name": "Chu-ko-nu",
+      "field": "accuracy",
+      "original": 70,
+      "value": 50
     },
     {
       "table": "items",
@@ -2571,7 +2619,7 @@
       "name": "Rapid Crossbow",
       "field": "accuracy",
       "original": 80,
-      "value": 70
+      "value": 50
     },
     {
       "table": "items",
@@ -2601,6 +2649,14 @@
       "table": "items",
       "id": 224,
       "name": "Killer Crossbow",
+      "field": "accuracy",
+      "original": 70,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 224,
+      "name": "Killer Crossbow",
       "field": "level",
       "original": 12,
       "value": 10
@@ -2617,9 +2673,25 @@
       "table": "items",
       "id": 225,
       "name": "Verian Crossbow",
+      "field": "accuracy",
+      "original": 70,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 225,
+      "name": "Verian Crossbow",
       "field": "weight",
       "original": 12,
       "value": 7
+    },
+    {
+      "table": "items",
+      "id": 226,
+      "name": "Imperial Crossbow",
+      "field": "accuracy",
+      "original": 70,
+      "value": 50
     },
     {
       "table": "items",
@@ -2633,9 +2705,25 @@
       "table": "items",
       "id": 227,
       "name": "Bowgun",
+      "field": "accuracy",
+      "original": 50,
+      "value": 30
+    },
+    {
+      "table": "items",
+      "id": 227,
+      "name": "Bowgun",
       "field": "weight",
       "original": 17,
       "value": 12
+    },
+    {
+      "table": "items",
+      "id": 228,
+      "name": "Old Imp. Crossbow",
+      "field": "accuracy",
+      "original": 60,
+      "value": 40
     },
     {
       "table": "items",
@@ -2659,7 +2747,7 @@
       "name": "Hawkeye",
       "field": "accuracy",
       "original": 70,
-      "value": 80
+      "value": 60
     },
     {
       "table": "items",
@@ -2683,7 +2771,7 @@
       "name": "Ollerus",
       "field": "accuracy",
       "original": 70,
-      "value": 80
+      "value": 60
     },
     {
       "table": "items",
@@ -2700,6 +2788,30 @@
       "field": "weight",
       "original": 13,
       "value": 12
+    },
+    {
+      "table": "items",
+      "id": 242,
+      "name": "Iron Ballista",
+      "field": "level",
+      "original": 8,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 243,
+      "name": "Steel Ballista",
+      "field": "level",
+      "original": 12,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 244,
+      "name": "Springald",
+      "field": "level",
+      "original": 16,
+      "value": 15
     },
     {
       "table": "items",
