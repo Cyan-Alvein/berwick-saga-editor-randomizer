@@ -15,6 +15,14 @@
     },
     {
       "table": "items",
+      "id": 5,
+      "name": "Crotalus",
+      "field": "weight",
+      "original": 5,
+      "value": 3
+    },
+    {
+      "table": "items",
       "id": 7,
       "name": "Dart",
       "field": "might",
@@ -353,6 +361,14 @@
       "table": "items",
       "id": 46,
       "name": "Cutlass",
+      "field": "level",
+      "original": 12,
+      "value": 14
+    },
+    {
+      "table": "items",
+      "id": 46,
+      "name": "Cutlass",
       "field": "might",
       "original": 11,
       "value": 15
@@ -385,9 +401,17 @@
       "table": "items",
       "id": 55,
       "name": "Brymranger",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 55,
+      "name": "Brymranger",
       "field": "durability",
       "original": 0,
-      "value": 2
+      "value": 1
     },
     {
       "table": "items",
@@ -395,7 +419,15 @@
       "name": "Brymranger",
       "field": "price",
       "original": 7000,
-      "value": 11000
+      "value": 8000
+    },
+    {
+      "table": "items",
+      "id": 55,
+      "name": "Brymranger",
+      "field": "weight",
+      "original": 13,
+      "value": 11
     },
     {
       "table": "items",
@@ -447,19 +479,11 @@
     },
     {
       "table": "items",
-      "id": 58,
-      "name": "Vritra",
-      "field": "weight",
-      "original": 5,
-      "value": 6
-    },
-    {
-      "table": "items",
       "id": 59,
       "name": "Balmung",
-      "field": "accuracy",
-      "original": 70,
-      "value": 60
+      "field": "durability",
+      "original": 1,
+      "value": 2
     },
     {
       "table": "items",
@@ -483,7 +507,7 @@
       "name": "Balmung",
       "field": "price",
       "original": 9000,
-      "value": 8000
+      "value": 7000
     },
     {
       "table": "items",
@@ -491,7 +515,15 @@
       "name": "Balmung",
       "field": "weight",
       "original": 10,
-      "value": 11
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 61,
+      "name": "Raze \u00C9toile",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
     },
     {
       "table": "items",
@@ -503,11 +535,19 @@
     },
     {
       "table": "items",
-      "id": 61,
-      "name": "Raze \u00C9toile",
-      "field": "weight",
-      "original": 5,
-      "value": 7
+      "id": 62,
+      "name": "Nothung",
+      "field": "accuracy",
+      "original": 70,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 62,
+      "name": "Nothung",
+      "field": "durability",
+      "original": 3,
+      "value": 2
     },
     {
       "table": "items",
@@ -531,7 +571,7 @@
       "name": "Nothung",
       "field": "weight",
       "original": 8,
-      "value": 9
+      "value": 7
     },
     {
       "table": "items",
@@ -601,22 +641,6 @@
       "table": "items",
       "id": 75,
       "name": "Balmung (2)",
-      "field": "accuracy",
-      "original": 70,
-      "value": 60
-    },
-    {
-      "table": "items",
-      "id": 75,
-      "name": "Balmung (2)",
-      "field": "durability",
-      "original": 2,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 75,
-      "name": "Balmung (2)",
       "field": "effectAmount",
       "original": 0,
       "value": 20
@@ -635,7 +659,7 @@
       "name": "Balmung (2)",
       "field": "price",
       "original": 9000,
-      "value": 8000
+      "value": 7000
     },
     {
       "table": "items",
@@ -643,23 +667,7 @@
       "name": "Balmung (2)",
       "field": "weight",
       "original": 10,
-      "value": 11
-    },
-    {
-      "table": "items",
-      "id": 76,
-      "name": "Balmung (3)",
-      "field": "accuracy",
-      "original": 70,
-      "value": 60
-    },
-    {
-      "table": "items",
-      "id": 76,
-      "name": "Balmung (3)",
-      "field": "durability",
-      "original": 2,
-      "value": 1
+      "value": 9
     },
     {
       "table": "items",
@@ -667,7 +675,7 @@
       "name": "Balmung (3)",
       "field": "price",
       "original": 9000,
-      "value": 8000
+      "value": 7000
     },
     {
       "table": "items",
@@ -675,7 +683,7 @@
       "name": "Balmung (3)",
       "field": "weight",
       "original": 10,
-      "value": 11
+      "value": 9
     },
     {
       "table": "items",
@@ -700,6 +708,30 @@
       "field": "price",
       "original": 5000,
       "value": 8000
+    },
+    {
+      "table": "items",
+      "id": 91,
+      "name": "Grimhild",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 91,
+      "name": "Grimhild",
+      "field": "price",
+      "original": 5000,
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 91,
+      "name": "Grimhild",
+      "field": "weight",
+      "original": 8,
+      "value": 6
     },
     {
       "table": "items",
@@ -729,9 +761,25 @@
       "table": "items",
       "id": 93,
       "name": "Adrasteia",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 93,
+      "name": "Adrasteia",
       "field": "price",
       "original": 5000,
-      "value": 7000
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 93,
+      "name": "Adrasteia",
+      "field": "weight",
+      "original": 11,
+      "value": 9
     },
     {
       "table": "items",
@@ -1057,6 +1105,14 @@
       "table": "items",
       "id": 111,
       "name": "Drakelance",
+      "field": "accuracy",
+      "original": 80,
+      "value": 90
+    },
+    {
+      "table": "items",
+      "id": 111,
+      "name": "Drakelance",
       "field": "might",
       "original": 5,
       "value": 6
@@ -1129,6 +1185,14 @@
       "table": "items",
       "id": 114,
       "name": "Swift Spear",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 114,
+      "name": "Swift Spear",
       "field": "additionalStrikes",
       "original": 1,
       "value": 0
@@ -1161,9 +1225,25 @@
       "table": "items",
       "id": 114,
       "name": "Swift Spear",
+      "field": "price",
+      "original": 5000,
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 114,
+      "name": "Swift Spear",
       "field": "weight",
       "original": 14,
-      "value": 13
+      "value": 11
+    },
+    {
+      "table": "items",
+      "id": 115,
+      "name": "Pike",
+      "field": "chargeMight",
+      "original": 2,
+      "value": 3
     },
     {
       "table": "items",
@@ -1187,7 +1267,7 @@
       "name": "Pike",
       "field": "might",
       "original": 12,
-      "value": 8
+      "value": 9
     },
     {
       "table": "items",
@@ -1513,6 +1593,14 @@
       "table": "items",
       "id": 139,
       "name": "Greatlance",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 139,
+      "name": "Greatlance",
       "field": "might",
       "original": 5,
       "value": 6
@@ -1524,6 +1612,14 @@
       "field": "weight",
       "original": 21,
       "value": 24
+    },
+    {
+      "table": "items",
+      "id": 141,
+      "name": "Angon",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
     },
     {
       "table": "items",
@@ -1563,7 +1659,15 @@
       "name": "Angon",
       "field": "price",
       "original": 3000,
-      "value": 4000
+      "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 141,
+      "name": "Angon",
+      "field": "weight",
+      "original": 12,
+      "value": 10
     },
     {
       "table": "items",
@@ -2011,15 +2115,7 @@
       "name": "Bhuj",
       "field": "accuracy",
       "original": 40,
-      "value": 50
-    },
-    {
-      "table": "items",
-      "id": 169,
-      "name": "Bhuj",
-      "field": "durability",
-      "original": 2,
-      "value": 3
+      "value": 60
     },
     {
       "table": "items",
@@ -2028,6 +2124,14 @@
       "field": "price",
       "original": 6000,
       "value": 7000
+    },
+    {
+      "table": "items",
+      "id": 169,
+      "name": "Bhuj",
+      "field": "weight",
+      "original": 14,
+      "value": 11
     },
     {
       "table": "items",
@@ -2099,7 +2203,7 @@
       "name": "Tabarzin",
       "field": "accuracy",
       "original": 60,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -2123,15 +2227,7 @@
       "name": "Tabarzin",
       "field": "price",
       "original": 4000,
-      "value": 6000
-    },
-    {
-      "table": "items",
-      "id": 188,
-      "name": "Tabarzin",
-      "field": "weight",
-      "original": 6,
-      "value": 8
+      "value": 7000
     },
     {
       "table": "items",
@@ -2151,14 +2247,6 @@
     },
     {
       "table": "items",
-      "id": 189,
-      "name": "Mj\u00F6llnir",
-      "field": "price",
-      "original": 5000,
-      "value": 4000
-    },
-    {
-      "table": "items",
       "id": 190,
       "name": "(Bronze Axe)",
       "field": "accuracy",
@@ -2171,7 +2259,15 @@
       "name": "Gullveig",
       "field": "accuracy",
       "original": 50,
-      "value": 60
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 191,
+      "name": "Gullveig",
+      "field": "price",
+      "original": 4000,
+      "value": 5000
     },
     {
       "table": "items",
@@ -2179,7 +2275,7 @@
       "name": "Gullveig",
       "field": "weight",
       "original": 8,
-      "value": 13
+      "value": 11
     },
     {
       "table": "items",
@@ -2188,6 +2284,62 @@
       "field": "level",
       "original": 20,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 200,
+      "name": "Pascanion",
+      "field": "might",
+      "original": 10,
+      "value": 11
+    },
+    {
+      "table": "items",
+      "id": 200,
+      "name": "Pascanion",
+      "field": "price",
+      "original": 12000,
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 200,
+      "name": "Pascanion",
+      "field": "weight",
+      "original": 11,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 203,
+      "name": "Serenia Bow",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 203,
+      "name": "Serenia Bow",
+      "field": "might",
+      "original": 10,
+      "value": 11
+    },
+    {
+      "table": "items",
+      "id": 203,
+      "name": "Serenia Bow",
+      "field": "price",
+      "original": 4600,
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 203,
+      "name": "Serenia Bow",
+      "field": "weight",
+      "original": 8,
+      "value": 6
     },
     {
       "table": "items",
@@ -2223,11 +2375,91 @@
     },
     {
       "table": "items",
+      "id": 209,
+      "name": "Pascanion (2)",
+      "field": "might",
+      "original": 10,
+      "value": 11
+    },
+    {
+      "table": "items",
+      "id": 209,
+      "name": "Pascanion (2)",
+      "field": "price",
+      "original": 12000,
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 209,
+      "name": "Pascanion (2)",
+      "field": "weight",
+      "original": 11,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 214,
+      "name": "Apeiron",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 214,
+      "name": "Apeiron",
+      "field": "price",
+      "original": 5000,
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 214,
+      "name": "Apeiron",
+      "field": "weight",
+      "original": 8,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 215,
+      "name": "Rossweisse",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 215,
+      "name": "Rossweisse",
+      "field": "price",
+      "original": 4600,
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 215,
+      "name": "Rossweisse",
+      "field": "weight",
+      "original": 8,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 217,
+      "name": "Iron Crossbow",
+      "field": "weight",
+      "original": 12,
+      "value": 7
+    },
+    {
+      "table": "items",
       "id": 218,
       "name": "Gastraphetes",
       "field": "weight",
       "original": 13,
-      "value": 15
+      "value": 10
     },
     {
       "table": "items",
@@ -2235,7 +2467,7 @@
       "name": "Heavy Crossbow",
       "field": "weight",
       "original": 14,
-      "value": 18
+      "value": 13
     },
     {
       "table": "items",
@@ -2243,7 +2475,23 @@
       "name": "Arbalest",
       "field": "weight",
       "original": 15,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 221,
+      "name": "Brave Crossbow",
+      "field": "might",
+      "original": 11,
       "value": 21
+    },
+    {
+      "table": "items",
+      "id": 221,
+      "name": "Brave Crossbow",
+      "field": "price",
+      "original": 2000,
+      "value": 4000
     },
     {
       "table": "items",
@@ -2251,7 +2499,31 @@
       "name": "Brave Crossbow",
       "field": "weight",
       "original": 13,
-      "value": 15
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 222,
+      "name": "Chu-ko-nu",
+      "field": "level",
+      "original": 12,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 222,
+      "name": "Chu-ko-nu",
+      "field": "might",
+      "original": 7,
+      "value": 14
+    },
+    {
+      "table": "items",
+      "id": 222,
+      "name": "Chu-ko-nu",
+      "field": "price",
+      "original": 3000,
+      "value": 5000
     },
     {
       "table": "items",
@@ -2259,7 +2531,31 @@
       "name": "Chu-ko-nu",
       "field": "weight",
       "original": 14,
-      "value": 18
+      "value": 13
+    },
+    {
+      "table": "items",
+      "id": 223,
+      "name": "Rapid Crossbow",
+      "field": "accuracy",
+      "original": 80,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 223,
+      "name": "Rapid Crossbow",
+      "field": "might",
+      "original": 11,
+      "value": 17
+    },
+    {
+      "table": "items",
+      "id": 223,
+      "name": "Rapid Crossbow",
+      "field": "price",
+      "original": 5000,
+      "value": 7000
     },
     {
       "table": "items",
@@ -2267,7 +2563,7 @@
       "name": "Rapid Crossbow",
       "field": "weight",
       "original": 11,
-      "value": 16
+      "value": 14
     },
     {
       "table": "items",
@@ -2275,7 +2571,47 @@
       "name": "Killer Crossbow",
       "field": "weight",
       "original": 14,
-      "value": 18
+      "value": 13
+    },
+    {
+      "table": "items",
+      "id": 225,
+      "name": "Verian Crossbow",
+      "field": "weight",
+      "original": 12,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 226,
+      "name": "Imperial Crossbow",
+      "field": "weight",
+      "original": 12,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 227,
+      "name": "Bowgun",
+      "field": "weight",
+      "original": 17,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 228,
+      "name": "Old Imp. Crossbow",
+      "field": "might",
+      "original": 9,
+      "value": 13
+    },
+    {
+      "table": "items",
+      "id": 228,
+      "name": "Old Imp. Crossbow",
+      "field": "weight",
+      "original": 13,
+      "value": 8
     },
     {
       "table": "items",
@@ -2299,7 +2635,7 @@
       "name": "Hawkeye",
       "field": "weight",
       "original": 13,
-      "value": 17
+      "value": 12
     },
     {
       "table": "items",
@@ -2323,7 +2659,7 @@
       "name": "Ollerus",
       "field": "weight",
       "original": 13,
-      "value": 17
+      "value": 12
     },
     {
       "table": "items",
@@ -3300,6 +3636,990 @@
       "field": "price",
       "original": 1500,
       "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 376,
+      "name": "Hestia",
+      "field": "price",
+      "original": 16000,
+      "value": 17000
+    },
+    {
+      "table": "items",
+      "id": 376,
+      "name": "Hestia",
+      "field": "weight",
+      "original": 7,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 429,
+      "name": "Eagle Brace",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 429,
+      "name": "Eagle Brace",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 429,
+      "name": "Eagle Brace",
+      "field": "hitBonus",
+      "original": 15,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 430,
+      "name": "Spirit Brace",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 430,
+      "name": "Spirit Brace",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 430,
+      "name": "Spirit Brace",
+      "field": "mindBonus",
+      "original": 3,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 431,
+      "name": "Feather Brace",
+      "field": "agilityBonus",
+      "original": 3,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 431,
+      "name": "Feather Brace",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 431,
+      "name": "Feather Brace",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 432,
+      "name": "Guard Brace",
+      "field": "defenseBonus",
+      "original": 3,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 432,
+      "name": "Guard Brace",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 432,
+      "name": "Guard Brace",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 433,
+      "name": "Muscle Brace",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 433,
+      "name": "Muscle Brace",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 433,
+      "name": "Muscle Brace",
+      "field": "effect34",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 433,
+      "name": "Muscle Brace",
+      "field": "strengthBonus",
+      "original": 3,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 434,
+      "name": "Fortune Charm",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 434,
+      "name": "Fortune Charm",
+      "field": "avoidBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 434,
+      "name": "Fortune Charm",
+      "field": "darkResist",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 434,
+      "name": "Fortune Charm",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 434,
+      "name": "Fortune Charm",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 434,
+      "name": "Fortune Charm",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 434,
+      "name": "Fortune Charm",
+      "field": "fireResist",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 434,
+      "name": "Fortune Charm",
+      "field": "hitBonus",
+      "original": 15,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 434,
+      "name": "Fortune Charm",
+      "field": "holyResist",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 434,
+      "name": "Fortune Charm",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 434,
+      "name": "Fortune Charm",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 434,
+      "name": "Fortune Charm",
+      "field": "thunderResist",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 434,
+      "name": "Fortune Charm",
+      "field": "windResist",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 435,
+      "name": "Miracle Charm",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 435,
+      "name": "Miracle Charm",
+      "field": "avoidBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 435,
+      "name": "Miracle Charm",
+      "field": "darkResist",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 435,
+      "name": "Miracle Charm",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 435,
+      "name": "Miracle Charm",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 435,
+      "name": "Miracle Charm",
+      "field": "fireResist",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 435,
+      "name": "Miracle Charm",
+      "field": "hitBonus",
+      "original": 15,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 435,
+      "name": "Miracle Charm",
+      "field": "holyResist",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 435,
+      "name": "Miracle Charm",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 435,
+      "name": "Miracle Charm",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 435,
+      "name": "Miracle Charm",
+      "field": "thunderResist",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 435,
+      "name": "Miracle Charm",
+      "field": "windResist",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 437,
+      "name": "Health Charm",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 437,
+      "name": "Health Charm",
+      "field": "avoidBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 437,
+      "name": "Health Charm",
+      "field": "darkResist",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 437,
+      "name": "Health Charm",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 437,
+      "name": "Health Charm",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 437,
+      "name": "Health Charm",
+      "field": "fireResist",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 437,
+      "name": "Health Charm",
+      "field": "hitBonus",
+      "original": 15,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 437,
+      "name": "Health Charm",
+      "field": "holyResist",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 437,
+      "name": "Health Charm",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 437,
+      "name": "Health Charm",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 437,
+      "name": "Health Charm",
+      "field": "thunderResist",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 437,
+      "name": "Health Charm",
+      "field": "windResist",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 438,
+      "name": "Thief\u0027s Charm",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 438,
+      "name": "Thief\u0027s Charm",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 438,
+      "name": "Thief\u0027s Charm",
+      "field": "hitBonus",
+      "original": 15,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 439,
+      "name": "Dusk Charm",
+      "field": "avoidBonus",
+      "original": 20,
+      "value": 25
+    },
+    {
+      "table": "items",
+      "id": 439,
+      "name": "Dusk Charm",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 439,
+      "name": "Dusk Charm",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 440,
+      "name": "Vanish Charm",
+      "field": "agilityBonus",
+      "original": 4,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 440,
+      "name": "Vanish Charm",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 440,
+      "name": "Vanish Charm",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 441,
+      "name": "Dawn Charm",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 441,
+      "name": "Dawn Charm",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 441,
+      "name": "Dawn Charm",
+      "field": "hitBonus",
+      "original": 20,
+      "value": 25
+    },
+    {
+      "table": "items",
+      "id": 442,
+      "name": "Giant\u0027s Brace",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -1
+    },
+    {
+      "table": "items",
+      "id": 442,
+      "name": "Giant\u0027s Brace",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 442,
+      "name": "Giant\u0027s Brace",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 442,
+      "name": "Giant\u0027s Brace",
+      "field": "strengthBonus",
+      "original": 3,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 443,
+      "name": "Pegasus Brace",
+      "field": "agilityBonus",
+      "original": 3,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 443,
+      "name": "Pegasus Brace",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 443,
+      "name": "Pegasus Brace",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 443,
+      "name": "Pegasus Brace",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -1
+    },
+    {
+      "table": "items",
+      "id": 444,
+      "name": "Blessed Brace",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": -1
+    },
+    {
+      "table": "items",
+      "id": 444,
+      "name": "Blessed Brace",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 444,
+      "name": "Blessed Brace",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 444,
+      "name": "Blessed Brace",
+      "field": "mindBonus",
+      "original": 3,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 445,
+      "name": "Divine Brace",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 445,
+      "name": "Divine Brace",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 445,
+      "name": "Divine Brace",
+      "field": "mindBonus",
+      "original": 4,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 446,
+      "name": "Tiger Brace",
+      "field": "avoidBonus",
+      "original": 0,
+      "value": -5
+    },
+    {
+      "table": "items",
+      "id": 446,
+      "name": "Tiger Brace",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 446,
+      "name": "Tiger Brace",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 446,
+      "name": "Tiger Brace",
+      "field": "hitBonus",
+      "original": 15,
+      "value": 25
+    },
+    {
+      "table": "items",
+      "id": 447,
+      "name": "Phoenix Brace",
+      "field": "defenseBonus",
+      "original": 3,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 447,
+      "name": "Phoenix Brace",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 447,
+      "name": "Phoenix Brace",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 447,
+      "name": "Phoenix Brace",
+      "field": "mindBonus",
+      "original": 0,
+      "value": -1
+    },
+    {
+      "table": "items",
+      "id": 448,
+      "name": "Gambler\u0027s Brace",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 448,
+      "name": "Gambler\u0027s Brace",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 449,
+      "name": "Peerless Brace",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 449,
+      "name": "Peerless Brace",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 451,
+      "name": "Fire Ring",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 451,
+      "name": "Fire Ring",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 452,
+      "name": "Wind Ring",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 452,
+      "name": "Wind Ring",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 453,
+      "name": "Thunder Ring",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 453,
+      "name": "Thunder Ring",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 454,
+      "name": "Light Ring",
+      "field": "darkResist",
+      "original": 30,
+      "value": -10
+    },
+    {
+      "table": "items",
+      "id": 454,
+      "name": "Light Ring",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 454,
+      "name": "Light Ring",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 454,
+      "name": "Light Ring",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 454,
+      "name": "Light Ring",
+      "field": "effectAmount",
+      "original": 8,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 454,
+      "name": "Light Ring",
+      "field": "effectKind",
+      "original": 133,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 454,
+      "name": "Light Ring",
+      "field": "fireResist",
+      "original": 10,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 454,
+      "name": "Light Ring",
+      "field": "holyResist",
+      "original": 30,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 454,
+      "name": "Light Ring",
+      "field": "price",
+      "original": 3600,
+      "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 454,
+      "name": "Light Ring",
+      "field": "thunderResist",
+      "original": 10,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 454,
+      "name": "Light Ring",
+      "field": "windResist",
+      "original": 10,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 455,
+      "name": "Dark Ring",
+      "field": "defenseBonus",
+      "original": 14,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 455,
+      "name": "Dark Ring",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 455,
+      "name": "Dark Ring",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 456,
+      "name": "Fire Scale",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 457,
+      "name": "Ice Scale",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 458,
+      "name": "Thunder Scale",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 459,
+      "name": "Wyvern Scale",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 460,
+      "name": "Thor\u0027s Scale",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 460,
+      "name": "Thor\u0027s Scale",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 641,
+      "name": "Djinn Ring",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 641,
+      "name": "Djinn Ring",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 641,
+      "name": "Djinn Ring",
+      "field": "mindBonus",
+      "original": 14,
+      "value": 15
     },
     {
       "table": "characters",
