@@ -2457,8 +2457,24 @@
       "table": "items",
       "id": 218,
       "name": "Gastraphetes",
+      "field": "level",
+      "original": 8,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 218,
+      "name": "Gastraphetes",
       "field": "weight",
       "original": 13,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 219,
+      "name": "Heavy Crossbow",
+      "field": "level",
+      "original": 12,
       "value": 10
     },
     {
@@ -2473,9 +2489,25 @@
       "table": "items",
       "id": 220,
       "name": "Arbalest",
+      "field": "level",
+      "original": 16,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 220,
+      "name": "Arbalest",
       "field": "weight",
       "original": 15,
       "value": 16
+    },
+    {
+      "table": "items",
+      "id": 221,
+      "name": "Brave Crossbow",
+      "field": "level",
+      "original": 8,
+      "value": 10
     },
     {
       "table": "items",
@@ -2507,7 +2539,7 @@
       "name": "Chu-ko-nu",
       "field": "level",
       "original": 12,
-      "value": 16
+      "value": 15
     },
     {
       "table": "items",
@@ -2564,6 +2596,14 @@
       "field": "weight",
       "original": 11,
       "value": 14
+    },
+    {
+      "table": "items",
+      "id": 224,
+      "name": "Killer Crossbow",
+      "field": "level",
+      "original": 12,
+      "value": 10
     },
     {
       "table": "items",
@@ -4740,6 +4780,22 @@
       "field": "strengthBonus",
       "original": 5,
       "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 124,
+      "name": "Christine",
+      "field": "item8",
+      "original": 474,
+      "value": 218
+    },
+    {
+      "table": "characters",
+      "id": 124,
+      "name": "Christine",
+      "field": "item8Uses",
+      "original": 0,
+      "value": 101
     },
     {
       "table": "characters",
