@@ -4161,6 +4161,22 @@
       "table": "items",
       "id": 337,
       "name": "Shining Shield",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 337,
+      "name": "Shining Shield",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 337,
+      "name": "Shining Shield",
       "field": "fireResist",
       "original": 4,
       "value": 10
@@ -4196,6 +4212,22 @@
       "field": "darkResist",
       "original": 5,
       "value": 10
+    },
+    {
+      "table": "items",
+      "id": 338,
+      "name": "Perseid",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 338,
+      "name": "Perseid",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -4449,6 +4481,22 @@
       "table": "items",
       "id": 349,
       "name": "Vollenden",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 349,
+      "name": "Vollenden",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 349,
+      "name": "Vollenden",
       "field": "fireResist",
       "original": 4,
       "value": 30
@@ -4537,6 +4585,22 @@
       "table": "items",
       "id": 361,
       "name": "Wyrmskin Shield",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 361,
+      "name": "Wyrmskin Shield",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 361,
+      "name": "Wyrmskin Shield",
       "field": "fireResist",
       "original": 10,
       "value": 30
@@ -4593,6 +4657,22 @@
       "table": "items",
       "id": 376,
       "name": "Hestia",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 376,
+      "name": "Hestia",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 376,
+      "name": "Hestia",
       "field": "price",
       "original": 16000,
       "value": 17000
@@ -4604,6 +4684,38 @@
       "field": "weight",
       "original": 7,
       "value": 5
+    },
+    {
+      "table": "items",
+      "id": 384,
+      "name": "General Shield",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 384,
+      "name": "General Shield",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 388,
+      "name": "Amaterasu Shield",
+      "field": "effect16",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 388,
+      "name": "Amaterasu Shield",
+      "field": "effect17",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -5919,6 +6031,14 @@
     },
     {
       "table": "characters",
+      "id": 124,
+      "name": "Christine",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
       "id": 127,
       "name": "Aegina",
       "field": "skill19",
@@ -6511,6 +6631,38 @@
     },
     {
       "table": "classes",
+      "id": 1,
+      "name": "Lord (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 2,
+      "name": "Lord",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 3,
+      "name": "Knight Lord (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 4,
+      "name": "Knight Lord",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
       "id": 18,
       "name": "Swordfighter (male)",
       "field": "agility",
@@ -6561,6 +6713,14 @@
       "table": "classes",
       "id": 19,
       "name": "Lady Knight (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 19,
+      "name": "Lady Knight (mounted)",
       "field": "skill77",
       "original": 0,
       "value": 1
@@ -6570,6 +6730,14 @@
       "id": 20,
       "name": "Lady Knight",
       "field": "skill39",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 20,
+      "name": "Lady Knight",
+      "field": "skill49",
       "original": 1,
       "value": 0
     },
@@ -6599,6 +6767,14 @@
     },
     {
       "table": "classes",
+      "id": 27,
+      "name": "Lance Knight (mounted) (2)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
       "id": 28,
       "name": "Lance Knight (2)",
       "field": "mediumshieldCap",
@@ -6612,6 +6788,14 @@
       "field": "shieldMedium",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 28,
+      "name": "Lance Knight (2)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "classes",
@@ -6705,6 +6889,14 @@
       "table": "classes",
       "id": 30,
       "name": "Veteran Knight (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
       "field": "smallshieldCap",
       "original": 0,
       "value": 50
@@ -6761,6 +6953,14 @@
       "table": "classes",
       "id": 31,
       "name": "Veteran Knight",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
       "field": "smallshieldCap",
       "original": 0,
       "value": 50
@@ -6772,6 +6972,54 @@
       "field": "strength",
       "original": 7,
       "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 34,
+      "name": "Paladin (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 35,
+      "name": "Paladin",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 36,
+      "name": "Paladin (female) (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 37,
+      "name": "Paladin (female)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 38,
+      "name": "Duke Knight (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 39,
+      "name": "Duke Knight",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "classes",
@@ -6809,6 +7057,14 @@
       "table": "classes",
       "id": 52,
       "name": "Wyvern Knight (Larentia) (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 52,
+      "name": "Wyvern Knight (Larentia) (mounted)",
       "field": "swordCap",
       "original": 50,
       "value": 40
@@ -6828,6 +7084,14 @@
       "field": "shieldMedium",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 53,
+      "name": "Wyvern Knight (Larentia)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "classes",
@@ -7345,6 +7609,14 @@
       "table": "classes",
       "id": 91,
       "name": "Grassrunner (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 91,
+      "name": "Grassrunner (mounted)",
       "field": "strength",
       "original": 2,
       "value": 5
@@ -7396,6 +7668,14 @@
       "field": "skill19",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 92,
+      "name": "Grassrunner",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "classes",
@@ -7647,6 +7927,22 @@
     },
     {
       "table": "classes",
+      "id": 127,
+      "name": "Shining Knight (Paramythis) (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 128,
+      "name": "Shining Knight (Paramythis)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
       "id": 134,
       "name": "Ballistician",
       "field": "agility",
@@ -7703,6 +7999,22 @@
     },
     {
       "table": "classes",
+      "id": 150,
+      "name": "Spear Knight (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 151,
+      "name": "Spear Knight",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
       "id": 154,
       "name": "Berserker",
       "field": "agility",
@@ -7740,6 +8052,54 @@
       "field": "strength",
       "original": 10,
       "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 157,
+      "name": "Cavalier (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 158,
+      "name": "Cavalier",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 159,
+      "name": "Paladin (male) (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 160,
+      "name": "Paladin (male)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 161,
+      "name": "Chevali\u00E8re (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 162,
+      "name": "Chevali\u00E8re",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "classes",
@@ -7807,9 +8167,41 @@
     },
     {
       "table": "classes",
+      "id": 223,
+      "name": "Horseman (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 224,
+      "name": "Horseman",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 225,
+      "name": "Bow Knight (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
       "id": 225,
       "name": "Bow Knight (mounted)",
       "field": "skill77",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 226,
+      "name": "Bow Knight",
+      "field": "skill49",
       "original": 1,
       "value": 0
     },
@@ -7956,6 +8348,22 @@
       "field": "strength",
       "original": 6,
       "value": 13
+    },
+    {
+      "table": "classes",
+      "id": 230,
+      "name": "Sword Knight (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 231,
+      "name": "Sword Knight",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "classes",
