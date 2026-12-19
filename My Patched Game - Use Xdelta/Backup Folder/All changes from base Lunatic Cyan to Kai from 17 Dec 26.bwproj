@@ -3639,6 +3639,126 @@
     },
     {
       "table": "items",
+      "id": 253,
+      "name": "Fire",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 254,
+      "name": "Hellfire",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 261,
+      "name": "Thunder",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 262,
+      "name": "Lightning",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 269,
+      "name": "Airblade",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 270,
+      "name": "Blizzard",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 272,
+      "name": "Windstorm",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 277,
+      "name": "Scylla",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 278,
+      "name": "Nosferatu",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 280,
+      "name": "Swarm",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 282,
+      "name": "Kishar\u0027s Wrath",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 283,
+      "name": "Wormwood",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 297,
+      "name": "Heal",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 298,
+      "name": "Physic",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 300,
+      "name": "Awaken",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
       "id": 300,
       "name": "Awaken",
       "field": "might",
@@ -3655,6 +3775,14 @@
     },
     {
       "table": "items",
+      "id": 302,
+      "name": "Mend",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
       "id": 303,
       "name": "Rehabilitate",
       "field": "might",
@@ -3668,6 +3796,14 @@
       "field": "might",
       "original": 0,
       "value": 3
+    },
+    {
+      "table": "items",
+      "id": 306,
+      "name": "Holy",
+      "field": "effect86",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -5727,6 +5863,22 @@
     },
     {
       "table": "characters",
+      "id": 83,
+      "name": "Reese",
+      "field": "item1",
+      "original": 42,
+      "value": 33
+    },
+    {
+      "table": "characters",
+      "id": 83,
+      "name": "Reese",
+      "field": "item2",
+      "original": 338,
+      "value": 331
+    },
+    {
+      "table": "characters",
       "id": 84,
       "name": "Ward",
       "field": "agilityBonus",
@@ -5748,6 +5900,30 @@
       "field": "hpBonus",
       "original": 13,
       "value": 9
+    },
+    {
+      "table": "characters",
+      "id": 84,
+      "name": "Ward",
+      "field": "item3",
+      "original": 356,
+      "value": 369
+    },
+    {
+      "table": "characters",
+      "id": 84,
+      "name": "Ward",
+      "field": "item4",
+      "original": 474,
+      "value": 356
+    },
+    {
+      "table": "characters",
+      "id": 84,
+      "name": "Ward",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
     },
     {
       "table": "characters",
@@ -6095,10 +6271,50 @@
     },
     {
       "table": "characters",
+      "id": 131,
+      "name": "Izerna",
+      "field": "item8",
+      "original": 303,
+      "value": 471
+    },
+    {
+      "table": "characters",
+      "id": 131,
+      "name": "Izerna",
+      "field": "item8Uses",
+      "original": 10,
+      "value": 6
+    },
+    {
+      "table": "characters",
       "id": 132,
       "name": "Enid",
       "field": "skill19",
       "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 134,
+      "name": "Ruby",
+      "field": "item7",
+      "original": 126,
+      "value": 100
+    },
+    {
+      "table": "characters",
+      "id": 135,
+      "name": "Saphira",
+      "field": "item3",
+      "original": 303,
+      "value": 474
+    },
+    {
+      "table": "characters",
+      "id": 135,
+      "name": "Saphira",
+      "field": "item3Uses",
+      "original": 10,
       "value": 0
     },
     {
@@ -6627,6 +6843,78 @@
       "name": "Thaddy",
       "field": "mindGrowth",
       "original": 2,
+      "value": 6
+    },
+    {
+      "table": "bags",
+      "id": 83,
+      "name": "Reese",
+      "field": "bagItem1",
+      "original": 33,
+      "value": 42
+    },
+    {
+      "table": "bags",
+      "id": 83,
+      "name": "Reese",
+      "field": "bagItem2",
+      "original": 33,
+      "value": 338
+    },
+    {
+      "table": "bags",
+      "id": 124,
+      "name": "Christine",
+      "field": "bagItem1Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "bags",
+      "id": 124,
+      "name": "Christine",
+      "field": "bagItem2",
+      "original": 461,
+      "value": 227
+    },
+    {
+      "table": "bags",
+      "id": 124,
+      "name": "Christine",
+      "field": "bagItem2Uses",
+      "original": 1,
+      "value": 101
+    },
+    {
+      "table": "bags",
+      "id": 124,
+      "name": "Christine",
+      "field": "bagItem3",
+      "original": 461,
+      "value": 408
+    },
+    {
+      "table": "bags",
+      "id": 124,
+      "name": "Christine",
+      "field": "bagItem3Uses",
+      "original": 1,
+      "value": 20
+    },
+    {
+      "table": "bags",
+      "id": 124,
+      "name": "Christine",
+      "field": "bagItem4",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "bags",
+      "id": 124,
+      "name": "Christine",
+      "field": "bagItem4Uses",
+      "original": 1,
       "value": 6
     },
     {
