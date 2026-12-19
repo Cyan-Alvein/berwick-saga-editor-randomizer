@@ -2513,14 +2513,6 @@
       "table": "items",
       "id": 126,
       "name": "Slim Spear",
-      "field": "chargeMight",
-      "original": 1,
-      "value": 0
-    },
-    {
-      "table": "items",
-      "id": 126,
-      "name": "Slim Spear",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -3107,7 +3099,7 @@
       "name": "Shieldaxe",
       "field": "might",
       "original": 10,
-      "value": 16
+      "value": 26
     },
     {
       "table": "items",
@@ -3137,6 +3129,38 @@
       "table": "items",
       "id": 164,
       "name": "Gigas Axe",
+      "field": "defenseBonus",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 164,
+      "name": "Gigas Axe",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 164,
+      "name": "Gigas Axe",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 164,
+      "name": "Gigas Axe",
+      "field": "effectKind",
+      "original": 0,
+      "value": 112
+    },
+    {
+      "table": "items",
+      "id": 164,
+      "name": "Gigas Axe",
       "field": "price",
       "original": 4000,
       "value": 6000
@@ -3147,7 +3171,7 @@
       "name": "Gigas Axe",
       "field": "weight",
       "original": 14,
-      "value": 10
+      "value": 15
     },
     {
       "table": "items",
