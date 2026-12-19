@@ -5673,9 +5673,17 @@
       "table": "characters",
       "id": 86,
       "name": "Marcel",
+      "field": "agilityBonus",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 86,
+      "name": "Marcel",
       "field": "defenseBonus",
       "original": 3,
-      "value": 1
+      "value": 0
     },
     {
       "table": "characters",
@@ -5683,7 +5691,7 @@
       "name": "Marcel",
       "field": "hpBonus",
       "original": 12,
-      "value": 6
+      "value": 9
     },
     {
       "table": "characters",
@@ -5699,7 +5707,23 @@
       "name": "Marcel",
       "field": "strengthBonus",
       "original": 3,
-      "value": 1
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 90,
+      "name": "Esteban",
+      "field": "agilityBonus",
+      "original": 3,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 90,
+      "name": "Esteban",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "characters",
@@ -5708,6 +5732,142 @@
       "field": "knifeLevel",
       "original": 350,
       "value": 400
+    },
+    {
+      "table": "characters",
+      "id": 90,
+      "name": "Esteban",
+      "field": "mindBonus",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 90,
+      "name": "Esteban",
+      "field": "skill19",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 90,
+      "name": "Esteban",
+      "field": "strengthBonus",
+      "original": 3,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 97,
+      "name": "Daoud",
+      "field": "agilityBonus",
+      "original": 3,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 97,
+      "name": "Daoud",
+      "field": "defenseBonus",
+      "original": 3,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 97,
+      "name": "Daoud",
+      "field": "mindBonus",
+      "original": 4,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 97,
+      "name": "Daoud",
+      "field": "strengthBonus",
+      "original": 4,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 98,
+      "name": "Burroughs",
+      "field": "agilityBonus",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 98,
+      "name": "Burroughs",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 98,
+      "name": "Burroughs",
+      "field": "hpBonus",
+      "original": 3,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 98,
+      "name": "Burroughs",
+      "field": "strengthBonus",
+      "original": 2,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 109,
+      "name": "Dean",
+      "field": "agilityBonus",
+      "original": 3,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 109,
+      "name": "Dean",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 109,
+      "name": "Dean",
+      "field": "mindBonus",
+      "original": 2,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 109,
+      "name": "Dean",
+      "field": "skill19",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 109,
+      "name": "Dean",
+      "field": "strengthBonus",
+      "original": 2,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 113,
+      "name": "Perceval",
+      "field": "skill19",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "characters",
@@ -5759,6 +5919,22 @@
     },
     {
       "table": "characters",
+      "id": 127,
+      "name": "Aegina",
+      "field": "skill19",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 129,
+      "name": "Faye",
+      "field": "skill19",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
       "id": 130,
       "name": "Czene",
       "field": "agilityBonus",
@@ -5785,8 +5961,40 @@
       "table": "characters",
       "id": 130,
       "name": "Czene",
+      "field": "skill19",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 130,
+      "name": "Czene",
       "field": "strengthBonus",
       "original": 4,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 132,
+      "name": "Enid",
+      "field": "skill19",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 144,
+      "name": "Volo",
+      "field": "agilityBonus",
+      "original": 4,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 144,
+      "name": "Volo",
+      "field": "defenseBonus",
+      "original": 2,
       "value": 0
     },
     {
@@ -5795,7 +6003,15 @@
       "name": "Volo",
       "field": "hpBonus",
       "original": 4,
-      "value": 3
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 144,
+      "name": "Volo",
+      "field": "mindBonus",
+      "original": 2,
+      "value": 0
     },
     {
       "table": "characters",
@@ -5803,7 +6019,7 @@
       "name": "Volo",
       "field": "strengthBonus",
       "original": 5,
-      "value": 3
+      "value": 0
     },
     {
       "table": "characters",
@@ -5811,7 +6027,7 @@
       "name": "Axel",
       "field": "agilityBonus",
       "original": 7,
-      "value": 2
+      "value": 0
     },
     {
       "table": "characters",
@@ -5851,7 +6067,47 @@
       "name": "Axel",
       "field": "strengthBonus",
       "original": 7,
-      "value": 5
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 149,
+      "name": "Kramer",
+      "field": "agilityBonus",
+      "original": 2,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 149,
+      "name": "Kramer",
+      "field": "hpBonus",
+      "original": 2,
+      "value": 1
+    },
+    {
+      "table": "characters",
+      "id": 149,
+      "name": "Kramer",
+      "field": "mindBonus",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 149,
+      "name": "Kramer",
+      "field": "skill19",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 149,
+      "name": "Kramer",
+      "field": "strengthBonus",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "characters",
@@ -5867,7 +6123,7 @@
       "name": "Thaddy",
       "field": "agilityBonus",
       "original": 5,
-      "value": 4
+      "value": 0
     },
     {
       "table": "characters",
@@ -5913,9 +6169,33 @@
       "table": "growths",
       "id": 85,
       "name": "Elbert",
+      "field": "learned1Level",
+      "original": 11,
+      "value": 0
+    },
+    {
+      "table": "growths",
+      "id": 85,
+      "name": "Elbert",
+      "field": "learned1Skill",
+      "original": 6,
+      "value": 255
+    },
+    {
+      "table": "growths",
+      "id": 85,
+      "name": "Elbert",
       "field": "mindGrowth",
       "original": 14,
       "value": 30
+    },
+    {
+      "table": "growths",
+      "id": 86,
+      "name": "Marcel",
+      "field": "hpGrowth",
+      "original": 20,
+      "value": 50
     },
     {
       "table": "growths",
@@ -5953,6 +6233,22 @@
       "table": "growths",
       "id": 88,
       "name": "Leon",
+      "field": "learned1Level",
+      "original": 11,
+      "value": 0
+    },
+    {
+      "table": "growths",
+      "id": 88,
+      "name": "Leon",
+      "field": "learned1Skill",
+      "original": 40,
+      "value": 255
+    },
+    {
+      "table": "growths",
+      "id": 88,
+      "name": "Leon",
       "field": "mindGrowth",
       "original": 4,
       "value": 10
@@ -5980,6 +6276,14 @@
       "field": "mindGrowth",
       "original": 0,
       "value": 20
+    },
+    {
+      "table": "growths",
+      "id": 97,
+      "name": "Daoud",
+      "field": "hpGrowth",
+      "original": 30,
+      "value": 60
     },
     {
       "table": "growths",
@@ -6028,6 +6332,14 @@
       "field": "mindGrowth",
       "original": 60,
       "value": 120
+    },
+    {
+      "table": "growths",
+      "id": 116,
+      "name": "Derrick",
+      "field": "hpGrowth",
+      "original": 20,
+      "value": 50
     },
     {
       "table": "growths",
@@ -6121,6 +6433,22 @@
       "table": "growths",
       "id": 134,
       "name": "Ruby",
+      "field": "learned1Level",
+      "original": 9,
+      "value": 0
+    },
+    {
+      "table": "growths",
+      "id": 134,
+      "name": "Ruby",
+      "field": "learned1Skill",
+      "original": 40,
+      "value": 255
+    },
+    {
+      "table": "growths",
+      "id": 134,
+      "name": "Ruby",
       "field": "mindGrowth",
       "original": 0,
       "value": 20
@@ -6185,9 +6513,33 @@
       "table": "classes",
       "id": 18,
       "name": "Swordfighter (male)",
+      "field": "agility",
+      "original": 12,
+      "value": 16
+    },
+    {
+      "table": "classes",
+      "id": 18,
+      "name": "Swordfighter (male)",
+      "field": "defense",
+      "original": 2,
+      "value": 4
+    },
+    {
+      "table": "classes",
+      "id": 18,
+      "name": "Swordfighter (male)",
       "field": "hp",
       "original": 26,
-      "value": 27
+      "value": 30
+    },
+    {
+      "table": "classes",
+      "id": 18,
+      "name": "Swordfighter (male)",
+      "field": "mind",
+      "original": 0,
+      "value": 2
     },
     {
       "table": "classes",
@@ -6195,7 +6547,7 @@
       "name": "Swordfighter (male)",
       "field": "strength",
       "original": 6,
-      "value": 8
+      "value": 11
     },
     {
       "table": "classes",
@@ -6265,9 +6617,17 @@
       "table": "classes",
       "id": 29,
       "name": "Guardian",
+      "field": "agility",
+      "original": 6,
+      "value": 7
+    },
+    {
+      "table": "classes",
+      "id": 29,
+      "name": "Guardian",
       "field": "defense",
       "original": 8,
-      "value": 10
+      "value": 11
     },
     {
       "table": "classes",
@@ -6299,7 +6659,7 @@
       "name": "Guardian",
       "field": "strength",
       "original": 6,
-      "value": 8
+      "value": 9
     },
     {
       "table": "classes",
@@ -6513,9 +6873,49 @@
       "table": "classes",
       "id": 79,
       "name": "Mercenary",
+      "field": "agility",
+      "original": 9,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 79,
+      "name": "Mercenary",
+      "field": "hp",
+      "original": 28,
+      "value": 30
+    },
+    {
+      "table": "classes",
+      "id": 79,
+      "name": "Mercenary",
+      "field": "mind",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 79,
+      "name": "Mercenary",
+      "field": "skill19",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 79,
+      "name": "Mercenary",
       "field": "skill53",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 79,
+      "name": "Mercenary",
+      "field": "strength",
+      "original": 7,
+      "value": 8
     },
     {
       "table": "classes",
@@ -6529,6 +6929,30 @@
       "table": "classes",
       "id": 81,
       "name": "Hero",
+      "field": "agility",
+      "original": 10,
+      "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 81,
+      "name": "Hero",
+      "field": "hp",
+      "original": 30,
+      "value": 31
+    },
+    {
+      "table": "classes",
+      "id": 81,
+      "name": "Hero",
+      "field": "mind",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 81,
+      "name": "Hero",
       "field": "skill5",
       "original": 0,
       "value": 1
@@ -6540,6 +6964,14 @@
       "field": "skill53",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 81,
+      "name": "Hero",
+      "field": "strength",
+      "original": 9,
+      "value": 11
     },
     {
       "table": "classes",
@@ -6735,11 +7167,27 @@
     },
     {
       "table": "classes",
+      "id": 84,
+      "name": "Myrmidon",
+      "field": "skill19",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 85,
+      "name": "Swordmaster",
+      "field": "skill93",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
       "id": 87,
       "name": "Burglar (male)",
       "field": "agility",
       "original": 12,
-      "value": 15
+      "value": 19
     },
     {
       "table": "classes",
@@ -6762,6 +7210,22 @@
       "id": 87,
       "name": "Burglar (male)",
       "field": "mind",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 87,
+      "name": "Burglar (male)",
+      "field": "skill15",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 87,
+      "name": "Burglar (male)",
+      "field": "skill19",
       "original": 0,
       "value": 1
     },
@@ -6857,6 +7321,30 @@
       "table": "classes",
       "id": 91,
       "name": "Grassrunner (mounted)",
+      "field": "skill15",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 91,
+      "name": "Grassrunner (mounted)",
+      "field": "skill19",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 91,
+      "name": "Grassrunner (mounted)",
+      "field": "skill21",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 91,
+      "name": "Grassrunner (mounted)",
       "field": "strength",
       "original": 2,
       "value": 5
@@ -6897,8 +7385,56 @@
       "table": "classes",
       "id": 92,
       "name": "Grassrunner",
+      "field": "skill15",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 92,
+      "name": "Grassrunner",
+      "field": "skill19",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 92,
+      "name": "Grassrunner",
       "field": "strength",
       "original": 2,
+      "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 93,
+      "name": "Hunter",
+      "field": "agility",
+      "original": 8,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 93,
+      "name": "Hunter",
+      "field": "defense",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "classes",
+      "id": 93,
+      "name": "Hunter",
+      "field": "mind",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 93,
+      "name": "Hunter",
+      "field": "strength",
+      "original": 3,
       "value": 5
     },
     {
@@ -7041,6 +7577,14 @@
       "table": "classes",
       "id": 118,
       "name": "Thunder Sage",
+      "field": "skill19",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 118,
+      "name": "Thunder Sage",
       "field": "skill86",
       "original": 0,
       "value": 1
@@ -7057,6 +7601,14 @@
       "table": "classes",
       "id": 119,
       "name": "Wind Sage",
+      "field": "skill19",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 119,
+      "name": "Wind Sage",
       "field": "skill86",
       "original": 0,
       "value": 1
@@ -7066,6 +7618,14 @@
       "id": 119,
       "name": "Wind Sage",
       "field": "skill89",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 121,
+      "name": "Flame Fencer",
+      "field": "skill19",
       "original": 0,
       "value": 1
     },
@@ -7089,9 +7649,41 @@
       "table": "classes",
       "id": 134,
       "name": "Ballistician",
+      "field": "agility",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "classes",
+      "id": 134,
+      "name": "Ballistician",
+      "field": "defense",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "classes",
+      "id": 134,
+      "name": "Ballistician",
+      "field": "hp",
+      "original": 24,
+      "value": 27
+    },
+    {
+      "table": "classes",
+      "id": 134,
+      "name": "Ballistician",
       "field": "skill43",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 134,
+      "name": "Ballistician",
+      "field": "strength",
+      "original": 1,
+      "value": 3
     },
     {
       "table": "classes",
@@ -7113,9 +7705,105 @@
       "table": "classes",
       "id": 154,
       "name": "Berserker",
+      "field": "agility",
+      "original": 9,
+      "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 154,
+      "name": "Berserker",
+      "field": "defense",
+      "original": 3,
+      "value": 4
+    },
+    {
+      "table": "classes",
+      "id": 154,
+      "name": "Berserker",
+      "field": "mind",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "classes",
+      "id": 154,
+      "name": "Berserker",
       "field": "skill5",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 154,
+      "name": "Berserker",
+      "field": "strength",
+      "original": 10,
+      "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 163,
+      "name": "Axe Soldier",
+      "field": "agility",
+      "original": 5,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 163,
+      "name": "Axe Soldier",
+      "field": "defense",
+      "original": 6,
+      "value": 9
+    },
+    {
+      "table": "classes",
+      "id": 163,
+      "name": "Axe Soldier",
+      "field": "mind",
+      "original": 0,
+      "value": 4
+    },
+    {
+      "table": "classes",
+      "id": 163,
+      "name": "Axe Soldier",
+      "field": "strength",
+      "original": 7,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 164,
+      "name": "Axe Sergeant",
+      "field": "agility",
+      "original": 7,
+      "value": 10
+    },
+    {
+      "table": "classes",
+      "id": 164,
+      "name": "Axe Sergeant",
+      "field": "defense",
+      "original": 7,
+      "value": 10
+    },
+    {
+      "table": "classes",
+      "id": 164,
+      "name": "Axe Sergeant",
+      "field": "mind",
+      "original": 0,
+      "value": 4
+    },
+    {
+      "table": "classes",
+      "id": 164,
+      "name": "Axe Sergeant",
+      "field": "strength",
+      "original": 10,
+      "value": 14
     },
     {
       "table": "classes",
@@ -7137,8 +7825,48 @@
       "table": "classes",
       "id": 227,
       "name": "High Hunter",
+      "field": "agility",
+      "original": 11,
+      "value": 14
+    },
+    {
+      "table": "classes",
+      "id": 227,
+      "name": "High Hunter",
+      "field": "defense",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "classes",
+      "id": 227,
+      "name": "High Hunter",
+      "field": "mind",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 227,
+      "name": "High Hunter",
       "field": "movementType",
       "original": 11,
+      "value": 6
+    },
+    {
+      "table": "classes",
+      "id": 227,
+      "name": "High Hunter",
+      "field": "skill19",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 227,
+      "name": "High Hunter",
+      "field": "strength",
+      "original": 4,
       "value": 6
     },
     {
@@ -7151,11 +7879,51 @@
     },
     {
       "table": "classes",
+      "id": 228,
+      "name": "Axefighter",
+      "field": "agility",
+      "original": 8,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 228,
+      "name": "Axefighter",
+      "field": "defense",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "classes",
+      "id": 228,
+      "name": "Axefighter",
+      "field": "mind",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "classes",
+      "id": 228,
+      "name": "Axefighter",
+      "field": "strength",
+      "original": 8,
+      "value": 10
+    },
+    {
+      "table": "classes",
       "id": 229,
       "name": "Pirate",
       "field": "agility",
       "original": 5,
-      "value": 10
+      "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 229,
+      "name": "Pirate",
+      "field": "defense",
+      "original": 2,
+      "value": 4
     },
     {
       "table": "classes",
@@ -7185,17 +7953,9 @@
       "table": "classes",
       "id": 229,
       "name": "Pirate",
-      "field": "skill5",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "classes",
-      "id": 229,
-      "name": "Pirate",
       "field": "strength",
       "original": 6,
-      "value": 8
+      "value": 13
     },
     {
       "table": "classes",
@@ -7522,6 +8282,14 @@
       "id": 180,
       "name": "Deadeye, Double-Shot and Triple-Shot weapon",
       "field": "bowShotsWeapon",
+      "original": 0,
+      "value": 17
+    },
+    {
+      "table": "rules",
+      "id": 183,
+      "name": "Astra weapon",
+      "field": "astraWeapon",
       "original": 0,
       "value": 17
     },
