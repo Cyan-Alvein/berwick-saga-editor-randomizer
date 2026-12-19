@@ -7,11 +7,195 @@
   "changes": [
     {
       "table": "items",
+      "id": 1,
+      "name": "Dagger",
+      "field": "accuracy",
+      "original": 40,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 1,
+      "name": "Dagger",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 1,
+      "name": "Dagger",
+      "field": "might",
+      "original": 2,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 1,
+      "name": "Dagger",
+      "field": "price",
+      "original": 600,
+      "value": 1200
+    },
+    {
+      "table": "items",
+      "id": 2,
+      "name": "Poison Knife",
+      "field": "accuracy",
+      "original": 30,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 2,
+      "name": "Poison Knife",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 2,
+      "name": "Poison Knife",
+      "field": "might",
+      "original": 2,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 2,
+      "name": "Poison Knife",
+      "field": "price",
+      "original": 600,
+      "value": 1200
+    },
+    {
+      "table": "items",
+      "id": 2,
+      "name": "Poison Knife",
+      "field": "weight",
+      "original": 1,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 3,
+      "name": "Kris",
+      "field": "accuracy",
+      "original": 30,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 3,
+      "name": "Kris",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 3,
+      "name": "Kris",
+      "field": "might",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 3,
+      "name": "Kris",
+      "field": "mindBonus",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 3,
+      "name": "Kris",
+      "field": "price",
+      "original": 2800,
+      "value": 1500
+    },
+    {
+      "table": "items",
+      "id": 3,
+      "name": "Kris",
+      "field": "weight",
+      "original": 7,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 4,
+      "name": "Vespa",
+      "field": "accuracy",
+      "original": 40,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 4,
+      "name": "Vespa",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 4,
+      "name": "Vespa",
+      "field": "effect12",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 4,
+      "name": "Vespa",
+      "field": "might",
+      "original": 4,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 4,
+      "name": "Vespa",
+      "field": "price",
+      "original": 1200,
+      "value": 3300
+    },
+    {
+      "table": "items",
+      "id": 4,
+      "name": "Vespa",
+      "field": "weight",
+      "original": 6,
+      "value": 9
+    },
+    {
+      "table": "items",
       "id": 5,
       "name": "Crotalus",
-      "field": "accuracy",
-      "original": 50,
-      "value": 60
+      "field": "durability",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 5,
+      "name": "Crotalus",
+      "field": "might",
+      "original": 6,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 5,
+      "name": "Crotalus",
+      "field": "price",
+      "original": 6000,
+      "value": 7000
     },
     {
       "table": "items",
@@ -19,7 +203,71 @@
       "name": "Crotalus",
       "field": "weight",
       "original": 5,
-      "value": 3
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 6,
+      "name": "Tempest Knife",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 6,
+      "name": "Tempest Knife",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 6,
+      "name": "Tempest Knife",
+      "field": "effect12",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 6,
+      "name": "Tempest Knife",
+      "field": "might",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 6,
+      "name": "Tempest Knife",
+      "field": "price",
+      "original": 8000,
+      "value": 5400
+    },
+    {
+      "table": "items",
+      "id": 6,
+      "name": "Tempest Knife",
+      "field": "weight",
+      "original": 3,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 7,
+      "name": "Dart",
+      "field": "accuracy",
+      "original": 40,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 7,
+      "name": "Dart",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -27,7 +275,7 @@
       "name": "Dart",
       "field": "might",
       "original": 4,
-      "value": 2
+      "value": 9
     },
     {
       "table": "items",
@@ -35,7 +283,71 @@
       "name": "Dart",
       "field": "price",
       "original": 500,
-      "value": 600
+      "value": 1200
+    },
+    {
+      "table": "items",
+      "id": 8,
+      "name": "Seax",
+      "field": "accuracy",
+      "original": 40,
+      "value": 30
+    },
+    {
+      "table": "items",
+      "id": 8,
+      "name": "Seax",
+      "field": "might",
+      "original": 6,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 8,
+      "name": "Seax",
+      "field": "price",
+      "original": 1800,
+      "value": 3300
+    },
+    {
+      "table": "items",
+      "id": 8,
+      "name": "Seax",
+      "field": "weight",
+      "original": 7,
+      "value": 13
+    },
+    {
+      "table": "items",
+      "id": 9,
+      "name": "Killer Knife",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 9,
+      "name": "Killer Knife",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 9,
+      "name": "Killer Knife",
+      "field": "might",
+      "original": 2,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 9,
+      "name": "Killer Knife",
+      "field": "price",
+      "original": 1800,
+      "value": 2000
     },
     {
       "table": "items",
@@ -43,7 +355,7 @@
       "name": "Shieldknife",
       "field": "accuracy",
       "original": 30,
-      "value": 40
+      "value": 50
     },
     {
       "table": "items",
@@ -59,7 +371,7 @@
       "name": "Shieldknife",
       "field": "might",
       "original": 1,
-      "value": 0
+      "value": 4
     },
     {
       "table": "items",
@@ -67,7 +379,7 @@
       "name": "Shieldknife",
       "field": "price",
       "original": 3000,
-      "value": 4000
+      "value": 6000
     },
     {
       "table": "items",
@@ -75,7 +387,39 @@
       "name": "Shieldknife",
       "field": "weight",
       "original": 8,
-      "value": 7
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 11,
+      "name": "Thief\u0027s Knife",
+      "field": "accuracy",
+      "original": 30,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 11,
+      "name": "Thief\u0027s Knife",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 11,
+      "name": "Thief\u0027s Knife",
+      "field": "might",
+      "original": 2,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 11,
+      "name": "Thief\u0027s Knife",
+      "field": "price",
+      "original": 1000,
+      "value": 1200
     },
     {
       "table": "items",
@@ -83,7 +427,7 @@
       "name": "Main Gauche",
       "field": "accuracy",
       "original": 30,
-      "value": 40
+      "value": 50
     },
     {
       "table": "items",
@@ -92,6 +436,22 @@
       "field": "defenseBonus",
       "original": 6,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 12,
+      "name": "Main Gauche",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 12,
+      "name": "Main Gauche",
+      "field": "effect12",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -111,11 +471,339 @@
     },
     {
       "table": "items",
+      "id": 12,
+      "name": "Main Gauche",
+      "field": "might",
+      "original": 0,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 12,
+      "name": "Main Gauche",
+      "field": "price",
+      "original": 2800,
+      "value": 3300
+    },
+    {
+      "table": "items",
+      "id": 12,
+      "name": "Main Gauche",
+      "field": "weight",
+      "original": 7,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 13,
+      "name": "Swordbreaker",
+      "field": "accuracy",
+      "original": 20,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 13,
+      "name": "Swordbreaker",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 13,
+      "name": "Swordbreaker",
+      "field": "might",
+      "original": 6,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 13,
+      "name": "Swordbreaker",
+      "field": "price",
+      "original": 2800,
+      "value": 2200
+    },
+    {
+      "table": "items",
+      "id": 13,
+      "name": "Swordbreaker",
+      "field": "weight",
+      "original": 8,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 14,
+      "name": "Stun Knife",
+      "field": "accuracy",
+      "original": 20,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 14,
+      "name": "Stun Knife",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 14,
+      "name": "Stun Knife",
+      "field": "might",
+      "original": 6,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 14,
+      "name": "Stun Knife",
+      "field": "price",
+      "original": 2800,
+      "value": 2200
+    },
+    {
+      "table": "items",
+      "id": 14,
+      "name": "Stun Knife",
+      "field": "weight",
+      "original": 8,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 15,
+      "name": "Throwing Knife",
+      "field": "accuracy",
+      "original": 50,
+      "value": 30
+    },
+    {
+      "table": "items",
+      "id": 15,
+      "name": "Throwing Knife",
+      "field": "might",
+      "original": 6,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 15,
+      "name": "Throwing Knife",
+      "field": "price",
+      "original": 2800,
+      "value": 3300
+    },
+    {
+      "table": "items",
       "id": 15,
       "name": "Throwing Knife",
       "field": "weight",
       "original": 5,
-      "value": 6
+      "value": 14
+    },
+    {
+      "table": "items",
+      "id": 16,
+      "name": "Letter Opener",
+      "field": "accuracy",
+      "original": 40,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 16,
+      "name": "Letter Opener",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 16,
+      "name": "Letter Opener",
+      "field": "might",
+      "original": 1,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 16,
+      "name": "Letter Opener",
+      "field": "price",
+      "original": 300,
+      "value": 750
+    },
+    {
+      "table": "items",
+      "id": 16,
+      "name": "Letter Opener",
+      "field": "weight",
+      "original": 4,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 17,
+      "name": "Air Knife",
+      "field": "accuracy",
+      "original": 40,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 17,
+      "name": "Air Knife",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 17,
+      "name": "Air Knife",
+      "field": "effect12",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 17,
+      "name": "Air Knife",
+      "field": "might",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 17,
+      "name": "Air Knife",
+      "field": "price",
+      "original": 3000,
+      "value": 2000
+    },
+    {
+      "table": "items",
+      "id": 17,
+      "name": "Air Knife",
+      "field": "weight",
+      "original": 3,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 18,
+      "name": "Sleep Knife",
+      "field": "accuracy",
+      "original": 20,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 18,
+      "name": "Sleep Knife",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 18,
+      "name": "Sleep Knife",
+      "field": "might",
+      "original": 2,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 18,
+      "name": "Sleep Knife",
+      "field": "price",
+      "original": 400,
+      "value": 1200
+    },
+    {
+      "table": "items",
+      "id": 18,
+      "name": "Sleep Knife",
+      "field": "weight",
+      "original": 2,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 19,
+      "name": "Blood Knife",
+      "field": "accuracy",
+      "original": 40,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 19,
+      "name": "Blood Knife",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 19,
+      "name": "Blood Knife",
+      "field": "effect12",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 19,
+      "name": "Blood Knife",
+      "field": "might",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 19,
+      "name": "Blood Knife",
+      "field": "price",
+      "original": 5000,
+      "value": 2000
+    },
+    {
+      "table": "items",
+      "id": 19,
+      "name": "Blood Knife",
+      "field": "weight",
+      "original": 4,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 20,
+      "name": "Carnwenhau",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 20,
+      "name": "Carnwenhau",
+      "field": "effect12",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 20,
+      "name": "Carnwenhau",
+      "field": "might",
+      "original": 6,
+      "value": 9
     },
     {
       "table": "items",
@@ -123,7 +811,7 @@
       "name": "Carnwenhau",
       "field": "price",
       "original": 5000,
-      "value": 5600
+      "value": 4000
     },
     {
       "table": "items",
@@ -131,7 +819,7 @@
       "name": "Carnwenhau",
       "field": "weight",
       "original": 4,
-      "value": 3
+      "value": 7
     },
     {
       "table": "items",
@@ -139,7 +827,23 @@
       "name": "Bolt Knife",
       "field": "accuracy",
       "original": 20,
-      "value": 40
+      "value": 30
+    },
+    {
+      "table": "items",
+      "id": 21,
+      "name": "Bolt Knife",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 21,
+      "name": "Bolt Knife",
+      "field": "effect12",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -169,9 +873,25 @@
       "table": "items",
       "id": 21,
       "name": "Bolt Knife",
-      "field": "weight",
-      "original": 10,
-      "value": 5
+      "field": "price",
+      "original": 800,
+      "value": 1000
+    },
+    {
+      "table": "items",
+      "id": 22,
+      "name": "Assassin\u0027s Knife",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 22,
+      "name": "Assassin\u0027s Knife",
+      "field": "critical",
+      "original": 70,
+      "value": 80
     },
     {
       "table": "items",
@@ -185,9 +905,41 @@
       "table": "items",
       "id": 22,
       "name": "Assassin\u0027s Knife",
+      "field": "effect10",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 22,
+      "name": "Assassin\u0027s Knife",
+      "field": "effect12",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 22,
+      "name": "Assassin\u0027s Knife",
+      "field": "might",
+      "original": 2,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 22,
+      "name": "Assassin\u0027s Knife",
       "field": "price",
       "original": 2000,
-      "value": 1000
+      "value": 4000
+    },
+    {
+      "table": "items",
+      "id": 22,
+      "name": "Assassin\u0027s Knife",
+      "field": "weight",
+      "original": 8,
+      "value": 9
     },
     {
       "table": "items",
@@ -291,7 +1043,7 @@
       "name": "Rapier",
       "field": "accuracy",
       "original": 70,
-      "value": 60
+      "value": 50
     },
     {
       "table": "items",
@@ -300,6 +1052,14 @@
       "field": "might",
       "original": 5,
       "value": 9
+    },
+    {
+      "table": "items",
+      "id": 42,
+      "name": "Rapier",
+      "field": "price",
+      "original": 3000,
+      "value": 2000
     },
     {
       "table": "items",
@@ -315,7 +1075,7 @@
       "name": "Estoc",
       "field": "accuracy",
       "original": 70,
-      "value": 60
+      "value": 50
     },
     {
       "table": "items",
@@ -339,7 +1099,7 @@
       "name": "Estoc",
       "field": "price",
       "original": 3000,
-      "value": 6000
+      "value": 4000
     },
     {
       "table": "items",
@@ -395,7 +1155,15 @@
       "name": "Bastard Sword",
       "field": "accuracy",
       "original": 70,
-      "value": 60
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 50,
+      "name": "Bastard Sword",
+      "field": "price",
+      "original": 4000,
+      "value": 2800
     },
     {
       "table": "items",
@@ -603,7 +1371,7 @@
       "name": "Zanbato",
       "field": "accuracy",
       "original": 50,
-      "value": 40
+      "value": 30
     },
     {
       "table": "items",
@@ -619,7 +1387,7 @@
       "name": "Zanbato",
       "field": "price",
       "original": 3800,
-      "value": 4000
+      "value": 3000
     },
     {
       "table": "items",
@@ -697,6 +1465,14 @@
       "table": "items",
       "id": 90,
       "name": "Colichemarde",
+      "field": "accuracy",
+      "original": 80,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 90,
+      "name": "Colichemarde",
       "field": "might",
       "original": 5,
       "value": 9
@@ -707,7 +1483,7 @@
       "name": "Colichemarde",
       "field": "price",
       "original": 5000,
-      "value": 8000
+      "value": 6000
     },
     {
       "table": "items",
@@ -1929,6 +2705,14 @@
       "table": "items",
       "id": 156,
       "name": "War Pick",
+      "field": "accuracy",
+      "original": 60,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 156,
+      "name": "War Pick",
       "field": "might",
       "original": 6,
       "value": 10
@@ -1939,7 +2723,7 @@
       "name": "War Pick",
       "field": "price",
       "original": 2500,
-      "value": 2800
+      "value": 1800
     },
     {
       "table": "items",
@@ -1985,9 +2769,17 @@
       "table": "items",
       "id": 158,
       "name": "Poleax",
-      "field": "price",
-      "original": 2000,
-      "value": 3000
+      "field": "accuracy",
+      "original": 60,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 159,
+      "name": "Hammer",
+      "field": "accuracy",
+      "original": 40,
+      "value": 30
     },
     {
       "table": "items",
@@ -1996,6 +2788,14 @@
       "field": "might",
       "original": 6,
       "value": 5
+    },
+    {
+      "table": "items",
+      "id": 159,
+      "name": "Hammer",
+      "field": "price",
+      "original": 2000,
+      "value": 2600
     },
     {
       "table": "items",
@@ -3807,6 +4607,46 @@
     },
     {
       "table": "items",
+      "id": 412,
+      "name": "Broadhead Arrow",
+      "field": "accuracy",
+      "original": 10,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 412,
+      "name": "Broadhead Arrow",
+      "field": "price",
+      "original": 1800,
+      "value": 800
+    },
+    {
+      "table": "items",
+      "id": 414,
+      "name": "Bodkin Arrow",
+      "field": "accuracy",
+      "original": 10,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 414,
+      "name": "Bodkin Arrow",
+      "field": "price",
+      "original": 1800,
+      "value": 800
+    },
+    {
+      "table": "items",
+      "id": 415,
+      "name": "Breaker Arrow",
+      "field": "might",
+      "original": 8,
+      "value": 1
+    },
+    {
+      "table": "items",
       "id": 429,
       "name": "Eagle Brace",
       "field": "effect16",
@@ -4863,6 +5703,14 @@
     },
     {
       "table": "characters",
+      "id": 90,
+      "name": "Esteban",
+      "field": "knifeLevel",
+      "original": 350,
+      "value": 400
+    },
+    {
+      "table": "characters",
       "id": 116,
       "name": "Derrick",
       "field": "agilityBonus",
@@ -4908,6 +5756,38 @@
       "field": "item8Uses",
       "original": 0,
       "value": 101
+    },
+    {
+      "table": "characters",
+      "id": 130,
+      "name": "Czene",
+      "field": "agilityBonus",
+      "original": 2,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 130,
+      "name": "Czene",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 130,
+      "name": "Czene",
+      "field": "hpBonus",
+      "original": 2,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 130,
+      "name": "Czene",
+      "field": "strengthBonus",
+      "original": 4,
+      "value": 0
     },
     {
       "table": "characters",
@@ -4980,6 +5860,38 @@
       "field": "mindBonus",
       "original": 8,
       "value": 4
+    },
+    {
+      "table": "characters",
+      "id": 153,
+      "name": "Thaddy",
+      "field": "agilityBonus",
+      "original": 5,
+      "value": 4
+    },
+    {
+      "table": "characters",
+      "id": 153,
+      "name": "Thaddy",
+      "field": "defenseBonus",
+      "original": 3,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 153,
+      "name": "Thaddy",
+      "field": "hpBonus",
+      "original": 3,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 153,
+      "name": "Thaddy",
+      "field": "strengthBonus",
+      "original": 5,
+      "value": 0
     },
     {
       "table": "growths",
@@ -5825,9 +6737,273 @@
       "table": "classes",
       "id": 87,
       "name": "Burglar (male)",
+      "field": "agility",
+      "original": 12,
+      "value": 15
+    },
+    {
+      "table": "classes",
+      "id": 87,
+      "name": "Burglar (male)",
+      "field": "defense",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 87,
+      "name": "Burglar (male)",
+      "field": "hp",
+      "original": 20,
+      "value": 24
+    },
+    {
+      "table": "classes",
+      "id": 87,
+      "name": "Burglar (male)",
+      "field": "mind",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 87,
+      "name": "Burglar (male)",
       "field": "skill70",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 87,
+      "name": "Burglar (male)",
+      "field": "strength",
+      "original": 2,
+      "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 88,
+      "name": "Thief (female)",
+      "field": "agility",
+      "original": 12,
+      "value": 16
+    },
+    {
+      "table": "classes",
+      "id": 88,
+      "name": "Thief (female)",
+      "field": "defense",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 88,
+      "name": "Thief (female)",
+      "field": "hp",
+      "original": 20,
+      "value": 24
+    },
+    {
+      "table": "classes",
+      "id": 88,
+      "name": "Thief (female)",
+      "field": "mind",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 88,
+      "name": "Thief (female)",
+      "field": "strength",
+      "original": 1,
+      "value": 4
+    },
+    {
+      "table": "classes",
+      "id": 91,
+      "name": "Grassrunner (mounted)",
+      "field": "agility",
+      "original": 13,
+      "value": 17
+    },
+    {
+      "table": "classes",
+      "id": 91,
+      "name": "Grassrunner (mounted)",
+      "field": "defense",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "classes",
+      "id": 91,
+      "name": "Grassrunner (mounted)",
+      "field": "hp",
+      "original": 20,
+      "value": 24
+    },
+    {
+      "table": "classes",
+      "id": 91,
+      "name": "Grassrunner (mounted)",
+      "field": "mind",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 91,
+      "name": "Grassrunner (mounted)",
+      "field": "strength",
+      "original": 2,
+      "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 92,
+      "name": "Grassrunner",
+      "field": "agility",
+      "original": 13,
+      "value": 17
+    },
+    {
+      "table": "classes",
+      "id": 92,
+      "name": "Grassrunner",
+      "field": "defense",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "classes",
+      "id": 92,
+      "name": "Grassrunner",
+      "field": "hp",
+      "original": 20,
+      "value": 24
+    },
+    {
+      "table": "classes",
+      "id": 92,
+      "name": "Grassrunner",
+      "field": "mind",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 92,
+      "name": "Grassrunner",
+      "field": "strength",
+      "original": 2,
+      "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 93,
+      "name": "Hunter",
+      "field": "swordCap",
+      "original": 40,
+      "value": 50
+    },
+    {
+      "table": "classes",
+      "id": 99,
+      "name": "Ruffian (mounted)",
+      "field": "agility",
+      "original": 8,
+      "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 99,
+      "name": "Ruffian (mounted)",
+      "field": "defense",
+      "original": 6,
+      "value": 7
+    },
+    {
+      "table": "classes",
+      "id": 99,
+      "name": "Ruffian (mounted)",
+      "field": "strength",
+      "original": 7,
+      "value": 10
+    },
+    {
+      "table": "classes",
+      "id": 100,
+      "name": "Ruffian",
+      "field": "agility",
+      "original": 8,
+      "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 100,
+      "name": "Ruffian",
+      "field": "defense",
+      "original": 6,
+      "value": 7
+    },
+    {
+      "table": "classes",
+      "id": 100,
+      "name": "Ruffian",
+      "field": "strength",
+      "original": 7,
+      "value": 10
+    },
+    {
+      "table": "classes",
+      "id": 101,
+      "name": "Pickpocket",
+      "field": "agility",
+      "original": 11,
+      "value": 15
+    },
+    {
+      "table": "classes",
+      "id": 101,
+      "name": "Pickpocket",
+      "field": "defense",
+      "original": 6,
+      "value": 7
+    },
+    {
+      "table": "classes",
+      "id": 101,
+      "name": "Pickpocket",
+      "field": "strength",
+      "original": 7,
+      "value": 10
+    },
+    {
+      "table": "classes",
+      "id": 104,
+      "name": "Assassin",
+      "field": "agility",
+      "original": 15,
+      "value": 19
+    },
+    {
+      "table": "classes",
+      "id": 104,
+      "name": "Assassin",
+      "field": "defense",
+      "original": 6,
+      "value": 7
+    },
+    {
+      "table": "classes",
+      "id": 104,
+      "name": "Assassin",
+      "field": "strength",
+      "original": 8,
+      "value": 11
     },
     {
       "table": "classes",
@@ -5964,6 +7140,14 @@
       "field": "movementType",
       "original": 11,
       "value": 6
+    },
+    {
+      "table": "classes",
+      "id": 227,
+      "name": "High Hunter",
+      "field": "swordCap",
+      "original": 40,
+      "value": 50
     },
     {
       "table": "classes",
@@ -6170,6 +7354,14 @@
       "id": 94,
       "name": "Steal limit",
       "field": "stealLimit",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "rules",
+      "id": 109,
+      "name": "How knives add it",
+      "field": "knifeRandom",
       "original": 0,
       "value": 1
     },

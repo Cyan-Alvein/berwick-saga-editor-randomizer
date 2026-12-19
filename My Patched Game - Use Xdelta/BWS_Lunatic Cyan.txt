@@ -1,5 +1,5 @@
 //Hi, Check out my script/patch of Berwick Saga
-//https://github.com/Cyan-Alvein/berwick-saga-editor-randomizer/blob/main/BWS_Lunatic%20Cyan.txt
+//https://github.com/Cyan-Alvein/berwick-saga-editor-randomizer/blob/main/My%20Patched%20Game%20-%20Use%20Xdelta/BWS%20Lunatic%20Cyan.xdelta
 //It took me more than a year to make this, fixing all bugs, testing all possibilities by replaying the patched games many times (Yeah I love this game too much), managing character balance so someone (Faye Dean Ruby Derrick...) aren't too OP
 
 // If you wanna tip me:
@@ -141,6 +141,8 @@
 // Everyone can order food now in the pavillon, just speak to the maid, not the owner.
 
 // Balmung, ShieldAxe, MainGauche +20% parry activation (available from workshop)
+
+// Huge change on knifes, some knives got no effect, some got ignore shield, some got ignore defense.
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 // "_R" are for when the unit is mounted. Christine unmounted is ArrowKnight, Christine mounted is ArrowKnight_R
