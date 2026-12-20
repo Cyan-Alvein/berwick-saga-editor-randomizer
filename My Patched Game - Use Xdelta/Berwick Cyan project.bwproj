@@ -5937,6 +5937,22 @@
       "table": "items",
       "id": 435,
       "name": "Miracle Charm",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 435,
+      "name": "Miracle Charm",
+      "field": "effectKind",
+      "original": 0,
+      "value": 112
+    },
+    {
+      "table": "items",
+      "id": 435,
+      "name": "Miracle Charm",
       "field": "fireResist",
       "original": 0,
       "value": 5
@@ -6033,6 +6049,22 @@
       "table": "items",
       "id": 437,
       "name": "Health Charm",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 437,
+      "name": "Health Charm",
+      "field": "effectKind",
+      "original": 0,
+      "value": 112
+    },
+    {
+      "table": "items",
+      "id": 437,
+      "name": "Health Charm",
       "field": "fireResist",
       "original": 0,
       "value": 5
@@ -6107,7 +6139,7 @@
       "name": "Thief\u0027s Charm",
       "field": "hitBonus",
       "original": 15,
-      "value": 5
+      "value": 10
     },
     {
       "table": "items",
@@ -6132,6 +6164,30 @@
       "field": "effect17",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 439,
+      "name": "Dusk Charm",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 439,
+      "name": "Dusk Charm",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 439,
+      "name": "Dusk Charm",
+      "field": "effectKind",
+      "original": 0,
+      "value": 112
     },
     {
       "table": "items",
@@ -7108,6 +7164,14 @@
       "field": "item7",
       "original": 126,
       "value": 100
+    },
+    {
+      "table": "characters",
+      "id": 134,
+      "name": "Ruby",
+      "field": "skill90",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "characters",
@@ -9719,11 +9783,27 @@
     },
     {
       "table": "classes",
+      "id": 150,
+      "name": "Spear Knight (mounted)",
+      "field": "skill90",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 151,
       "name": "Spear Knight",
       "field": "skill49",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 151,
+      "name": "Spear Knight",
+      "field": "skill90",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
