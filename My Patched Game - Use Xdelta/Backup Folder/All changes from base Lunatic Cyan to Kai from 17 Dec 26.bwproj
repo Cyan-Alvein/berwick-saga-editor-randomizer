@@ -17,6 +17,14 @@
       "table": "items",
       "id": 1,
       "name": "Dagger",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 1,
+      "name": "Dagger",
       "field": "might",
       "original": 2,
       "value": 1
@@ -52,6 +60,14 @@
       "field": "effect10",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 2,
+      "name": "Poison Knife",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -100,6 +116,14 @@
       "field": "effect10",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 3,
+      "name": "Kris",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -161,6 +185,14 @@
       "table": "items",
       "id": 4,
       "name": "Vespa",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 4,
+      "name": "Vespa",
       "field": "might",
       "original": 4,
       "value": 5
@@ -180,6 +212,14 @@
       "field": "weight",
       "original": 6,
       "value": 13
+    },
+    {
+      "table": "items",
+      "id": 5,
+      "name": "Crotalus",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -225,6 +265,14 @@
       "table": "items",
       "id": 6,
       "name": "Tempest Knife",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 6,
+      "name": "Tempest Knife",
       "field": "might",
       "original": 0,
       "value": 1
@@ -257,6 +305,14 @@
       "table": "items",
       "id": 7,
       "name": "Dart",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 7,
+      "name": "Dart",
       "field": "might",
       "original": 4,
       "value": 1
@@ -284,6 +340,14 @@
       "field": "accuracy",
       "original": 40,
       "value": 30
+    },
+    {
+      "table": "items",
+      "id": 8,
+      "name": "Seax",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -337,6 +401,14 @@
       "table": "items",
       "id": 9,
       "name": "Killer Knife",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 9,
+      "name": "Killer Knife",
       "field": "level",
       "original": 8,
       "value": 12
@@ -385,6 +457,14 @@
       "table": "items",
       "id": 10,
       "name": "Shieldknife",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 10,
+      "name": "Shieldknife",
       "field": "might",
       "original": 1,
       "value": 9
@@ -420,6 +500,14 @@
       "field": "effect10",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 11,
+      "name": "Thief\u0027s Knife",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -553,6 +641,14 @@
       "table": "items",
       "id": 13,
       "name": "Swordbreaker",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 13,
+      "name": "Swordbreaker",
       "field": "level",
       "original": 12,
       "value": 4
@@ -601,6 +697,14 @@
       "table": "items",
       "id": 14,
       "name": "Stun Knife",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 14,
+      "name": "Stun Knife",
       "field": "level",
       "original": 12,
       "value": 4
@@ -636,6 +740,14 @@
       "field": "critical",
       "original": 0,
       "value": 70
+    },
+    {
+      "table": "items",
+      "id": 15,
+      "name": "Throwing Knife",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -689,6 +801,14 @@
       "table": "items",
       "id": 16,
       "name": "Letter Opener",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 16,
+      "name": "Letter Opener",
       "field": "price",
       "original": 300,
       "value": 1200
@@ -714,6 +834,14 @@
       "id": 17,
       "name": "Air Knife",
       "field": "effect12",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 17,
+      "name": "Air Knife",
+      "field": "effect47",
       "original": 0,
       "value": 1
     },
@@ -761,6 +889,14 @@
       "table": "items",
       "id": 18,
       "name": "Sleep Knife",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 18,
+      "name": "Sleep Knife",
       "field": "might",
       "original": 2,
       "value": 1
@@ -794,6 +930,14 @@
       "id": 19,
       "name": "Blood Knife",
       "field": "effect12",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 19,
+      "name": "Blood Knife",
+      "field": "effect47",
       "original": 0,
       "value": 1
     },
@@ -842,6 +986,14 @@
       "id": 20,
       "name": "Carnwenhau",
       "field": "effect12",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 20,
+      "name": "Carnwenhau",
+      "field": "effect47",
       "original": 0,
       "value": 1
     },
@@ -905,6 +1057,14 @@
       "table": "items",
       "id": 21,
       "name": "Bolt Knife",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 21,
+      "name": "Bolt Knife",
       "field": "effect56",
       "original": 0,
       "value": 1
@@ -954,6 +1114,14 @@
       "id": 22,
       "name": "Assassin\u0027s Knife",
       "field": "effect12",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 22,
+      "name": "Assassin\u0027s Knife",
+      "field": "effect47",
       "original": 0,
       "value": 1
     },
@@ -6201,6 +6369,14 @@
       "table": "items",
       "id": 448,
       "name": "Gambler\u0027s Brace",
+      "field": "defenseBonus",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 448,
+      "name": "Gambler\u0027s Brace",
       "field": "effect16",
       "original": 0,
       "value": 1
@@ -6212,6 +6388,14 @@
       "field": "effect17",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 448,
+      "name": "Gambler\u0027s Brace",
+      "field": "strengthBonus",
+      "original": 2,
+      "value": 3
     },
     {
       "table": "items",
@@ -6641,6 +6825,14 @@
       "table": "characters",
       "id": 90,
       "name": "Esteban",
+      "field": "skill43",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 90,
+      "name": "Esteban",
       "field": "strengthBonus",
       "original": 3,
       "value": 0
@@ -6818,6 +7010,14 @@
       "id": 124,
       "name": "Christine",
       "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 126,
+      "name": "Sylvis",
+      "field": "skill43",
       "original": 1,
       "value": 0
     },
@@ -7871,6 +8071,22 @@
     },
     {
       "table": "classes",
+      "id": 12,
+      "name": "Farmer",
+      "field": "agility",
+      "original": 8,
+      "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 12,
+      "name": "Farmer",
+      "field": "strength",
+      "original": 7,
+      "value": 8
+    },
+    {
+      "table": "classes",
       "id": 18,
       "name": "Swordfighter (male)",
       "field": "agility",
@@ -8404,6 +8620,206 @@
       "field": "strength",
       "original": 6,
       "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 65,
+      "name": "Bowman",
+      "field": "agility",
+      "original": 11,
+      "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 65,
+      "name": "Bowman",
+      "field": "defense",
+      "original": 7,
+      "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 66,
+      "name": "Bow Rider (mounted)",
+      "field": "defense",
+      "original": 6,
+      "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 67,
+      "name": "Bow Rider",
+      "field": "defense",
+      "original": 6,
+      "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 68,
+      "name": "Gunner",
+      "field": "agility",
+      "original": 10,
+      "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 68,
+      "name": "Gunner",
+      "field": "defense",
+      "original": 6,
+      "value": 7
+    },
+    {
+      "table": "classes",
+      "id": 68,
+      "name": "Gunner",
+      "field": "strength",
+      "original": 8,
+      "value": 6
+    },
+    {
+      "table": "classes",
+      "id": 69,
+      "name": "Heavy Gunner",
+      "field": "agility",
+      "original": 9,
+      "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 69,
+      "name": "Heavy Gunner",
+      "field": "defense",
+      "original": 10,
+      "value": 7
+    },
+    {
+      "table": "classes",
+      "id": 69,
+      "name": "Heavy Gunner",
+      "field": "strength",
+      "original": 8,
+      "value": 6
+    },
+    {
+      "table": "classes",
+      "id": 70,
+      "name": "Imp. Bowman",
+      "field": "agility",
+      "original": 11,
+      "value": 13
+    },
+    {
+      "table": "classes",
+      "id": 70,
+      "name": "Imp. Bowman",
+      "field": "defense",
+      "original": 7,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 70,
+      "name": "Imp. Bowman",
+      "field": "strength",
+      "original": 8,
+      "value": 9
+    },
+    {
+      "table": "classes",
+      "id": 71,
+      "name": "Imp. Bow Rider (mounted)",
+      "field": "agility",
+      "original": 12,
+      "value": 13
+    },
+    {
+      "table": "classes",
+      "id": 71,
+      "name": "Imp. Bow Rider (mounted)",
+      "field": "defense",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 71,
+      "name": "Imp. Bow Rider (mounted)",
+      "field": "strength",
+      "original": 8,
+      "value": 9
+    },
+    {
+      "table": "classes",
+      "id": 72,
+      "name": "Imp. Bow Rider",
+      "field": "agility",
+      "original": 12,
+      "value": 13
+    },
+    {
+      "table": "classes",
+      "id": 72,
+      "name": "Imp. Bow Rider",
+      "field": "defense",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 72,
+      "name": "Imp. Bow Rider",
+      "field": "strength",
+      "original": 8,
+      "value": 9
+    },
+    {
+      "table": "classes",
+      "id": 73,
+      "name": "Imp. Gunner",
+      "field": "agility",
+      "original": 10,
+      "value": 13
+    },
+    {
+      "table": "classes",
+      "id": 73,
+      "name": "Imp. Gunner",
+      "field": "defense",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 73,
+      "name": "Imp. Gunner",
+      "field": "strength",
+      "original": 8,
+      "value": 9
+    },
+    {
+      "table": "classes",
+      "id": 74,
+      "name": "Imp. Heavy Gunner",
+      "field": "agility",
+      "original": 9,
+      "value": 13
+    },
+    {
+      "table": "classes",
+      "id": 74,
+      "name": "Imp. Heavy Gunner",
+      "field": "defense",
+      "original": 10,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 74,
+      "name": "Imp. Heavy Gunner",
+      "field": "strength",
+      "original": 8,
+      "value": 9
     },
     {
       "table": "classes",
@@ -8999,35 +9415,27 @@
     },
     {
       "table": "classes",
+      "id": 95,
+      "name": "Brigand",
+      "field": "strength",
+      "original": 9,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 97,
+      "name": "Corsair",
+      "field": "strength",
+      "original": 8,
+      "value": 11
+    },
+    {
+      "table": "classes",
       "id": 99,
       "name": "Ruffian (mounted)",
       "field": "agility",
       "original": 8,
-      "value": 19
-    },
-    {
-      "table": "classes",
-      "id": 99,
-      "name": "Ruffian (mounted)",
-      "field": "defense",
-      "original": 6,
-      "value": 1
-    },
-    {
-      "table": "classes",
-      "id": 99,
-      "name": "Ruffian (mounted)",
-      "field": "mind",
-      "original": 5,
-      "value": 1
-    },
-    {
-      "table": "classes",
-      "id": 99,
-      "name": "Ruffian (mounted)",
-      "field": "strength",
-      "original": 7,
-      "value": 5
+      "value": 12
     },
     {
       "table": "classes",
@@ -9035,31 +9443,7 @@
       "name": "Ruffian",
       "field": "agility",
       "original": 8,
-      "value": 19
-    },
-    {
-      "table": "classes",
-      "id": 100,
-      "name": "Ruffian",
-      "field": "defense",
-      "original": 6,
-      "value": 1
-    },
-    {
-      "table": "classes",
-      "id": 100,
-      "name": "Ruffian",
-      "field": "mind",
-      "original": 5,
-      "value": 1
-    },
-    {
-      "table": "classes",
-      "id": 100,
-      "name": "Ruffian",
-      "field": "strength",
-      "original": 7,
-      "value": 5
+      "value": 12
     },
     {
       "table": "classes",
@@ -9067,31 +9451,7 @@
       "name": "Pickpocket",
       "field": "agility",
       "original": 11,
-      "value": 19
-    },
-    {
-      "table": "classes",
-      "id": 101,
-      "name": "Pickpocket",
-      "field": "defense",
-      "original": 6,
-      "value": 1
-    },
-    {
-      "table": "classes",
-      "id": 101,
-      "name": "Pickpocket",
-      "field": "mind",
-      "original": 5,
-      "value": 1
-    },
-    {
-      "table": "classes",
-      "id": 101,
-      "name": "Pickpocket",
-      "field": "strength",
-      "original": 7,
-      "value": 5
+      "value": 12
     },
     {
       "table": "classes",
@@ -9099,31 +9459,7 @@
       "name": "Outlaw",
       "field": "agility",
       "original": 8,
-      "value": 19
-    },
-    {
-      "table": "classes",
-      "id": 103,
-      "name": "Outlaw",
-      "field": "defense",
-      "original": 6,
-      "value": 1
-    },
-    {
-      "table": "classes",
-      "id": 103,
-      "name": "Outlaw",
-      "field": "mind",
-      "original": 5,
-      "value": 1
-    },
-    {
-      "table": "classes",
-      "id": 103,
-      "name": "Outlaw",
-      "field": "strength",
-      "original": 7,
-      "value": 5
+      "value": 12
     },
     {
       "table": "classes",
@@ -9139,15 +9475,7 @@
       "name": "Assassin",
       "field": "defense",
       "original": 6,
-      "value": 1
-    },
-    {
-      "table": "classes",
-      "id": 104,
-      "name": "Assassin",
-      "field": "mind",
-      "original": 5,
-      "value": 1
+      "value": 5
     },
     {
       "table": "classes",
@@ -9155,7 +9483,7 @@
       "name": "Assassin",
       "field": "strength",
       "original": 8,
-      "value": 5
+      "value": 7
     },
     {
       "table": "classes",
@@ -9356,6 +9684,30 @@
       "field": "skill53",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 137,
+      "name": "Rogue Archer",
+      "field": "agility",
+      "original": 8,
+      "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 138,
+      "name": "Rogue Gunner",
+      "field": "agility",
+      "original": 6,
+      "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 139,
+      "name": "Rogue Warrior",
+      "field": "agility",
+      "original": 8,
+      "value": 12
     },
     {
       "table": "classes",
@@ -9667,7 +10019,7 @@
       "name": "Pirate",
       "field": "agility",
       "original": 5,
-      "value": 12
+      "value": 11
     },
     {
       "table": "classes",
@@ -9707,7 +10059,7 @@
       "name": "Pirate",
       "field": "strength",
       "original": 6,
-      "value": 13
+      "value": 10
     },
     {
       "table": "classes",
