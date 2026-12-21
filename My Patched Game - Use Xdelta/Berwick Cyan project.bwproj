@@ -1411,7 +1411,7 @@
       "name": "Scimitar",
       "field": "price",
       "original": 900,
-      "value": 2200
+      "value": 1200
     },
     {
       "table": "items",
@@ -2737,14 +2737,6 @@
       "table": "items",
       "id": 123,
       "name": "Harpoon",
-      "field": "chargeMight",
-      "original": 1,
-      "value": 0
-    },
-    {
-      "table": "items",
-      "id": 123,
-      "name": "Harpoon",
       "field": "might",
       "original": 8,
       "value": 9
@@ -2755,7 +2747,7 @@
       "name": "Harpoon",
       "field": "weight",
       "original": 11,
-      "value": 10
+      "value": 12
     },
     {
       "table": "items",
@@ -3147,7 +3139,7 @@
       "name": "Bandit Axe",
       "field": "price",
       "original": 600,
-      "value": 2000
+      "value": 1000
     },
     {
       "table": "items",
@@ -22342,12 +22334,12 @@
     {
       "name": "data3/14/helpmsg.ar:item163",
       "originalSha256": "39732fa75496b1e3912f8749252dde2a8e259e9ee20f1c2c4188dd661e05387d",
-      "glyphs": "NgA2AFAANAA9AAMAHgAfAACDNQA9AFAADwAaACsAKwAyAA=="
+      "glyphs": "NgA2AFAAAgAhABoAJwAcAB4AUAA0AD0AUAADAB4AHwAAgzUAPQBQAA8AGgArACsAMgA="
     },
     {
       "name": "data3/14/helpmsg.ar:item164",
       "originalSha256": "076644e5681ae559e11f16d526cfa80a6c1018e7e0805bb23f80cef364c97c17",
-      "glyphs": "NgA2AFAANAA9AAMAHgAfAACDNQA9AFAAAwAeAB8APgBQADUAPQBQAA8AGgArACsAMgA="
+      "glyphs": "NgA2AFAAAgAhABoAJwAcAB4AUAA0AD0AUAADAB4AHwAAgzUAPQBQAAMAHgAfAD4AUAA1AD0AUAAPABoAKwArADIA"
     },
     {
       "name": "data3/14/helpmsg.ar:item168",
