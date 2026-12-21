@@ -4151,6 +4151,14 @@
     },
     {
       "table": "items",
+      "id": 202,
+      "name": "Imperial Bow",
+      "field": "level",
+      "original": 1,
+      "value": 4
+    },
+    {
+      "table": "items",
       "id": 203,
       "name": "Serenia Bow",
       "field": "accuracy",
@@ -4345,6 +4353,14 @@
       "table": "items",
       "id": 217,
       "name": "Iron Crossbow",
+      "field": "level",
+      "original": 1,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 217,
+      "name": "Iron Crossbow",
       "field": "weight",
       "original": 12,
       "value": 7
@@ -4356,14 +4372,6 @@
       "field": "accuracy",
       "original": 70,
       "value": 50
-    },
-    {
-      "table": "items",
-      "id": 218,
-      "name": "Gastraphetes",
-      "field": "level",
-      "original": 8,
-      "value": 5
     },
     {
       "table": "items",
@@ -4385,14 +4393,6 @@
       "table": "items",
       "id": 219,
       "name": "Heavy Crossbow",
-      "field": "level",
-      "original": 12,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 219,
-      "name": "Heavy Crossbow",
       "field": "weight",
       "original": 14,
       "value": 13
@@ -4404,14 +4404,6 @@
       "field": "accuracy",
       "original": 60,
       "value": 40
-    },
-    {
-      "table": "items",
-      "id": 220,
-      "name": "Arbalest",
-      "field": "level",
-      "original": 16,
-      "value": 15
     },
     {
       "table": "items",
@@ -4435,7 +4427,7 @@
       "name": "Brave Crossbow",
       "field": "level",
       "original": 8,
-      "value": 10
+      "value": 12
     },
     {
       "table": "items",
@@ -4475,7 +4467,7 @@
       "name": "Chu-ko-nu",
       "field": "level",
       "original": 12,
-      "value": 15
+      "value": 16
     },
     {
       "table": "items",
@@ -4545,14 +4537,6 @@
       "table": "items",
       "id": 224,
       "name": "Killer Crossbow",
-      "field": "level",
-      "original": 12,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 224,
-      "name": "Killer Crossbow",
       "field": "weight",
       "original": 14,
       "value": 13
@@ -4569,6 +4553,14 @@
       "table": "items",
       "id": 225,
       "name": "Verian Crossbow",
+      "field": "level",
+      "original": 1,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 225,
+      "name": "Verian Crossbow",
       "field": "weight",
       "original": 12,
       "value": 7
@@ -4585,6 +4577,14 @@
       "table": "items",
       "id": 226,
       "name": "Imperial Crossbow",
+      "field": "level",
+      "original": 1,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 226,
+      "name": "Imperial Crossbow",
       "field": "weight",
       "original": 12,
       "value": 7
@@ -4593,9 +4593,41 @@
       "table": "items",
       "id": 227,
       "name": "Bowgun",
-      "field": "accuracy",
-      "original": 50,
-      "value": 30
+      "field": "durability",
+      "original": 6,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 227,
+      "name": "Bowgun",
+      "field": "effectAmount",
+      "original": 100,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 227,
+      "name": "Bowgun",
+      "field": "effectKind",
+      "original": 131,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 227,
+      "name": "Bowgun",
+      "field": "might",
+      "original": 15,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 227,
+      "name": "Bowgun",
+      "field": "price",
+      "original": 1000,
+      "value": 700
     },
     {
       "table": "items",
@@ -4603,7 +4635,15 @@
       "name": "Bowgun",
       "field": "weight",
       "original": 17,
-      "value": 12
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 228,
+      "name": "Old Imp. Crossbow",
+      "field": "level",
+      "original": 1,
+      "value": 4
     },
     {
       "table": "items",
@@ -7801,9 +7841,17 @@
       "table": "characters",
       "id": 124,
       "name": "Christine",
+      "field": "item1",
+      "original": 217,
+      "value": 227
+    },
+    {
+      "table": "characters",
+      "id": 124,
+      "name": "Christine",
       "field": "item8",
       "original": 474,
-      "value": 218
+      "value": 194
     },
     {
       "table": "characters",
@@ -23638,11 +23686,6 @@
       "name": "data3/14/helpmsg.ar:item224",
       "originalSha256": "bf56b890179f6e24e12c69f8e7fae55d6a8a58b35be3a43e1ec3d778ead68893",
       "glyphs": "OwA9AFAAAgArACIALQA="
-    },
-    {
-      "name": "data3/14/helpmsg.ar:item227",
-      "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "glyphs": "NAA9AD0AUAAIACcAIwAuACsAHgA="
     },
     {
       "name": "data3/14/helpmsg.ar:item229",
