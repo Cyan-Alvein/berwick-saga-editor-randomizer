@@ -1505,30 +1505,6 @@
       "table": "items",
       "id": 56,
       "name": "Vajra",
-      "field": "effect47",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 56,
-      "name": "Vajra",
-      "field": "effectAmount",
-      "original": 0,
-      "value": 20
-    },
-    {
-      "table": "items",
-      "id": 56,
-      "name": "Vajra",
-      "field": "effectKind",
-      "original": 0,
-      "value": 112
-    },
-    {
-      "table": "items",
-      "id": 56,
-      "name": "Vajra",
       "field": "weight",
       "original": 10,
       "value": 9
@@ -2732,14 +2708,6 @@
       "field": "weight",
       "original": 4,
       "value": 5
-    },
-    {
-      "table": "items",
-      "id": 123,
-      "name": "Harpoon",
-      "field": "might",
-      "original": 8,
-      "value": 9
     },
     {
       "table": "items",
@@ -7481,6 +7449,22 @@
       "table": "characters",
       "id": 126,
       "name": "Sylvis",
+      "field": "item3",
+      "original": 218,
+      "value": 219
+    },
+    {
+      "table": "characters",
+      "id": 126,
+      "name": "Sylvis",
+      "field": "item4",
+      "original": 224,
+      "value": 197
+    },
+    {
+      "table": "characters",
+      "id": 126,
+      "name": "Sylvis",
       "field": "skill43",
       "original": 1,
       "value": 0
@@ -10132,6 +10116,30 @@
       "field": "skill49",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 133,
+      "name": "Dark Master",
+      "field": "skill3",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 133,
+      "name": "Dark Master",
+      "field": "skill43",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 133,
+      "name": "Dark Master",
+      "field": "skill78",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
