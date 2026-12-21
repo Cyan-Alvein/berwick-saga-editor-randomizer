@@ -7465,6 +7465,14 @@
       "table": "characters",
       "id": 130,
       "name": "Czene",
+      "field": "skill65",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 130,
+      "name": "Czene",
       "field": "strengthBonus",
       "original": 4,
       "value": 0
@@ -9807,6 +9815,14 @@
     },
     {
       "table": "classes",
+      "id": 86,
+      "name": "Warrior",
+      "field": "skill43",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
       "id": 87,
       "name": "Burglar (male)",
       "field": "agility",
@@ -9930,6 +9946,14 @@
       "id": 88,
       "name": "Thief (female)",
       "field": "skill53",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 88,
+      "name": "Thief (female)",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -10098,6 +10122,14 @@
       "id": 92,
       "name": "Grassrunner",
       "field": "skill53",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 92,
+      "name": "Grassrunner",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -10505,6 +10537,14 @@
       "table": "classes",
       "id": 133,
       "name": "Dark Master",
+      "field": "skill53",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 133,
+      "name": "Dark Master",
       "field": "skill78",
       "original": 0,
       "value": 1
@@ -10626,6 +10666,14 @@
       "id": 139,
       "name": "Rogue Warrior",
       "field": "skill16",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 139,
+      "name": "Rogue Warrior",
+      "field": "skill43",
       "original": 1,
       "value": 0
     },
@@ -11033,6 +11081,14 @@
       "table": "classes",
       "id": 228,
       "name": "Axefighter",
+      "field": "skill43",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 228,
+      "name": "Axefighter",
       "field": "strength",
       "original": 8,
       "value": 10
@@ -11108,6 +11164,30 @@
       "field": "skill49",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 234,
+      "name": "King",
+      "field": "skill78",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 235,
+      "name": "Aristocrat",
+      "field": "skill17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 235,
+      "name": "Aristocrat",
+      "field": "skill78",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
