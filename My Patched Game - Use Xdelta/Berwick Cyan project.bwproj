@@ -587,7 +587,7 @@
       "name": "Main Gauche",
       "field": "effectAmount",
       "original": 0,
-      "value": 20
+      "value": 10
     },
     {
       "table": "items",
@@ -1491,7 +1491,7 @@
       "name": "Vajra",
       "field": "accuracy",
       "original": 50,
-      "value": 80
+      "value": 70
     },
     {
       "table": "items",
@@ -1537,6 +1537,14 @@
       "table": "items",
       "id": 58,
       "name": "Vritra",
+      "field": "accuracy",
+      "original": 80,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 58,
+      "name": "Vritra",
       "field": "critical",
       "original": 18,
       "value": 53
@@ -1555,7 +1563,7 @@
       "name": "Vritra",
       "field": "effectAmount",
       "original": 0,
-      "value": 20
+      "value": 10
     },
     {
       "table": "items",
@@ -1603,7 +1611,7 @@
       "name": "Balmung",
       "field": "effectAmount",
       "original": 0,
-      "value": 20
+      "value": 10
     },
     {
       "table": "items",
@@ -1875,7 +1883,7 @@
       "name": "Balmung (2)",
       "field": "effectAmount",
       "original": 0,
-      "value": 20
+      "value": 10
     },
     {
       "table": "items",
@@ -3361,30 +3369,6 @@
       "table": "items",
       "id": 163,
       "name": "Shieldaxe",
-      "field": "effect47",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 163,
-      "name": "Shieldaxe",
-      "field": "effectAmount",
-      "original": 0,
-      "value": 20
-    },
-    {
-      "table": "items",
-      "id": 163,
-      "name": "Shieldaxe",
-      "field": "effectKind",
-      "original": 0,
-      "value": 112
-    },
-    {
-      "table": "items",
-      "id": 163,
-      "name": "Shieldaxe",
       "field": "might",
       "original": 10,
       "value": 26
@@ -3420,30 +3404,6 @@
       "field": "defenseBonus",
       "original": 10,
       "value": 20
-    },
-    {
-      "table": "items",
-      "id": 164,
-      "name": "Gigas Axe",
-      "field": "effect47",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 164,
-      "name": "Gigas Axe",
-      "field": "effectAmount",
-      "original": 0,
-      "value": 20
-    },
-    {
-      "table": "items",
-      "id": 164,
-      "name": "Gigas Axe",
-      "field": "effectKind",
-      "original": 0,
-      "value": 112
     },
     {
       "table": "items",
@@ -6017,6 +5977,14 @@
       "table": "items",
       "id": 434,
       "name": "Fortune Charm",
+      "field": "effectAmount",
+      "original": 50,
+      "value": 100
+    },
+    {
+      "table": "items",
+      "id": 434,
+      "name": "Fortune Charm",
       "field": "fireResist",
       "original": 0,
       "value": 5
@@ -6113,17 +6081,9 @@
       "table": "items",
       "id": 435,
       "name": "Miracle Charm",
-      "field": "effect47",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 435,
-      "name": "Miracle Charm",
       "field": "effectAmount",
       "original": 0,
-      "value": 20
+      "value": 10
     },
     {
       "table": "items",
@@ -6243,7 +6203,7 @@
       "name": "Health Charm",
       "field": "effectAmount",
       "original": 0,
-      "value": 20
+      "value": 10
     },
     {
       "table": "items",
@@ -6385,17 +6345,9 @@
       "table": "items",
       "id": 439,
       "name": "Dusk Charm",
-      "field": "effect47",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 439,
-      "name": "Dusk Charm",
       "field": "effectAmount",
       "original": 0,
-      "value": 20
+      "value": 10
     },
     {
       "table": "items",
@@ -6745,17 +6697,9 @@
       "table": "items",
       "id": 449,
       "name": "Peerless Brace",
-      "field": "effect47",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 449,
-      "name": "Peerless Brace",
       "field": "effectAmount",
       "original": 0,
-      "value": 20
+      "value": 10
     },
     {
       "table": "items",
@@ -21902,7 +21846,7 @@
     {
       "name": "data3/14/helpmsg.ar:item010",
       "originalSha256": "adfa3f066c7dc1a922fdd8d0445e5a892d054ca16130c96f83998290bbb839c9",
-      "glyphs": "NABLADUAUAADABoAJgA="
+      "glyphs": "BwAaACUAHwBQAAMAGgAmAFAALQAaACQAHgAnAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item011",
@@ -21912,7 +21856,7 @@
     {
       "name": "data3/14/helpmsg.ar:item012",
       "originalSha256": "66caba8dc6b3a946af311872ed969d6706aaf2b74218a12cf1b0824472b71b3a",
-      "glyphs": "NQA9AFAADwAaACsAKwAyAACDAgArACIALQBQADoAPQA="
+      "glyphs": "SgA0AD0ATQBQAA8AGgArACsAMgA\u002BAACDAgArACIALQBQADoAPQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item014",
@@ -22052,12 +21996,12 @@
     {
       "name": "data3/14/helpmsg.ar:item058",
       "originalSha256": "f09337d1b32ea77390143c2129629ba4fb177cb9f05e4fee7c3e0710c14dd6d8",
-      "glyphs": "OAA2AFAAAgArACIALQA\u002BAFAADQAeACAAGgAtAB4ALABQABUAGgAjACsAGgAAgwwAIgArABoAHAAlAB4ASwAHAB4AGgAlAC0AIQA="
+      "glyphs": "OAA2AFAAAgArACIALQA\u002BAFAADQAeACAAGgAtAB4ALABQABUAGgAjACsAGgAAg0oANAA9AE0AUAAPABoAKwArADIAPgBQAAwAIgArABoAHAAlAB4ASwAHAB4AGgAlAC0AIQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item059",
       "originalSha256": "53e5ed4dfb2b02f786cb137f568eecfaaf45f196ed9725bb694df44db576e7d6",
-      "glyphs": "DwAaACsAKwAyAFAANQA9AE0A"
+      "glyphs": "SgA0AD0ATQBQAA8AGgArACsAMgBQAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item061",
@@ -22117,12 +22061,12 @@
     {
       "name": "data3/14/helpmsg.ar:item075",
       "originalSha256": "53e5ed4dfb2b02f786cb137f568eecfaaf45f196ed9725bb694df44db576e7d6",
-      "glyphs": "NQA9AFAADwAaACsAKwAyAA=="
+      "glyphs": "SgA0AD0ATQBQAA8AGgArACsAMgA\u002BAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item076",
       "originalSha256": "53e5ed4dfb2b02f786cb137f568eecfaaf45f196ed9725bb694df44db576e7d6",
-      "glyphs": "NQA9AFAADwAaACsAKwAyAA=="
+      "glyphs": "SgA0AD0ATQBQAA8AGgArACsAMgA\u002BAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item089",
@@ -22332,7 +22276,7 @@
     {
       "name": "data3/14/helpmsg.ar:item160",
       "originalSha256": "5ed6a62b2267da44a9d28ede7636ff0ad9b80704d8e76adcce3c55db3e23027e",
-      "glyphs": "NAA9AD0AUAADACIALAAaACsAJgA="
+      "glyphs": "NAA9AD0ATQBQAAMAIgAsABoAKwAmAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item162",
@@ -22342,12 +22286,12 @@
     {
       "name": "data3/14/helpmsg.ar:item163",
       "originalSha256": "39732fa75496b1e3912f8749252dde2a8e259e9ee20f1c2c4188dd661e05387d",
-      "glyphs": "NgA2AFAAAgAhABoAJwAcAB4AUAA0AD0AUAADAB4AHwAAgzUAPQBQAA8AGgArACsAMgA="
+      "glyphs": "NgA2AE0AUAACACEAGgAnABwAHgBQAC0AKABQACAAHgAtAFAANAA9AFAAAwAeAB8A"
     },
     {
       "name": "data3/14/helpmsg.ar:item164",
       "originalSha256": "076644e5681ae559e11f16d526cfa80a6c1018e7e0805bb23f80cef364c97c17",
-      "glyphs": "NgA2AFAAAgAhABoAJwAcAB4AUAA0AD0AUAADAB4AHwAAgzUAPQBQAAMAHgAfAD4AUAA1AD0AUAAPABoAKwArADIA"
+      "glyphs": "NgA2AE0AUAACACEAGgAnABwAHgBQAC0AKABQACAAHgAtAFAANAA9AFAAAwAeAB8AAIM1AD0AUAADAB4AHwA="
     },
     {
       "name": "data3/14/helpmsg.ar:item168",
@@ -22757,7 +22701,7 @@
     {
       "name": "data3/14/helpmsg.ar:item338",
       "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "glyphs": "NAA9AFAAEQAeACwAAIMMACIAKwAaABwAJQAeAEsABwAeABoAJQAtACEA"
+      "glyphs": "NAA9AFAAEQAeACwAPgBQAEoAOwBQAAEAJQAcACQAAIMMACIAKwAaABwAJQAeAEsABwAeABoAJQAtACEA"
     },
     {
       "name": "data3/14/helpmsg.ar:item339",
@@ -22767,7 +22711,7 @@
     {
       "name": "data3/14/helpmsg.ar:item340",
       "originalSha256": "5f8556a9c9eab9aef885c711a6b573c970e6b85652aaaf532462c7ad6d80b798",
-      "glyphs": "NAA9AFAAEQAeACwAPgBQADUAPQBQAAUAIgArAB4AUAARAB4ALAA="
+      "glyphs": "NAA9AFAAEQAeACwAPgBQAEoAOwBQAAEAJQAcACQAAIM1AD0AUAAFACIAKwAeAFAAEQAeACwA"
     },
     {
       "name": "data3/14/helpmsg.ar:item341",
@@ -22777,17 +22721,17 @@
     {
       "name": "data3/14/helpmsg.ar:item342",
       "originalSha256": "f6dcd826518ff155582e3acbf1021708cf0d3b984171fd84dcdb7a1f072e910e",
-      "glyphs": "NAA9AFAADAAaACAAPgBQADUAPQBQABMAIQAuACcAUAARAB4ALAAAgzsAUAATACEALgAnAFAAAQAlABwA"
+      "glyphs": "NAA9AFAADAAaACAAPgBQADUAPQBQABMAIQAuACcAUAARAB4ALAAAg0oAOwBQAAEAJQAcACQA"
     },
     {
       "name": "data3/14/helpmsg.ar:item343",
       "originalSha256": "54bc6f95cd3707f87f9de5d2c6f69dbd32bb8fa77ee6e8b9b7e5987cdb3efafa",
-      "glyphs": "NAA9AFAAEQAeACwAPgBQADUAPQBQAAcAKAAlAD8AUAADABoAKwAkAFAAEQAeACwA"
+      "glyphs": "NAA9AFAAEQAeACwAPgBQADUAPQBQAAcAKAAlADIASwBQAAMAGgArACQAUAARAB4ALAAAg0oAOwBQAAEAJQAcACQA"
     },
     {
       "name": "data3/14/helpmsg.ar:item344",
       "originalSha256": "6a297c34798e6e2f9624116969f08e4d1c03d02cec71c4b15202a37144763440",
-      "glyphs": "NAA9AFAAEQAeACwAPgBQADUAPQBQAAcAKAAlADIASwADABoAKwAkAFAAEQAeACwA"
+      "glyphs": "NAA9AFAAEQAeACwAPgBQADUAPQBQAAcAKAAlADIASwADABoAKwAkAFAAEQAeACwAAINKADsAUAABACUAHAAkAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item345",
@@ -22812,7 +22756,7 @@
     {
       "name": "data3/14/helpmsg.ar:item349",
       "originalSha256": "5b6ff08a084045b63f45bfc1ed31a4178947d9e17948bf55320ef6aeb5703068",
-      "glyphs": "DAAiACsAGgAcACUAHgBLAAcAHgAaACUALQAhAACDNgA9AFAAEQAeACwA"
+      "glyphs": "DAAiACsAGgAcACUAHgBLAAcAHgAaACUALQAhAACDNgA9AFAAEQAeACwAPgBQAEoAOwBQAAEAJQAcACQA"
     },
     {
       "name": "data3/14/helpmsg.ar:item350",
@@ -22822,7 +22766,7 @@
     {
       "name": "data3/14/helpmsg.ar:item352",
       "originalSha256": "7881fbf014862247ef2b0f3278895e450a0e95ca303b86f41fb404ef7f5674d8",
-      "glyphs": "NAA9AD0ATQBQAAAAKwArACgAMAA\u002BAFAANAA9AFAAEQAeACwAAIMMACIAKwAaABwAJQAeAEsABwAeABoAJQAtACEA"
+      "glyphs": "NAA9AD0ATQBQAAAAKwArACgAMABQABIAIQAiAB4AJQAdAFAAEQAaAC0AHgA\u002BAACDNAA9AFAAEQAeACwAPgBQAAwAIgArABoAHAAlAB4ASwAHAB4AGgAlAC0AIQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item353",
@@ -22877,27 +22821,27 @@
     {
       "name": "data3/14/helpmsg.ar:item363",
       "originalSha256": "ac9d1cb36e22f2b2ec87f0027bcdb925ebfb9ac8f418efcfae967e18c34c681a",
-      "glyphs": "NAA9AFAAEQAeACwAAIM1AD0AUAAFACIAKwAeAFAAEQAeACwA"
+      "glyphs": "NAA9AFAAEQAeACwAPgBQAD4AUABKADsAUAABACUAHAAkAACDNQA9AFAABQAiACsAHgBQABEAHgAsAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item364",
       "originalSha256": "f103a33bcbc31ea0f0e23f777bcc9e5c9e6835a41b32dc623dd5244868eabff7",
-      "glyphs": "NAA9AFAAEQAeACwAAIM1AD0AUAAWACIAJwAdAFAAEQAeACwA"
+      "glyphs": "NAA9AFAAEQAeACwAPgBKADsAUAABACUAHAAkAACDNQA9AFAAFgAiACcAHQBQABEAHgAsAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item365",
       "originalSha256": "9ed88ced31efe5a5ad1dee97b5744147d6bf4074c72920a7c2a356866539ffb5",
-      "glyphs": "NAA9AFAAEQAeACwAAIM1AD0AUAATACEAJwAdACsAUAARAB4ALAA="
+      "glyphs": "NAA9AFAAEQAeACwAPgBKADsAUAABACUAHAAkAACDNQA9AFAAEwAhACcAHQArAFAAEQAeACwA"
     },
     {
       "name": "data3/14/helpmsg.ar:item366",
       "originalSha256": "f7a54138df84f49b428d549245b91baa1c43b7286fc1ae3a90d2277e53098dc9",
-      "glyphs": "NAA9AFAAEQAeACwAAIM1AD0AUAAHACgAJQAyAEsAAwAaACsAJABQABEAHgAsAA=="
+      "glyphs": "NAA9AFAAEQAeACwAPgBQAEoAOwBQAAEAJQAcACQAAIM1AD0AUAAHACgAJQAyAEsAAwAaACsAJABQABEAHgAsAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item367",
       "originalSha256": "ca5ebd1d316b5886542dbb36ac7a8acda204dc4985b345efa8c1d37bda71d9fc",
-      "glyphs": "NAA9AFAAEQAeACwAAIM1AD0AUAAHACgAJQAyAEsAAwAaACsAJABQABEAHgAsAA=="
+      "glyphs": "NAA9AFAAEQAeACwAPgBQAEoAOwBQAAEAJQAcACQAAIM1AD0AUAAHACgAJQAyAEsAAwAaACsAJABQABEAHgAsAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item368",
@@ -22922,7 +22866,7 @@
     {
       "name": "data3/14/helpmsg.ar:item376",
       "originalSha256": "c6f3bd80aa317c75808b143c83dd726f81710395e7d43e9fa752faf257bd5d3c",
-      "glyphs": "NAA9AFAAEQAeACwAPgBQADUAPQBQAAUAIgArAB4AUAARAB4ALAAAgwwAIgArABoAHAAlAB4ASwAHAB4AGgAlAC0AIQA="
+      "glyphs": "NAA9AFAAEQAeACwAPgBQADUAPQBQAAUAIgArAB4AUAARAB4ALAAAg0oAOwBQAAEAJQAcACQAPgBQAAwAIgArABoAHAAlAB4ASwAHAB4AGgAlAC0AIQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item377",
@@ -22967,17 +22911,17 @@
     {
       "name": "data3/14/helpmsg.ar:item385",
       "originalSha256": "e38d20c1606b629bc1a0e45f7e0c12e003f453145dfd22c19771223e1e5b132e",
-      "glyphs": "NAA5AFAAEQAeACwAPgAAgzUAPQBQAAUAIgArAB4AUAARAB4ALAA="
+      "glyphs": "NAA5AFAAEQAeACwAPgBQAEoAOwBQAAEAJQAcACQAAIM1AD0AUAAFACIAKwAeAFAAEQAeACwA"
     },
     {
       "name": "data3/14/helpmsg.ar:item386",
       "originalSha256": "35385a06a4ab1eebfee3964920c07e922ef85428e6f5a568d6f8561e513724a1",
-      "glyphs": "NAA5AFAAEQAeACwAAIM1AD0AUAAWACIAJwAdAFAAEQAeACwA"
+      "glyphs": "NAA5AFAAEQAeACwAPgBQAEoAOwBQAAEAJQAcACQAAIM1AD0AUAAWACIAJwAdAFAAEQAeACwA"
     },
     {
       "name": "data3/14/helpmsg.ar:item387",
       "originalSha256": "18ebbfdc06cecb6e7e64d114db284b9bc6ae1e4753af147628aab9a15badda67",
-      "glyphs": "NAA5AFAAEQAeACwAAIM1AD0AUAATACEAJwAdACsAUAARAB4ALAA="
+      "glyphs": "NAA5AFAAEQAeACwAPgBQAEoAOwBQAAEAJQAcACQAAIM1AD0AUAATACEAJwAdACsAUAARAB4ALAA="
     },
     {
       "name": "data3/14/helpmsg.ar:item388",
@@ -23107,17 +23051,17 @@
     {
       "name": "data3/14/helpmsg.ar:item434",
       "originalSha256": "c22c39031a59b369d366fc19c2a40f9e0190133247d9be1468111c7b1c5a3faf",
-      "glyphs": "OAA9AFAADQAeACAAGgAtAB4AUAACACsAIgAtAACDSgA0AFAAAAAlACUAPgBQAAwAIgArABoAHAAlAB4ASwAHAB4AGgAlAC0AIQA="
+      "glyphs": "NAA9AD0AUAANAB4AIAAaAC0AHgBQAAIAKwAiAC0AAINKADQAUAAAACUAJQA\u002BAFAADAAiACsAGgAcACUAHgBLAAcAHgAaACUALQAhAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item435",
       "originalSha256": "054b8785b74f5f4f066be6ad033d9ed9129bd84ad5262d890c330d4b9793801d",
-      "glyphs": "SgA0AFAAAAAlACUAPgBQADUAPQBQAA8AGgArACsAMgAAgwwAIgArABoAHAAlAB4ASwAHAB4AGgAlAC0AIQA="
+      "glyphs": "SgA0AFAAAAAlACUAPgBQAEoANAA9AE0AUAAPABoAKwArADIAPgAAgwwAIgArABoAHAAlAB4ASwAHAB4AGgAlAC0AIQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item437",
       "originalSha256": "2e4279fa4ae8b4314e91244368fcdf28c1785c6f7abc8fa8e72f044cea4ba0a8",
-      "glyphs": "SgA0AFAAAAAlACUAPgBQADUAPQBQAA8AGgArACsAMgAAgwwAIgArABoAHAAlAB4ASwAHAB4AGgAlAC0AIQA="
+      "glyphs": "SgA0AFAAAAAlACUAPgBQAEoANAA9AE0AUAAPABoAKwArADIAPgAAgwwAIgArABoAHAAlAB4ASwAHAB4AGgAlAC0AIQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item438",
@@ -23127,7 +23071,7 @@
     {
       "name": "data3/14/helpmsg.ar:item439",
       "originalSha256": "81be7972830beda70e68cdfa2b1f86a902ffe9b1061a593597f313ae3847be4a",
-      "glyphs": "SgA0AFAAAAAlACUAPgBQADUAPQBQAA8AGgArACsAMgAAgwwAIgArABoAHAAlAB4ASwAHAB4AGgAlAC0AIQA="
+      "glyphs": "SgA0AFAAAAAlACUAPgBQAEoANAA9AE0AUAAPABoAKwArADIAPgAAgwwAIgArABoAHAAlAB4ASwAHAB4AGgAlAC0AIQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item440",
@@ -23142,7 +23086,7 @@
     {
       "name": "data3/14/helpmsg.ar:item449",
       "originalSha256": "c814b971ede74e11c921aedd2be95853c9b4c2c9e24ca6d5fca43ec6917e811e",
-      "glyphs": "SgA0AFAAAAAlACUAPgBQADUAPQBQAA8AGgArACsAMgAAgwwAIgArABoAHAAlAB4ASwAHAB4AGgAlAC0AIQA="
+      "glyphs": "SgA0AFAAAAAlACUAPgBQADQAPQBQAA8AGgArACsAMgAAgwwAIgArABoAHAAlAB4ASwAHAB4AGgAlAC0AIQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item450",
