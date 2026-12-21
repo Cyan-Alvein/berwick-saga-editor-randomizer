@@ -11379,7 +11379,7 @@
       "name": "Charisma range",
       "field": "charismaRange",
       "original": 5,
-      "value": 4
+      "value": 3
     },
     {
       "table": "rules",
@@ -22287,9 +22287,34 @@
   ],
   "texts": [
     {
+      "name": "skill005_exp",
+      "originalSha256": "bc05f7dbfc0827d506b1ccf2b023d079c854bd931ad94efbdc4b708b21ab4db1",
+      "glyphs": "MQA2AFAAMAAiAC0AIQBQAAEAKAAwAEsAAgArACgALAAsABsAKAAwAA=="
+    },
+    {
       "name": "skill011_exp",
       "originalSha256": "f2d582ede9aadbd7e9018edc49d0f1fb46eb0fef4e61c4e3f597d57a3dfa1376",
       "glyphs": "AwAeABoAJQBQABoAUAApACgAMAAeACsAHwAuACUAUAAcACgALgAnAC0AHgArAFAAMAAiAC0AIQBQABoAJwBQABoAMQAeAFAAKAArAFAALAAwACgAKwAdAA=="
+    },
+    {
+      "name": "skill012_exp",
+      "originalSha256": "afae8dbc60b4e551973e49305b7a2ca0bbce9c5bb7e6f7ea53ec99e3d7a3e1cf",
+      "glyphs": "AwAoAB4ALABQACcAKAAtACEAIgAnACAA"
+    },
+    {
+      "name": "skill015_exp",
+      "originalSha256": "7dcf880c4a646e0831815297a025befdc6f82f26a8f2f8dae71851832c632030",
+      "glyphs": "DwArACgALQAeABwALQBQABoAJQAlADIA"
+    },
+    {
+      "name": "skill016_exp",
+      "originalSha256": "03dde01e9926459f0c0a59cbdcc4b85ba97c818b24f795139ebd13adf337228e",
+      "glyphs": "MQA4AFAAMAAiAC0AIQBQABIAMAAoACsAHQBLAAoAJwAiAB8AHgA="
+    },
+    {
+      "name": "skill017_exp",
+      "originalSha256": "0f4a3fda7957695a6df975cba7872adc119c81b5a574d0110e212d26d59dbf55",
+      "glyphs": "AwAoAB4ALABQACcAKAAtACEAIgAnACAA"
     },
     {
       "name": "skill026_exp",
@@ -22304,12 +22329,22 @@
     {
       "name": "skill028_exp",
       "originalSha256": "1132edc5879159282f37f4f627ee2ac235ab8a65795115e69745478eaa9e4380",
-      "glyphs": "SgA2AFAABwAiAC0AUAAtACgAUAAaACUAJQAiAB4ALABQADAAIgAtACEAIgAnAFAANwBQACEAHgAxAB4ALAA\u002BAA=="
+      "glyphs": "SgA2AFAABwAiAC0AUAAtACgAUAAaACUAJQAiAB4ALABQADAAIgAtACEAIgAnAFAANgAhAB4AMQA="
+    },
+    {
+      "name": "skill030_exp",
+      "originalSha256": "6618e321576a676479577ace4b3c37fca54f35c88ea39ba667a8f06b7dbf078b",
+      "glyphs": "SgA4AD0AUAAAAC8AKAAiAB0AUAAuACcALQAiACUAUAAnAB4AMQAtAFAALQAuACsAJwBQABoAHAAtACIAKAAnAA=="
+    },
+    {
+      "name": "skill031_exp",
+      "originalSha256": "78434f2404892fc85c573861055652952e9fe6a5f4b682fde0f4697982b9a814",
+      "glyphs": "NAA9AD0ATQBQAAAAMQAeAFAAGgAsAFAAEgAhACIAHgAlAB0AUAABACUAKAAcACQAUAARABoALQAeAD4A"
     },
     {
       "name": "skill032_exp",
       "originalSha256": "7a26299aa6f365e4a7f300d2dbe78682e3defcd9ad9d09d7a4179c4cb7322e01",
-      "glyphs": "AQAoADAAUAAaAC0ALQAaABwAJABQADAAIgAtACEAUABKADQAUAARABoAJwAgAB4APwBQAEYAOAA9AFAABwAiAC0APgA="
+      "glyphs": "AQAoADAASwACACsAKAAsACwAGwAoADAAUAAaAC0ALQAaABwAJABQADAAIgAtACEAUABKADQAUAARABoAJwAgAB4APwBQAEYAOAA9AFAABwAiAC0APgA="
     },
     {
       "name": "skill041_exp",
@@ -22317,9 +22352,14 @@
       "glyphs": "AwAoAB4ALABQACcAKAAtACEAIgAnACAAUAAiACcAUAAtACEAIgAsAFAAKQAaAC0AHAAhAA=="
     },
     {
+      "name": "skill051_exp",
+      "originalSha256": "9669a4fc353acf690f9ae205c8fc56a0ca21c35df9f6bd489aefd3e92790c121",
+      "glyphs": "AwAiACwAGgArACYAUAAEACcAJwAeACYAMgBQABIAIQAiAB4AJQAdAA=="
+    },
+    {
       "name": "skill052_exp",
       "originalSha256": "911a0a95b69a9c5c0c76ad2de93e52f74a6b4e575fc90c669dccc8e3e2d8ca0f",
-      "glyphs": "SgA2ADYAUAAHACIALQA/AFAASgA2ADYAUAACACsAIgAtAFAAMAAhAB4AJwBQABwAKAAuACcALQAeACsAIgAnACAAUAAwACIALQAhAFAALAAwACgAKwAdAD4A"
+      "glyphs": "NgA2AFAABwAiAC0APwBQADYANgBQAAIAKwAiAC0AUAASADAAKAArAB0ASwAKACcAIgAfAB4AUAACACgALgAnAC0AHgArAA=="
     },
     {
       "name": "skill053_exp",
@@ -22397,6 +22437,26 @@
       "glyphs": "EgApAB0AUABKADUAUAAAAC0ALQBKADQAUAADAB4AHwBQAEoANgBQAFAADAAaACAASgA0AA=="
     },
     {
+      "name": "skill063_exp",
+      "originalSha256": "c4ab350b647e49fd628890de8751be4a189d275d3099f8b3eff8b098a502b648",
+      "glyphs": "AwAoAB4ALABQACcAKAAtACEAIgAnACAA"
+    },
+    {
+      "name": "skill064_exp",
+      "originalSha256": "15434e20c0725655632299d0ba96b5cc269466f1e03154c2a035b3bc3092738b",
+      "glyphs": "AwAoAB4ALABQACcAKAAtACEAIgAnACAA"
+    },
+    {
+      "name": "skill068_exp",
+      "originalSha256": "75f2b0ec0197d7962062a9da1082768c65c84959c9260d822eff3d7146345c5e",
+      "glyphs": "AwAoAB4ALABQACcAKAAtACEAIgAnACAA"
+    },
+    {
+      "name": "skill074_exp",
+      "originalSha256": "5542af49d8c1a6afbbf43103d6cb04313f1ac8bc02b7fa2f5e6269281d5be336",
+      "glyphs": "MQA1AFAAMAAiAC0AIQBQAAEAKAAwAEsAAgArACgALAAsABsAKAAwAA=="
+    },
+    {
       "name": "skill083_exp",
       "originalSha256": "90a54db1bbb7a0076c7ff420eb699c2ee46dbd64f96bad8f7a86ce60fd23b09b",
       "glyphs": "BwAaACUALwAeAFAAAAAtACQAPwBQABsALgAtAFAASgA0AD0APQBQAAgAJwAjAC4AKwAyAFAAKwAaAC0AHgA\u002BAA=="
@@ -22404,7 +22464,7 @@
     {
       "name": "skill086_exp",
       "originalSha256": "a36caa69f8d303c674e3cfc18239fdbe3fc08483e3ee0ce86a1f1c0ead066c76",
-      "glyphs": "AgAaACcAUAArAB4AHAAoAC8AHgArAFAAKAAwACcAUAAHAA8A"
+      "glyphs": "EQAeABwAKAAvAB4AKwBQACgAMAAnAFAABwAPAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item001",
