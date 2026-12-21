@@ -1129,6 +1129,14 @@
       "table": "items",
       "id": 22,
       "name": "Assassin\u0027s Knife",
+      "field": "durability",
+      "original": 3,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 22,
+      "name": "Assassin\u0027s Knife",
       "field": "effect10",
       "original": 1,
       "value": 0
@@ -1153,6 +1161,22 @@
       "table": "items",
       "id": 22,
       "name": "Assassin\u0027s Knife",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 22,
+      "name": "Assassin\u0027s Knife",
+      "field": "effectKind",
+      "original": 0,
+      "value": 112
+    },
+    {
+      "table": "items",
+      "id": 22,
+      "name": "Assassin\u0027s Knife",
       "field": "might",
       "original": 2,
       "value": 7
@@ -1163,7 +1187,7 @@
       "name": "Assassin\u0027s Knife",
       "field": "price",
       "original": 2000,
-      "value": 6000
+      "value": 4000
     },
     {
       "table": "items",
@@ -1172,6 +1196,38 @@
       "field": "weight",
       "original": 8,
       "value": 17
+    },
+    {
+      "table": "items",
+      "id": 33,
+      "name": "Shortsword",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 34,
+      "name": "Bronze Sword",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 35,
+      "name": "Longsword",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 36,
+      "name": "Knight Sword",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -1196,6 +1252,14 @@
       "field": "weight",
       "original": 7,
       "value": 9
+    },
+    {
+      "table": "items",
+      "id": 37,
+      "name": "Broadsword",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -1239,6 +1303,22 @@
     },
     {
       "table": "items",
+      "id": 39,
+      "name": "Lady Sword",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 40,
+      "name": "Altium Sword",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
       "id": 40,
       "name": "Altium Sword",
       "field": "might",
@@ -1260,6 +1340,14 @@
       "field": "weight",
       "original": 7,
       "value": 9
+    },
+    {
+      "table": "items",
+      "id": 41,
+      "name": "Mithril Sword",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -1297,6 +1385,14 @@
       "table": "items",
       "id": 42,
       "name": "Rapier",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 42,
+      "name": "Rapier",
       "field": "might",
       "original": 5,
       "value": 9
@@ -1324,6 +1420,14 @@
       "field": "accuracy",
       "original": 70,
       "value": 50
+    },
+    {
+      "table": "items",
+      "id": 43,
+      "name": "Estoc",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -1359,11 +1463,35 @@
     },
     {
       "table": "items",
+      "id": 44,
+      "name": "Flame Sword",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 45,
+      "name": "Levin Sword",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
       "id": 46,
       "name": "Cutlass",
       "field": "accuracy",
       "original": 70,
       "value": 80
+    },
+    {
+      "table": "items",
+      "id": 46,
+      "name": "Cutlass",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -1388,6 +1516,14 @@
       "field": "price",
       "original": 4000,
       "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 47,
+      "name": "Scimitar",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -1423,11 +1559,27 @@
     },
     {
       "table": "items",
+      "id": 48,
+      "name": "Shamshir",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
       "id": 49,
       "name": "Holy Sword",
       "field": "darkResist",
       "original": 5,
       "value": 10
+    },
+    {
+      "table": "items",
+      "id": 49,
+      "name": "Holy Sword",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -1449,9 +1601,41 @@
       "table": "items",
       "id": 50,
       "name": "Bastard Sword",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 50,
+      "name": "Bastard Sword",
       "field": "price",
       "original": 4000,
       "value": 2800
+    },
+    {
+      "table": "items",
+      "id": 51,
+      "name": "Zweihander",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 52,
+      "name": "Greatsword",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 54,
+      "name": "Killing Edge",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -1466,6 +1650,14 @@
       "id": 55,
       "name": "Brymranger",
       "field": "durability",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 55,
+      "name": "Brymranger",
+      "field": "effect47",
       "original": 0,
       "value": 1
     },
@@ -1508,6 +1700,14 @@
       "field": "weight",
       "original": 10,
       "value": 9
+    },
+    {
+      "table": "items",
+      "id": 57,
+      "name": "Gram",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -1649,6 +1849,14 @@
       "table": "items",
       "id": 61,
       "name": "Raze \u00C9toile",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 61,
+      "name": "Raze \u00C9toile",
       "field": "might",
       "original": 7,
       "value": 9
@@ -1681,6 +1889,14 @@
       "table": "items",
       "id": 62,
       "name": "Nothung",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 62,
+      "name": "Nothung",
       "field": "might",
       "original": 13,
       "value": 17
@@ -1700,6 +1916,22 @@
       "field": "weight",
       "original": 8,
       "value": 7
+    },
+    {
+      "table": "items",
+      "id": 63,
+      "name": "Verian Sword",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 64,
+      "name": "Imperial Sword",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -1753,6 +1985,14 @@
       "table": "items",
       "id": 66,
       "name": "Cutlass\u002B",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 66,
+      "name": "Cutlass\u002B",
       "field": "might",
       "original": 13,
       "value": 17
@@ -1793,6 +2033,14 @@
       "table": "items",
       "id": 68,
       "name": "Old Imp. Sword",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 68,
+      "name": "Old Imp. Sword",
       "field": "might",
       "original": 7,
       "value": 9
@@ -1815,6 +2063,14 @@
     },
     {
       "table": "items",
+      "id": 69,
+      "name": "Albatross",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
       "id": 70,
       "name": "Zanbato",
       "field": "accuracy",
@@ -1828,6 +2084,14 @@
       "field": "effect14",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 70,
+      "name": "Zanbato",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -1852,6 +2116,30 @@
       "field": "weight",
       "original": 11,
       "value": 13
+    },
+    {
+      "table": "items",
+      "id": 71,
+      "name": "Scimitar\u002B",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 72,
+      "name": "Saber",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 73,
+      "name": "Wind Edge",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -1929,6 +2217,14 @@
       "table": "items",
       "id": 89,
       "name": "Infernal Edge",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 89,
+      "name": "Infernal Edge",
       "field": "price",
       "original": 4500,
       "value": 4000
@@ -1940,6 +2236,14 @@
       "field": "accuracy",
       "original": 80,
       "value": 70
+    },
+    {
+      "table": "items",
+      "id": 90,
+      "name": "Colichemarde",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -1969,6 +2273,14 @@
       "table": "items",
       "id": 91,
       "name": "Grimhild",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 91,
+      "name": "Grimhild",
       "field": "price",
       "original": 5000,
       "value": 6000
@@ -1993,6 +2305,14 @@
       "table": "items",
       "id": 92,
       "name": "Harperia",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 92,
+      "name": "Harperia",
       "field": "might",
       "original": 13,
       "value": 17
@@ -2012,6 +2332,14 @@
       "field": "accuracy",
       "original": 60,
       "value": 70
+    },
+    {
+      "table": "items",
+      "id": 93,
+      "name": "Adrasteia",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -2113,6 +2441,14 @@
       "table": "items",
       "id": 99,
       "name": "Javelin",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 99,
+      "name": "Javelin",
       "field": "might",
       "original": 24,
       "value": 25
@@ -2140,6 +2476,14 @@
       "field": "weight",
       "original": 6,
       "value": 7
+    },
+    {
+      "table": "items",
+      "id": 101,
+      "name": "Steel Spear",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -2193,6 +2537,14 @@
       "table": "items",
       "id": 103,
       "name": "Mithril Spear",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 103,
+      "name": "Mithril Spear",
       "field": "might",
       "original": 12,
       "value": 16
@@ -2220,6 +2572,14 @@
       "field": "chargeMight",
       "original": 1,
       "value": 2
+    },
+    {
+      "table": "items",
+      "id": 104,
+      "name": "Doru",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -2297,6 +2657,14 @@
       "table": "items",
       "id": 109,
       "name": "Fauchard",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 109,
+      "name": "Fauchard",
       "field": "might",
       "original": 12,
       "value": 16
@@ -2324,6 +2692,14 @@
       "field": "durability",
       "original": 4,
       "value": 3
+    },
+    {
+      "table": "items",
+      "id": 110,
+      "name": "Killer Spear",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -2465,6 +2841,14 @@
       "table": "items",
       "id": 114,
       "name": "Swift Spear",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 114,
+      "name": "Swift Spear",
       "field": "might",
       "original": 24,
       "value": 16
@@ -2577,9 +2961,25 @@
       "table": "items",
       "id": 117,
       "name": "Verian Spear",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 117,
+      "name": "Verian Spear",
       "field": "weight",
       "original": 6,
       "value": 8
+    },
+    {
+      "table": "items",
+      "id": 118,
+      "name": "Imperial Spear",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -2596,6 +2996,14 @@
       "field": "chargeMight",
       "original": 1,
       "value": 2
+    },
+    {
+      "table": "items",
+      "id": 119,
+      "name": "Partisan",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -2618,6 +3026,14 @@
       "id": 120,
       "name": "Pitchfork",
       "field": "effect18",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 120,
+      "name": "Pitchfork",
+      "field": "effect83",
       "original": 0,
       "value": 1
     },
@@ -2650,6 +3066,14 @@
       "id": 121,
       "name": "Military Fork",
       "field": "effect18",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 121,
+      "name": "Military Fork",
+      "field": "effect83",
       "original": 0,
       "value": 1
     },
@@ -2697,6 +3121,14 @@
       "table": "items",
       "id": 122,
       "name": "Firebrand",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 122,
+      "name": "Firebrand",
       "field": "might",
       "original": 0,
       "value": 1
@@ -2737,6 +3169,14 @@
       "table": "items",
       "id": 124,
       "name": "Old Imp. Spear",
+      "field": "effect83",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 124,
+      "name": "Old Imp. Spear",
       "field": "might",
       "original": 6,
       "value": 8
@@ -2770,6 +3210,14 @@
       "id": 125,
       "name": "Gore Fork",
       "field": "effect18",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 125,
+      "name": "Gore Fork",
+      "field": "effect83",
       "original": 0,
       "value": 1
     },
@@ -6186,14 +6634,6 @@
       "id": 437,
       "name": "Health Charm",
       "field": "effect16",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 437,
-      "name": "Health Charm",
-      "field": "effect47",
       "original": 0,
       "value": 1
     },
@@ -10353,6 +10793,14 @@
       "table": "classes",
       "id": 114,
       "name": "Priestess",
+      "field": "skill73",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 114,
+      "name": "Priestess",
       "field": "skill86",
       "original": 0,
       "value": 1
@@ -11167,6 +11615,38 @@
     },
     {
       "table": "classes",
+      "id": 233,
+      "name": "Apostle",
+      "field": "skill22",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 233,
+      "name": "Apostle",
+      "field": "skill25",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 233,
+      "name": "Apostle",
+      "field": "skill3",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 233,
+      "name": "Apostle",
+      "field": "skill56",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 234,
       "name": "King",
       "field": "skill78",
@@ -11548,6 +12028,14 @@
       "field": "focusChantAttack",
       "original": 2590,
       "value": 5140
+    },
+    {
+      "table": "rules",
+      "id": 169,
+      "name": "Vengeful chance",
+      "field": "vengefulChance",
+      "original": 2,
+      "value": 4
     },
     {
       "table": "rules",
@@ -22374,7 +22862,7 @@
     {
       "name": "skill011_exp",
       "originalSha256": "f2d582ede9aadbd7e9018edc49d0f1fb46eb0fef4e61c4e3f597d57a3dfa1376",
-      "glyphs": "AwAeABoAJQBQABoAUAApACgAMAAeACsAHwAuACUAUAAcACgALgAnAC0AHgArAFAAMAAiAC0AIQBQABoAJwBQABoAMQAeAFAAKAArAFAALAAwACgAKwAdAA=="
+      "glyphs": "AwAeABoAJQBQABoAUAApACgAMAAeACsAHwAuACUAUAAcACgALgAnAC0AHgArAFAAMAAiAC0AIQBQABoAJwBQABoAMQAeAA=="
     },
     {
       "name": "skill012_exp",
@@ -22649,7 +23137,7 @@
     {
       "name": "data3/14/helpmsg.ar:item022",
       "originalSha256": "303d36cd5e52c28458ed64c6466ea1806e23efde4f0e7b19da562e4ce22b8de2",
-      "glyphs": "OgA9AFAAAgArACIALQA="
+      "glyphs": "OgA9AFAAAgArACIALQAAg0oANAA9AE0AUAAPABoAKwArADIA"
     },
     {
       "name": "data3/14/helpmsg.ar:item034",
