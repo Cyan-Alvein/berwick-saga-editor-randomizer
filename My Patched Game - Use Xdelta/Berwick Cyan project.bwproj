@@ -1409,14 +1409,6 @@
       "table": "items",
       "id": 42,
       "name": "Rapier",
-      "field": "price",
-      "original": 3000,
-      "value": 2000
-    },
-    {
-      "table": "items",
-      "id": 42,
-      "name": "Rapier",
       "field": "weight",
       "original": 7,
       "value": 9
@@ -1459,7 +1451,7 @@
       "name": "Estoc",
       "field": "price",
       "original": 3000,
-      "value": 4000
+      "value": 6000
     },
     {
       "table": "items",
@@ -1617,9 +1609,25 @@
       "table": "items",
       "id": 50,
       "name": "Bastard Sword",
-      "field": "price",
-      "original": 4000,
-      "value": 2800
+      "field": "level",
+      "original": 12,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 50,
+      "name": "Bastard Sword",
+      "field": "might",
+      "original": 13,
+      "value": 17
+    },
+    {
+      "table": "items",
+      "id": 50,
+      "name": "Bastard Sword",
+      "field": "weight",
+      "original": 11,
+      "value": 13
     },
     {
       "table": "items",
@@ -2115,7 +2123,7 @@
       "name": "Zanbato",
       "field": "price",
       "original": 3800,
-      "value": 3000
+      "value": 5000
     },
     {
       "table": "items",
@@ -2267,7 +2275,7 @@
       "name": "Colichemarde",
       "field": "price",
       "original": 5000,
-      "value": 6000
+      "value": 8000
     },
     {
       "table": "items",
@@ -3675,7 +3683,7 @@
       "name": "War Pick",
       "field": "price",
       "original": 2500,
-      "value": 1800
+      "value": 2800
     },
     {
       "table": "items",
@@ -3727,6 +3735,38 @@
     },
     {
       "table": "items",
+      "id": 158,
+      "name": "Poleax",
+      "field": "level",
+      "original": 12,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 158,
+      "name": "Poleax",
+      "field": "might",
+      "original": 14,
+      "value": 18
+    },
+    {
+      "table": "items",
+      "id": 158,
+      "name": "Poleax",
+      "field": "price",
+      "original": 2000,
+      "value": 3600
+    },
+    {
+      "table": "items",
+      "id": 158,
+      "name": "Poleax",
+      "field": "weight",
+      "original": 12,
+      "value": 14
+    },
+    {
+      "table": "items",
       "id": 159,
       "name": "Hammer",
       "field": "accuracy",
@@ -3747,7 +3787,7 @@
       "name": "Hammer",
       "field": "price",
       "original": 2000,
-      "value": 2600
+      "value": 4600
     },
     {
       "table": "items",
@@ -3916,6 +3956,14 @@
       "field": "accuracy",
       "original": 50,
       "value": 60
+    },
+    {
+      "table": "items",
+      "id": 167,
+      "name": "Barbaric Axe",
+      "field": "price",
+      "original": 2000,
+      "value": 2200
     },
     {
       "table": "items",
@@ -4123,6 +4171,46 @@
       "name": "Gullveig",
       "field": "weight",
       "original": 8,
+      "value": 11
+    },
+    {
+      "table": "items",
+      "id": 198,
+      "name": "Killer Bow",
+      "field": "critical",
+      "original": 30,
+      "value": 44
+    },
+    {
+      "table": "items",
+      "id": 198,
+      "name": "Killer Bow",
+      "field": "level",
+      "original": 8,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 198,
+      "name": "Killer Bow",
+      "field": "might",
+      "original": 5,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 198,
+      "name": "Killer Bow",
+      "field": "price",
+      "original": 2000,
+      "value": 2700
+    },
+    {
+      "table": "items",
+      "id": 198,
+      "name": "Killer Bow",
+      "field": "weight",
+      "original": 9,
       "value": 11
     },
     {
@@ -4539,7 +4627,39 @@
       "name": "Killer Crossbow",
       "field": "accuracy",
       "original": 70,
-      "value": 50
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 224,
+      "name": "Killer Crossbow",
+      "field": "critical",
+      "original": 80,
+      "value": 90
+    },
+    {
+      "table": "items",
+      "id": 224,
+      "name": "Killer Crossbow",
+      "field": "level",
+      "original": 12,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 224,
+      "name": "Killer Crossbow",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 224,
+      "name": "Killer Crossbow",
+      "field": "might",
+      "original": 15,
+      "value": 6
     },
     {
       "table": "items",
@@ -4547,7 +4667,7 @@
       "name": "Killer Crossbow",
       "field": "weight",
       "original": 14,
-      "value": 13
+      "value": 16
     },
     {
       "table": "items",
@@ -6399,11 +6519,35 @@
     },
     {
       "table": "items",
+      "id": 407,
+      "name": "Mithril Arrow",
+      "field": "accuracy",
+      "original": 10,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 408,
+      "name": "Killer Arrow",
+      "field": "accuracy",
+      "original": 10,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 408,
+      "name": "Killer Arrow",
+      "field": "critical",
+      "original": 30,
+      "value": 47
+    },
+    {
+      "table": "items",
       "id": 408,
       "name": "Killer Arrow",
       "field": "might",
       "original": 4,
-      "value": 6
+      "value": 0
     },
     {
       "table": "items",
@@ -6411,7 +6555,7 @@
       "name": "Killer Arrow",
       "field": "price",
       "original": 800,
-      "value": 1000
+      "value": 1400
     },
     {
       "table": "items",
@@ -6439,6 +6583,38 @@
     },
     {
       "table": "items",
+      "id": 411,
+      "name": "Raijin Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 411,
+      "name": "Raijin Arrow",
+      "field": "effectAmount",
+      "original": 20,
+      "value": 25
+    },
+    {
+      "table": "items",
+      "id": 411,
+      "name": "Raijin Arrow",
+      "field": "price",
+      "original": 2000,
+      "value": 2500
+    },
+    {
+      "table": "items",
+      "id": 411,
+      "name": "Raijin Arrow",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -10
+    },
+    {
+      "table": "items",
       "id": 412,
       "name": "Broadhead Arrow",
       "field": "accuracy",
@@ -6449,9 +6625,41 @@
       "table": "items",
       "id": 412,
       "name": "Broadhead Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -3
+    },
+    {
+      "table": "items",
+      "id": 412,
+      "name": "Broadhead Arrow",
+      "field": "effect12",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 412,
+      "name": "Broadhead Arrow",
+      "field": "effect13",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 412,
+      "name": "Broadhead Arrow",
+      "field": "hitBonus",
+      "original": 0,
+      "value": -20
+    },
+    {
+      "table": "items",
+      "id": 412,
+      "name": "Broadhead Arrow",
       "field": "might",
       "original": 0,
-      "value": 2
+      "value": 1
     },
     {
       "table": "items",
@@ -6459,7 +6667,15 @@
       "name": "Broadhead Arrow",
       "field": "price",
       "original": 1800,
-      "value": 1000
+      "value": 2400
+    },
+    {
+      "table": "items",
+      "id": 412,
+      "name": "Broadhead Arrow",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -8
     },
     {
       "table": "items",
@@ -6489,9 +6705,25 @@
       "table": "items",
       "id": 414,
       "name": "Bodkin Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -3
+    },
+    {
+      "table": "items",
+      "id": 414,
+      "name": "Bodkin Arrow",
+      "field": "hitBonus",
+      "original": 0,
+      "value": -10
+    },
+    {
+      "table": "items",
+      "id": 414,
+      "name": "Bodkin Arrow",
       "field": "might",
       "original": 0,
-      "value": 2
+      "value": 6
     },
     {
       "table": "items",
@@ -6499,7 +6731,23 @@
       "name": "Bodkin Arrow",
       "field": "price",
       "original": 1800,
-      "value": 1000
+      "value": 3400
+    },
+    {
+      "table": "items",
+      "id": 415,
+      "name": "Breaker Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -3
+    },
+    {
+      "table": "items",
+      "id": 415,
+      "name": "Breaker Arrow",
+      "field": "hitBonus",
+      "original": 0,
+      "value": -10
     },
     {
       "table": "items",
@@ -6507,7 +6755,15 @@
       "name": "Breaker Arrow",
       "field": "might",
       "original": 8,
-      "value": 1
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 415,
+      "name": "Breaker Arrow",
+      "field": "price",
+      "original": 1800,
+      "value": 3400
     },
     {
       "table": "items",
@@ -6540,6 +6796,70 @@
       "field": "price",
       "original": 300,
       "value": 600
+    },
+    {
+      "table": "items",
+      "id": 419,
+      "name": "Ember Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 419,
+      "name": "Ember Arrow",
+      "field": "effectAmount",
+      "original": 15,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 419,
+      "name": "Ember Arrow",
+      "field": "price",
+      "original": 1500,
+      "value": 2000
+    },
+    {
+      "table": "items",
+      "id": 419,
+      "name": "Ember Arrow",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -10
+    },
+    {
+      "table": "items",
+      "id": 420,
+      "name": "Freeze Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 420,
+      "name": "Freeze Arrow",
+      "field": "effectAmount",
+      "original": 15,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 420,
+      "name": "Freeze Arrow",
+      "field": "price",
+      "original": 1500,
+      "value": 2000
+    },
+    {
+      "table": "items",
+      "id": 420,
+      "name": "Freeze Arrow",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -10
     },
     {
       "table": "items",
@@ -13889,9 +14209,25 @@
       "table": "armyUnits",
       "id": 321000,
       "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus",
+      "field": "item1",
+      "original": 43,
+      "value": 447
+    },
+    {
+      "table": "armyUnits",
+      "id": 321000,
+      "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus",
       "field": "item1Drop",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 321000,
+      "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus",
+      "field": "item1Uses",
+      "original": 101,
+      "value": 0
     },
     {
       "table": "armyUnits",
@@ -13915,7 +14251,7 @@
       "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus",
       "field": "item4",
       "original": 0,
-      "value": 447
+      "value": 43
     },
     {
       "table": "armyUnits",
@@ -13924,6 +14260,14 @@
       "field": "item4Drop",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 321000,
+      "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -14119,6 +14463,22 @@
     },
     {
       "table": "armyUnits",
+      "id": 321004,
+      "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus\u0027s Goon",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 321004,
+      "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus\u0027s Goon",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
       "id": 321005,
       "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus\u0027s Goon",
       "field": "item1",
@@ -14140,6 +14500,22 @@
       "field": "item2Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 321005,
+      "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus\u0027s Goon",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 321005,
+      "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus\u0027s Goon",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -14167,11 +14543,43 @@
     },
     {
       "table": "armyUnits",
+      "id": 321006,
+      "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus\u0027s Goon",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 321006,
+      "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus\u0027s Goon",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
       "id": 323000,
       "name": "Army 323 (Quest 31: Ponies and Thieves), Seamus\u0027s Goon",
       "field": "item1",
       "original": 204,
       "value": 195
+    },
+    {
+      "table": "armyUnits",
+      "id": 323000,
+      "name": "Army 323 (Quest 31: Ponies and Thieves), Seamus\u0027s Goon",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 323000,
+      "name": "Army 323 (Quest 31: Ponies and Thieves), Seamus\u0027s Goon",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -14268,6 +14676,46 @@
       "field": "item3Uses",
       "original": 0,
       "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 324000,
+      "name": "Army 324 (Quest 31: Ponies and Thieves), Horse",
+      "field": "class",
+      "original": 203,
+      "value": 208
+    },
+    {
+      "table": "armyUnits",
+      "id": 324001,
+      "name": "Army 324 (Quest 31: Ponies and Thieves), Horse",
+      "field": "class",
+      "original": 203,
+      "value": 207
+    },
+    {
+      "table": "armyUnits",
+      "id": 324002,
+      "name": "Army 324 (Quest 31: Ponies and Thieves), Horse",
+      "field": "class",
+      "original": 203,
+      "value": 206
+    },
+    {
+      "table": "armyUnits",
+      "id": 324003,
+      "name": "Army 324 (Quest 31: Ponies and Thieves), Horse",
+      "field": "class",
+      "original": 204,
+      "value": 205
+    },
+    {
+      "table": "armyUnits",
+      "id": 324004,
+      "name": "Army 324 (Quest 31: Ponies and Thieves), Horse",
+      "field": "class",
+      "original": 203,
+      "value": 204
     },
     {
       "table": "armyUnits",
@@ -16454,12 +16902,1028 @@
       "value": 6
     },
     {
+      "table": "armyUnits",
+      "id": 372000,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372000,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item1Uses",
+      "original": 59,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 372000,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372000,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2Uses",
+      "original": 20,
+      "value": 40
+    },
+    {
+      "table": "armyUnits",
+      "id": 372000,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3",
+      "original": 416,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 372000,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372000,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372001,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item1",
+      "original": 166,
+      "value": 164
+    },
+    {
+      "table": "armyUnits",
+      "id": 372001,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372001,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item1Uses",
+      "original": 71,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 372001,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2",
+      "original": 378,
+      "value": 384
+    },
+    {
+      "table": "armyUnits",
+      "id": 372001,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372001,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2Uses",
+      "original": 70,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 372001,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 372001,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372001,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372001,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item4",
+      "original": 0,
+      "value": 191
+    },
+    {
+      "table": "armyUnits",
+      "id": 372001,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372001,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 372002,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item1",
+      "original": 166,
+      "value": 163
+    },
+    {
+      "table": "armyUnits",
+      "id": 372002,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372002,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2",
+      "original": 354,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 372002,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372002,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2Uses",
+      "original": 67,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 372002,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 372002,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372002,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 372002,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 372002,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372002,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372003,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item1",
+      "original": 221,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 372003,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 372003,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 372003,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 372003,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372004,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
+      "field": "item1",
+      "original": 36,
+      "value": 92
+    },
+    {
+      "table": "armyUnits",
+      "id": 372004,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372004,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
+      "field": "item2",
+      "original": 348,
+      "value": 141
+    },
+    {
+      "table": "armyUnits",
+      "id": 372004,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372004,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
+      "field": "item2Uses",
+      "original": 63,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 372004,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
+      "field": "item4",
+      "original": 0,
+      "value": 362
+    },
+    {
+      "table": "armyUnits",
+      "id": 372004,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372004,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 372004,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 372004,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 3
+    },
+    {
+      "table": "armyUnits",
+      "id": 372005,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item1",
+      "original": 219,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 372005,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 372005,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 372005,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 372005,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372006,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item1",
+      "original": 166,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 372006,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2",
+      "original": 354,
+      "value": 362
+    },
+    {
+      "table": "armyUnits",
+      "id": 372006,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2Uses",
+      "original": 61,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 372006,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 372006,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 372006,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 372007,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item1",
+      "original": 161,
+      "value": 159
+    },
+    {
+      "table": "armyUnits",
+      "id": 372007,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372007,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2",
+      "original": 378,
+      "value": 388
+    },
+    {
+      "table": "armyUnits",
+      "id": 372007,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372007,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2Uses",
+      "original": 62,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 372007,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3",
+      "original": 461,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 372007,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372007,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 372007,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 372007,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372007,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372008,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372008,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item1Uses",
+      "original": 8,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 372008,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372008,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item2Uses",
+      "original": 8,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 372008,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372008,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item3Uses",
+      "original": 11,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 372008,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item4",
+      "original": 0,
+      "value": 445
+    },
+    {
+      "table": "armyUnits",
+      "id": 372008,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 373000,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item1",
+      "original": 151,
+      "value": 155
+    },
+    {
+      "table": "armyUnits",
+      "id": 373000,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item1Uses",
+      "original": 80,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 373000,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 373000,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 373000,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 373000,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 373001,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item1",
+      "original": 151,
+      "value": 154
+    },
+    {
+      "table": "armyUnits",
+      "id": 373001,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item1Uses",
+      "original": 30,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 373001,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2",
+      "original": 145,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 373001,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 373001,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 373001,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 373002,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item1",
+      "original": 170,
+      "value": 154
+    },
+    {
+      "table": "armyUnits",
+      "id": 373002,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 373002,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 373002,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 373002,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 373002,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 373002,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 373002,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 373003,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item1",
+      "original": 1,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 373003,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 373003,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 373003,
+      "name": "Army 373 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 374000,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374000,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374000,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374000,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3Uses",
+      "original": 2,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 374000,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374000,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item4Uses",
+      "original": 3,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 374000,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374000,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item5Uses",
+      "original": 6,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 374000,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item6",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 374000,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item6Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374000,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item6Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374001,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Boltz",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374001,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Boltz",
+      "field": "item3",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 374001,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Boltz",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374001,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Boltz",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 3
+    },
+    {
+      "table": "armyUnits",
+      "id": 374001,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Boltz",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374001,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Boltz",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374002,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item1",
+      "original": 170,
+      "value": 154
+    },
+    {
+      "table": "armyUnits",
+      "id": 374002,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2",
+      "original": 145,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 374002,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 374002,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374003,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2Uses",
+      "original": 2,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 374003,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3Uses",
+      "original": 2,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 374003,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "classes",
+      "id": 1,
+      "name": "Lord (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 2,
+      "name": "Lord",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 3,
+      "name": "Knight Lord (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
       "table": "classes",
       "id": 3,
       "name": "Knight Lord (mounted)",
       "field": "skill88",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 4,
+      "name": "Knight Lord",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "classes",
@@ -16479,6 +17943,14 @@
     },
     {
       "table": "classes",
+      "id": 6,
+      "name": "Spearman",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 7,
       "name": "Spear Rider (mounted)",
       "field": "skill42",
@@ -16490,6 +17962,14 @@
       "id": 8,
       "name": "Spear Rider",
       "field": "skill42",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 8,
+      "name": "Spear Rider",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -16521,9 +18001,41 @@
       "table": "classes",
       "id": 12,
       "name": "Farmer",
+      "field": "agility",
+      "original": 8,
+      "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 12,
+      "name": "Farmer",
       "field": "skill42",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 12,
+      "name": "Farmer",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 12,
+      "name": "Farmer",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 12,
+      "name": "Farmer",
+      "field": "strength",
+      "original": 7,
+      "value": 8
     },
     {
       "table": "classes",
@@ -16559,9 +18071,113 @@
     },
     {
       "table": "classes",
+      "id": 18,
+      "name": "Swordfighter (male)",
+      "field": "agility",
+      "original": 12,
+      "value": 16
+    },
+    {
+      "table": "classes",
+      "id": 18,
+      "name": "Swordfighter (male)",
+      "field": "defense",
+      "original": 2,
+      "value": 4
+    },
+    {
+      "table": "classes",
+      "id": 18,
+      "name": "Swordfighter (male)",
+      "field": "hp",
+      "original": 26,
+      "value": 30
+    },
+    {
+      "table": "classes",
+      "id": 18,
+      "name": "Swordfighter (male)",
+      "field": "mind",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "classes",
+      "id": 18,
+      "name": "Swordfighter (male)",
+      "field": "skill16",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 18,
+      "name": "Swordfighter (male)",
+      "field": "strength",
+      "original": 6,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 19,
+      "name": "Lady Knight (mounted)",
+      "field": "skill39",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 19,
+      "name": "Lady Knight (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 19,
+      "name": "Lady Knight (mounted)",
+      "field": "skill77",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 20,
+      "name": "Lady Knight",
+      "field": "skill39",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 20,
+      "name": "Lady Knight",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 20,
+      "name": "Lady Knight",
+      "field": "skill77",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 21,
       "name": "Imp. Knight (mounted)",
       "field": "skill42",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 22,
+      "name": "Imp. Knight",
+      "field": "shieldMedium",
       "original": 0,
       "value": 1
     },
@@ -16575,9 +18191,97 @@
     },
     {
       "table": "classes",
+      "id": 23,
+      "name": "Arrow Knight (mounted)",
+      "field": "skill39",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 23,
+      "name": "Arrow Knight (mounted)",
+      "field": "skill4",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 24,
+      "name": "Arrow Knight",
+      "field": "skill39",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 24,
+      "name": "Arrow Knight",
+      "field": "skill4",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 25,
+      "name": "Lance Knight (mounted)",
+      "field": "skill8",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 26,
+      "name": "Lance Knight",
+      "field": "skill8",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 27,
+      "name": "Lance Knight (mounted) (2)",
+      "field": "mediumshieldCap",
+      "original": 0,
+      "value": 50
+    },
+    {
+      "table": "classes",
+      "id": 27,
+      "name": "Lance Knight (mounted) (2)",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 27,
       "name": "Lance Knight (mounted) (2)",
       "field": "skill42",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 27,
+      "name": "Lance Knight (mounted) (2)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 28,
+      "name": "Lance Knight (2)",
+      "field": "mediumshieldCap",
+      "original": 0,
+      "value": 50
+    },
+    {
+      "table": "classes",
+      "id": 28,
+      "name": "Lance Knight (2)",
+      "field": "shieldMedium",
       "original": 0,
       "value": 1
     },
@@ -16591,6 +18295,110 @@
     },
     {
       "table": "classes",
+      "id": 28,
+      "name": "Lance Knight (2)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 29,
+      "name": "Guardian",
+      "field": "agility",
+      "original": 6,
+      "value": 7
+    },
+    {
+      "table": "classes",
+      "id": 29,
+      "name": "Guardian",
+      "field": "defense",
+      "original": 8,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 29,
+      "name": "Guardian",
+      "field": "hp",
+      "original": 28,
+      "value": 31
+    },
+    {
+      "table": "classes",
+      "id": 29,
+      "name": "Guardian",
+      "field": "mind",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 29,
+      "name": "Guardian",
+      "field": "skill19",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 29,
+      "name": "Guardian",
+      "field": "skill91",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 29,
+      "name": "Guardian",
+      "field": "strength",
+      "original": 6,
+      "value": 9
+    },
+    {
+      "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
+      "field": "agility",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
+      "field": "defense",
+      "original": 7,
+      "value": 9
+    },
+    {
+      "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
+      "field": "hp",
+      "original": 30,
+      "value": 31
+    },
+    {
+      "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
+      "field": "mind",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
+      "field": "shieldSmall",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 30,
       "name": "Veteran Knight (mounted)",
       "field": "skill42",
@@ -16599,9 +18407,105 @@
     },
     {
       "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
+      "field": "smallshieldCap",
+      "original": 0,
+      "value": 50
+    },
+    {
+      "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
+      "field": "strength",
+      "original": 7,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
+      "field": "agility",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
+      "field": "defense",
+      "original": 7,
+      "value": 9
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
+      "field": "hp",
+      "original": 30,
+      "value": 31
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
+      "field": "mind",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
+      "field": "shieldSmall",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 31,
       "name": "Veteran Knight",
       "field": "skill42",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
+      "field": "smallshieldCap",
+      "original": 0,
+      "value": 50
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
+      "field": "strength",
+      "original": 7,
+      "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 32,
+      "name": "Imp. Paladin (mounted)",
+      "field": "shieldLarge",
       "original": 0,
       "value": 1
     },
@@ -16631,11 +18535,27 @@
     },
     {
       "table": "classes",
+      "id": 34,
+      "name": "Paladin (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
       "id": 35,
       "name": "Paladin",
       "field": "skill42",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 35,
+      "name": "Paladin",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "classes",
@@ -16647,11 +18567,27 @@
     },
     {
       "table": "classes",
+      "id": 36,
+      "name": "Paladin (female) (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
       "id": 37,
       "name": "Paladin (female)",
       "field": "skill42",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 37,
+      "name": "Paladin (female)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "classes",
@@ -16663,6 +18599,14 @@
     },
     {
       "table": "classes",
+      "id": 38,
+      "name": "Duke Knight (mounted)",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
       "id": 39,
       "name": "Duke Knight",
       "field": "skill42",
@@ -16671,11 +18615,27 @@
     },
     {
       "table": "classes",
+      "id": 39,
+      "name": "Duke Knight",
+      "field": "skill49",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
       "id": 40,
       "name": "Black Rider (mounted)",
       "field": "skill42",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 40,
+      "name": "Black Rider (mounted)",
+      "field": "skill8",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "classes",
@@ -16985,6 +18945,14 @@
       "table": "classes",
       "id": 67,
       "name": "Bow Rider",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 67,
+      "name": "Bow Rider",
       "field": "skill77",
       "original": 0,
       "value": 1
@@ -17004,6 +18972,14 @@
       "field": "defense",
       "original": 6,
       "value": 7
+    },
+    {
+      "table": "classes",
+      "id": 68,
+      "name": "Gunner",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -17036,6 +19012,14 @@
       "field": "defense",
       "original": 10,
       "value": 7
+    },
+    {
+      "table": "classes",
+      "id": 69,
+      "name": "Heavy Gunner",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -17073,6 +19057,14 @@
       "table": "classes",
       "id": 70,
       "name": "Imp. Bowman",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 70,
+      "name": "Imp. Bowman",
       "field": "skill77",
       "original": 0,
       "value": 1
@@ -17137,6 +19129,14 @@
       "table": "classes",
       "id": 72,
       "name": "Imp. Bow Rider",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 72,
+      "name": "Imp. Bow Rider",
       "field": "skill77",
       "original": 0,
       "value": 1
@@ -17164,6 +19164,14 @@
       "field": "defense",
       "original": 6,
       "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 73,
+      "name": "Imp. Gunner",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -17201,6 +19209,14 @@
       "table": "classes",
       "id": 74,
       "name": "Imp. Heavy Gunner",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 74,
+      "name": "Imp. Heavy Gunner",
       "field": "skill77",
       "original": 0,
       "value": 1
@@ -17217,7 +19233,23 @@
       "table": "classes",
       "id": 75,
       "name": "Marksman",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 75,
+      "name": "Marksman",
       "field": "skill77",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 76,
+      "name": "Imp. Marksman",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -17273,6 +19305,14 @@
       "table": "classes",
       "id": 79,
       "name": "Mercenary",
+      "field": "skill29",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 79,
+      "name": "Mercenary",
       "field": "skill53",
       "original": 0,
       "value": 1
@@ -17292,6 +19332,14 @@
       "field": "skill10",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 80,
+      "name": "Highlander",
+      "field": "skill29",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -17340,6 +19388,14 @@
       "field": "skill16",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 81,
+      "name": "Hero",
+      "field": "skill29",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -17623,6 +19679,14 @@
     },
     {
       "table": "classes",
+      "id": 86,
+      "name": "Warrior",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 87,
       "name": "Burglar (male)",
       "field": "agility",
@@ -17690,6 +19754,14 @@
       "id": 87,
       "name": "Burglar (male)",
       "field": "skill53",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 87,
+      "name": "Burglar (male)",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -18009,6 +20081,14 @@
       "table": "classes",
       "id": 93,
       "name": "Hunter",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 93,
+      "name": "Hunter",
       "field": "strength",
       "original": 3,
       "value": 5
@@ -18031,6 +20111,14 @@
     },
     {
       "table": "classes",
+      "id": 94,
+      "name": "Chief",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 95,
       "name": "Brigand",
       "field": "skill10",
@@ -18042,6 +20130,14 @@
       "id": 95,
       "name": "Brigand",
       "field": "skill42",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 95,
+      "name": "Brigand",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -18073,6 +20169,14 @@
       "table": "classes",
       "id": 97,
       "name": "Corsair",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 97,
+      "name": "Corsair",
       "field": "strength",
       "original": 8,
       "value": 11
@@ -18103,6 +20207,14 @@
     },
     {
       "table": "classes",
+      "id": 99,
+      "name": "Ruffian (mounted)",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 100,
       "name": "Ruffian",
       "field": "agility",
@@ -18122,6 +20234,14 @@
       "id": 100,
       "name": "Ruffian",
       "field": "skill53",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 100,
+      "name": "Ruffian",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -18151,11 +20271,27 @@
     },
     {
       "table": "classes",
+      "id": 101,
+      "name": "Pickpocket",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 103,
       "name": "Outlaw",
       "field": "agility",
       "original": 8,
       "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 103,
+      "name": "Outlaw",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -18218,6 +20354,14 @@
       "id": 105,
       "name": "Rogue",
       "field": "skill42",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 105,
+      "name": "Rogue",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -18449,6 +20593,14 @@
       "table": "classes",
       "id": 133,
       "name": "Dark Master",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 133,
+      "name": "Dark Master",
       "field": "skill78",
       "original": 0,
       "value": 1
@@ -18527,11 +20679,27 @@
     },
     {
       "table": "classes",
+      "id": 136,
+      "name": "Rogue Guard",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 137,
       "name": "Rogue Archer",
       "field": "agility",
       "original": 8,
       "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 137,
+      "name": "Rogue Archer",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -18548,6 +20716,14 @@
       "field": "agility",
       "original": 6,
       "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 138,
+      "name": "Rogue Gunner",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -18599,6 +20775,14 @@
     },
     {
       "table": "classes",
+      "id": 139,
+      "name": "Rogue Warrior",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 140,
       "name": "Snow Bandit",
       "field": "skill10",
@@ -18615,6 +20799,14 @@
     },
     {
       "table": "classes",
+      "id": 140,
+      "name": "Snow Bandit",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 141,
       "name": "Barbarian",
       "field": "skill10",
@@ -18626,6 +20818,14 @@
       "id": 141,
       "name": "Barbarian",
       "field": "skill42",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 141,
+      "name": "Barbarian",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -18642,6 +20842,14 @@
       "id": 145,
       "name": "Scoundrel",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 145,
+      "name": "Scoundrel",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -18738,6 +20946,14 @@
       "id": 154,
       "name": "Berserker",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 154,
+      "name": "Berserker",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -18983,6 +21199,14 @@
     },
     {
       "table": "classes",
+      "id": 224,
+      "name": "Horseman",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 225,
       "name": "Bow Knight (mounted)",
       "field": "skill49",
@@ -19004,6 +21228,14 @@
       "field": "skill49",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 226,
+      "name": "Bow Knight",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -19058,6 +21290,14 @@
       "id": 227,
       "name": "High Hunter",
       "field": "skill42",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 227,
+      "name": "High Hunter",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -19129,6 +21369,14 @@
       "table": "classes",
       "id": 228,
       "name": "Axefighter",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 228,
+      "name": "Axefighter",
       "field": "strength",
       "original": 8,
       "value": 10
@@ -19186,6 +21434,14 @@
       "id": 229,
       "name": "Pirate",
       "field": "skill42",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 229,
+      "name": "Pirate",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -19282,6 +21538,14 @@
       "id": 239,
       "name": "Captain",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 239,
+      "name": "Captain",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -31208,7 +33472,7 @@
     {
       "name": "data3/14/helpmsg.ar:item198",
       "originalSha256": "24811e977310babd9853628e5b72a875502cfde47fb102426c5f69946c2d0413",
-      "glyphs": "NgA9AFAAAgArACIALQA="
+      "glyphs": "NwA3AFAAAgArACIALQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item203",
@@ -31803,7 +34067,7 @@
     {
       "name": "data3/14/helpmsg.ar:item408",
       "originalSha256": "001d8641005a217a078ea3122c9fe47a6969c61a3bffcb5f2479b7dfad79e756",
-      "glyphs": "NgA9AFAAAgArACIALQA="
+      "glyphs": "NwA6AFAAAgArACIALQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item409",
@@ -31818,12 +34082,12 @@
     {
       "name": "data3/14/helpmsg.ar:item411",
       "originalSha256": "a8c07de83d9dd23fa4038e2d4275734384a7409752ec4fb67fcd902cf0990d5f",
-      "glyphs": "NQA9AFAAEwAhACcAHQArAA=="
+      "glyphs": "NQA4AFAAEwAhACcAHQArAD8AUAA4AFAAEgApAB0AAIMLACgALAAeAFAANAA9AFAAEgAtACsA"
     },
     {
       "name": "data3/14/helpmsg.ar:item412",
       "originalSha256": "b438816542086f7b0aac672432ee9824b5cf958d40ebed9ed2e062da0aa8c598",
-      "glyphs": "CAAgACcAKAArAB4AUAASACEAIgAeACUAHQA="
+      "glyphs": "CAAgACcAKAArAB4AUAAAACsAJgAoACsAAIMLACgALAAeAFAANgBQABIAKQAdAEsAEgAtACsAPwBQADUAPQBQAAcAIgAtAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item413",
@@ -31833,22 +34097,22 @@
     {
       "name": "data3/14/helpmsg.ar:item414",
       "originalSha256": "364ffc25ffe385c29faee1e372a434d11d50b75decb69197f6948fab4ce16621",
-      "glyphs": "CAAgACcAKAArAB4AUAAsACEAIgAeACUAHQA="
+      "glyphs": "CAAgACcAKAArAB4AUAAsACEAIgAeACUAHQAAgwsAKAAsAB4AUAA2AFAAEgApAB0APwBQADQAPQBQAAcAIgAtAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item415",
       "originalSha256": "5ed6a62b2267da44a9d28ede7636ff0ad9b80704d8e76adcce3c55db3e23027e",
-      "glyphs": "NAA9AD0AUAADACIALAAaACsAJgA="
+      "glyphs": "NAA9AD0AUAADACIALAAaACsAJgAAgwsAKAAsAB4AUAA2AFAAEgApAB0APwBQADQAPQBQAAcAIgAtAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item419",
       "originalSha256": "82185bdc3327c5266b08ad6be26eefc2e7fdc5653c88619e0fc85894768637dd",
-      "glyphs": "NAA4AFAABQAiACsAHgA="
+      "glyphs": "NQA9AFAABQAiACsAHgA/AFAAOABQABIAKQAdAACDCwAoACwAHgBQADQAPQBQABIALQArAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item420",
       "originalSha256": "3b57baa04b3961c9fc4de250484246760599d191363580fc6dcbbf3df4e4c03d",
-      "glyphs": "NAA4AFAAFgAiACcAHQA="
+      "glyphs": "NQA9AFAAFgAiACcAHQA/AFAAOABQABIAKQAdAACDCwAoACwAHgBQADQAPQBQABIALQArAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item421",
