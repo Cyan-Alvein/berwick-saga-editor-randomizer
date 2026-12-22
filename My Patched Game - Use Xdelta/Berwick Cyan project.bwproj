@@ -8863,6 +8863,366 @@
     },
     {
       "table": "armyUnits",
+      "id": 90000,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Bengriton",
+      "field": "item1",
+      "original": 47,
+      "value": 48
+    },
+    {
+      "table": "armyUnits",
+      "id": 90000,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Bengriton",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90000,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Bengriton",
+      "field": "skill54",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90000,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Bengriton",
+      "field": "skill61",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90001,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Valentin",
+      "field": "hpBonus",
+      "original": 13,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 90001,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Valentin",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90001,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Valentin",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90001,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Valentin",
+      "field": "item2Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 90001,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Valentin",
+      "field": "item3",
+      "original": 0,
+      "value": 48
+    },
+    {
+      "table": "armyUnits",
+      "id": 90001,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Valentin",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90001,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Valentin",
+      "field": "level",
+      "original": 11,
+      "value": 12
+    },
+    {
+      "table": "armyUnits",
+      "id": 90001,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Valentin",
+      "field": "skill54",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90001,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Valentin",
+      "field": "skill61",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90004,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Neam Bandit",
+      "field": "item1",
+      "original": 151,
+      "value": 150
+    },
+    {
+      "table": "armyUnits",
+      "id": 90006,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Neam Bandit",
+      "field": "item1",
+      "original": 151,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 90008,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Neam Bandit",
+      "field": "item1",
+      "original": 194,
+      "value": 193
+    },
+    {
+      "table": "armyUnits",
+      "id": 90011,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Neam Bandit",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90011,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Neam Bandit",
+      "field": "item2Uses",
+      "original": 3,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 90012,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Neam Bandit",
+      "field": "item1",
+      "original": 151,
+      "value": 150
+    },
+    {
+      "table": "armyUnits",
+      "id": 90014,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Neam Bandit",
+      "field": "item1",
+      "original": 152,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 90014,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Neam Bandit",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90014,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Neam Bandit",
+      "field": "item2",
+      "original": 146,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 90014,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Neam Bandit",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90014,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Neam Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 152
+    },
+    {
+      "table": "armyUnits",
+      "id": 90014,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Neam Bandit",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90015,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Zacharro",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90015,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Zacharro",
+      "field": "item2",
+      "original": 0,
+      "value": 9
+    },
+    {
+      "table": "armyUnits",
+      "id": 90015,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Zacharro",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90015,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Zacharro",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 90016,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Ortega",
+      "field": "item1",
+      "original": 152,
+      "value": 168
+    },
+    {
+      "table": "armyUnits",
+      "id": 90016,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Ortega",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90016,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Ortega",
+      "field": "item2",
+      "original": 0,
+      "value": 152
+    },
+    {
+      "table": "armyUnits",
+      "id": 90016,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Ortega",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90016,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Ortega",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 90016,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Ortega",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 90016,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Ortega",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90016,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Ortega",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 90017,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Pizarro",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90017,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Pizarro",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90017,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Pizarro",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90018,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Maham",
+      "field": "item1",
+      "original": 1,
+      "value": 4
+    },
+    {
+      "table": "armyUnits",
+      "id": 90018,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Maham",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90018,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Maham",
+      "field": "item2",
+      "original": 204,
+      "value": 195
+    },
+    {
+      "table": "armyUnits",
+      "id": 90018,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Maham",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 90018,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Maham",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
       "id": 158000,
       "name": "Army 158 (Story mission 1: A Reason to Fight), Ritchens",
       "field": "item1",
