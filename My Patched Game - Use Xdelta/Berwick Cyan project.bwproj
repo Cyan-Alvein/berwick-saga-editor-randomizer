@@ -657,9 +657,17 @@
       "table": "items",
       "id": 13,
       "name": "Swordbreaker",
-      "field": "level",
-      "original": 12,
-      "value": 4
+      "field": "effectAmount",
+      "original": 100,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 13,
+      "name": "Swordbreaker",
+      "field": "effectKind",
+      "original": 130,
+      "value": 0
     },
     {
       "table": "items",
@@ -667,7 +675,7 @@
       "name": "Swordbreaker",
       "field": "might",
       "original": 6,
-      "value": 1
+      "value": 9
     },
     {
       "table": "items",
@@ -675,7 +683,7 @@
       "name": "Swordbreaker",
       "field": "price",
       "original": 2800,
-      "value": 2200
+      "value": 3200
     },
     {
       "table": "items",
@@ -683,7 +691,7 @@
       "name": "Swordbreaker",
       "field": "weight",
       "original": 8,
-      "value": 11
+      "value": 13
     },
     {
       "table": "items",
@@ -745,6 +753,14 @@
       "table": "items",
       "id": 15,
       "name": "Throwing Knife",
+      "field": "accuracy",
+      "original": 50,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 15,
+      "name": "Throwing Knife",
       "field": "critical",
       "original": 0,
       "value": 70
@@ -761,17 +777,9 @@
       "table": "items",
       "id": 15,
       "name": "Throwing Knife",
-      "field": "level",
-      "original": 12,
-      "value": 16
-    },
-    {
-      "table": "items",
-      "id": 15,
-      "name": "Throwing Knife",
       "field": "might",
       "original": 6,
-      "value": 7
+      "value": 9
     },
     {
       "table": "items",
@@ -779,7 +787,7 @@
       "name": "Throwing Knife",
       "field": "price",
       "original": 2800,
-      "value": 6000
+      "value": 30000
     },
     {
       "table": "items",
@@ -787,7 +795,7 @@
       "name": "Throwing Knife",
       "field": "weight",
       "original": 5,
-      "value": 18
+      "value": 14
     },
     {
       "table": "items",
@@ -10439,6 +10447,702 @@
     },
     {
       "table": "armyUnits",
+      "id": 132000,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Laurus",
+      "field": "item1",
+      "original": 103,
+      "value": 41
+    },
+    {
+      "table": "armyUnits",
+      "id": 132000,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Laurus",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132000,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Laurus",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132000,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Laurus",
+      "field": "item4",
+      "original": 0,
+      "value": 103
+    },
+    {
+      "table": "armyUnits",
+      "id": 132000,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Laurus",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132000,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Laurus",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 132000,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Laurus",
+      "field": "item5",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 132000,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Laurus",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132000,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Laurus",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 132000,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Laurus",
+      "field": "item6",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 132000,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Laurus",
+      "field": "item6Uses",
+      "original": 0,
+      "value": 3
+    },
+    {
+      "table": "armyUnits",
+      "id": 132001,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 404,
+      "value": 402
+    },
+    {
+      "table": "armyUnits",
+      "id": 132001,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 132001,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 404,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 132001,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132002,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 132002,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 330,
+      "value": 345
+    },
+    {
+      "table": "armyUnits",
+      "id": 132002,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 132002,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 132002,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 132002,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132003,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 132003,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 339,
+      "value": 346
+    },
+    {
+      "table": "armyUnits",
+      "id": 132003,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 132003,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 132003,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 132003,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132004,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 132004,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 330,
+      "value": 346
+    },
+    {
+      "table": "armyUnits",
+      "id": 132004,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 132004,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 132004,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 132004,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132005,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 404,
+      "value": 402
+    },
+    {
+      "table": "armyUnits",
+      "id": 132005,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 132005,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 404,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 132005,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132006,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 132006,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 339,
+      "value": 346
+    },
+    {
+      "table": "armyUnits",
+      "id": 132006,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Uses",
+      "original": 51,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 132006,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 132006,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 132007,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 132007,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132007,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 339,
+      "value": 346
+    },
+    {
+      "table": "armyUnits",
+      "id": 132007,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132007,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Uses",
+      "original": 67,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 132007,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 339
+    },
+    {
+      "table": "armyUnits",
+      "id": 132007,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132007,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 132007,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 339
+    },
+    {
+      "table": "armyUnits",
+      "id": 132007,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132007,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 132008,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 202,
+      "value": 196
+    },
+    {
+      "table": "armyUnits",
+      "id": 132008,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132008,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 132009,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 132009,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 0,
+      "value": 346
+    },
+    {
+      "table": "armyUnits",
+      "id": 132009,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 132009,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 132009,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 132009,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 132009,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132010,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 132010,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Uses",
+      "original": 75,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 132010,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 339,
+      "value": 346
+    },
+    {
+      "table": "armyUnits",
+      "id": 132010,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 132010,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 132010,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 132010,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132011,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 132011,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 339,
+      "value": 346
+    },
+    {
+      "table": "armyUnits",
+      "id": 132011,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Uses",
+      "original": 50,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 132011,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 132011,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 132011,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 132011,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132012,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 166,
+      "value": 155
+    },
+    {
+      "table": "armyUnits",
+      "id": 132012,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132012,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 354,
+      "value": 368
+    },
+    {
+      "table": "armyUnits",
+      "id": 132012,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132012,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 132012,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132012,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 132012,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 132012,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 132012,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 3
+    },
+    {
+      "table": "armyUnits",
       "id": 158000,
       "name": "Army 158 (Story mission 1: A Reason to Fight), Ritchens",
       "field": "item1",
@@ -11188,6 +11892,1998 @@
       "field": "item3Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 200000,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 166,
+      "value": 174
+    },
+    {
+      "table": "armyUnits",
+      "id": 200000,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 200000,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 330,
+      "value": 345
+    },
+    {
+      "table": "armyUnits",
+      "id": 200000,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 200000,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 200000,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 200000,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 200001,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 200001,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 330,
+      "value": 346
+    },
+    {
+      "table": "armyUnits",
+      "id": 200001,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Uses",
+      "original": 67,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 200001,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 200001,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 200001,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 200001,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 200002,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 200002,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 200002,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 339,
+      "value": 345
+    },
+    {
+      "table": "armyUnits",
+      "id": 200002,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 200002,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 339
+    },
+    {
+      "table": "armyUnits",
+      "id": 200002,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 200002,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 200002,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 200002,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 200002,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 200002,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 200002,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 200002,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 200003,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 202,
+      "value": 196
+    },
+    {
+      "table": "armyUnits",
+      "id": 200003,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 200003,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 200003,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 200004,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 200004,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 200004,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 330,
+      "value": 345
+    },
+    {
+      "table": "armyUnits",
+      "id": 200004,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 200004,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 200004,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 200004,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 200005,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 97,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 200005,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 200005,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 330,
+      "value": 346
+    },
+    {
+      "table": "armyUnits",
+      "id": 200005,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Uses",
+      "original": 65,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 200005,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 200005,
+      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201000,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 166,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 201000,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Uses",
+      "original": 49,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 201000,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 0,
+      "value": 346
+    },
+    {
+      "table": "armyUnits",
+      "id": 201000,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 201000,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 201000,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 201000,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 201000,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201001,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 201001,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201001,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 339,
+      "value": 346
+    },
+    {
+      "table": "armyUnits",
+      "id": 201001,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 201001,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201001,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 201001,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 201001,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201001,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201001,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5",
+      "original": 0,
+      "value": 339
+    },
+    {
+      "table": "armyUnits",
+      "id": 201001,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201001,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 201002,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 201002,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 0,
+      "value": 345
+    },
+    {
+      "table": "armyUnits",
+      "id": 201002,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 201002,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 201002,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 201002,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 201002,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201003,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 202,
+      "value": 196
+    },
+    {
+      "table": "armyUnits",
+      "id": 201003,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Uses",
+      "original": 23,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 201003,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 405,
+      "value": 404
+    },
+    {
+      "table": "armyUnits",
+      "id": 201003,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 201003,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 201003,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201004,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 40
+    },
+    {
+      "table": "armyUnits",
+      "id": 201004,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201004,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201004,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 201004,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201004,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 201004,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 201004,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201004,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 201004,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item6",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 201004,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item6Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201004,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item6Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201005,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201005,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201005,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 201005,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 202000,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 166,
+      "value": 154
+    },
+    {
+      "table": "armyUnits",
+      "id": 202000,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 354,
+      "value": 368
+    },
+    {
+      "table": "armyUnits",
+      "id": 202000,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 202000,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 202001,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 202001,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 345
+    },
+    {
+      "table": "armyUnits",
+      "id": 202001,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 202001,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 202001,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 202001,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 202001,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 202002,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 202002,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Uses",
+      "original": 29,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 202002,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 202002,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 202002,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 202002,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 202003,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 403,
+      "value": 402
+    },
+    {
+      "table": "armyUnits",
+      "id": 202003,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 402,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 202003,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 202004,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 202004,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Uses",
+      "original": 41,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 202004,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 332,
+      "value": 348
+    },
+    {
+      "table": "armyUnits",
+      "id": 202004,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 614,
+      "value": 615
+    },
+    {
+      "table": "armyUnits",
+      "id": 202004,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 202004,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 202004,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 202004,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 203000,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 118,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 203000,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 203000,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Uses",
+      "original": 80,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 203000,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 339,
+      "value": 348
+    },
+    {
+      "table": "armyUnits",
+      "id": 203000,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 339
+    },
+    {
+      "table": "armyUnits",
+      "id": 203000,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 203000,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 203000,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 203000,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 203000,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 203000,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 203000,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 203000,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 203001,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 203002,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 202,
+      "value": 196
+    },
+    {
+      "table": "armyUnits",
+      "id": 203002,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Uses",
+      "original": 45,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 203002,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 405,
+      "value": 404
+    },
+    {
+      "table": "armyUnits",
+      "id": 203002,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 203002,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 203002,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 203003,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 203003,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 203004,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 101,
+      "value": 40
+    },
+    {
+      "table": "armyUnits",
+      "id": 203004,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 203004,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Uses",
+      "original": 60,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 203004,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 203004,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 203004,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 203004,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 203004,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 203004,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 203004,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 203004,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 203004,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 203004,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 203005,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1",
+      "original": 166,
+      "value": 154
+    },
+    {
+      "table": "armyUnits",
+      "id": 203005,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 370,
+      "value": 368
+    },
+    {
+      "table": "armyUnits",
+      "id": 203005,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 203005,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 203005,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 203005,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 204000,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item1",
+      "original": 151,
+      "value": 154
+    },
+    {
+      "table": "armyUnits",
+      "id": 204000,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item1Uses",
+      "original": 25,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 204000,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 204000,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 204000,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 204000,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 204001,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item1",
+      "original": 145,
+      "value": 149
+    },
+    {
+      "table": "armyUnits",
+      "id": 204001,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 204001,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 368
+    },
+    {
+      "table": "armyUnits",
+      "id": 204001,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 204001,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item4",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 204001,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 204001,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 204001,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 204002,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item1",
+      "original": 152,
+      "value": 155
+    },
+    {
+      "table": "armyUnits",
+      "id": 204002,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item1Uses",
+      "original": 30,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 204002,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 204002,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 204002,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 204002,
+      "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 205000,
+      "name": "Army 205 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item1",
+      "original": 151,
+      "value": 175
+    },
+    {
+      "table": "armyUnits",
+      "id": 205000,
+      "name": "Army 205 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item1Uses",
+      "original": 20,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 205000,
+      "name": "Army 205 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 205000,
+      "name": "Army 205 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 205000,
+      "name": "Army 205 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 205000,
+      "name": "Army 205 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 205002,
+      "name": "Army 205 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item1",
+      "original": 170,
+      "value": 154
+    },
+    {
+      "table": "armyUnits",
+      "id": 205002,
+      "name": "Army 205 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 205002,
+      "name": "Army 205 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 205002,
+      "name": "Army 205 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 205002,
+      "name": "Army 205 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 206000,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Ali Baba",
+      "field": "item1",
+      "original": 2,
+      "value": 439
+    },
+    {
+      "table": "armyUnits",
+      "id": 206000,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Ali Baba",
+      "field": "item1Uses",
+      "original": 101,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 206000,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Ali Baba",
+      "field": "item3",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 206000,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Ali Baba",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 206000,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Ali Baba",
+      "field": "item4",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 206000,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Ali Baba",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 206000,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Ali Baba",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 206000,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Ali Baba",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 206001,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Pisaro",
+      "field": "item1",
+      "original": 9,
+      "value": 449
+    },
+    {
+      "table": "armyUnits",
+      "id": 206001,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Pisaro",
+      "field": "item1Uses",
+      "original": 101,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 206001,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Pisaro",
+      "field": "item3",
+      "original": 0,
+      "value": 9
+    },
+    {
+      "table": "armyUnits",
+      "id": 206001,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Pisaro",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 206001,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Pisaro",
+      "field": "item4",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 206001,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Pisaro",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 206002,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Pedro",
+      "field": "item1",
+      "original": 13,
+      "value": 435
+    },
+    {
+      "table": "armyUnits",
+      "id": 206002,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Pedro",
+      "field": "item3",
+      "original": 0,
+      "value": 13
+    },
+    {
+      "table": "armyUnits",
+      "id": 206002,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Pedro",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 206002,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Pedro",
+      "field": "item4",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 206002,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Pedro",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 206002,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Pedro",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 206002,
+      "name": "Army 206 (Story mission 4: Covering the Retreat), Pedro",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 207000,
+      "name": "Army 207 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item1",
+      "original": 204,
+      "value": 196
+    },
+    {
+      "table": "armyUnits",
+      "id": 207000,
+      "name": "Army 207 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 207000,
+      "name": "Army 207 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 207000,
+      "name": "Army 207 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 207001,
+      "name": "Army 207 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item2",
+      "original": 418,
+      "value": 403
+    },
+    {
+      "table": "armyUnits",
+      "id": 207001,
+      "name": "Army 207 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3",
+      "original": 418,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 207001,
+      "name": "Army 207 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 207002,
+      "name": "Army 207 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item2",
+      "original": 423,
+      "value": 403
+    },
+    {
+      "table": "armyUnits",
+      "id": 207002,
+      "name": "Army 207 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 207002,
+      "name": "Army 207 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 208000,
+      "name": "Army 208 (Story mission 4: Covering the Retreat), Sund",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 208000,
+      "name": "Army 208 (Story mission 4: Covering the Retreat), Sund",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 208000,
+      "name": "Army 208 (Story mission 4: Covering the Retreat), Sund",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 208000,
+      "name": "Army 208 (Story mission 4: Covering the Retreat), Sund",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 208001,
+      "name": "Army 208 (Story mission 4: Covering the Retreat), Garud",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 208001,
+      "name": "Army 208 (Story mission 4: Covering the Retreat), Garud",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 208001,
+      "name": "Army 208 (Story mission 4: Covering the Retreat), Garud",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 208001,
+      "name": "Army 208 (Story mission 4: Covering the Retreat), Garud",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 208002,
+      "name": "Army 208 (Story mission 4: Covering the Retreat), Dominic",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 208002,
+      "name": "Army 208 (Story mission 4: Covering the Retreat), Dominic",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 208002,
+      "name": "Army 208 (Story mission 4: Covering the Retreat), Dominic",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 208002,
+      "name": "Army 208 (Story mission 4: Covering the Retreat), Dominic",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 209000,
+      "name": "Army 209 (Story mission 4: Covering the Retreat), Troia",
+      "field": "item1",
+      "original": 156,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 209000,
+      "name": "Army 209 (Story mission 4: Covering the Retreat), Troia",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 209000,
+      "name": "Army 209 (Story mission 4: Covering the Retreat), Troia",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 209000,
+      "name": "Army 209 (Story mission 4: Covering the Retreat), Troia",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 209000,
+      "name": "Army 209 (Story mission 4: Covering the Retreat), Troia",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 209001,
+      "name": "Army 209 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 209001,
+      "name": "Army 209 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 209001,
+      "name": "Army 209 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 209001,
+      "name": "Army 209 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 209002,
+      "name": "Army 209 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 209002,
+      "name": "Army 209 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 209002,
+      "name": "Army 209 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 209002,
+      "name": "Army 209 (Story mission 4: Covering the Retreat), Goran Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
