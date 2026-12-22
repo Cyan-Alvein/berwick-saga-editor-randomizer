@@ -6079,11 +6079,59 @@
     },
     {
       "table": "items",
+      "id": 353,
+      "name": "Verian MShd",
+      "field": "level",
+      "original": 1,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 354,
+      "name": "Imp. Soldier MShd",
+      "field": "level",
+      "original": 1,
+      "value": 4
+    },
+    {
+      "table": "items",
       "id": 354,
       "name": "Imp. Soldier MShd",
       "field": "price",
       "original": 500,
       "value": 1700
+    },
+    {
+      "table": "items",
+      "id": 355,
+      "name": "Kiteshield",
+      "field": "level",
+      "original": 5,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 356,
+      "name": "Square Shield",
+      "field": "level",
+      "original": 10,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 357,
+      "name": "Knight Shield",
+      "field": "level",
+      "original": 15,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 359,
+      "name": "Limit Shield",
+      "field": "level",
+      "original": 15,
+      "value": 10
     },
     {
       "table": "items",
@@ -6145,9 +6193,33 @@
       "table": "items",
       "id": 368,
       "name": "Imp. Soldier MShd\u002B",
+      "field": "level",
+      "original": 5,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 368,
+      "name": "Imp. Soldier MShd\u002B",
       "field": "price",
       "original": 1000,
       "value": 3000
+    },
+    {
+      "table": "items",
+      "id": 369,
+      "name": "Leather MShd",
+      "field": "level",
+      "original": 1,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 370,
+      "name": "Imp. Officer MShd",
+      "field": "level",
+      "original": 10,
+      "value": 12
     },
     {
       "table": "items",
@@ -6156,6 +6228,14 @@
       "field": "price",
       "original": 1000,
       "value": 4000
+    },
+    {
+      "table": "items",
+      "id": 371,
+      "name": "Imp. Knight MShd",
+      "field": "level",
+      "original": 15,
+      "value": 16
     },
     {
       "table": "items",
@@ -7775,6 +7855,14 @@
     },
     {
       "table": "characters",
+      "id": 87,
+      "name": "Adel",
+      "field": "item3",
+      "original": 340,
+      "value": 343
+    },
+    {
+      "table": "characters",
       "id": 90,
       "name": "Esteban",
       "field": "agilityBonus",
@@ -7835,7 +7923,15 @@
       "name": "Arthur",
       "field": "item1",
       "original": 71,
-      "value": 35
+      "value": 33
+    },
+    {
+      "table": "characters",
+      "id": 96,
+      "name": "Arthur",
+      "field": "item2",
+      "original": 369,
+      "value": 331
     },
     {
       "table": "characters",
@@ -7844,6 +7940,14 @@
       "field": "item4",
       "original": 35,
       "value": 71
+    },
+    {
+      "table": "characters",
+      "id": 96,
+      "name": "Arthur",
+      "field": "item5",
+      "original": 331,
+      "value": 35
     },
     {
       "table": "characters",
@@ -10099,7 +10203,71 @@
       "name": "Army 158 (Story mission 1: A Reason to Fight), Ritchens",
       "field": "item2",
       "original": 332,
-      "value": 336
+      "value": 391
+    },
+    {
+      "table": "armyUnits",
+      "id": 158000,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Ritchens",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 158000,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Ritchens",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 158003,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item5",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 158003,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 158004,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item1",
+      "original": 126,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 158004,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item2",
+      "original": 0,
+      "value": 345
+    },
+    {
+      "table": "armyUnits",
+      "id": 158004,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 158004,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
     },
     {
       "table": "armyUnits",
@@ -10427,7 +10595,31 @@
       "name": "Army 325 (Quest 14: Combat Training), Imperial 16th",
       "field": "item2",
       "original": 339,
-      "value": 332
+      "value": 346
+    },
+    {
+      "table": "armyUnits",
+      "id": 325002,
+      "name": "Army 325 (Quest 14: Combat Training), Imperial 16th",
+      "field": "item2Uses",
+      "original": 40,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 325002,
+      "name": "Army 325 (Quest 14: Combat Training), Imperial 16th",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 325002,
+      "name": "Army 325 (Quest 14: Combat Training), Imperial 16th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
     },
     {
       "table": "armyUnits",
@@ -10443,7 +10635,7 @@
       "name": "Army 325 (Quest 14: Combat Training), Imperial 16th",
       "field": "item2",
       "original": 0,
-      "value": 332
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -10452,6 +10644,22 @@
       "field": "item2Uses",
       "original": 0,
       "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 325003,
+      "name": "Army 325 (Quest 14: Combat Training), Imperial 16th",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 325003,
+      "name": "Army 325 (Quest 14: Combat Training), Imperial 16th",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
     },
     {
       "table": "armyUnits",
@@ -10467,7 +10675,7 @@
       "name": "Army 325 (Quest 14: Combat Training), Imperial 16th",
       "field": "item2",
       "original": 0,
-      "value": 332
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -10763,7 +10971,7 @@
       "name": "Army 326 (Quest 14: Combat Training and Quest 15: The Altar of Raze), Imperial 15th",
       "field": "item2",
       "original": 339,
-      "value": 345
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -10883,7 +11091,7 @@
       "name": "Army 326 (Quest 14: Combat Training and Quest 15: The Altar of Raze), Imperial 15th",
       "field": "item2",
       "original": 339,
-      "value": 346
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -10892,6 +11100,14 @@
       "field": "item2Drop",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 326003,
+      "name": "Army 326 (Quest 14: Combat Training and Quest 15: The Altar of Raze), Imperial 15th",
+      "field": "item2Uses",
+      "original": 48,
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -10980,6 +11196,222 @@
       "field": "item3Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 345000,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), Lennox",
+      "field": "item1",
+      "original": 35,
+      "value": 41
+    },
+    {
+      "table": "armyUnits",
+      "id": 345000,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), Lennox",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 345000,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), Lennox",
+      "field": "item2",
+      "original": 346,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 345000,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), Lennox",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 345000,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), Lennox",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 345000,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), Lennox",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 345000,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), Lennox",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 345000,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), Lennox",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 345000,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), Lennox",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 345000,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), Lennox",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 345000,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), Lennox",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 345001,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item1",
+      "original": 193,
+      "value": 195
+    },
+    {
+      "table": "armyUnits",
+      "id": 345001,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item1Uses",
+      "original": 22,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 345002,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item1",
+      "original": 118,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 345002,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 345002,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item2",
+      "original": 339,
+      "value": 345
+    },
+    {
+      "table": "armyUnits",
+      "id": 345002,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 345002,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item2Uses",
+      "original": 38,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 345002,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item3",
+      "original": 0,
+      "value": 339
+    },
+    {
+      "table": "armyUnits",
+      "id": 345002,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 345002,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 345002,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item4",
+      "original": 0,
+      "value": 339
+    },
+    {
+      "table": "armyUnits",
+      "id": 345002,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 345002,
+      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 347000,
+      "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item1",
+      "original": 118,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 347000,
+      "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item2",
+      "original": 330,
+      "value": 345
+    },
+    {
+      "table": "armyUnits",
+      "id": 347000,
+      "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item2Uses",
+      "original": 79,
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -11274,6 +11706,22 @@
       "id": 371010,
       "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
       "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 3,
+      "name": "Knight Lord (mounted)",
+      "field": "skill88",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 4,
+      "name": "Knight Lord",
+      "field": "skill88",
       "original": 0,
       "value": 1
     },
