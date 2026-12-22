@@ -281,17 +281,17 @@
       "table": "items",
       "id": 6,
       "name": "Tempest Knife",
-      "field": "might",
-      "original": 0,
-      "value": 1
+      "field": "price",
+      "original": 8000,
+      "value": 4600
     },
     {
       "table": "items",
       "id": 6,
       "name": "Tempest Knife",
-      "field": "price",
-      "original": 8000,
-      "value": 6500
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -9
     },
     {
       "table": "items",
@@ -299,7 +299,7 @@
       "name": "Tempest Knife",
       "field": "weight",
       "original": 3,
-      "value": 9
+      "value": 15
     },
     {
       "table": "items",
@@ -635,7 +635,7 @@
       "name": "Swordbreaker",
       "field": "accuracy",
       "original": 20,
-      "value": 40
+      "value": 30
     },
     {
       "table": "items",
@@ -650,6 +650,14 @@
       "id": 13,
       "name": "Swordbreaker",
       "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 13,
+      "name": "Swordbreaker",
+      "field": "effect60",
       "original": 0,
       "value": 1
     },
@@ -673,6 +681,22 @@
       "table": "items",
       "id": 13,
       "name": "Swordbreaker",
+      "field": "level",
+      "original": 12,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 13,
+      "name": "Swordbreaker",
+      "field": "maxRange",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 13,
+      "name": "Swordbreaker",
       "field": "might",
       "original": 6,
       "value": 9
@@ -683,7 +707,7 @@
       "name": "Swordbreaker",
       "field": "price",
       "original": 2800,
-      "value": 3200
+      "value": 2200
     },
     {
       "table": "items",
@@ -691,7 +715,7 @@
       "name": "Swordbreaker",
       "field": "weight",
       "original": 8,
-      "value": 13
+      "value": 15
     },
     {
       "table": "items",
@@ -753,17 +777,17 @@
       "table": "items",
       "id": 15,
       "name": "Throwing Knife",
-      "field": "accuracy",
-      "original": 50,
-      "value": 40
+      "field": "critical",
+      "original": 0,
+      "value": 70
     },
     {
       "table": "items",
       "id": 15,
       "name": "Throwing Knife",
-      "field": "critical",
-      "original": 0,
-      "value": 70
+      "field": "durability",
+      "original": 3,
+      "value": 6
     },
     {
       "table": "items",
@@ -777,9 +801,17 @@
       "table": "items",
       "id": 15,
       "name": "Throwing Knife",
+      "field": "level",
+      "original": 12,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 15,
+      "name": "Throwing Knife",
       "field": "might",
       "original": 6,
-      "value": 9
+      "value": 7
     },
     {
       "table": "items",
@@ -787,7 +819,7 @@
       "name": "Throwing Knife",
       "field": "price",
       "original": 2800,
-      "value": 30000
+      "value": 4000
     },
     {
       "table": "items",
@@ -795,7 +827,7 @@
       "name": "Throwing Knife",
       "field": "weight",
       "original": 5,
-      "value": 14
+      "value": 18
     },
     {
       "table": "items",
@@ -841,6 +873,14 @@
       "table": "items",
       "id": 17,
       "name": "Air Knife",
+      "field": "accuracy",
+      "original": 40,
+      "value": 30
+    },
+    {
+      "table": "items",
+      "id": 17,
+      "name": "Air Knife",
       "field": "effect10",
       "original": 1,
       "value": 0
@@ -865,17 +905,17 @@
       "table": "items",
       "id": 17,
       "name": "Air Knife",
-      "field": "might",
-      "original": 0,
-      "value": 1
+      "field": "price",
+      "original": 3000,
+      "value": 2200
     },
     {
       "table": "items",
       "id": 17,
       "name": "Air Knife",
-      "field": "price",
-      "original": 3000,
-      "value": 4000
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -6
     },
     {
       "table": "items",
@@ -883,7 +923,7 @@
       "name": "Air Knife",
       "field": "weight",
       "original": 3,
-      "value": 9
+      "value": 15
     },
     {
       "table": "items",
@@ -945,6 +985,22 @@
       "table": "items",
       "id": 19,
       "name": "Blood Knife",
+      "field": "accuracy",
+      "original": 40,
+      "value": 30
+    },
+    {
+      "table": "items",
+      "id": 19,
+      "name": "Blood Knife",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 19,
+      "name": "Blood Knife",
       "field": "effect10",
       "original": 1,
       "value": 0
@@ -969,25 +1025,17 @@
       "table": "items",
       "id": 19,
       "name": "Blood Knife",
-      "field": "level",
-      "original": 12,
-      "value": 8
-    },
-    {
-      "table": "items",
-      "id": 19,
-      "name": "Blood Knife",
-      "field": "might",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 19,
-      "name": "Blood Knife",
       "field": "price",
       "original": 5000,
-      "value": 4500
+      "value": 2700
+    },
+    {
+      "table": "items",
+      "id": 19,
+      "name": "Blood Knife",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -7
     },
     {
       "table": "items",
@@ -995,7 +1043,7 @@
       "name": "Blood Knife",
       "field": "weight",
       "original": 4,
-      "value": 10
+      "value": 17
     },
     {
       "table": "items",
@@ -1297,6 +1345,14 @@
       "table": "items",
       "id": 38,
       "name": "Holy Mace",
+      "field": "might",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 38,
+      "name": "Holy Mace",
       "field": "price",
       "original": 2500,
       "value": 2000
@@ -1307,7 +1363,7 @@
       "name": "Holy Mace",
       "field": "weight",
       "original": 4,
-      "value": 5
+      "value": 11
     },
     {
       "table": "items",
@@ -1471,11 +1527,59 @@
     },
     {
       "table": "items",
+      "id": 44,
+      "name": "Flame Sword",
+      "field": "level",
+      "original": 8,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 44,
+      "name": "Flame Sword",
+      "field": "price",
+      "original": 2000,
+      "value": 2200
+    },
+    {
+      "table": "items",
+      "id": 44,
+      "name": "Flame Sword",
+      "field": "weight",
+      "original": 4,
+      "value": 11
+    },
+    {
+      "table": "items",
       "id": 45,
       "name": "Levin Sword",
       "field": "effect47",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 45,
+      "name": "Levin Sword",
+      "field": "level",
+      "original": 8,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 45,
+      "name": "Levin Sword",
+      "field": "price",
+      "original": 2000,
+      "value": 2200
+    },
+    {
+      "table": "items",
+      "id": 45,
+      "name": "Levin Sword",
+      "field": "weight",
+      "original": 4,
+      "value": 9
     },
     {
       "table": "items",
@@ -1971,7 +2075,7 @@
       "name": "Poison Mace",
       "field": "might",
       "original": 13,
-      "value": 17
+      "value": 21
     },
     {
       "table": "items",
@@ -1979,7 +2083,7 @@
       "name": "Poison Mace",
       "field": "price",
       "original": 1000,
-      "value": 1850
+      "value": 2000
     },
     {
       "table": "items",
@@ -1987,7 +2091,7 @@
       "name": "Poison Mace",
       "field": "weight",
       "original": 7,
-      "value": 9
+      "value": 11
     },
     {
       "table": "items",
@@ -2161,9 +2265,41 @@
       "table": "items",
       "id": 73,
       "name": "Wind Edge",
+      "field": "level",
+      "original": 4,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 73,
+      "name": "Wind Edge",
+      "field": "might",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 73,
+      "name": "Wind Edge",
       "field": "price",
       "original": 1750,
-      "value": 1500
+      "value": 1800
+    },
+    {
+      "table": "items",
+      "id": 73,
+      "name": "Wind Edge",
+      "field": "weight",
+      "original": 3,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 74,
+      "name": "Dark Mace",
+      "field": "might",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -2179,7 +2315,7 @@
       "name": "Dark Mace",
       "field": "weight",
       "original": 4,
-      "value": 5
+      "value": 11
     },
     {
       "table": "items",
@@ -2241,9 +2377,25 @@
       "table": "items",
       "id": 89,
       "name": "Infernal Edge",
+      "field": "might",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 89,
+      "name": "Infernal Edge",
       "field": "price",
       "original": 4500,
-      "value": 4000
+      "value": 4400
+    },
+    {
+      "table": "items",
+      "id": 89,
+      "name": "Infernal Edge",
+      "field": "weight",
+      "original": 3,
+      "value": 9
     },
     {
       "table": "items",
@@ -2785,6 +2937,14 @@
       "table": "items",
       "id": 113,
       "name": "Wind Spear",
+      "field": "chargeMight",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 113,
+      "name": "Wind Spear",
       "field": "durability",
       "original": 5,
       "value": 3
@@ -2801,17 +2961,17 @@
       "table": "items",
       "id": 113,
       "name": "Wind Spear",
-      "field": "might",
-      "original": 0,
-      "value": 1
+      "field": "price",
+      "original": 2600,
+      "value": 6000
     },
     {
       "table": "items",
       "id": 113,
       "name": "Wind Spear",
-      "field": "price",
-      "original": 2600,
-      "value": 4500
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -9
     },
     {
       "table": "items",
@@ -2819,7 +2979,7 @@
       "name": "Wind Spear",
       "field": "weight",
       "original": 6,
-      "value": 5
+      "value": 9
     },
     {
       "table": "items",
@@ -2937,6 +3097,14 @@
       "table": "items",
       "id": 116,
       "name": "Euthyphro",
+      "field": "chargeMight",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 116,
+      "name": "Euthyphro",
       "field": "durability",
       "original": 4,
       "value": 3
@@ -2953,8 +3121,8 @@
       "table": "items",
       "id": 116,
       "name": "Euthyphro",
-      "field": "might",
-      "original": 0,
+      "field": "level",
+      "original": 3,
       "value": 1
     },
     {
@@ -2963,7 +3131,15 @@
       "name": "Euthyphro",
       "field": "price",
       "original": 4000,
-      "value": 4500
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 116,
+      "name": "Euthyphro",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -9
     },
     {
       "table": "items",
@@ -2971,7 +3147,7 @@
       "name": "Euthyphro",
       "field": "weight",
       "original": 4,
-      "value": 5
+      "value": 9
     },
     {
       "table": "items",
@@ -3113,6 +3289,14 @@
       "table": "items",
       "id": 121,
       "name": "Military Fork",
+      "field": "level",
+      "original": 2,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 121,
+      "name": "Military Fork",
       "field": "price",
       "original": 1200,
       "value": 800
@@ -3145,14 +3329,6 @@
       "table": "items",
       "id": 122,
       "name": "Firebrand",
-      "field": "might",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 122,
-      "name": "Firebrand",
       "field": "price",
       "original": 1600,
       "value": 1500
@@ -3161,9 +3337,17 @@
       "table": "items",
       "id": 122,
       "name": "Firebrand",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -3
+    },
+    {
+      "table": "items",
+      "id": 122,
+      "name": "Firebrand",
       "field": "weight",
       "original": 4,
-      "value": 5
+      "value": 9
     },
     {
       "table": "items",
@@ -3532,6 +3716,30 @@
       "field": "accuracy",
       "original": 50,
       "value": 60
+    },
+    {
+      "table": "items",
+      "id": 149,
+      "name": "Bolt Axe",
+      "field": "might",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 149,
+      "name": "Bolt Axe",
+      "field": "price",
+      "original": 2000,
+      "value": 1800
+    },
+    {
+      "table": "items",
+      "id": 149,
+      "name": "Bolt Axe",
+      "field": "weight",
+      "original": 5,
+      "value": 12
     },
     {
       "table": "items",
@@ -4055,11 +4263,75 @@
     },
     {
       "table": "items",
+      "id": 172,
+      "name": "Dark Axe",
+      "field": "level",
+      "original": 4,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 172,
+      "name": "Dark Axe",
+      "field": "might",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 172,
+      "name": "Dark Axe",
+      "field": "price",
+      "original": 2000,
+      "value": 1800
+    },
+    {
+      "table": "items",
+      "id": 172,
+      "name": "Dark Axe",
+      "field": "weight",
+      "original": 4,
+      "value": 12
+    },
+    {
+      "table": "items",
       "id": 173,
       "name": "Volcano Axe",
       "field": "accuracy",
       "original": 50,
       "value": 60
+    },
+    {
+      "table": "items",
+      "id": 173,
+      "name": "Volcano Axe",
+      "field": "level",
+      "original": 4,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 173,
+      "name": "Volcano Axe",
+      "field": "might",
+      "original": 1,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 173,
+      "name": "Volcano Axe",
+      "field": "price",
+      "original": 1300,
+      "value": 1500
+    },
+    {
+      "table": "items",
+      "id": 173,
+      "name": "Volcano Axe",
+      "field": "weight",
+      "original": 4,
+      "value": 10
     },
     {
       "table": "items",
@@ -4071,11 +4343,75 @@
     },
     {
       "table": "items",
+      "id": 174,
+      "name": "Glacier Axe",
+      "field": "level",
+      "original": 4,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 174,
+      "name": "Glacier Axe",
+      "field": "might",
+      "original": 1,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 174,
+      "name": "Glacier Axe",
+      "field": "price",
+      "original": 1300,
+      "value": 1500
+    },
+    {
+      "table": "items",
+      "id": 174,
+      "name": "Glacier Axe",
+      "field": "weight",
+      "original": 4,
+      "value": 10
+    },
+    {
+      "table": "items",
       "id": 175,
       "name": "Nimbus Axe",
       "field": "accuracy",
       "original": 50,
       "value": 60
+    },
+    {
+      "table": "items",
+      "id": 175,
+      "name": "Nimbus Axe",
+      "field": "level",
+      "original": 4,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 175,
+      "name": "Nimbus Axe",
+      "field": "might",
+      "original": 1,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 175,
+      "name": "Nimbus Axe",
+      "field": "price",
+      "original": 1300,
+      "value": 1500
+    },
+    {
+      "table": "items",
+      "id": 175,
+      "name": "Nimbus Axe",
+      "field": "weight",
+      "original": 4,
+      "value": 10
     },
     {
       "table": "items",
@@ -4140,6 +4476,22 @@
       "field": "durability",
       "original": 4,
       "value": 3
+    },
+    {
+      "table": "items",
+      "id": 189,
+      "name": "Mj\u00F6llnir",
+      "field": "level",
+      "original": 1,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 189,
+      "name": "Mj\u00F6llnir",
+      "field": "weight",
+      "original": 4,
+      "value": 10
     },
     {
       "table": "items",
@@ -5079,6 +5431,22 @@
     },
     {
       "table": "items",
+      "id": 254,
+      "name": "Hellfire",
+      "field": "might",
+      "original": 20,
+      "value": 22
+    },
+    {
+      "table": "items",
+      "id": 255,
+      "name": "Earthblaze",
+      "field": "might",
+      "original": 20,
+      "value": 22
+    },
+    {
+      "table": "items",
       "id": 255,
       "name": "Earthblaze",
       "field": "uses",
@@ -5087,11 +5455,27 @@
     },
     {
       "table": "items",
+      "id": 256,
+      "name": "Pallas Leia",
+      "field": "might",
+      "original": 25,
+      "value": 30
+    },
+    {
+      "table": "items",
       "id": 261,
       "name": "Thunder",
       "field": "effect86",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 262,
+      "name": "Lightning",
+      "field": "might",
+      "original": 20,
+      "value": 22
     },
     {
       "table": "items",
@@ -5111,11 +5495,35 @@
     },
     {
       "table": "items",
+      "id": 264,
+      "name": "Pallas Serenia",
+      "field": "might",
+      "original": 25,
+      "value": 30
+    },
+    {
+      "table": "items",
       "id": 269,
       "name": "Airblade",
       "field": "effect86",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 269,
+      "name": "Airblade",
+      "field": "might",
+      "original": 8,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 270,
+      "name": "Blizzard",
+      "field": "might",
+      "original": 20,
+      "value": 22
     },
     {
       "table": "items",
@@ -5127,11 +5535,35 @@
     },
     {
       "table": "items",
+      "id": 278,
+      "name": "Nosferatu",
+      "field": "might",
+      "original": 10,
+      "value": 11
+    },
+    {
+      "table": "items",
+      "id": 279,
+      "name": "Tumahann",
+      "field": "might",
+      "original": 25,
+      "value": 30
+    },
+    {
+      "table": "items",
       "id": 280,
       "name": "Swarm",
       "field": "effectAmount",
       "original": 33,
       "value": 100
+    },
+    {
+      "table": "items",
+      "id": 282,
+      "name": "Kishar\u0027s Wrath",
+      "field": "might",
+      "original": 20,
+      "value": 22
     },
     {
       "table": "items",
@@ -5164,6 +5596,14 @@
       "field": "uses",
       "original": 5,
       "value": 30
+    },
+    {
+      "table": "items",
+      "id": 288,
+      "name": "Nosferatu\u002B",
+      "field": "might",
+      "original": 10,
+      "value": 11
     },
     {
       "table": "items",
@@ -5252,6 +5692,14 @@
       "field": "effect56",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 310,
+      "name": "Starlight",
+      "field": "might",
+      "original": 25,
+      "value": 30
     },
     {
       "table": "items",
@@ -6585,14 +7033,6 @@
       "table": "items",
       "id": 411,
       "name": "Raijin Arrow",
-      "field": "agilityBonus",
-      "original": 0,
-      "value": 5
-    },
-    {
-      "table": "items",
-      "id": 411,
-      "name": "Raijin Arrow",
       "field": "effectAmount",
       "original": 20,
       "value": 25
@@ -6620,14 +7060,6 @@
       "field": "accuracy",
       "original": 10,
       "value": 0
-    },
-    {
-      "table": "items",
-      "id": 412,
-      "name": "Broadhead Arrow",
-      "field": "agilityBonus",
-      "original": 0,
-      "value": -3
     },
     {
       "table": "items",
@@ -6700,14 +7132,6 @@
       "field": "accuracy",
       "original": 10,
       "value": 0
-    },
-    {
-      "table": "items",
-      "id": 414,
-      "name": "Bodkin Arrow",
-      "field": "agilityBonus",
-      "original": 0,
-      "value": -3
     },
     {
       "table": "items",
@@ -6801,14 +7225,6 @@
       "table": "items",
       "id": 419,
       "name": "Ember Arrow",
-      "field": "agilityBonus",
-      "original": 0,
-      "value": 5
-    },
-    {
-      "table": "items",
-      "id": 419,
-      "name": "Ember Arrow",
       "field": "effectAmount",
       "original": 15,
       "value": 20
@@ -6828,14 +7244,6 @@
       "field": "strengthBonus",
       "original": 0,
       "value": -10
-    },
-    {
-      "table": "items",
-      "id": 420,
-      "name": "Freeze Arrow",
-      "field": "agilityBonus",
-      "original": 0,
-      "value": 5
     },
     {
       "table": "items",
@@ -13795,7 +14203,7 @@
       "name": "Army 206 (Story mission 4: Covering the Retreat), Ali Baba",
       "field": "item4",
       "original": 0,
-      "value": 15
+      "value": 13
     },
     {
       "table": "armyUnits",
@@ -13859,7 +14267,7 @@
       "name": "Army 206 (Story mission 4: Covering the Retreat), Pisaro",
       "field": "item4",
       "original": 0,
-      "value": 15
+      "value": 13
     },
     {
       "table": "armyUnits",
@@ -13883,7 +14291,7 @@
       "name": "Army 206 (Story mission 4: Covering the Retreat), Pedro",
       "field": "item3",
       "original": 0,
-      "value": 13
+      "value": 17
     },
     {
       "table": "armyUnits",
@@ -13899,7 +14307,7 @@
       "name": "Army 206 (Story mission 4: Covering the Retreat), Pedro",
       "field": "item4",
       "original": 0,
-      "value": 15
+      "value": 13
     },
     {
       "table": "armyUnits",
@@ -17886,6 +18294,230 @@
       "value": 462
     },
     {
+      "table": "armyUnits",
+      "id": 374004,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 374004,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 374004,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 374004,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374005,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item1",
+      "original": 151,
+      "value": 175
+    },
+    {
+      "table": "armyUnits",
+      "id": 374005,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 374005,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 374005,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 374005,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374006,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item1",
+      "original": 152,
+      "value": 174
+    },
+    {
+      "table": "armyUnits",
+      "id": 374006,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 374006,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 374007,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 374007,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 374007,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 374007,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374008,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 374008,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374009,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2",
+      "original": 461,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 374009,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 374009,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 374009,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 374011,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item1",
+      "original": 4,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 374011,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item4",
+      "original": 0,
+      "value": 13
+    },
+    {
+      "table": "armyUnits",
+      "id": 374011,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 374012,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item1",
+      "original": 193,
+      "value": 196
+    },
+    {
+      "table": "armyUnits",
+      "id": 374012,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 374012,
+      "name": "Army 374 (Quest 5: Children\u0027s Hero), Yam Bandit",
+      "field": "item3",
+      "original": 9,
+      "value": 8
+    },
+    {
       "table": "classes",
       "id": 1,
       "name": "Lord (mounted)",
@@ -20375,11 +21007,43 @@
     },
     {
       "table": "classes",
+      "id": 110,
+      "name": "Friar",
+      "field": "movementType",
+      "original": 12,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 111,
+      "name": "Bishop",
+      "field": "movementType",
+      "original": 12,
+      "value": 11
+    },
+    {
+      "table": "classes",
       "id": 111,
       "name": "Bishop",
       "field": "skill86",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 112,
+      "name": "Priest",
+      "field": "movementType",
+      "original": 12,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 113,
+      "name": "Cleric",
+      "field": "movementType",
+      "original": 12,
+      "value": 11
     },
     {
       "table": "classes",
@@ -20393,6 +21057,14 @@
       "table": "classes",
       "id": 114,
       "name": "Priestess",
+      "field": "movementType",
+      "original": 12,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 114,
+      "name": "Priestess",
       "field": "skill73",
       "original": 1,
       "value": 0
@@ -20401,7 +21073,31 @@
       "table": "classes",
       "id": 114,
       "name": "Priestess",
+      "field": "skill79",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 114,
+      "name": "Priestess",
       "field": "skill86",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 115,
+      "name": "Acolyte",
+      "field": "movementType",
+      "original": 12,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 115,
+      "name": "Acolyte",
+      "field": "skill79",
       "original": 0,
       "value": 1
     },
@@ -20425,7 +21121,23 @@
       "table": "classes",
       "id": 116,
       "name": "Thunder Mage",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 116,
+      "name": "Thunder Mage",
       "field": "skill86",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 117,
+      "name": "Wind Mage",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -20457,6 +21169,14 @@
       "table": "classes",
       "id": 118,
       "name": "Thunder Sage",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 118,
+      "name": "Thunder Sage",
       "field": "skill86",
       "original": 0,
       "value": 1
@@ -20481,6 +21201,14 @@
       "table": "classes",
       "id": 119,
       "name": "Wind Sage",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 119,
+      "name": "Wind Sage",
       "field": "skill86",
       "original": 0,
       "value": 1
@@ -20498,6 +21226,14 @@
       "id": 121,
       "name": "Flame Fencer",
       "field": "skill19",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 121,
+      "name": "Flame Fencer",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -20527,6 +21263,14 @@
     },
     {
       "table": "classes",
+      "id": 122,
+      "name": "War Monk",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 125,
       "name": "Shining Knight (mounted)",
       "field": "skill53",
@@ -20535,6 +21279,14 @@
     },
     {
       "table": "classes",
+      "id": 126,
+      "name": "Shining Knight",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 127,
       "name": "Shining Knight (Paramythis) (mounted)",
       "field": "skill49",
@@ -20564,6 +21316,38 @@
       "field": "skill53",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 128,
+      "name": "Shining Knight (Paramythis)",
+      "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 129,
+      "name": "Raze Monk",
+      "field": "movementType",
+      "original": 12,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 130,
+      "name": "Raze Priest",
+      "field": "movementType",
+      "original": 12,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 131,
+      "name": "Raze Bishop",
+      "field": "movementType",
+      "original": 12,
+      "value": 11
     },
     {
       "table": "classes",
@@ -20649,6 +21433,14 @@
       "table": "classes",
       "id": 135,
       "name": "Raze War Monk",
+      "field": "movementType",
+      "original": 12,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 135,
+      "name": "Raze War Monk",
       "field": "skill43",
       "original": 0,
       "value": 1
@@ -20658,6 +21450,14 @@
       "id": 135,
       "name": "Raze War Monk",
       "field": "skill53",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 135,
+      "name": "Raze War Monk",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -20857,7 +21657,23 @@
       "table": "classes",
       "id": 148,
       "name": "Raze War Monk (2)",
+      "field": "movementType",
+      "original": 10,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 148,
+      "name": "Raze War Monk (2)",
       "field": "skill25",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 148,
+      "name": "Raze War Monk (2)",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -21471,6 +22287,22 @@
     },
     {
       "table": "classes",
+      "id": 232,
+      "name": "Raze Bishop (2)",
+      "field": "movementType",
+      "original": 12,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 233,
+      "name": "Apostle",
+      "field": "movementType",
+      "original": 12,
+      "value": 11
+    },
+    {
+      "table": "classes",
       "id": 233,
       "name": "Apostle",
       "field": "skill22",
@@ -21503,6 +22335,14 @@
     },
     {
       "table": "classes",
+      "id": 233,
+      "name": "Apostle",
+      "field": "skill79",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 234,
       "name": "King",
       "field": "skill78",
@@ -21524,6 +22364,14 @@
       "field": "skill78",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 236,
+      "name": "Raze Monk (Owen)",
+      "field": "movementType",
+      "original": 12,
+      "value": 11
     },
     {
       "table": "classes",
@@ -21572,6 +22420,14 @@
       "field": "skill42",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 244,
+      "name": "Court Priest",
+      "field": "movementType",
+      "original": 12,
+      "value": 11
     },
     {
       "table": "rules",
@@ -21788,6 +22644,14 @@
       "field": "supporterCritical",
       "original": 3,
       "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 116,
+      "name": "Leader avoid for each ally with it",
+      "field": "commanderIIAvoid",
+      "original": 5,
+      "value": 3
     },
     {
       "table": "rules",
@@ -32942,7 +33806,7 @@
     {
       "name": "data3/14/helpmsg.ar:item006",
       "originalSha256": "eee7c9f03d3dec2d768344dd25a40dfd823f676d7ac0f89aa5d5df775d49836e",
-      "glyphs": "NQA4AFAAFgAiACcAHQA="
+      "glyphs": "NQA4AFAAFgAiACcAHQAAgwsAKAAsAC0AUAA8AFAAEgAtACsA"
     },
     {
       "name": "data3/14/helpmsg.ar:item007",
@@ -32992,7 +33856,7 @@
     {
       "name": "data3/14/helpmsg.ar:item017",
       "originalSha256": "086457467d904282969b430175b7a320d0625a22dba4ebf429de7d22e4eb224f",
-      "glyphs": "NAA4AFAAFgAiACcAHQA="
+      "glyphs": "NAA4AFAAFgAiACcAHQAAgwsAKAAsAB4AUAA5AFAAEgAtACsA"
     },
     {
       "name": "data3/14/helpmsg.ar:item018",
@@ -33272,7 +34136,7 @@
     {
       "name": "data3/14/helpmsg.ar:item113",
       "originalSha256": "fffa3c54c5983a5a58aa43c8baea6779ef2dac2e738f5d9412875f0e134b9231",
-      "glyphs": "SgA1ADgAUAAWACIAJwAdAA=="
+      "glyphs": "SgA1ADgAUAAWACIAJwAdAACDCwAoACwAHgBQADwAUAASAC0AKwA="
     },
     {
       "name": "data3/14/helpmsg.ar:item114",
@@ -33282,7 +34146,7 @@
     {
       "name": "data3/14/helpmsg.ar:item116",
       "originalSha256": "85984f7c8f3b17e8b045acd5cb9df5663983a0e72523b192a9e19e1cea00b72b",
-      "glyphs": "SgA1ADgAUAATACEALgAnAB0AHgArAA=="
+      "glyphs": "SgA1ADgAUAATACEALgAnAB0AHgArAACDCwAoACwAHgBQADwAUAASAC0AKwA="
     },
     {
       "name": "data3/14/helpmsg.ar:item117",
@@ -34082,12 +34946,12 @@
     {
       "name": "data3/14/helpmsg.ar:item411",
       "originalSha256": "a8c07de83d9dd23fa4038e2d4275734384a7409752ec4fb67fcd902cf0990d5f",
-      "glyphs": "NQA4AFAAEwAhACcAHQArAD8AUAA4AFAAEgApAB0AAIMLACgALAAeAFAANAA9AFAAEgAtACsA"
+      "glyphs": "NQA4AFAAEwAhACcAHQArAACDCwAoACwAHgBQADQAPQBQABIALQArAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item412",
       "originalSha256": "b438816542086f7b0aac672432ee9824b5cf958d40ebed9ed2e062da0aa8c598",
-      "glyphs": "CAAgACcAKAArAB4AUAAAACsAJgAoACsAAIMLACgALAAeAFAANgBQABIAKQAdAEsAEgAtACsAPwBQADUAPQBQAAcAIgAtAA=="
+      "glyphs": "CAAgACcAKAArAB4AUAAAACsAJgAoACsAAIMLACgALAAeAFAANgBQABIALQArAFAAGgAnAB0AUAA1AD0AUAAHACIALQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item413",
@@ -34097,7 +34961,7 @@
     {
       "name": "data3/14/helpmsg.ar:item414",
       "originalSha256": "364ffc25ffe385c29faee1e372a434d11d50b75decb69197f6948fab4ce16621",
-      "glyphs": "CAAgACcAKAArAB4AUAAsACEAIgAeACUAHQAAgwsAKAAsAB4AUAA2AFAAEgApAB0APwBQADQAPQBQAAcAIgAtAA=="
+      "glyphs": "CAAgACcAKAArAB4AUAAsACEAIgAeACUAHQAAgwsAKAAsAB4AUAA0AD0AUAAHACIALQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item415",
@@ -34107,12 +34971,12 @@
     {
       "name": "data3/14/helpmsg.ar:item419",
       "originalSha256": "82185bdc3327c5266b08ad6be26eefc2e7fdc5653c88619e0fc85894768637dd",
-      "glyphs": "NQA9AFAABQAiACsAHgA/AFAAOABQABIAKQAdAACDCwAoACwAHgBQADQAPQBQABIALQArAA=="
+      "glyphs": "NQA9AFAABQAiACsAHgAAgwsAKAAsAB4AUAA0AD0AUAASAC0AKwA="
     },
     {
       "name": "data3/14/helpmsg.ar:item420",
       "originalSha256": "3b57baa04b3961c9fc4de250484246760599d191363580fc6dcbbf3df4e4c03d",
-      "glyphs": "NQA9AFAAFgAiACcAHQA/AFAAOABQABIAKQAdAACDCwAoACwAHgBQADQAPQBQABIALQArAA=="
+      "glyphs": "NQA9AFAAFgAiACcAHQA/AACDCwAoACwAHgBQADQAPQBQABIALQArAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item421",
