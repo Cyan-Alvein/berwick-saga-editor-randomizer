@@ -9431,6 +9431,302 @@
     },
     {
       "table": "armyUnits",
+      "id": 50020,
+      "name": "Army 050 (Story mission 3: The Three Priests), Agvan",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 50020,
+      "name": "Army 050 (Story mission 3: The Three Priests), Agvan",
+      "field": "hpBonus",
+      "original": 4,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 50020,
+      "name": "Army 050 (Story mission 3: The Three Priests), Agvan",
+      "field": "item1",
+      "original": 48,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 50020,
+      "name": "Army 050 (Story mission 3: The Three Priests), Agvan",
+      "field": "item2",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 50020,
+      "name": "Army 050 (Story mission 3: The Three Priests), Agvan",
+      "field": "item2Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 50020,
+      "name": "Army 050 (Story mission 3: The Three Priests), Agvan",
+      "field": "level",
+      "original": 10,
+      "value": 12
+    },
+    {
+      "table": "armyUnits",
+      "id": 50021,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item2",
+      "original": 401,
+      "value": 418
+    },
+    {
+      "table": "armyUnits",
+      "id": 50022,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item2",
+      "original": 401,
+      "value": 418
+    },
+    {
+      "table": "armyUnits",
+      "id": 50024,
+      "name": "Army 050 (Story mission 3: The Three Priests), Fermat",
+      "field": "item2Uses",
+      "original": 7,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 50024,
+      "name": "Army 050 (Story mission 3: The Three Priests), Fermat",
+      "field": "item4",
+      "original": 0,
+      "value": 614
+    },
+    {
+      "table": "armyUnits",
+      "id": 50025,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 50025,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 50026,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item1",
+      "original": 1,
+      "value": 4
+    },
+    {
+      "table": "armyUnits",
+      "id": 50026,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 50026,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 50026,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 50026,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 50027,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item1",
+      "original": 1,
+      "value": 4
+    },
+    {
+      "table": "armyUnits",
+      "id": 50027,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 50027,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 50028,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item1",
+      "original": 151,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 50028,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 50028,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 50029,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item1",
+      "original": 152,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 50029,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 50029,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 50030,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item1",
+      "original": 150,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 50030,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item1Uses",
+      "original": 49,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 50030,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 50030,
+      "name": "Army 050 (Story mission 3: The Three Priests), Demias Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 51000,
+      "name": "Army 051 (Story mission 3: The Three Priests), Orbel",
+      "field": "item1",
+      "original": 297,
+      "value": 298
+    },
+    {
+      "table": "armyUnits",
+      "id": 51000,
+      "name": "Army 051 (Story mission 3: The Three Priests), Orbel",
+      "field": "item3",
+      "original": 0,
+      "value": 262
+    },
+    {
+      "table": "armyUnits",
+      "id": 51000,
+      "name": "Army 051 (Story mission 3: The Three Priests), Orbel",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 51001,
+      "name": "Army 051 (Story mission 3: The Three Priests), Sakhalin",
+      "field": "item1",
+      "original": 297,
+      "value": 298
+    },
+    {
+      "table": "armyUnits",
+      "id": 51002,
+      "name": "Army 051 (Story mission 3: The Three Priests), Grimm",
+      "field": "item1",
+      "original": 297,
+      "value": 298
+    },
+    {
+      "table": "armyUnits",
+      "id": 51002,
+      "name": "Army 051 (Story mission 3: The Three Priests), Grimm",
+      "field": "item2",
+      "original": 0,
+      "value": 270
+    },
+    {
+      "table": "armyUnits",
+      "id": 51002,
+      "name": "Army 051 (Story mission 3: The Three Priests), Grimm",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
       "id": 90000,
       "name": "Army 090 (Story mission 2: Bandit Suppression), Bengriton",
       "field": "item1",
