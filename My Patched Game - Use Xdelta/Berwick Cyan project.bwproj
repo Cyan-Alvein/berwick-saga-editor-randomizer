@@ -49,14 +49,6 @@
       "table": "items",
       "id": 2,
       "name": "Poison Knife",
-      "field": "accuracy",
-      "original": 30,
-      "value": 40
-    },
-    {
-      "table": "items",
-      "id": 2,
-      "name": "Poison Knife",
       "field": "effect10",
       "original": 1,
       "value": 0
@@ -121,6 +113,14 @@
       "table": "items",
       "id": 3,
       "name": "Kris",
+      "field": "durability",
+      "original": 3,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 3,
+      "name": "Kris",
       "field": "effect10",
       "original": 1,
       "value": 0
@@ -155,7 +155,7 @@
       "name": "Kris",
       "field": "price",
       "original": 2800,
-      "value": 7000
+      "value": 4700
     },
     {
       "table": "items",
@@ -163,7 +163,7 @@
       "name": "Kris",
       "field": "weight",
       "original": 7,
-      "value": 17
+      "value": 15
     },
     {
       "table": "items",
@@ -211,7 +211,7 @@
       "name": "Vespa",
       "field": "price",
       "original": 1200,
-      "value": 1700
+      "value": 1418
     },
     {
       "table": "items",
@@ -220,6 +220,14 @@
       "field": "weight",
       "original": 6,
       "value": 13
+    },
+    {
+      "table": "items",
+      "id": 5,
+      "name": "Crotalus",
+      "field": "durability",
+      "original": 1,
+      "value": 2
     },
     {
       "table": "items",
@@ -243,7 +251,7 @@
       "name": "Crotalus",
       "field": "price",
       "original": 6000,
-      "value": 9000
+      "value": 6400
     },
     {
       "table": "items",
@@ -251,7 +259,7 @@
       "name": "Crotalus",
       "field": "weight",
       "original": 5,
-      "value": 11
+      "value": 7
     },
     {
       "table": "items",
@@ -371,7 +379,7 @@
       "name": "Seax",
       "field": "price",
       "original": 1800,
-      "value": 2200
+      "value": 1630
     },
     {
       "table": "items",
@@ -435,7 +443,7 @@
       "name": "Killer Knife",
       "field": "price",
       "original": 1800,
-      "value": 2700
+      "value": 1850
     },
     {
       "table": "items",
@@ -491,7 +499,7 @@
       "name": "Shieldknife",
       "field": "weight",
       "original": 8,
-      "value": 17
+      "value": 15
     },
     {
       "table": "items",
@@ -531,7 +539,7 @@
       "name": "Thief\u0027s Knife",
       "field": "price",
       "original": 1000,
-      "value": 2200
+      "value": 1200
     },
     {
       "table": "items",
@@ -619,7 +627,7 @@
       "name": "Main Gauche",
       "field": "price",
       "original": 2800,
-      "value": 7000
+      "value": 5000
     },
     {
       "table": "items",
@@ -627,7 +635,7 @@
       "name": "Main Gauche",
       "field": "weight",
       "original": 7,
-      "value": 17
+      "value": 15
     },
     {
       "table": "items",
@@ -636,6 +644,14 @@
       "field": "accuracy",
       "original": 20,
       "value": 30
+    },
+    {
+      "table": "items",
+      "id": 13,
+      "name": "Swordbreaker",
+      "field": "durability",
+      "original": 3,
+      "value": 4
     },
     {
       "table": "items",
@@ -707,7 +723,7 @@
       "name": "Swordbreaker",
       "field": "price",
       "original": 2800,
-      "value": 2200
+      "value": 1630
     },
     {
       "table": "items",
@@ -715,7 +731,7 @@
       "name": "Swordbreaker",
       "field": "weight",
       "original": 8,
-      "value": 15
+      "value": 16
     },
     {
       "table": "items",
@@ -787,7 +803,7 @@
       "name": "Throwing Knife",
       "field": "durability",
       "original": 3,
-      "value": 6
+      "value": 4
     },
     {
       "table": "items",
@@ -907,7 +923,7 @@
       "name": "Air Knife",
       "field": "price",
       "original": 3000,
-      "value": 2200
+      "value": 1630
     },
     {
       "table": "items",
@@ -931,7 +947,7 @@
       "name": "Sleep Knife",
       "field": "accuracy",
       "original": 20,
-      "value": 40
+      "value": 30
     },
     {
       "table": "items",
@@ -987,7 +1003,7 @@
       "name": "Blood Knife",
       "field": "accuracy",
       "original": 40,
-      "value": 30
+      "value": 20
     },
     {
       "table": "items",
@@ -1057,6 +1073,14 @@
       "table": "items",
       "id": 20,
       "name": "Carnwenhau",
+      "field": "durability",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 20,
+      "name": "Carnwenhau",
       "field": "effect10",
       "original": 1,
       "value": 0
@@ -1091,7 +1115,7 @@
       "name": "Carnwenhau",
       "field": "price",
       "original": 5000,
-      "value": 9000
+      "value": 6400
     },
     {
       "table": "items",
@@ -1099,7 +1123,7 @@
       "name": "Carnwenhau",
       "field": "weight",
       "original": 4,
-      "value": 11
+      "value": 7
     },
     {
       "table": "items",
@@ -1185,14 +1209,6 @@
       "table": "items",
       "id": 22,
       "name": "Assassin\u0027s Knife",
-      "field": "durability",
-      "original": 3,
-      "value": 6
-    },
-    {
-      "table": "items",
-      "id": 22,
-      "name": "Assassin\u0027s Knife",
       "field": "effect10",
       "original": 1,
       "value": 0
@@ -1251,7 +1267,7 @@
       "name": "Assassin\u0027s Knife",
       "field": "weight",
       "original": 8,
-      "value": 17
+      "value": 15
     },
     {
       "table": "items",
@@ -1276,6 +1292,22 @@
       "field": "effect47",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 36,
+      "name": "Knight Sword",
+      "field": "accuracy",
+      "original": 60,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 36,
+      "name": "Knight Sword",
+      "field": "durability",
+      "original": 1,
+      "value": 3
     },
     {
       "table": "items",
@@ -1375,6 +1407,22 @@
     },
     {
       "table": "items",
+      "id": 39,
+      "name": "Lady Sword",
+      "field": "price",
+      "original": 2800,
+      "value": 3800
+    },
+    {
+      "table": "items",
+      "id": 39,
+      "name": "Lady Sword",
+      "field": "weight",
+      "original": 5,
+      "value": 3
+    },
+    {
+      "table": "items",
       "id": 40,
       "name": "Altium Sword",
       "field": "effect47",
@@ -1427,15 +1475,7 @@
       "name": "Mithril Sword",
       "field": "price",
       "original": 3000,
-      "value": 4400
-    },
-    {
-      "table": "items",
-      "id": 41,
-      "name": "Mithril Sword",
-      "field": "weight",
-      "original": 5,
-      "value": 7
+      "value": 5400
     },
     {
       "table": "items",
@@ -1475,7 +1515,15 @@
       "name": "Estoc",
       "field": "accuracy",
       "original": 70,
-      "value": 50
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 43,
+      "name": "Estoc",
+      "field": "durability",
+      "original": 1,
+      "value": 3
     },
     {
       "table": "items",
@@ -1507,7 +1555,7 @@
       "name": "Estoc",
       "field": "price",
       "original": 3000,
-      "value": 6000
+      "value": 4500
     },
     {
       "table": "items",
@@ -1585,9 +1633,9 @@
       "table": "items",
       "id": 46,
       "name": "Cutlass",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
+      "field": "durability",
+      "original": 1,
+      "value": 2
     },
     {
       "table": "items",
@@ -1619,7 +1667,15 @@
       "name": "Cutlass",
       "field": "price",
       "original": 4000,
-      "value": 6000
+      "value": 7000
+    },
+    {
+      "table": "items",
+      "id": 46,
+      "name": "Cutlass",
+      "field": "weight",
+      "original": 4,
+      "value": 3
     },
     {
       "table": "items",
@@ -1699,7 +1755,7 @@
       "name": "Bastard Sword",
       "field": "accuracy",
       "original": 70,
-      "value": 50
+      "value": 40
     },
     {
       "table": "items",
@@ -1737,9 +1793,33 @@
       "table": "items",
       "id": 51,
       "name": "Zweihander",
+      "field": "accuracy",
+      "original": 50,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 51,
+      "name": "Zweihander",
+      "field": "durability",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 51,
+      "name": "Zweihander",
       "field": "effect47",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 51,
+      "name": "Zweihander",
+      "field": "price",
+      "original": 5000,
+      "value": 8000
     },
     {
       "table": "items",
@@ -1763,7 +1843,7 @@
       "name": "Brymranger",
       "field": "accuracy",
       "original": 50,
-      "value": 60
+      "value": 30
     },
     {
       "table": "items",
@@ -1771,7 +1851,7 @@
       "name": "Brymranger",
       "field": "durability",
       "original": 0,
-      "value": 1
+      "value": 2
     },
     {
       "table": "items",
@@ -1787,15 +1867,7 @@
       "name": "Brymranger",
       "field": "price",
       "original": 7000,
-      "value": 8000
-    },
-    {
-      "table": "items",
-      "id": 55,
-      "name": "Brymranger",
-      "field": "weight",
-      "original": 13,
-      "value": 11
+      "value": 10000
     },
     {
       "table": "items",
@@ -1825,6 +1897,14 @@
       "table": "items",
       "id": 57,
       "name": "Gram",
+      "field": "accuracy",
+      "original": 80,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 57,
+      "name": "Gram",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -1835,7 +1915,7 @@
       "name": "Gram",
       "field": "might",
       "original": 13,
-      "value": 17
+      "value": 8
     },
     {
       "table": "items",
@@ -1843,7 +1923,7 @@
       "name": "Gram",
       "field": "price",
       "original": 5000,
-      "value": 7000
+      "value": 6000
     },
     {
       "table": "items",
@@ -1961,14 +2041,6 @@
       "table": "items",
       "id": 61,
       "name": "Raze \u00C9toile",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
-    },
-    {
-      "table": "items",
-      "id": 61,
-      "name": "Raze \u00C9toile",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -1987,7 +2059,7 @@
       "name": "Nothung",
       "field": "accuracy",
       "original": 70,
-      "value": 60
+      "value": 80
     },
     {
       "table": "items",
@@ -2027,7 +2099,7 @@
       "name": "Nothung",
       "field": "price",
       "original": 8000,
-      "value": 7000
+      "value": 6400
     },
     {
       "table": "items",
@@ -2097,9 +2169,9 @@
       "table": "items",
       "id": 66,
       "name": "Cutlass\u002B",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
+      "field": "durability",
+      "original": 1,
+      "value": 2
     },
     {
       "table": "items",
@@ -2123,7 +2195,7 @@
       "name": "Cutlass\u002B",
       "field": "price",
       "original": 5000,
-      "value": 7000
+      "value": 8000
     },
     {
       "table": "items",
@@ -2241,9 +2313,25 @@
       "table": "items",
       "id": 71,
       "name": "Scimitar\u002B",
+      "field": "accuracy",
+      "original": 60,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 71,
+      "name": "Scimitar\u002B",
       "field": "effect47",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 71,
+      "name": "Scimitar\u002B",
+      "field": "might",
+      "original": 9,
+      "value": 4
     },
     {
       "table": "items",
@@ -2409,6 +2497,14 @@
       "table": "items",
       "id": 90,
       "name": "Colichemarde",
+      "field": "durability",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 90,
+      "name": "Colichemarde",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -2449,6 +2545,14 @@
       "table": "items",
       "id": 91,
       "name": "Grimhild",
+      "field": "might",
+      "original": 8,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 91,
+      "name": "Grimhild",
       "field": "price",
       "original": 5000,
       "value": 6000
@@ -2465,9 +2569,9 @@
       "table": "items",
       "id": 92,
       "name": "Harperia",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
+      "field": "durability",
+      "original": 1,
+      "value": 2
     },
     {
       "table": "items",
@@ -2491,7 +2595,7 @@
       "name": "Harperia",
       "field": "price",
       "original": 5000,
-      "value": 7000
+      "value": 8000
     },
     {
       "table": "items",
@@ -2705,6 +2809,22 @@
       "table": "items",
       "id": 103,
       "name": "Mithril Spear",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 103,
+      "name": "Mithril Spear",
+      "field": "durability",
+      "original": 3,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 103,
+      "name": "Mithril Spear",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -2723,7 +2843,7 @@
       "name": "Mithril Spear",
       "field": "price",
       "original": 3000,
-      "value": 4400
+      "value": 5000
     },
     {
       "table": "items",
@@ -2731,7 +2851,7 @@
       "name": "Mithril Spear",
       "field": "weight",
       "original": 6,
-      "value": 9
+      "value": 7
     },
     {
       "table": "items",
@@ -2817,14 +2937,6 @@
       "table": "items",
       "id": 109,
       "name": "Fauchard",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
-    },
-    {
-      "table": "items",
-      "id": 109,
-      "name": "Fauchard",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -2843,7 +2955,7 @@
       "name": "Fauchard",
       "field": "price",
       "original": 4000,
-      "value": 5000
+      "value": 7000
     },
     {
       "table": "items",
@@ -2987,7 +3099,7 @@
       "name": "Swift Spear",
       "field": "accuracy",
       "original": 50,
-      "value": 60
+      "value": 40
     },
     {
       "table": "items",
@@ -3035,7 +3147,7 @@
       "name": "Swift Spear",
       "field": "price",
       "original": 5000,
-      "value": 6000
+      "value": 5600
     },
     {
       "table": "items",
@@ -3249,9 +3361,25 @@
       "table": "items",
       "id": 120,
       "name": "Pitchfork",
+      "field": "might",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 120,
+      "name": "Pitchfork",
       "field": "price",
       "original": 1000,
-      "value": 600
+      "value": 800
+    },
+    {
+      "table": "items",
+      "id": 120,
+      "name": "Pitchfork",
+      "field": "weight",
+      "original": 6,
+      "value": 7
     },
     {
       "table": "items",
@@ -3401,9 +3529,17 @@
       "table": "items",
       "id": 125,
       "name": "Gore Fork",
+      "field": "accuracy",
+      "original": 60,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 125,
+      "name": "Gore Fork",
       "field": "durability",
       "original": 3,
-      "value": 2
+      "value": 4
     },
     {
       "table": "items",
@@ -3435,7 +3571,7 @@
       "name": "Gore Fork",
       "field": "price",
       "original": 1600,
-      "value": 1700
+      "value": 2000
     },
     {
       "table": "items",
@@ -3465,9 +3601,33 @@
       "table": "items",
       "id": 127,
       "name": "Prototype Spear",
-      "field": "weight",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 127,
+      "name": "Prototype Spear",
+      "field": "level",
       "original": 6,
       "value": 8
+    },
+    {
+      "table": "items",
+      "id": 127,
+      "name": "Prototype Spear",
+      "field": "price",
+      "original": 2500,
+      "value": 3500
+    },
+    {
+      "table": "items",
+      "id": 127,
+      "name": "Prototype Spear",
+      "field": "weight",
+      "original": 6,
+      "value": 5
     },
     {
       "table": "items",
@@ -3691,7 +3851,15 @@
       "name": "Tomahawk",
       "field": "accuracy",
       "original": 60,
-      "value": 70
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 148,
+      "name": "Tomahawk",
+      "field": "durability",
+      "original": 3,
+      "value": 4
     },
     {
       "table": "items",
@@ -3707,7 +3875,15 @@
       "name": "Tomahawk",
       "field": "price",
       "original": 2500,
-      "value": 2750
+      "value": 3450
+    },
+    {
+      "table": "items",
+      "id": 148,
+      "name": "Tomahawk",
+      "field": "weight",
+      "original": 9,
+      "value": 7
     },
     {
       "table": "items",
@@ -3716,6 +3892,14 @@
       "field": "accuracy",
       "original": 50,
       "value": 60
+    },
+    {
+      "table": "items",
+      "id": 149,
+      "name": "Bolt Axe",
+      "field": "level",
+      "original": 8,
+      "value": 12
     },
     {
       "table": "items",
@@ -3907,7 +4091,7 @@
       "name": "Mithril Axe",
       "field": "accuracy",
       "original": 60,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -3923,15 +4107,7 @@
       "name": "Mithril Axe",
       "field": "price",
       "original": 1750,
-      "value": 3000
-    },
-    {
-      "table": "items",
-      "id": 157,
-      "name": "Mithril Axe",
-      "field": "weight",
-      "original": 6,
-      "value": 8
+      "value": 4000
     },
     {
       "table": "items",
@@ -3939,7 +4115,7 @@
       "name": "Poleax",
       "field": "accuracy",
       "original": 60,
-      "value": 50
+      "value": 30
     },
     {
       "table": "items",
@@ -4023,6 +4199,22 @@
     },
     {
       "table": "items",
+      "id": 160,
+      "name": "Breaker Axe",
+      "field": "might",
+      "original": 14,
+      "value": 18
+    },
+    {
+      "table": "items",
+      "id": 160,
+      "name": "Breaker Axe",
+      "field": "weight",
+      "original": 8,
+      "value": 10
+    },
+    {
+      "table": "items",
       "id": 161,
       "name": "Greataxe",
       "field": "accuracy",
@@ -4035,7 +4227,15 @@
       "name": "K\u00F6nigswolf",
       "field": "accuracy",
       "original": 60,
-      "value": 70
+      "value": 30
+    },
+    {
+      "table": "items",
+      "id": 162,
+      "name": "K\u00F6nigswolf",
+      "field": "durability",
+      "original": 2,
+      "value": 3
     },
     {
       "table": "items",
@@ -4043,7 +4243,7 @@
       "name": "K\u00F6nigswolf",
       "field": "might",
       "original": 14,
-      "value": 18
+      "value": 26
     },
     {
       "table": "items",
@@ -4051,7 +4251,15 @@
       "name": "K\u00F6nigswolf",
       "field": "price",
       "original": 6000,
-      "value": 10000
+      "value": 8000
+    },
+    {
+      "table": "items",
+      "id": 162,
+      "name": "K\u00F6nigswolf",
+      "field": "weight",
+      "original": 5,
+      "value": 13
     },
     {
       "table": "items",
@@ -4183,11 +4391,19 @@
     },
     {
       "table": "items",
+      "id": 168,
+      "name": "Crooked Axe",
+      "field": "level",
+      "original": 1,
+      "value": 12
+    },
+    {
+      "table": "items",
       "id": 169,
       "name": "Bhuj",
-      "field": "accuracy",
-      "original": 40,
-      "value": 60
+      "field": "durability",
+      "original": 2,
+      "value": 3
     },
     {
       "table": "items",
@@ -4195,7 +4411,7 @@
       "name": "Bhuj",
       "field": "price",
       "original": 6000,
-      "value": 7000
+      "value": 9000
     },
     {
       "table": "items",
@@ -4203,7 +4419,7 @@
       "name": "Bhuj",
       "field": "weight",
       "original": 14,
-      "value": 11
+      "value": 13
     },
     {
       "table": "items",
@@ -4435,7 +4651,7 @@
       "name": "Tabarzin",
       "field": "accuracy",
       "original": 60,
-      "value": 80
+      "value": 70
     },
     {
       "table": "items",
@@ -4459,7 +4675,7 @@
       "name": "Tabarzin",
       "field": "price",
       "original": 4000,
-      "value": 7000
+      "value": 6500
     },
     {
       "table": "items",
@@ -4481,9 +4697,9 @@
       "table": "items",
       "id": 189,
       "name": "Mj\u00F6llnir",
-      "field": "level",
-      "original": 1,
-      "value": 16
+      "field": "price",
+      "original": 5000,
+      "value": 4600
     },
     {
       "table": "items",
@@ -4587,7 +4803,7 @@
       "name": "Pascanion",
       "field": "price",
       "original": 12000,
-      "value": 6000
+      "value": 7000
     },
     {
       "table": "items",
@@ -4681,8 +4897,24 @@
       "table": "items",
       "id": 206,
       "name": "Swift Bow",
+      "field": "accuracy",
+      "original": 50,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 206,
+      "name": "Swift Bow",
       "field": "additionalStrikes",
       "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 206,
+      "name": "Swift Bow",
+      "field": "durability",
+      "original": 5,
       "value": 1
     },
     {
@@ -4695,11 +4927,91 @@
     },
     {
       "table": "items",
+      "id": 206,
+      "name": "Swift Bow",
+      "field": "weight",
+      "original": 6,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 207,
+      "name": "Apollyon",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 207,
+      "name": "Apollyon",
+      "field": "durability",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 207,
+      "name": "Apollyon",
+      "field": "level",
+      "original": 8,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 207,
+      "name": "Apollyon",
+      "field": "might",
+      "original": 5,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 207,
+      "name": "Apollyon",
+      "field": "price",
+      "original": 2600,
+      "value": 3700
+    },
+    {
+      "table": "items",
+      "id": 207,
+      "name": "Apollyon",
+      "field": "weight",
+      "original": 5,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 208,
+      "name": "Triple-Fire Bow",
+      "field": "accuracy",
+      "original": 50,
+      "value": 30
+    },
+    {
+      "table": "items",
       "id": 208,
       "name": "Triple-Fire Bow",
       "field": "durability",
       "original": 6,
-      "value": 1
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 208,
+      "name": "Triple-Fire Bow",
+      "field": "level",
+      "original": 4,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 208,
+      "name": "Triple-Fire Bow",
+      "field": "weight",
+      "original": 7,
+      "value": 5
     },
     {
       "table": "items",
@@ -4723,7 +5035,7 @@
       "name": "Pascanion (2)",
       "field": "price",
       "original": 12000,
-      "value": 6000
+      "value": 7000
     },
     {
       "table": "items",
@@ -4867,7 +5179,15 @@
       "name": "Brave Crossbow",
       "field": "accuracy",
       "original": 70,
-      "value": 50
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 221,
+      "name": "Brave Crossbow",
+      "field": "durability",
+      "original": 1,
+      "value": 3
     },
     {
       "table": "items",
@@ -4907,7 +5227,15 @@
       "name": "Chu-ko-nu",
       "field": "accuracy",
       "original": 70,
-      "value": 50
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 222,
+      "name": "Chu-ko-nu",
+      "field": "durability",
+      "original": 0,
+      "value": 3
     },
     {
       "table": "items",
@@ -4931,7 +5259,7 @@
       "name": "Chu-ko-nu",
       "field": "price",
       "original": 3000,
-      "value": 5000
+      "value": 5400
     },
     {
       "table": "items",
@@ -4947,7 +5275,15 @@
       "name": "Rapid Crossbow",
       "field": "accuracy",
       "original": 80,
-      "value": 50
+      "value": 30
+    },
+    {
+      "table": "items",
+      "id": 223,
+      "name": "Rapid Crossbow",
+      "field": "durability",
+      "original": 0,
+      "value": 2
     },
     {
       "table": "items",
@@ -4963,7 +5299,7 @@
       "name": "Rapid Crossbow",
       "field": "price",
       "original": 5000,
-      "value": 7000
+      "value": 8600
     },
     {
       "table": "items",
@@ -5155,7 +5491,7 @@
       "name": "Hawkeye",
       "field": "accuracy",
       "original": 70,
-      "value": 60
+      "value": 50
     },
     {
       "table": "items",
@@ -5423,6 +5759,14 @@
     },
     {
       "table": "items",
+      "id": 253,
+      "name": "Fire",
+      "field": "might",
+      "original": 15,
+      "value": 8
+    },
+    {
+      "table": "items",
       "id": 254,
       "name": "Hellfire",
       "field": "effect86",
@@ -5433,9 +5777,41 @@
       "table": "items",
       "id": 254,
       "name": "Hellfire",
+      "field": "effectAmount",
+      "original": 12,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 254,
+      "name": "Hellfire",
       "field": "might",
       "original": 20,
-      "value": 22
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 254,
+      "name": "Hellfire",
+      "field": "price",
+      "original": 2100,
+      "value": 2000
+    },
+    {
+      "table": "items",
+      "id": 254,
+      "name": "Hellfire",
+      "field": "uses",
+      "original": 14,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 255,
+      "name": "Earthblaze",
+      "field": "effectAmount",
+      "original": 12,
+      "value": 16
     },
     {
       "table": "items",
@@ -5443,7 +5819,15 @@
       "name": "Earthblaze",
       "field": "might",
       "original": 20,
-      "value": 22
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 255,
+      "name": "Earthblaze",
+      "field": "price",
+      "original": 5400,
+      "value": 2000
     },
     {
       "table": "items",
@@ -5457,9 +5841,89 @@
       "table": "items",
       "id": 256,
       "name": "Pallas Leia",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 256,
+      "name": "Pallas Leia",
+      "field": "effect20",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 256,
+      "name": "Pallas Leia",
+      "field": "effectAmount",
+      "original": 16,
+      "value": 24
+    },
+    {
+      "table": "items",
+      "id": 256,
+      "name": "Pallas Leia",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 256,
+      "name": "Pallas Leia",
       "field": "might",
       "original": 25,
-      "value": 30
+      "value": 24
+    },
+    {
+      "table": "items",
+      "id": 256,
+      "name": "Pallas Leia",
+      "field": "price",
+      "original": 8000,
+      "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 256,
+      "name": "Pallas Leia",
+      "field": "uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 257,
+      "name": "Flametongue",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 24
+    },
+    {
+      "table": "items",
+      "id": 257,
+      "name": "Flametongue",
+      "field": "effectKind",
+      "original": 0,
+      "value": 121
+    },
+    {
+      "table": "items",
+      "id": 258,
+      "name": "Blazetongue",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 24
+    },
+    {
+      "table": "items",
+      "id": 258,
+      "name": "Blazetongue",
+      "field": "effectKind",
+      "original": 0,
+      "value": 121
     },
     {
       "table": "items",
@@ -5471,11 +5935,83 @@
     },
     {
       "table": "items",
+      "id": 261,
+      "name": "Thunder",
+      "field": "level",
+      "original": 2,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 261,
+      "name": "Thunder",
+      "field": "might",
+      "original": 15,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 261,
+      "name": "Thunder",
+      "field": "price",
+      "original": 1500,
+      "value": 1000
+    },
+    {
+      "table": "items",
+      "id": 262,
+      "name": "Lightning",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 262,
+      "name": "Lightning",
+      "field": "effectKind",
+      "original": 0,
+      "value": 121
+    },
+    {
+      "table": "items",
       "id": 262,
       "name": "Lightning",
       "field": "might",
       "original": 20,
-      "value": 22
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 262,
+      "name": "Lightning",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 262,
+      "name": "Lightning",
+      "field": "price",
+      "original": 3000,
+      "value": 2000
+    },
+    {
+      "table": "items",
+      "id": 262,
+      "name": "Lightning",
+      "field": "uses",
+      "original": 15,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 263,
+      "name": "Dire Thunder",
+      "field": "accuracy",
+      "original": 60,
+      "value": 50
     },
     {
       "table": "items",
@@ -5495,11 +6031,99 @@
     },
     {
       "table": "items",
+      "id": 263,
+      "name": "Dire Thunder",
+      "field": "might",
+      "original": 15,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 263,
+      "name": "Dire Thunder",
+      "field": "price",
+      "original": 4500,
+      "value": 2000
+    },
+    {
+      "table": "items",
+      "id": 263,
+      "name": "Dire Thunder",
+      "field": "uses",
+      "original": 30,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 264,
+      "name": "Pallas Serenia",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 264,
+      "name": "Pallas Serenia",
+      "field": "effectAmount",
+      "original": 16,
+      "value": 24
+    },
+    {
+      "table": "items",
+      "id": 264,
+      "name": "Pallas Serenia",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
       "id": 264,
       "name": "Pallas Serenia",
       "field": "might",
       "original": 25,
-      "value": 30
+      "value": 24
+    },
+    {
+      "table": "items",
+      "id": 264,
+      "name": "Pallas Serenia",
+      "field": "price",
+      "original": 8000,
+      "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 264,
+      "name": "Pallas Serenia",
+      "field": "uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 267,
+      "name": "Stormtongue",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 24
+    },
+    {
+      "table": "items",
+      "id": 267,
+      "name": "Stormtongue",
+      "field": "effectKind",
+      "original": 0,
+      "value": 121
+    },
+    {
+      "table": "items",
+      "id": 269,
+      "name": "Airblade",
+      "field": "accuracy",
+      "original": 60,
+      "value": 50
     },
     {
       "table": "items",
@@ -5513,9 +6137,33 @@
       "table": "items",
       "id": 269,
       "name": "Airblade",
+      "field": "effectAmount",
+      "original": 8,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 269,
+      "name": "Airblade",
       "field": "might",
       "original": 8,
-      "value": 7
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 269,
+      "name": "Airblade",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 269,
+      "name": "Airblade",
+      "field": "price",
+      "original": 1200,
+      "value": 1000
     },
     {
       "table": "items",
@@ -5523,7 +6171,71 @@
       "name": "Blizzard",
       "field": "might",
       "original": 20,
-      "value": 22
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 270,
+      "name": "Blizzard",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 270,
+      "name": "Blizzard",
+      "field": "price",
+      "original": 4500,
+      "value": 2000
+    },
+    {
+      "table": "items",
+      "id": 270,
+      "name": "Blizzard",
+      "field": "uses",
+      "original": 15,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 271,
+      "name": "Pallas Riana",
+      "field": "accuracy",
+      "original": 60,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 271,
+      "name": "Pallas Riana",
+      "field": "effectAmount",
+      "original": 8,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 271,
+      "name": "Pallas Riana",
+      "field": "might",
+      "original": 7,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 271,
+      "name": "Pallas Riana",
+      "field": "uses",
+      "original": 40,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 272,
+      "name": "Windstorm",
+      "field": "accuracy",
+      "original": 60,
+      "value": 40
     },
     {
       "table": "items",
@@ -5535,11 +6247,67 @@
     },
     {
       "table": "items",
+      "id": 272,
+      "name": "Windstorm",
+      "field": "effectAmount",
+      "original": 8,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 272,
+      "name": "Windstorm",
+      "field": "might",
+      "original": 7,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 272,
+      "name": "Windstorm",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 275,
+      "name": "Sandstorm",
+      "field": "might",
+      "original": 19,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 277,
+      "name": "Scylla",
+      "field": "might",
+      "original": 3,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 278,
+      "name": "Nosferatu",
+      "field": "accuracy",
+      "original": 60,
+      "value": 50
+    },
+    {
+      "table": "items",
       "id": 278,
       "name": "Nosferatu",
       "field": "might",
       "original": 10,
-      "value": 11
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 279,
+      "name": "Tumahann",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
     },
     {
       "table": "items",
@@ -5547,7 +6315,7 @@
       "name": "Tumahann",
       "field": "might",
       "original": 25,
-      "value": 30
+      "value": 32
     },
     {
       "table": "items",
@@ -5559,11 +6327,43 @@
     },
     {
       "table": "items",
+      "id": 280,
+      "name": "Swarm",
+      "field": "might",
+      "original": 15,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 282,
+      "name": "Kishar\u0027s Wrath",
+      "field": "accuracy",
+      "original": 60,
+      "value": 50
+    },
+    {
+      "table": "items",
       "id": 282,
       "name": "Kishar\u0027s Wrath",
       "field": "might",
       "original": 20,
-      "value": 22
+      "value": 24
+    },
+    {
+      "table": "items",
+      "id": 283,
+      "name": "Wormwood",
+      "field": "accuracy",
+      "original": 60,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 283,
+      "name": "Wormwood",
+      "field": "might",
+      "original": 15,
+      "value": 16
     },
     {
       "table": "items",
@@ -5596,6 +6396,14 @@
       "field": "uses",
       "original": 5,
       "value": 30
+    },
+    {
+      "table": "items",
+      "id": 288,
+      "name": "Nosferatu\u002B",
+      "field": "accuracy",
+      "original": 60,
+      "value": 50
     },
     {
       "table": "items",
@@ -5681,9 +6489,25 @@
       "table": "items",
       "id": 306,
       "name": "Holy",
+      "field": "accuracy",
+      "original": 60,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 306,
+      "name": "Holy",
       "field": "effect86",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 306,
+      "name": "Holy",
+      "field": "might",
+      "original": 15,
+      "value": 8
     },
     {
       "table": "items",
@@ -5699,7 +6523,23 @@
       "name": "Starlight",
       "field": "might",
       "original": 25,
-      "value": 30
+      "value": 32
+    },
+    {
+      "table": "items",
+      "id": 310,
+      "name": "Starlight",
+      "field": "price",
+      "original": 8000,
+      "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 310,
+      "name": "Starlight",
+      "field": "uses",
+      "original": 10,
+      "value": 20
     },
     {
       "table": "items",
@@ -6089,9 +6929,25 @@
       "table": "items",
       "id": 334,
       "name": "Mithril Shield",
+      "field": "price",
+      "original": 9000,
+      "value": 10000
+    },
+    {
+      "table": "items",
+      "id": 334,
+      "name": "Mithril Shield",
       "field": "thunderResist",
       "original": 5,
       "value": 6
+    },
+    {
+      "table": "items",
+      "id": 334,
+      "name": "Mithril Shield",
+      "field": "weight",
+      "original": 3,
+      "value": 1
     },
     {
       "table": "items",
@@ -6129,9 +6985,25 @@
       "table": "items",
       "id": 335,
       "name": "Lady Shield",
+      "field": "price",
+      "original": 5000,
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 335,
+      "name": "Lady Shield",
       "field": "thunderResist",
       "original": 5,
       "value": 6
+    },
+    {
+      "table": "items",
+      "id": 335,
+      "name": "Lady Shield",
+      "field": "weight",
+      "original": 3,
+      "value": 1
     },
     {
       "table": "items",
@@ -6228,6 +7100,14 @@
       "field": "thunderResist",
       "original": 4,
       "value": 10
+    },
+    {
+      "table": "items",
+      "id": 337,
+      "name": "Shining Shield",
+      "field": "weight",
+      "original": 7,
+      "value": 5
     },
     {
       "table": "items",
@@ -6467,7 +7347,7 @@
       "name": "Leather SShd",
       "field": "darkResist",
       "original": 1,
-      "value": 2
+      "value": 3
     },
     {
       "table": "items",
@@ -6475,7 +7355,7 @@
       "name": "Leather SShd",
       "field": "fireResist",
       "original": 1,
-      "value": 2
+      "value": 3
     },
     {
       "table": "items",
@@ -6483,7 +7363,23 @@
       "name": "Leather SShd",
       "field": "holyResist",
       "original": 1,
-      "value": 2
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 347,
+      "name": "Leather SShd",
+      "field": "might",
+      "original": 2,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 347,
+      "name": "Leather SShd",
+      "field": "price",
+      "original": 540,
+      "value": 1000
     },
     {
       "table": "items",
@@ -6491,7 +7387,7 @@
       "name": "Leather SShd",
       "field": "thunderResist",
       "original": 1,
-      "value": 2
+      "value": 3
     },
     {
       "table": "items",
@@ -6499,7 +7395,7 @@
       "name": "Leather SShd",
       "field": "windResist",
       "original": 1,
-      "value": 2
+      "value": 3
     },
     {
       "table": "items",
@@ -6593,6 +7489,14 @@
       "table": "items",
       "id": 349,
       "name": "Vollenden",
+      "field": "weight",
+      "original": 7,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 349,
+      "name": "Vollenden",
       "field": "windResist",
       "original": 4,
       "value": 30
@@ -6625,9 +7529,33 @@
       "table": "items",
       "id": 350,
       "name": "Prototype SShd",
+      "field": "might",
+      "original": 10,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 350,
+      "name": "Prototype SShd",
+      "field": "price",
+      "original": 3000,
+      "value": 4000
+    },
+    {
+      "table": "items",
+      "id": 350,
+      "name": "Prototype SShd",
       "field": "thunderResist",
       "original": 5,
       "value": 6
+    },
+    {
+      "table": "items",
+      "id": 350,
+      "name": "Prototype SShd",
+      "field": "weight",
+      "original": 3,
+      "value": 1
     },
     {
       "table": "items",
@@ -6675,7 +7603,7 @@
       "name": "Imp. Soldier MShd",
       "field": "price",
       "original": 500,
-      "value": 1700
+      "value": 1300
     },
     {
       "table": "items",
@@ -6684,6 +7612,14 @@
       "field": "level",
       "original": 5,
       "value": 8
+    },
+    {
+      "table": "items",
+      "id": 355,
+      "name": "Kiteshield",
+      "field": "price",
+      "original": 3000,
+      "value": 4700
     },
     {
       "table": "items",
@@ -6703,11 +7639,67 @@
     },
     {
       "table": "items",
+      "id": 357,
+      "name": "Knight Shield",
+      "field": "price",
+      "original": 8000,
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 358,
+      "name": "(Lady MShd)",
+      "field": "price",
+      "original": 9000,
+      "value": 8000
+    },
+    {
+      "table": "items",
+      "id": 358,
+      "name": "(Lady MShd)",
+      "field": "weight",
+      "original": 7,
+      "value": 5
+    },
+    {
+      "table": "items",
       "id": 359,
       "name": "Limit Shield",
       "field": "level",
       "original": 15,
       "value": 10
+    },
+    {
+      "table": "items",
+      "id": 359,
+      "name": "Limit Shield",
+      "field": "weight",
+      "original": 7,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 360,
+      "name": "Paladin Shield",
+      "field": "durability",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 360,
+      "name": "Paladin Shield",
+      "field": "price",
+      "original": 16000,
+      "value": 8000
+    },
+    {
+      "table": "items",
+      "id": 360,
+      "name": "Paladin Shield",
+      "field": "weight",
+      "original": 7,
+      "value": 5
     },
     {
       "table": "items",
@@ -6753,6 +7745,14 @@
       "table": "items",
       "id": 361,
       "name": "Wyrmskin Shield",
+      "field": "price",
+      "original": 17000,
+      "value": 12000
+    },
+    {
+      "table": "items",
+      "id": 361,
+      "name": "Wyrmskin Shield",
       "field": "thunderResist",
       "original": 10,
       "value": 30
@@ -6761,9 +7761,81 @@
       "table": "items",
       "id": 361,
       "name": "Wyrmskin Shield",
+      "field": "weight",
+      "original": 5,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 361,
+      "name": "Wyrmskin Shield",
       "field": "windResist",
       "original": 10,
       "value": 30
+    },
+    {
+      "table": "items",
+      "id": 362,
+      "name": "Black Shield",
+      "field": "durability",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 362,
+      "name": "Black Shield",
+      "field": "price",
+      "original": 16000,
+      "value": 8000
+    },
+    {
+      "table": "items",
+      "id": 362,
+      "name": "Black Shield",
+      "field": "weight",
+      "original": 9,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 363,
+      "name": "Blazing Shield",
+      "field": "price",
+      "original": 7000,
+      "value": 5600
+    },
+    {
+      "table": "items",
+      "id": 364,
+      "name": "Gale Shield",
+      "field": "price",
+      "original": 7000,
+      "value": 5600
+    },
+    {
+      "table": "items",
+      "id": 365,
+      "name": "Lightning Shield",
+      "field": "price",
+      "original": 7000,
+      "value": 5600
+    },
+    {
+      "table": "items",
+      "id": 366,
+      "name": "Radiant Shield",
+      "field": "price",
+      "original": 7000,
+      "value": 5600
+    },
+    {
+      "table": "items",
+      "id": 367,
+      "name": "Shadow Shield",
+      "field": "price",
+      "original": 7000,
+      "value": 5600
     },
     {
       "table": "items",
@@ -6779,7 +7851,7 @@
       "name": "Imp. Soldier MShd\u002B",
       "field": "price",
       "original": 1000,
-      "value": 3000
+      "value": 2000
     },
     {
       "table": "items",
@@ -6788,6 +7860,14 @@
       "field": "level",
       "original": 1,
       "value": 4
+    },
+    {
+      "table": "items",
+      "id": 369,
+      "name": "Leather MShd",
+      "field": "price",
+      "original": 1700,
+      "value": 1600
     },
     {
       "table": "items",
@@ -6803,7 +7883,7 @@
       "name": "Imp. Officer MShd",
       "field": "price",
       "original": 1000,
-      "value": 4000
+      "value": 3000
     },
     {
       "table": "items",
@@ -6819,7 +7899,7 @@
       "name": "Imp. Knight MShd",
       "field": "price",
       "original": 1500,
-      "value": 5000
+      "value": 4000
     },
     {
       "table": "items",
@@ -6843,7 +7923,7 @@
       "name": "Hestia",
       "field": "price",
       "original": 16000,
-      "value": 17000
+      "value": 14000
     },
     {
       "table": "items",
@@ -6855,6 +7935,54 @@
     },
     {
       "table": "items",
+      "id": 377,
+      "name": "Verian LShd",
+      "field": "price",
+      "original": 3000,
+      "value": 2400
+    },
+    {
+      "table": "items",
+      "id": 378,
+      "name": "Imp. Soldier LShd",
+      "field": "price",
+      "original": 3000,
+      "value": 2400
+    },
+    {
+      "table": "items",
+      "id": 379,
+      "name": "Wide Shield",
+      "field": "price",
+      "original": 4500,
+      "value": 3500
+    },
+    {
+      "table": "items",
+      "id": 380,
+      "name": "Iron Shield",
+      "field": "price",
+      "original": 9000,
+      "value": 7000
+    },
+    {
+      "table": "items",
+      "id": 382,
+      "name": "Leather LShd",
+      "field": "price",
+      "original": 3000,
+      "value": 2400
+    },
+    {
+      "table": "items",
+      "id": 383,
+      "name": "Greatshield",
+      "field": "price",
+      "original": 11000,
+      "value": 9000
+    },
+    {
+      "table": "items",
       "id": 384,
       "name": "General Shield",
       "field": "effect16",
@@ -6871,6 +7999,46 @@
     },
     {
       "table": "items",
+      "id": 384,
+      "name": "General Shield",
+      "field": "price",
+      "original": 23000,
+      "value": 12000
+    },
+    {
+      "table": "items",
+      "id": 384,
+      "name": "General Shield",
+      "field": "weight",
+      "original": 9,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 385,
+      "name": "Kojin Shield",
+      "field": "price",
+      "original": 10000,
+      "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 386,
+      "name": "Fujin Shield",
+      "field": "price",
+      "original": 10000,
+      "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 387,
+      "name": "Raijin Shield",
+      "field": "price",
+      "original": 10000,
+      "value": 5000
+    },
+    {
+      "table": "items",
       "id": 388,
       "name": "Amaterasu Shield",
       "field": "effect16",
@@ -6884,6 +8052,38 @@
       "field": "effect17",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 388,
+      "name": "Amaterasu Shield",
+      "field": "price",
+      "original": 23000,
+      "value": 12000
+    },
+    {
+      "table": "items",
+      "id": 390,
+      "name": "Imp. Soldier LShd\u002B",
+      "field": "price",
+      "original": 4500,
+      "value": 3500
+    },
+    {
+      "table": "items",
+      "id": 391,
+      "name": "Imp. Officer LShd",
+      "field": "price",
+      "original": 6000,
+      "value": 4700
+    },
+    {
+      "table": "items",
+      "id": 392,
+      "name": "Imp. Knight LShd",
+      "field": "price",
+      "original": 7500,
+      "value": 5800
     },
     {
       "table": "items",
@@ -6891,7 +8091,7 @@
       "name": "Wooden Arrow",
       "field": "might",
       "original": 1,
-      "value": 4
+      "value": 6
     },
     {
       "table": "items",
@@ -6899,7 +8099,7 @@
       "name": "Wooden Arrow",
       "field": "price",
       "original": 100,
-      "value": 400
+      "value": 600
     },
     {
       "table": "items",
@@ -7195,7 +8395,15 @@
       "name": "Standard Bolt",
       "field": "price",
       "original": 2000,
-      "value": 2400
+      "value": 2500
+    },
+    {
+      "table": "items",
+      "id": 417,
+      "name": "Old Bolt",
+      "field": "might",
+      "original": 20,
+      "value": 17
     },
     {
       "table": "items",
@@ -7203,7 +8411,7 @@
       "name": "Old Bolt",
       "field": "price",
       "original": 800,
-      "value": 1600
+      "value": 1700
     },
     {
       "table": "items",
@@ -7316,6 +8524,22 @@
       "field": "price",
       "original": 500,
       "value": 800
+    },
+    {
+      "table": "items",
+      "id": 425,
+      "name": "New-Type Bolt",
+      "field": "might",
+      "original": 30,
+      "value": 33
+    },
+    {
+      "table": "items",
+      "id": 425,
+      "name": "New-Type Bolt",
+      "field": "price",
+      "original": 2200,
+      "value": 3300
     },
     {
       "table": "items",
@@ -9228,6 +10452,14 @@
       "field": "strengthBonus",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 150,
+      "name": "Owen",
+      "field": "fireLevel",
+      "original": 210,
+      "value": 310
     },
     {
       "table": "characters",
@@ -11172,6 +12404,30 @@
       "field": "item2Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 91005,
+      "name": "Army 091, Zalius",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 91005,
+      "name": "Army 091, Zalius",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 91005,
+      "name": "Army 091, Zalius",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -13971,7 +15227,7 @@
       "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
       "field": "item1",
       "original": 145,
-      "value": 149
+      "value": 175
     },
     {
       "table": "armyUnits",
@@ -18521,9 +19777,25 @@
       "table": "classes",
       "id": 1,
       "name": "Lord (mounted)",
+      "field": "movementType",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 1,
+      "name": "Lord (mounted)",
       "field": "skill49",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 2,
+      "name": "Lord",
+      "field": "movementType",
+      "original": 3,
+      "value": 5
     },
     {
       "table": "classes",
@@ -18673,9 +19945,25 @@
       "table": "classes",
       "id": 13,
       "name": "Verian Knight (mounted)",
+      "field": "movementType",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 13,
+      "name": "Verian Knight (mounted)",
       "field": "skill42",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 14,
+      "name": "Verian Knight",
+      "field": "movementType",
+      "original": 3,
+      "value": 5
     },
     {
       "table": "classes",
@@ -18689,9 +19977,25 @@
       "table": "classes",
       "id": 15,
       "name": "Verian Knight (mounted) (2)",
+      "field": "movementType",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 15,
+      "name": "Verian Knight (mounted) (2)",
       "field": "skill42",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 16,
+      "name": "Verian Knight (2)",
+      "field": "movementType",
+      "original": 3,
+      "value": 5
     },
     {
       "table": "classes",
@@ -18753,6 +20057,14 @@
       "table": "classes",
       "id": 19,
       "name": "Lady Knight (mounted)",
+      "field": "bowCap",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "classes",
+      "id": 19,
+      "name": "Lady Knight (mounted)",
       "field": "skill39",
       "original": 1,
       "value": 0
@@ -18777,6 +20089,22 @@
       "table": "classes",
       "id": 20,
       "name": "Lady Knight",
+      "field": "bowCap",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "classes",
+      "id": 20,
+      "name": "Lady Knight",
+      "field": "movementType",
+      "original": 5,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 20,
+      "name": "Lady Knight",
       "field": "skill39",
       "original": 1,
       "value": 0
@@ -18794,6 +20122,14 @@
       "id": 20,
       "name": "Lady Knight",
       "field": "skill77",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 21,
+      "name": "Imp. Knight (mounted)",
+      "field": "shieldMedium",
       "original": 0,
       "value": 1
     },
@@ -18825,6 +20161,14 @@
       "table": "classes",
       "id": 23,
       "name": "Arrow Knight (mounted)",
+      "field": "bowCap",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "classes",
+      "id": 23,
+      "name": "Arrow Knight (mounted)",
       "field": "skill39",
       "original": 1,
       "value": 0
@@ -18836,6 +20180,22 @@
       "field": "skill4",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 24,
+      "name": "Arrow Knight",
+      "field": "bowCap",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "classes",
+      "id": 24,
+      "name": "Arrow Knight",
+      "field": "movementType",
+      "original": 5,
+      "value": 11
     },
     {
       "table": "classes",
@@ -19545,6 +20905,14 @@
       "table": "classes",
       "id": 65,
       "name": "Bowman",
+      "field": "movementType",
+      "original": 5,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 65,
+      "name": "Bowman",
       "field": "skill77",
       "original": 0,
       "value": 1
@@ -19572,6 +20940,14 @@
       "field": "defense",
       "original": 6,
       "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 67,
+      "name": "Bow Rider",
+      "field": "movementType",
+      "original": 5,
+      "value": 11
     },
     {
       "table": "classes",
@@ -19604,6 +20980,14 @@
       "field": "defense",
       "original": 6,
       "value": 7
+    },
+    {
+      "table": "classes",
+      "id": 68,
+      "name": "Gunner",
+      "field": "movementType",
+      "original": 5,
+      "value": 11
     },
     {
       "table": "classes",
@@ -19644,6 +21028,14 @@
       "field": "defense",
       "original": 10,
       "value": 7
+    },
+    {
+      "table": "classes",
+      "id": 69,
+      "name": "Heavy Gunner",
+      "field": "movementType",
+      "original": 5,
+      "value": 11
     },
     {
       "table": "classes",
@@ -19689,6 +21081,14 @@
       "table": "classes",
       "id": 70,
       "name": "Imp. Bowman",
+      "field": "movementType",
+      "original": 5,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 70,
+      "name": "Imp. Bowman",
       "field": "skill65",
       "original": 0,
       "value": 1
@@ -19729,6 +21129,14 @@
       "table": "classes",
       "id": 71,
       "name": "Imp. Bow Rider (mounted)",
+      "field": "movementType",
+      "original": 1,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 71,
+      "name": "Imp. Bow Rider (mounted)",
       "field": "skill77",
       "original": 0,
       "value": 1
@@ -19756,6 +21164,14 @@
       "field": "defense",
       "original": 6,
       "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 72,
+      "name": "Imp. Bow Rider",
+      "field": "movementType",
+      "original": 5,
+      "value": 11
     },
     {
       "table": "classes",
@@ -19796,6 +21212,14 @@
       "field": "defense",
       "original": 6,
       "value": 8
+    },
+    {
+      "table": "classes",
+      "id": 73,
+      "name": "Imp. Gunner",
+      "field": "movementType",
+      "original": 5,
+      "value": 11
     },
     {
       "table": "classes",
@@ -19841,6 +21265,14 @@
       "table": "classes",
       "id": 74,
       "name": "Imp. Heavy Gunner",
+      "field": "movementType",
+      "original": 5,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 74,
+      "name": "Imp. Heavy Gunner",
       "field": "skill65",
       "original": 0,
       "value": 1
@@ -19865,6 +21297,14 @@
       "table": "classes",
       "id": 75,
       "name": "Marksman",
+      "field": "movementType",
+      "original": 5,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 75,
+      "name": "Marksman",
       "field": "skill65",
       "original": 0,
       "value": 1
@@ -19876,6 +21316,14 @@
       "field": "skill77",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 76,
+      "name": "Imp. Marksman",
+      "field": "movementType",
+      "original": 5,
+      "value": 11
     },
     {
       "table": "classes",
@@ -20737,6 +22185,14 @@
       "table": "classes",
       "id": 94,
       "name": "Chief",
+      "field": "movementType",
+      "original": 5,
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 94,
+      "name": "Chief",
       "field": "skill5",
       "original": 0,
       "value": 1
@@ -21305,6 +22761,14 @@
       "table": "classes",
       "id": 128,
       "name": "Shining Knight (Paramythis)",
+      "field": "movementType",
+      "original": 11,
+      "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 128,
+      "name": "Shining Knight (Paramythis)",
       "field": "skill49",
       "original": 1,
       "value": 0
@@ -21516,6 +22980,14 @@
       "field": "agility",
       "original": 6,
       "value": 12
+    },
+    {
+      "table": "classes",
+      "id": 138,
+      "name": "Rogue Gunner",
+      "field": "movementType",
+      "original": 5,
+      "value": 11
     },
     {
       "table": "classes",
@@ -21809,6 +23281,14 @@
       "table": "classes",
       "id": 157,
       "name": "Cavalier (mounted)",
+      "field": "movementType",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 157,
+      "name": "Cavalier (mounted)",
       "field": "skill42",
       "original": 0,
       "value": 1
@@ -21825,6 +23305,14 @@
       "table": "classes",
       "id": 158,
       "name": "Cavalier",
+      "field": "movementType",
+      "original": 3,
+      "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 158,
+      "name": "Cavalier",
       "field": "skill42",
       "original": 0,
       "value": 1
@@ -21873,6 +23361,14 @@
       "table": "classes",
       "id": 161,
       "name": "Chevali\u00E8re (mounted)",
+      "field": "movementType",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 161,
+      "name": "Chevali\u00E8re (mounted)",
       "field": "skill42",
       "original": 0,
       "value": 1
@@ -21884,6 +23380,14 @@
       "field": "skill49",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 162,
+      "name": "Chevali\u00E8re",
+      "field": "movementType",
+      "original": 3,
+      "value": 5
     },
     {
       "table": "classes",
