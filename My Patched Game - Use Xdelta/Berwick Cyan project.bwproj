@@ -643,7 +643,7 @@
       "name": "Swordbreaker",
       "field": "accuracy",
       "original": 20,
-      "value": 30
+      "value": 50
     },
     {
       "table": "items",
@@ -723,7 +723,7 @@
       "name": "Swordbreaker",
       "field": "price",
       "original": 2800,
-      "value": 1630
+      "value": 3630
     },
     {
       "table": "items",
@@ -731,7 +731,7 @@
       "name": "Swordbreaker",
       "field": "weight",
       "original": 8,
-      "value": 16
+      "value": 12
     },
     {
       "table": "items",
@@ -801,14 +801,6 @@
       "table": "items",
       "id": 15,
       "name": "Throwing Knife",
-      "field": "durability",
-      "original": 3,
-      "value": 4
-    },
-    {
-      "table": "items",
-      "id": 15,
-      "name": "Throwing Knife",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -835,7 +827,7 @@
       "name": "Throwing Knife",
       "field": "price",
       "original": 2800,
-      "value": 4000
+      "value": 5000
     },
     {
       "table": "items",
@@ -843,7 +835,7 @@
       "name": "Throwing Knife",
       "field": "weight",
       "original": 5,
-      "value": 18
+      "value": 16
     },
     {
       "table": "items",
@@ -15771,7 +15763,7 @@
       "name": "Army 209 (Story mission 4: Covering the Retreat), Troia",
       "field": "item1",
       "original": 156,
-      "value": 158
+      "value": 157
     },
     {
       "table": "armyUnits",
@@ -15779,7 +15771,7 @@
       "name": "Army 209 (Story mission 4: Covering the Retreat), Troia",
       "field": "item4",
       "original": 0,
-      "value": 147
+      "value": 148
     },
     {
       "table": "armyUnits",
@@ -15787,7 +15779,7 @@
       "name": "Army 209 (Story mission 4: Covering the Retreat), Troia",
       "field": "item4Uses",
       "original": 0,
-      "value": 6
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -17084,6 +17076,558 @@
       "field": "item3Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 338000,
+      "name": "Army 338 (Quest 13: Color Chord and Quest 14: Combat Training), Vall Pirate",
+      "field": "item1",
+      "original": 151,
+      "value": 154
+    },
+    {
+      "table": "armyUnits",
+      "id": 338000,
+      "name": "Army 338 (Quest 13: Color Chord and Quest 14: Combat Training), Vall Pirate",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 338000,
+      "name": "Army 338 (Quest 13: Color Chord and Quest 14: Combat Training), Vall Pirate",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 338000,
+      "name": "Army 338 (Quest 13: Color Chord and Quest 14: Combat Training), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 338000,
+      "name": "Army 338 (Quest 13: Color Chord and Quest 14: Combat Training), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 338001,
+      "name": "Army 338 (Quest 13: Color Chord and Quest 14: Combat Training), Vall Pirate",
+      "field": "item1",
+      "original": 151,
+      "value": 155
+    },
+    {
+      "table": "armyUnits",
+      "id": 338001,
+      "name": "Army 338 (Quest 13: Color Chord and Quest 14: Combat Training), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 338001,
+      "name": "Army 338 (Quest 13: Color Chord and Quest 14: Combat Training), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 338002,
+      "name": "Army 338 (Quest 13: Color Chord and Quest 14: Combat Training), Vall Pirate",
+      "field": "item1",
+      "original": 153,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 338002,
+      "name": "Army 338 (Quest 13: Color Chord and Quest 14: Combat Training), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 338002,
+      "name": "Army 338 (Quest 13: Color Chord and Quest 14: Combat Training), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 339000,
+      "name": "Army 339 (Quest 13: Color Chord), Zaiath",
+      "field": "item1",
+      "original": 72,
+      "value": 48
+    },
+    {
+      "table": "armyUnits",
+      "id": 339000,
+      "name": "Army 339 (Quest 13: Color Chord), Zaiath",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 339000,
+      "name": "Army 339 (Quest 13: Color Chord), Zaiath",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 339000,
+      "name": "Army 339 (Quest 13: Color Chord), Zaiath",
+      "field": "skill54",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 339001,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item1",
+      "original": 195,
+      "value": 196
+    },
+    {
+      "table": "armyUnits",
+      "id": 339001,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3",
+      "original": 403,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 339001,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 339002,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item1",
+      "original": 145,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 339002,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 339002,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 339002,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 339003,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item1",
+      "original": 19,
+      "value": 17
+    },
+    {
+      "table": "armyUnits",
+      "id": 339003,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item1Uses",
+      "original": 77,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 339003,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item2",
+      "original": 0,
+      "value": 13
+    },
+    {
+      "table": "armyUnits",
+      "id": 339003,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 339003,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 339003,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 339004,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item1",
+      "original": 150,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 339004,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 339004,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 339004,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 339004,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 339006,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item1",
+      "original": 167,
+      "value": 154
+    },
+    {
+      "table": "armyUnits",
+      "id": 339006,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 339006,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 339006,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 339006,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 339007,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item1",
+      "original": 170,
+      "value": 154
+    },
+    {
+      "table": "armyUnits",
+      "id": 339007,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 339007,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 339007,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 170
+    },
+    {
+      "table": "armyUnits",
+      "id": 339007,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 339007,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 339007,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 339008,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 339008,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 339009,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item1",
+      "original": 152,
+      "value": 154
+    },
+    {
+      "table": "armyUnits",
+      "id": 339009,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item1Uses",
+      "original": 27,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 339009,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item2",
+      "original": 0,
+      "value": 152
+    },
+    {
+      "table": "armyUnits",
+      "id": 339009,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 339009,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 339009,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 339009,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 339009,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 339010,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 339010,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 339011,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item2",
+      "original": 0,
+      "value": 148
+    },
+    {
+      "table": "armyUnits",
+      "id": 339011,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 339011,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 339011,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 339012,
+      "name": "Army 339 (Quest 13: Color Chord), Penelo",
+      "field": "item1",
+      "original": 15,
+      "value": 13
+    },
+    {
+      "table": "armyUnits",
+      "id": 339012,
+      "name": "Army 339 (Quest 13: Color Chord), Penelo",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 339012,
+      "name": "Army 339 (Quest 13: Color Chord), Penelo",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 339013,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item1Uses",
+      "original": 3,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 339013,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item2Uses",
+      "original": 9,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 339013,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 339013,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 339013,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -20649,9 +21193,41 @@
       "table": "classes",
       "id": 49,
       "name": "General",
+      "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 49,
+      "name": "General",
+      "field": "skill61",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 49,
+      "name": "General",
+      "field": "skill78",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 49,
+      "name": "General",
       "field": "skill91",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 49,
+      "name": "General",
+      "field": "swordCap",
+      "original": 40,
+      "value": 50
     },
     {
       "table": "classes",
@@ -23114,6 +23690,14 @@
       "id": 145,
       "name": "Scoundrel",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 145,
+      "name": "Scoundrel",
+      "field": "skill61",
       "original": 0,
       "value": 1
     },
