@@ -265,6 +265,14 @@
       "table": "items",
       "id": 6,
       "name": "Tempest Knife",
+      "field": "durability",
+      "original": 3,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 6,
+      "name": "Tempest Knife",
       "field": "effect10",
       "original": 1,
       "value": 0
@@ -289,17 +297,17 @@
       "table": "items",
       "id": 6,
       "name": "Tempest Knife",
-      "field": "price",
-      "original": 8000,
-      "value": 4600
+      "field": "fireResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
       "id": 6,
       "name": "Tempest Knife",
-      "field": "strengthBonus",
-      "original": 0,
-      "value": -9
+      "field": "price",
+      "original": 8000,
+      "value": 5000
     },
     {
       "table": "items",
@@ -697,14 +705,6 @@
       "table": "items",
       "id": 13,
       "name": "Swordbreaker",
-      "field": "level",
-      "original": 12,
-      "value": 8
-    },
-    {
-      "table": "items",
-      "id": 13,
-      "name": "Swordbreaker",
       "field": "maxRange",
       "original": 0,
       "value": 1
@@ -889,6 +889,14 @@
       "table": "items",
       "id": 17,
       "name": "Air Knife",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 17,
+      "name": "Air Knife",
       "field": "effect10",
       "original": 1,
       "value": 0
@@ -913,17 +921,33 @@
       "table": "items",
       "id": 17,
       "name": "Air Knife",
-      "field": "price",
-      "original": 3000,
-      "value": 1630
+      "field": "effectAmount",
+      "original": 15,
+      "value": 17
     },
     {
       "table": "items",
       "id": 17,
       "name": "Air Knife",
-      "field": "strengthBonus",
+      "field": "fireResist",
       "original": 0,
-      "value": -6
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 17,
+      "name": "Air Knife",
+      "field": "level",
+      "original": 4,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 17,
+      "name": "Air Knife",
+      "field": "price",
+      "original": 3000,
+      "value": 1630
     },
     {
       "table": "items",
@@ -1033,17 +1057,25 @@
       "table": "items",
       "id": 19,
       "name": "Blood Knife",
-      "field": "price",
-      "original": 5000,
-      "value": 2700
+      "field": "effectAmount",
+      "original": 10,
+      "value": 11
     },
     {
       "table": "items",
       "id": 19,
       "name": "Blood Knife",
-      "field": "strengthBonus",
+      "field": "holyResist",
       "original": 0,
-      "value": -7
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 19,
+      "name": "Blood Knife",
+      "field": "price",
+      "original": 5000,
+      "value": 2800
     },
     {
       "table": "items",
@@ -1369,6 +1401,30 @@
       "table": "items",
       "id": 38,
       "name": "Holy Mace",
+      "field": "darkResist",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 38,
+      "name": "Holy Mace",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 38,
+      "name": "Holy Mace",
+      "field": "effectAmount",
+      "original": 20,
+      "value": 21
+    },
+    {
+      "table": "items",
+      "id": 38,
+      "name": "Holy Mace",
       "field": "might",
       "original": 1,
       "value": 0
@@ -1379,7 +1435,7 @@
       "name": "Holy Mace",
       "field": "price",
       "original": 2500,
-      "value": 2000
+      "value": 2800
     },
     {
       "table": "items",
@@ -1561,9 +1617,25 @@
       "table": "items",
       "id": 44,
       "name": "Flame Sword",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 44,
+      "name": "Flame Sword",
       "field": "effect47",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 44,
+      "name": "Flame Sword",
+      "field": "effectAmount",
+      "original": 20,
+      "value": 21
     },
     {
       "table": "items",
@@ -1577,9 +1649,25 @@
       "table": "items",
       "id": 44,
       "name": "Flame Sword",
+      "field": "might",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 44,
+      "name": "Flame Sword",
       "field": "price",
       "original": 2000,
-      "value": 2200
+      "value": 2800
+    },
+    {
+      "table": "items",
+      "id": 44,
+      "name": "Flame Sword",
+      "field": "thunderResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
@@ -1593,6 +1681,14 @@
       "table": "items",
       "id": 45,
       "name": "Levin Sword",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 45,
+      "name": "Levin Sword",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -1601,9 +1697,17 @@
       "table": "items",
       "id": 45,
       "name": "Levin Sword",
-      "field": "level",
-      "original": 8,
-      "value": 12
+      "field": "effectAmount",
+      "original": 20,
+      "value": 17
+    },
+    {
+      "table": "items",
+      "id": 45,
+      "name": "Levin Sword",
+      "field": "might",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -1611,7 +1715,7 @@
       "name": "Levin Sword",
       "field": "price",
       "original": 2000,
-      "value": 2200
+      "value": 2300
     },
     {
       "table": "items",
@@ -1620,6 +1724,14 @@
       "field": "weight",
       "original": 4,
       "value": 9
+    },
+    {
+      "table": "items",
+      "id": 45,
+      "name": "Levin Sword",
+      "field": "windResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
@@ -1737,9 +1849,33 @@
       "table": "items",
       "id": 49,
       "name": "Holy Sword",
+      "field": "level",
+      "original": 12,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 49,
+      "name": "Holy Sword",
+      "field": "might",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 49,
+      "name": "Holy Sword",
       "field": "price",
       "original": 4500,
-      "value": 4000
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 49,
+      "name": "Holy Sword",
+      "field": "weight",
+      "original": 3,
+      "value": 9
     },
     {
       "table": "items",
@@ -2129,6 +2265,14 @@
       "table": "items",
       "id": 65,
       "name": "Poison Mace",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 65,
+      "name": "Poison Mace",
       "field": "effectAmount",
       "original": 33,
       "value": 100
@@ -2147,7 +2291,7 @@
       "name": "Poison Mace",
       "field": "price",
       "original": 1000,
-      "value": 2000
+      "value": 2800
     },
     {
       "table": "items",
@@ -2337,6 +2481,14 @@
       "table": "items",
       "id": 73,
       "name": "Wind Edge",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 73,
+      "name": "Wind Edge",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -2345,9 +2497,17 @@
       "table": "items",
       "id": 73,
       "name": "Wind Edge",
-      "field": "level",
-      "original": 4,
-      "value": 8
+      "field": "effectAmount",
+      "original": 15,
+      "value": 13
+    },
+    {
+      "table": "items",
+      "id": 73,
+      "name": "Wind Edge",
+      "field": "fireResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
@@ -2355,15 +2515,7 @@
       "name": "Wind Edge",
       "field": "might",
       "original": 1,
-      "value": 2
-    },
-    {
-      "table": "items",
-      "id": 73,
-      "name": "Wind Edge",
-      "field": "price",
-      "original": 1750,
-      "value": 1800
+      "value": 0
     },
     {
       "table": "items",
@@ -2372,6 +2524,30 @@
       "field": "weight",
       "original": 3,
       "value": 9
+    },
+    {
+      "table": "items",
+      "id": 74,
+      "name": "Dark Mace",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 74,
+      "name": "Dark Mace",
+      "field": "effectAmount",
+      "original": 20,
+      "value": 21
+    },
+    {
+      "table": "items",
+      "id": 74,
+      "name": "Dark Mace",
+      "field": "holyResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
@@ -2387,7 +2563,7 @@
       "name": "Dark Mace",
       "field": "price",
       "original": 2500,
-      "value": 2000
+      "value": 2800
     },
     {
       "table": "items",
@@ -2467,7 +2643,15 @@
       "name": "Infernal Edge",
       "field": "price",
       "original": 4500,
-      "value": 4400
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 89,
+      "name": "Infernal Edge",
+      "field": "thunderResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
@@ -3041,14 +3225,6 @@
       "table": "items",
       "id": 113,
       "name": "Wind Spear",
-      "field": "chargeMight",
-      "original": 1,
-      "value": 2
-    },
-    {
-      "table": "items",
-      "id": 113,
-      "name": "Wind Spear",
       "field": "durability",
       "original": 5,
       "value": 3
@@ -3065,6 +3241,30 @@
       "table": "items",
       "id": 113,
       "name": "Wind Spear",
+      "field": "effectAmount",
+      "original": 25,
+      "value": 24
+    },
+    {
+      "table": "items",
+      "id": 113,
+      "name": "Wind Spear",
+      "field": "fireResist",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 113,
+      "name": "Wind Spear",
+      "field": "level",
+      "original": 12,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 113,
+      "name": "Wind Spear",
       "field": "price",
       "original": 2600,
       "value": 6000
@@ -3073,17 +3273,9 @@
       "table": "items",
       "id": 113,
       "name": "Wind Spear",
-      "field": "strengthBonus",
-      "original": 0,
-      "value": -9
-    },
-    {
-      "table": "items",
-      "id": 113,
-      "name": "Wind Spear",
       "field": "weight",
       "original": 6,
-      "value": 9
+      "value": 11
     },
     {
       "table": "items",
@@ -3201,14 +3393,6 @@
       "table": "items",
       "id": 116,
       "name": "Euthyphro",
-      "field": "chargeMight",
-      "original": 1,
-      "value": 2
-    },
-    {
-      "table": "items",
-      "id": 116,
-      "name": "Euthyphro",
       "field": "durability",
       "original": 4,
       "value": 3
@@ -3220,6 +3404,14 @@
       "field": "effect83",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 116,
+      "name": "Euthyphro",
+      "field": "effectAmount",
+      "original": 25,
+      "value": 24
     },
     {
       "table": "items",
@@ -3241,17 +3433,17 @@
       "table": "items",
       "id": 116,
       "name": "Euthyphro",
-      "field": "strengthBonus",
-      "original": 0,
-      "value": -9
+      "field": "weight",
+      "original": 4,
+      "value": 11
     },
     {
       "table": "items",
       "id": 116,
       "name": "Euthyphro",
-      "field": "weight",
-      "original": 4,
-      "value": 9
+      "field": "windResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
@@ -3449,6 +3641,14 @@
       "table": "items",
       "id": 122,
       "name": "Firebrand",
+      "field": "effectAmount",
+      "original": 15,
+      "value": 13
+    },
+    {
+      "table": "items",
+      "id": 122,
+      "name": "Firebrand",
       "field": "price",
       "original": 1600,
       "value": 1500
@@ -3457,9 +3657,9 @@
       "table": "items",
       "id": 122,
       "name": "Firebrand",
-      "field": "strengthBonus",
+      "field": "thunderResist",
       "original": 0,
-      "value": -3
+      "value": 10
     },
     {
       "table": "items",
@@ -3467,7 +3667,7 @@
       "name": "Firebrand",
       "field": "weight",
       "original": 4,
-      "value": 9
+      "value": 7
     },
     {
       "table": "items",
@@ -3889,6 +4089,22 @@
       "table": "items",
       "id": 149,
       "name": "Bolt Axe",
+      "field": "durability",
+      "original": 5,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 149,
+      "name": "Bolt Axe",
+      "field": "effectAmount",
+      "original": 20,
+      "value": 22
+    },
+    {
+      "table": "items",
+      "id": 149,
+      "name": "Bolt Axe",
       "field": "level",
       "original": 8,
       "value": 12
@@ -3899,7 +4115,7 @@
       "name": "Bolt Axe",
       "field": "might",
       "original": 1,
-      "value": 2
+      "value": 0
     },
     {
       "table": "items",
@@ -3907,7 +4123,7 @@
       "name": "Bolt Axe",
       "field": "price",
       "original": 2000,
-      "value": 1800
+      "value": 2200
     },
     {
       "table": "items",
@@ -4473,9 +4689,33 @@
       "table": "items",
       "id": 172,
       "name": "Dark Axe",
+      "field": "durability",
+      "original": 5,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 172,
+      "name": "Dark Axe",
+      "field": "effectAmount",
+      "original": 20,
+      "value": 18
+    },
+    {
+      "table": "items",
+      "id": 172,
+      "name": "Dark Axe",
+      "field": "holyResist",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 172,
+      "name": "Dark Axe",
       "field": "level",
       "original": 4,
-      "value": 12
+      "value": 8
     },
     {
       "table": "items",
@@ -4483,7 +4723,7 @@
       "name": "Dark Axe",
       "field": "might",
       "original": 1,
-      "value": 2
+      "value": 0
     },
     {
       "table": "items",
@@ -4499,7 +4739,7 @@
       "name": "Dark Axe",
       "field": "weight",
       "original": 4,
-      "value": 12
+      "value": 10
     },
     {
       "table": "items",
@@ -4513,9 +4753,17 @@
       "table": "items",
       "id": 173,
       "name": "Volcano Axe",
-      "field": "level",
-      "original": 4,
-      "value": 8
+      "field": "durability",
+      "original": 5,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 173,
+      "name": "Volcano Axe",
+      "field": "effectAmount",
+      "original": 15,
+      "value": 14
     },
     {
       "table": "items",
@@ -4523,7 +4771,7 @@
       "name": "Volcano Axe",
       "field": "might",
       "original": 1,
-      "value": 3
+      "value": 0
     },
     {
       "table": "items",
@@ -4531,7 +4779,15 @@
       "name": "Volcano Axe",
       "field": "price",
       "original": 1300,
-      "value": 1500
+      "value": 1400
+    },
+    {
+      "table": "items",
+      "id": 173,
+      "name": "Volcano Axe",
+      "field": "thunderResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
@@ -4539,31 +4795,47 @@
       "name": "Volcano Axe",
       "field": "weight",
       "original": 4,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 174,
+      "name": "Glacier Axe",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 174,
+      "name": "Glacier Axe",
+      "field": "durability",
+      "original": 5,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 174,
+      "name": "Glacier Axe",
+      "field": "effectAmount",
+      "original": 15,
+      "value": 14
+    },
+    {
+      "table": "items",
+      "id": 174,
+      "name": "Glacier Axe",
+      "field": "fireResist",
+      "original": 0,
       "value": 10
     },
     {
       "table": "items",
       "id": 174,
       "name": "Glacier Axe",
-      "field": "accuracy",
-      "original": 50,
-      "value": 60
-    },
-    {
-      "table": "items",
-      "id": 174,
-      "name": "Glacier Axe",
-      "field": "level",
-      "original": 4,
-      "value": 8
-    },
-    {
-      "table": "items",
-      "id": 174,
-      "name": "Glacier Axe",
       "field": "might",
       "original": 1,
-      "value": 3
+      "value": 0
     },
     {
       "table": "items",
@@ -4571,7 +4843,7 @@
       "name": "Glacier Axe",
       "field": "price",
       "original": 1300,
-      "value": 1500
+      "value": 1400
     },
     {
       "table": "items",
@@ -4579,7 +4851,7 @@
       "name": "Glacier Axe",
       "field": "weight",
       "original": 4,
-      "value": 10
+      "value": 8
     },
     {
       "table": "items",
@@ -4593,9 +4865,17 @@
       "table": "items",
       "id": 175,
       "name": "Nimbus Axe",
-      "field": "level",
-      "original": 4,
-      "value": 8
+      "field": "durability",
+      "original": 5,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 175,
+      "name": "Nimbus Axe",
+      "field": "effectAmount",
+      "original": 15,
+      "value": 14
     },
     {
       "table": "items",
@@ -4603,7 +4883,7 @@
       "name": "Nimbus Axe",
       "field": "might",
       "original": 1,
-      "value": 3
+      "value": 0
     },
     {
       "table": "items",
@@ -4611,7 +4891,7 @@
       "name": "Nimbus Axe",
       "field": "price",
       "original": 1300,
-      "value": 1500
+      "value": 1400
     },
     {
       "table": "items",
@@ -4619,6 +4899,14 @@
       "name": "Nimbus Axe",
       "field": "weight",
       "original": 4,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 175,
+      "name": "Nimbus Axe",
+      "field": "windResist",
+      "original": 0,
       "value": 10
     },
     {
@@ -4689,9 +4977,17 @@
       "table": "items",
       "id": 189,
       "name": "Mj\u00F6llnir",
-      "field": "price",
-      "original": 5000,
-      "value": 4600
+      "field": "effectAmount",
+      "original": 25,
+      "value": 26
+    },
+    {
+      "table": "items",
+      "id": 189,
+      "name": "Mj\u00F6llnir",
+      "field": "might",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -4699,6 +4995,14 @@
       "name": "Mj\u00F6llnir",
       "field": "weight",
       "original": 4,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 189,
+      "name": "Mj\u00F6llnir",
+      "field": "windResist",
+      "original": 0,
       "value": 10
     },
     {
@@ -5767,6 +6071,14 @@
     },
     {
       "table": "items",
+      "id": 253,
+      "name": "Fire",
+      "field": "thunderResist",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "items",
       "id": 254,
       "name": "Hellfire",
       "field": "effect86",
@@ -5809,6 +6121,14 @@
       "table": "items",
       "id": 254,
       "name": "Hellfire",
+      "field": "thunderResist",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 254,
+      "name": "Hellfire",
       "field": "uses",
       "original": 14,
       "value": 20
@@ -5828,6 +6148,14 @@
       "field": "price",
       "original": 5400,
       "value": 2500
+    },
+    {
+      "table": "items",
+      "id": 255,
+      "name": "Earthblaze",
+      "field": "thunderResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
@@ -5897,6 +6225,14 @@
       "table": "items",
       "id": 256,
       "name": "Pallas Leia",
+      "field": "thunderResist",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 256,
+      "name": "Pallas Leia",
       "field": "uses",
       "original": 10,
       "value": 20
@@ -5919,6 +6255,14 @@
     },
     {
       "table": "items",
+      "id": 257,
+      "name": "Flametongue",
+      "field": "thunderResist",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "items",
       "id": 258,
       "name": "Blazetongue",
       "field": "effectAmount",
@@ -5932,6 +6276,14 @@
       "field": "effectKind",
       "original": 0,
       "value": 121
+    },
+    {
+      "table": "items",
+      "id": 258,
+      "name": "Blazetongue",
+      "field": "thunderResist",
+      "original": 0,
+      "value": 20
     },
     {
       "table": "items",
@@ -5964,6 +6316,14 @@
       "field": "price",
       "original": 1500,
       "value": 1000
+    },
+    {
+      "table": "items",
+      "id": 261,
+      "name": "Thunder",
+      "field": "windResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
@@ -6015,6 +6375,14 @@
     },
     {
       "table": "items",
+      "id": 262,
+      "name": "Lightning",
+      "field": "windResist",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "items",
       "id": 263,
       "name": "Dire Thunder",
       "field": "accuracy",
@@ -6060,6 +6428,14 @@
       "field": "uses",
       "original": 30,
       "value": 40
+    },
+    {
+      "table": "items",
+      "id": 263,
+      "name": "Dire Thunder",
+      "field": "windResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
@@ -6119,6 +6495,14 @@
     },
     {
       "table": "items",
+      "id": 264,
+      "name": "Pallas Serenia",
+      "field": "windResist",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "items",
       "id": 267,
       "name": "Stormtongue",
       "field": "effectAmount",
@@ -6135,6 +6519,14 @@
     },
     {
       "table": "items",
+      "id": 267,
+      "name": "Stormtongue",
+      "field": "windResist",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "items",
       "id": 269,
       "name": "Airblade",
       "field": "accuracy",
@@ -6148,6 +6540,14 @@
       "field": "effect86",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 269,
+      "name": "Airblade",
+      "field": "fireResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
@@ -6172,6 +6572,14 @@
       "field": "price",
       "original": 1200,
       "value": 2000
+    },
+    {
+      "table": "items",
+      "id": 270,
+      "name": "Blizzard",
+      "field": "fireResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
@@ -6220,6 +6628,14 @@
       "field": "effectAmount",
       "original": 8,
       "value": 6
+    },
+    {
+      "table": "items",
+      "id": 271,
+      "name": "Pallas Riana",
+      "field": "fireResist",
+      "original": 0,
+      "value": 20
     },
     {
       "table": "items",
@@ -6281,6 +6697,14 @@
       "table": "items",
       "id": 272,
       "name": "Windstorm",
+      "field": "fireResist",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 272,
+      "name": "Windstorm",
       "field": "level",
       "original": 8,
       "value": 12
@@ -6303,11 +6727,43 @@
     },
     {
       "table": "items",
+      "id": 273,
+      "name": "Icetongue",
+      "field": "fireResist",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 274,
+      "name": "Windtongue",
+      "field": "fireResist",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 275,
+      "name": "Sandstorm",
+      "field": "fireResist",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "items",
       "id": 275,
       "name": "Sandstorm",
       "field": "might",
       "original": 19,
       "value": 12
+    },
+    {
+      "table": "items",
+      "id": 277,
+      "name": "Scylla",
+      "field": "holyResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
@@ -6337,6 +6793,14 @@
       "table": "items",
       "id": 278,
       "name": "Nosferatu",
+      "field": "holyResist",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 278,
+      "name": "Nosferatu",
       "field": "level",
       "original": 3,
       "value": 12
@@ -6356,6 +6820,14 @@
       "field": "accuracy",
       "original": 60,
       "value": 70
+    },
+    {
+      "table": "items",
+      "id": 279,
+      "name": "Tumahann",
+      "field": "holyResist",
+      "original": 0,
+      "value": 20
     },
     {
       "table": "items",
@@ -6393,6 +6865,14 @@
       "table": "items",
       "id": 280,
       "name": "Swarm",
+      "field": "holyResist",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 280,
+      "name": "Swarm",
       "field": "might",
       "original": 15,
       "value": 8
@@ -6404,6 +6884,14 @@
       "field": "accuracy",
       "original": 60,
       "value": 50
+    },
+    {
+      "table": "items",
+      "id": 282,
+      "name": "Kishar\u0027s Wrath",
+      "field": "holyResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
@@ -6428,6 +6916,14 @@
       "field": "accuracy",
       "original": 60,
       "value": 40
+    },
+    {
+      "table": "items",
+      "id": 283,
+      "name": "Wormwood",
+      "field": "holyResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
@@ -6476,6 +6972,14 @@
       "field": "accuracy",
       "original": 60,
       "value": 50
+    },
+    {
+      "table": "items",
+      "id": 288,
+      "name": "Nosferatu\u002B",
+      "field": "holyResist",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
@@ -6641,6 +7145,14 @@
       "table": "items",
       "id": 306,
       "name": "Holy",
+      "field": "darkResist",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 306,
+      "name": "Holy",
       "field": "effect86",
       "original": 1,
       "value": 0
@@ -6692,6 +7204,14 @@
       "field": "accuracy",
       "original": 60,
       "value": 70
+    },
+    {
+      "table": "items",
+      "id": 310,
+      "name": "Starlight",
+      "field": "darkResist",
+      "original": 0,
+      "value": 20
     },
     {
       "table": "items",
@@ -10537,6 +11057,46 @@
       "table": "characters",
       "id": 132,
       "name": "Enid",
+      "field": "item3",
+      "original": 33,
+      "value": 498
+    },
+    {
+      "table": "characters",
+      "id": 132,
+      "name": "Enid",
+      "field": "item3Uses",
+      "original": 101,
+      "value": 6
+    },
+    {
+      "table": "characters",
+      "id": 132,
+      "name": "Enid",
+      "field": "item8",
+      "original": 253,
+      "value": 497
+    },
+    {
+      "table": "characters",
+      "id": 132,
+      "name": "Enid",
+      "field": "item8Uses",
+      "original": 20,
+      "value": 6
+    },
+    {
+      "table": "characters",
+      "id": 132,
+      "name": "Enid",
+      "field": "offhandSlot",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "characters",
+      "id": 132,
+      "name": "Enid",
       "field": "skill19",
       "original": 1,
       "value": 0
@@ -10780,6 +11340,62 @@
       "field": "hpBonus",
       "original": 3,
       "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 153,
+      "name": "Thaddy",
+      "field": "item1",
+      "original": 1,
+      "value": 4
+    },
+    {
+      "table": "characters",
+      "id": 153,
+      "name": "Thaddy",
+      "field": "item1Lock",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 153,
+      "name": "Thaddy",
+      "field": "item2Lock",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 153,
+      "name": "Thaddy",
+      "field": "item5",
+      "original": 4,
+      "value": 12
+    },
+    {
+      "table": "characters",
+      "id": 153,
+      "name": "Thaddy",
+      "field": "item8",
+      "original": 8,
+      "value": 498
+    },
+    {
+      "table": "characters",
+      "id": 153,
+      "name": "Thaddy",
+      "field": "item8Uses",
+      "original": 101,
+      "value": 6
+    },
+    {
+      "table": "characters",
+      "id": 153,
+      "name": "Thaddy",
+      "field": "offhandSlot",
+      "original": 0,
+      "value": 3
     },
     {
       "table": "characters",
@@ -11236,6 +11852,3158 @@
       "field": "bagItem4Uses",
       "original": 1,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 8000,
+      "name": "Army 008, Razite",
+      "field": "item1Uses",
+      "original": 14,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 8000,
+      "name": "Army 008, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 282
+    },
+    {
+      "table": "armyUnits",
+      "id": 8000,
+      "name": "Army 008, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 8000,
+      "name": "Army 008, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 8000,
+      "name": "Army 008, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 8002,
+      "name": "Army 008, Bailiff",
+      "field": "item1",
+      "original": 155,
+      "value": 149
+    },
+    {
+      "table": "armyUnits",
+      "id": 8002,
+      "name": "Army 008, Bailiff",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 8002,
+      "name": "Army 008, Bailiff",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 8002,
+      "name": "Army 008, Bailiff",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 8002,
+      "name": "Army 008, Bailiff",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 8003,
+      "name": "Army 008, Bailiff",
+      "field": "item1",
+      "original": 155,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 8003,
+      "name": "Army 008, Bailiff",
+      "field": "item1Uses",
+      "original": 21,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 8003,
+      "name": "Army 008, Bailiff",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 8003,
+      "name": "Army 008, Bailiff",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 8003,
+      "name": "Army 008, Bailiff",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 8003,
+      "name": "Army 008, Bailiff",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 8004,
+      "name": "Army 008, Razite",
+      "field": "item1",
+      "original": 121,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 8004,
+      "name": "Army 008, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 8004,
+      "name": "Army 008, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 8005,
+      "name": "Army 008, Razite",
+      "field": "item1",
+      "original": 121,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 8005,
+      "name": "Army 008, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 8005,
+      "name": "Army 008, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 8006,
+      "name": "Army 008, Razite",
+      "field": "item1",
+      "original": 121,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 8006,
+      "name": "Army 008, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 8006,
+      "name": "Army 008, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 8007,
+      "name": "Army 008, Razite",
+      "field": "item1",
+      "original": 121,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 8007,
+      "name": "Army 008, Razite",
+      "field": "item1Uses",
+      "original": 61,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 8007,
+      "name": "Army 008, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 8007,
+      "name": "Army 008, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 8008,
+      "name": "Army 008, Razite",
+      "field": "item1Uses",
+      "original": 16,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 8008,
+      "name": "Army 008, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 8008,
+      "name": "Army 008, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 8008,
+      "name": "Army 008, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 287
+    },
+    {
+      "table": "armyUnits",
+      "id": 8008,
+      "name": "Army 008, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 8009,
+      "name": "Army 008, EX",
+      "field": "item2",
+      "original": 0,
+      "value": 282
+    },
+    {
+      "table": "armyUnits",
+      "id": 8009,
+      "name": "Army 008, EX",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 9000,
+      "name": "Army 009, Oftar",
+      "field": "item1",
+      "original": 0,
+      "value": 298
+    },
+    {
+      "table": "armyUnits",
+      "id": 9000,
+      "name": "Army 009, Oftar",
+      "field": "item1Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 9000,
+      "name": "Army 009, Oftar",
+      "field": "item2",
+      "original": 0,
+      "value": 261
+    },
+    {
+      "table": "armyUnits",
+      "id": 9000,
+      "name": "Army 009, Oftar",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 11000,
+      "name": "Army 011, Gordoba",
+      "field": "item1",
+      "original": 47,
+      "value": 40
+    },
+    {
+      "table": "armyUnits",
+      "id": 11000,
+      "name": "Army 011, Gordoba",
+      "field": "item2",
+      "original": 47,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 11000,
+      "name": "Army 011, Gordoba",
+      "field": "item2Uses",
+      "original": 101,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11000,
+      "name": "Army 011, Gordoba",
+      "field": "item3",
+      "original": 0,
+      "value": 47
+    },
+    {
+      "table": "armyUnits",
+      "id": 11000,
+      "name": "Army 011, Gordoba",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 11001,
+      "name": "Army 011, Goar",
+      "field": "item1",
+      "original": 152,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 11001,
+      "name": "Army 011, Goar",
+      "field": "item2",
+      "original": 0,
+      "value": 152
+    },
+    {
+      "table": "armyUnits",
+      "id": 11001,
+      "name": "Army 011, Goar",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 11001,
+      "name": "Army 011, Goar",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11001,
+      "name": "Army 011, Goar",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11001,
+      "name": "Army 011, Goar",
+      "field": "item4",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 11001,
+      "name": "Army 011, Goar",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 11002,
+      "name": "Army 011, Kamul",
+      "field": "item1",
+      "original": 152,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 11002,
+      "name": "Army 011, Kamul",
+      "field": "item2",
+      "original": 0,
+      "value": 152
+    },
+    {
+      "table": "armyUnits",
+      "id": 11002,
+      "name": "Army 011, Kamul",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 11002,
+      "name": "Army 011, Kamul",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11002,
+      "name": "Army 011, Kamul",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11002,
+      "name": "Army 011, Kamul",
+      "field": "item4",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 11002,
+      "name": "Army 011, Kamul",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 11003,
+      "name": "Army 011, Saibat",
+      "field": "item1",
+      "original": 152,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 11003,
+      "name": "Army 011, Saibat",
+      "field": "item2",
+      "original": 0,
+      "value": 152
+    },
+    {
+      "table": "armyUnits",
+      "id": 11003,
+      "name": "Army 011, Saibat",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 11003,
+      "name": "Army 011, Saibat",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11003,
+      "name": "Army 011, Saibat",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11003,
+      "name": "Army 011, Saibat",
+      "field": "item4",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 11003,
+      "name": "Army 011, Saibat",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 11004,
+      "name": "Army 011, EX",
+      "field": "item1",
+      "original": 152,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 11004,
+      "name": "Army 011, EX",
+      "field": "item2",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 11004,
+      "name": "Army 011, EX",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 11004,
+      "name": "Army 011, EX",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11004,
+      "name": "Army 011, EX",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11005,
+      "name": "Army 011, Cavotte",
+      "field": "item1",
+      "original": 146,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 11005,
+      "name": "Army 011, Cavotte",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 11005,
+      "name": "Army 011, Cavotte",
+      "field": "item2",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 11005,
+      "name": "Army 011, Cavotte",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 11005,
+      "name": "Army 011, Cavotte",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11005,
+      "name": "Army 011, Cavotte",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11006,
+      "name": "Army 011, Gibson",
+      "field": "item1",
+      "original": 146,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 11006,
+      "name": "Army 011, Gibson",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 11006,
+      "name": "Army 011, Gibson",
+      "field": "item2",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 11006,
+      "name": "Army 011, Gibson",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 11006,
+      "name": "Army 011, Gibson",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11006,
+      "name": "Army 011, Gibson",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11007,
+      "name": "Army 011, Ryan",
+      "field": "item1",
+      "original": 152,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 11007,
+      "name": "Army 011, Ryan",
+      "field": "item2",
+      "original": 0,
+      "value": 152
+    },
+    {
+      "table": "armyUnits",
+      "id": 11007,
+      "name": "Army 011, Ryan",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 11007,
+      "name": "Army 011, Ryan",
+      "field": "item3",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 11007,
+      "name": "Army 011, Ryan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 11007,
+      "name": "Army 011, Ryan",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11007,
+      "name": "Army 011, Ryan",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11008,
+      "name": "Army 011, Vons",
+      "field": "item1",
+      "original": 193,
+      "value": 195
+    },
+    {
+      "table": "armyUnits",
+      "id": 11008,
+      "name": "Army 011, Vons",
+      "field": "item2",
+      "original": 401,
+      "value": 402
+    },
+    {
+      "table": "armyUnits",
+      "id": 11008,
+      "name": "Army 011, Vons",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11008,
+      "name": "Army 011, Vons",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11009,
+      "name": "Army 011, Garvot",
+      "field": "item1",
+      "original": 193,
+      "value": 195
+    },
+    {
+      "table": "armyUnits",
+      "id": 11009,
+      "name": "Army 011, Garvot",
+      "field": "item2",
+      "original": 401,
+      "value": 402
+    },
+    {
+      "table": "armyUnits",
+      "id": 11009,
+      "name": "Army 011, Garvot",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11009,
+      "name": "Army 011, Garvot",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11010,
+      "name": "Army 011, Eusman",
+      "field": "item1",
+      "original": 193,
+      "value": 195
+    },
+    {
+      "table": "armyUnits",
+      "id": 11010,
+      "name": "Army 011, Eusman",
+      "field": "item2",
+      "original": 401,
+      "value": 402
+    },
+    {
+      "table": "armyUnits",
+      "id": 11010,
+      "name": "Army 011, Eusman",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11010,
+      "name": "Army 011, Eusman",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11011,
+      "name": "Army 011, Ex-Goran",
+      "field": "item1",
+      "original": 193,
+      "value": 195
+    },
+    {
+      "table": "armyUnits",
+      "id": 11011,
+      "name": "Army 011, Ex-Goran",
+      "field": "item2",
+      "original": 401,
+      "value": 402
+    },
+    {
+      "table": "armyUnits",
+      "id": 11011,
+      "name": "Army 011, Ex-Goran",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11011,
+      "name": "Army 011, Ex-Goran",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11012,
+      "name": "Army 011, Vandol",
+      "field": "item2",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 11012,
+      "name": "Army 011, Vandol",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11012,
+      "name": "Army 011, Vandol",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11012,
+      "name": "Army 011, Vandol",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11013,
+      "name": "Army 011, Notz",
+      "field": "item1",
+      "original": 146,
+      "value": 150
+    },
+    {
+      "table": "armyUnits",
+      "id": 11013,
+      "name": "Army 011, Notz",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 11013,
+      "name": "Army 011, Notz",
+      "field": "item2",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 11013,
+      "name": "Army 011, Notz",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 11013,
+      "name": "Army 011, Notz",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11013,
+      "name": "Army 011, Notz",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11014,
+      "name": "Army 011, Cymu",
+      "field": "item2",
+      "original": 401,
+      "value": 418
+    },
+    {
+      "table": "armyUnits",
+      "id": 11014,
+      "name": "Army 011, Cymu",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11014,
+      "name": "Army 011, Cymu",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11015,
+      "name": "Army 011, Jaeger",
+      "field": "item2",
+      "original": 401,
+      "value": 418
+    },
+    {
+      "table": "armyUnits",
+      "id": 11015,
+      "name": "Army 011, Jaeger",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11015,
+      "name": "Army 011, Jaeger",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11018,
+      "name": "Army 011, EX",
+      "field": "item3",
+      "original": 0,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 11018,
+      "name": "Army 011, EX",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 11019,
+      "name": "Army 011, EX",
+      "field": "item1",
+      "original": 146,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 11019,
+      "name": "Army 011, EX",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 11019,
+      "name": "Army 011, EX",
+      "field": "item3",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 11019,
+      "name": "Army 011, EX",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 11019,
+      "name": "Army 011, EX",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11019,
+      "name": "Army 011, EX",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 11020,
+      "name": "Army 011, EX",
+      "field": "item3",
+      "original": 0,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 11020,
+      "name": "Army 011, EX",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 11020,
+      "name": "Army 011, EX",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 11020,
+      "name": "Army 011, EX",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20000,
+      "name": "Army 020 (Quest 28: Exile Island), Vadrius",
+      "field": "item1",
+      "original": 36,
+      "value": 51
+    },
+    {
+      "table": "armyUnits",
+      "id": 20000,
+      "name": "Army 020 (Quest 28: Exile Island), Vadrius",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20000,
+      "name": "Army 020 (Quest 28: Exile Island), Vadrius",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 20001,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1",
+      "original": 156,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 20001,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2",
+      "original": 356,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 20001,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2Uses",
+      "original": 62,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 20001,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20001,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20001,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 20001,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 20002,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 20002,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 406,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 20002,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20002,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20003,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1",
+      "original": 149,
+      "value": 189
+    },
+    {
+      "table": "armyUnits",
+      "id": 20003,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2",
+      "original": 356,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 20003,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2Uses",
+      "original": 57,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 20003,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20003,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20003,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 20003,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 20004,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1",
+      "original": 222,
+      "value": 223
+    },
+    {
+      "table": "armyUnits",
+      "id": 20004,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20004,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20005,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 20005,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2Uses",
+      "original": 20,
+      "value": 40
+    },
+    {
+      "table": "armyUnits",
+      "id": 20005,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 416,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 20005,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 20006,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1",
+      "original": 44,
+      "value": 49
+    },
+    {
+      "table": "armyUnits",
+      "id": 20006,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20006,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20006,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 52
+    },
+    {
+      "table": "armyUnits",
+      "id": 20006,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 20006,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "skill61",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20006,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "swordLevel",
+      "original": 208,
+      "value": 400
+    },
+    {
+      "table": "armyUnits",
+      "id": 20007,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1",
+      "original": 37,
+      "value": 52
+    },
+    {
+      "table": "armyUnits",
+      "id": 20007,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2",
+      "original": 0,
+      "value": 70
+    },
+    {
+      "table": "armyUnits",
+      "id": 20007,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 20007,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20007,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20007,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "skill26",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 20007,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "skill54",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20008,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1",
+      "original": 196,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 20008,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2",
+      "original": 410,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 20008,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 20008,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 410
+    },
+    {
+      "table": "armyUnits",
+      "id": 20008,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 20009,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20009,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20010,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1",
+      "original": 197,
+      "value": 215
+    },
+    {
+      "table": "armyUnits",
+      "id": 20010,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 20010,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20010,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20011,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1",
+      "original": 224,
+      "value": 229
+    },
+    {
+      "table": "armyUnits",
+      "id": 20011,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1Uses",
+      "original": 62,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 20011,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2",
+      "original": 408,
+      "value": 414
+    },
+    {
+      "table": "armyUnits",
+      "id": 20011,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20011,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20012,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1",
+      "original": 261,
+      "value": 263
+    },
+    {
+      "table": "armyUnits",
+      "id": 20012,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2",
+      "original": 0,
+      "value": 298
+    },
+    {
+      "table": "armyUnits",
+      "id": 20012,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 20012,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 445
+    },
+    {
+      "table": "armyUnits",
+      "id": 20013,
+      "name": "Army 020 (Quest 28: Exile Island), Morrow",
+      "field": "item1",
+      "original": 71,
+      "value": 55
+    },
+    {
+      "table": "armyUnits",
+      "id": 20013,
+      "name": "Army 020 (Quest 28: Exile Island), Morrow",
+      "field": "item3",
+      "original": 0,
+      "value": 448
+    },
+    {
+      "table": "armyUnits",
+      "id": 20014,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1",
+      "original": 196,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 20014,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1Uses",
+      "original": 57,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 20014,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2",
+      "original": 410,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 20014,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 20014,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20014,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20015,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1",
+      "original": 196,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 20015,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1Uses",
+      "original": 77,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 20015,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20015,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20016,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1",
+      "original": 195,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 20016,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2",
+      "original": 422,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 20016,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20016,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20017,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1",
+      "original": 262,
+      "value": 299
+    },
+    {
+      "table": "armyUnits",
+      "id": 20017,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1Uses",
+      "original": 15,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 20017,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2",
+      "original": 0,
+      "value": 255
+    },
+    {
+      "table": "armyUnits",
+      "id": 20017,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 20017,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 272
+    },
+    {
+      "table": "armyUnits",
+      "id": 20017,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 60
+    },
+    {
+      "table": "armyUnits",
+      "id": 20017,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20017,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20018,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 20018,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item2Uses",
+      "original": 20,
+      "value": 40
+    },
+    {
+      "table": "armyUnits",
+      "id": 20018,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 416,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20018,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20019,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item1",
+      "original": 100,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 20019,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 20019,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 20019,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 20019,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 20019,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item5",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20019,
+      "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20020,
+      "name": "Army 020 (Quest 28: Exile Island), Lyle",
+      "field": "item1",
+      "original": 107,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 20020,
+      "name": "Army 020 (Quest 28: Exile Island), Lyle",
+      "field": "item2",
+      "original": 333,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 20020,
+      "name": "Army 020 (Quest 28: Exile Island), Lyle",
+      "field": "item3",
+      "original": 616,
+      "value": 618
+    },
+    {
+      "table": "armyUnits",
+      "id": 20020,
+      "name": "Army 020 (Quest 28: Exile Island), Lyle",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 20020,
+      "name": "Army 020 (Quest 28: Exile Island), Lyle",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20020,
+      "name": "Army 020 (Quest 28: Exile Island), Lyle",
+      "field": "item5",
+      "original": 0,
+      "value": 139
+    },
+    {
+      "table": "armyUnits",
+      "id": 20020,
+      "name": "Army 020 (Quest 28: Exile Island), Lyle",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 20020,
+      "name": "Army 020 (Quest 28: Exile Island), Lyle",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 22000,
+      "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
+      "field": "item1",
+      "original": 36,
+      "value": 49
+    },
+    {
+      "table": "armyUnits",
+      "id": 22000,
+      "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
+      "field": "item2",
+      "original": 357,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 22000,
+      "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
+      "field": "item3",
+      "original": 97,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 22000,
+      "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
+      "field": "item4",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 22000,
+      "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 22000,
+      "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
+      "field": "item5",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 22000,
+      "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22003,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 22003,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item1Uses",
+      "original": 31,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 22003,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 22003,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 22003,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 22003,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 22003,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22004,
+      "name": "Army 022 (Quest 74: The Supply Base), Associate",
+      "field": "item1",
+      "original": 118,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 22004,
+      "name": "Army 022 (Quest 74: The Supply Base), Associate",
+      "field": "item1Uses",
+      "original": 74,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 22004,
+      "name": "Army 022 (Quest 74: The Supply Base), Associate",
+      "field": "item2",
+      "original": 346,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 22004,
+      "name": "Army 022 (Quest 74: The Supply Base), Associate",
+      "field": "item2Uses",
+      "original": 33,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 22004,
+      "name": "Army 022 (Quest 74: The Supply Base), Associate",
+      "field": "item3",
+      "original": 461,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 22004,
+      "name": "Army 022 (Quest 74: The Supply Base), Associate",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 22004,
+      "name": "Army 022 (Quest 74: The Supply Base), Associate",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 22005,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 22005,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2Uses",
+      "original": 48,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 22005,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 22005,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22005,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 22005,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 22006,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 22006,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2Uses",
+      "original": 53,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 22006,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 22006,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 22006,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 22006,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22007,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item1Uses",
+      "original": 68,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 22007,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 22007,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 22007,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 22007,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 22007,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22008,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 22008,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 22008,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 22008,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 22008,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22009,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item1Uses",
+      "original": 23,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 22009,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 22009,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 22009,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 22009,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 22009,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22010,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item1Uses",
+      "original": 70,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 22010,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 22010,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2Uses",
+      "original": 70,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 22010,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 22010,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 22010,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 22010,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22011,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 22011,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 22011,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 22011,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 22011,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22012,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 22012,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2",
+      "original": 405,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 22012,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 22012,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 22012,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22013,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 22013,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2",
+      "original": 405,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 22013,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 22013,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 22013,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22014,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 22014,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 22014,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 22014,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 22014,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22015,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 22015,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 22015,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 22015,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 22015,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22016,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "hpBonus",
+      "original": 7,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 22016,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item1",
+      "original": 153,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 22016,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item1Uses",
+      "original": 47,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 22016,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item2",
+      "original": 380,
+      "value": 383
+    },
+    {
+      "table": "armyUnits",
+      "id": 22016,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3",
+      "original": 461,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 22016,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22016,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 22016,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 22016,
+      "name": "Army 022 (Quest 74: The Supply Base), Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 23021,
+      "name": "Army 023 (Quest 74: The Supply Base), Barracks",
+      "field": "item1",
+      "original": 336,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 23026,
+      "name": "Army 023 (Quest 74: The Supply Base), Barracks",
+      "field": "item1",
+      "original": 416,
+      "value": 621
+    },
+    {
+      "table": "armyUnits",
+      "id": 23026,
+      "name": "Army 023 (Quest 74: The Supply Base), Barracks",
+      "field": "item1Uses",
+      "original": 8,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 23027,
+      "name": "Army 023 (Quest 74: The Supply Base), Barracks",
+      "field": "item1",
+      "original": 614,
+      "value": 524
+    },
+    {
+      "table": "armyUnits",
+      "id": 26000,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 26000,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 26000,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 26000,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26001,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 26001,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 24,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26001,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 26001,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 26001,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26001,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26001,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26002,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 26002,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 26002,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 26002,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26002,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26002,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26003,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 26003,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 56,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26003,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 340
+    },
+    {
+      "table": "armyUnits",
+      "id": 26003,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 65,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26003,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 26003,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26003,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26003,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26004,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 26004,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 32,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26004,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 26004,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 26004,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26004,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26004,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26005,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 26005,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 59,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26005,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 342
+    },
+    {
+      "table": "armyUnits",
+      "id": 26005,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 26005,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26005,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26005,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26006,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 26006,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 39,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26006,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 342
+    },
+    {
+      "table": "armyUnits",
+      "id": 26006,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26006,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 26006,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26006,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26006,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26007,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 26007,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 26007,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 23,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26007,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 26007,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26007,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26007,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26008,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 127
+    },
+    {
+      "table": "armyUnits",
+      "id": 26008,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 26008,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 26008,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26008,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26008,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -19511,6 +23279,438 @@
     },
     {
       "table": "armyUnits",
+      "id": 315005,
+      "name": "Army 315 (Quest 17: Lumiere), Krishna",
+      "field": "item1",
+      "original": 48,
+      "value": 93
+    },
+    {
+      "table": "armyUnits",
+      "id": 315005,
+      "name": "Army 315 (Quest 17: Lumiere), Krishna",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 315005,
+      "name": "Army 315 (Quest 17: Lumiere), Krishna",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 315005,
+      "name": "Army 315 (Quest 17: Lumiere), Krishna",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 315005,
+      "name": "Army 315 (Quest 17: Lumiere), Krishna",
+      "field": "item3",
+      "original": 0,
+      "value": 442
+    },
+    {
+      "table": "armyUnits",
+      "id": 315006,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item1",
+      "original": 73,
+      "value": 44
+    },
+    {
+      "table": "armyUnits",
+      "id": 315006,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 315006,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 316000,
+      "name": "Army 316 (Quest 17: Lumiere), Zaiath",
+      "field": "item1",
+      "original": 71,
+      "value": 52
+    },
+    {
+      "table": "armyUnits",
+      "id": 316001,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 316001,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 316001,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 316001,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 316002,
+      "name": "Army 316 (Quest 17: Lumiere), Nima",
+      "field": "item1",
+      "original": 50,
+      "value": 48
+    },
+    {
+      "table": "armyUnits",
+      "id": 316002,
+      "name": "Army 316 (Quest 17: Lumiere), Nima",
+      "field": "item4",
+      "original": 0,
+      "value": 50
+    },
+    {
+      "table": "armyUnits",
+      "id": 316002,
+      "name": "Army 316 (Quest 17: Lumiere), Nima",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 316005,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item1",
+      "original": 174,
+      "value": 149
+    },
+    {
+      "table": "armyUnits",
+      "id": 316005,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 316005,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 316005,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 316005,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 316006,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item1",
+      "original": 33,
+      "value": 73
+    },
+    {
+      "table": "armyUnits",
+      "id": 316006,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 316006,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 316007,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item1Uses",
+      "original": 33,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 316007,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2",
+      "original": 0,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 316007,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 316007,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 316007,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 316008,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item1",
+      "original": 21,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 316008,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 21
+    },
+    {
+      "table": "armyUnits",
+      "id": 316008,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 316008,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item4",
+      "original": 0,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 316008,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 316008,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 316008,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 316009,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item1",
+      "original": 152,
+      "value": 174
+    },
+    {
+      "table": "armyUnits",
+      "id": 316009,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item1Uses",
+      "original": 43,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 316009,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2",
+      "original": 0,
+      "value": 152
+    },
+    {
+      "table": "armyUnits",
+      "id": 316009,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 316009,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 316009,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 316009,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 316009,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 316010,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item1Uses",
+      "original": 27,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 316010,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 316010,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 316010,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 316010,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 316011,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item1",
+      "original": 151,
+      "value": 149
+    },
+    {
+      "table": "armyUnits",
+      "id": 316011,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item1Uses",
+      "original": 60,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 316011,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2",
+      "original": 145,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 316011,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 316011,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
       "id": 321000,
       "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus",
       "field": "item1",
@@ -22066,6 +26266,878 @@
       "id": 347012,
       "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
       "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 353000,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Helcut",
+      "field": "item1",
+      "original": 124,
+      "value": 103
+    },
+    {
+      "table": "armyUnits",
+      "id": 353000,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Helcut",
+      "field": "item2",
+      "original": 0,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 353000,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Helcut",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 353000,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Helcut",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 353000,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Helcut",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 353001,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item1",
+      "original": 205,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 353001,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item1Uses",
+      "original": 33,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 353001,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item2",
+      "original": 402,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 353001,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 353001,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 353002,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item1",
+      "original": 194,
+      "value": 207
+    },
+    {
+      "table": "armyUnits",
+      "id": 353002,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item1Uses",
+      "original": 31,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 353002,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item2",
+      "original": 402,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 353002,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 353002,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 353003,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item1",
+      "original": 124,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 353003,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item2",
+      "original": 0,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 353003,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 353003,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 353003,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 353003,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 353003,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 353004,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item1",
+      "original": 124,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 353004,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item2",
+      "original": 0,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 353004,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 353004,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 353004,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 353004,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 353004,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 353005,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item1",
+      "original": 124,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 353005,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item2",
+      "original": 0,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 353005,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 353005,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 353005,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 353005,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 353005,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 353006,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item1",
+      "original": 124,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 353006,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item2",
+      "original": 0,
+      "value": 342
+    },
+    {
+      "table": "armyUnits",
+      "id": 353006,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 353006,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 353006,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 353006,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 353006,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 353007,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item1",
+      "original": 124,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 353007,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item1Uses",
+      "original": 44,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 353007,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item2",
+      "original": 0,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 353007,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 353007,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 353007,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 353007,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 353007,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 353008,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item1",
+      "original": 124,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 353008,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item1Uses",
+      "original": 34,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 353008,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item2",
+      "original": 0,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 353008,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 353008,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 353008,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 353008,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 353008,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 354000,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 354000,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 354000,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 354000,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 354001,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item1",
+      "original": 195,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 354001,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item2Uses",
+      "original": 3,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 354001,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item3",
+      "original": 405,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 354001,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item3Uses",
+      "original": 9,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 354002,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 13
+    },
+    {
+      "table": "armyUnits",
+      "id": 354002,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 354002,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 354002,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 354003,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item1",
+      "original": 71,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 354003,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item1Uses",
+      "original": 36,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 354003,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item2",
+      "original": 35,
+      "value": 44
+    },
+    {
+      "table": "armyUnits",
+      "id": 354003,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item2Uses",
+      "original": 32,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 354003,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 354003,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 354004,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Feruz",
+      "field": "item1",
+      "original": 43,
+      "value": 52
+    },
+    {
+      "table": "armyUnits",
+      "id": 354004,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Feruz",
+      "field": "item2",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 355000,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item1",
+      "original": 166,
+      "value": 169
+    },
+    {
+      "table": "armyUnits",
+      "id": 355000,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item1Uses",
+      "original": 71,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 355000,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item2",
+      "original": 354,
+      "value": 362
+    },
+    {
+      "table": "armyUnits",
+      "id": 355000,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item2Uses",
+      "original": 33,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 355000,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item3",
+      "original": 0,
+      "value": 191
+    },
+    {
+      "table": "armyUnits",
+      "id": 355000,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 355000,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 355000,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 355001,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item1",
+      "original": 166,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 355001,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item2",
+      "original": 354,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 355001,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 355001,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 355001,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 355001,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 355002,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item1",
+      "original": 226,
+      "value": 223
+    },
+    {
+      "table": "armyUnits",
+      "id": 355002,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 355002,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 355002,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 355002,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 355003,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item1",
+      "original": 226,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 355003,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 355003,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 355003,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 355003,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 355004,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item1",
+      "original": 118,
+      "value": 89
+    },
+    {
+      "table": "armyUnits",
+      "id": 355004,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item2",
+      "original": 330,
+      "value": 113
+    },
+    {
+      "table": "armyUnits",
+      "id": 355004,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item3",
+      "original": 0,
+      "value": 361
+    },
+    {
+      "table": "armyUnits",
+      "id": 355004,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 355004,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 355004,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item4Uses",
       "original": 0,
       "value": 6
     },
@@ -26620,6 +31692,14 @@
       "field": "movementType",
       "original": 12,
       "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 111,
+      "name": "Bishop",
+      "field": "skill70",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "classes",
@@ -39608,7 +44688,7 @@
     {
       "name": "data3/14/helpmsg.ar:item017",
       "originalSha256": "086457467d904282969b430175b7a320d0625a22dba4ebf429de7d22e4eb224f",
-      "glyphs": "NAA4AFAAFgAiACcAHQAAgwsAKAAsAB4AUAA5AFAAEgAtACsA"
+      "glyphs": "NAA6AFAAFgAiACcAHQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item018",
@@ -39618,7 +44698,7 @@
     {
       "name": "data3/14/helpmsg.ar:item019",
       "originalSha256": "74060ca2455a748d9bb95c17ddd31f7b7984c123e97310fa81e17f77f02c1871",
-      "glyphs": "NAA9AFAAAwAaACsAJAA\u002BAFAAAwArABoAIgAnAFAABwAPAA=="
+      "glyphs": "NAA0AFAAAwAaACsAJAA\u002BAACDAwArABoAIgAnAFAABwAPAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item020",
@@ -39653,7 +44733,7 @@
     {
       "name": "data3/14/helpmsg.ar:item038",
       "originalSha256": "1c72ea38c28c93086ecb25bdbf5a43c2c7c72db8dc0af411c661c5fd6a9a5335",
-      "glyphs": "NQA9AFAABwAoACUAMgA="
+      "glyphs": "NQA0AFAABwAoACUAMgA="
     },
     {
       "name": "data3/14/helpmsg.ar:item039",
@@ -39673,12 +44753,12 @@
     {
       "name": "data3/14/helpmsg.ar:item044",
       "originalSha256": "b024e7dc78f15076d90a32ba845e2d7e2d7c9379a541e18a78a6f63d473c962e",
-      "glyphs": "NQA9AFAABQAiACsAHgA="
+      "glyphs": "NQA0AFAABQAiACsAHgA="
     },
     {
       "name": "data3/14/helpmsg.ar:item045",
       "originalSha256": "46179a2133a62591606296a10b2d8cc92d64c9ea82494226648f8357f2172a01",
-      "glyphs": "NQA9AFAAEwAhACcAHQA="
+      "glyphs": "NAA6AFAAEwAhACcAHQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item046",
@@ -39783,12 +44863,12 @@
     {
       "name": "data3/14/helpmsg.ar:item073",
       "originalSha256": "3f3f9cde9d97eb3d2709caabf46aae815a4854a6c6543119cef22a73848a913d",
-      "glyphs": "NAA4AFAAFgAiACcAHQA="
+      "glyphs": "NAA6AFAAFgAiACcAHQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item074",
       "originalSha256": "e7d6c565196f1f49a6ef529ba4e5b3334c434bf3bf716ce8980343162fe47acc",
-      "glyphs": "NQA9AFAAAwAaACsAJAA="
+      "glyphs": "NQA0AFAAAwAaACsAJAA="
     },
     {
       "name": "data3/14/helpmsg.ar:item075",
@@ -39918,7 +44998,7 @@
     {
       "name": "data3/14/helpmsg.ar:item122",
       "originalSha256": "448568a662c0f0fcb4c8380a7fb28fd741e3b573c5559b79772b01f290d006d7",
-      "glyphs": "NAA4AFAABQAiACsAHgA="
+      "glyphs": "NAA2AFAABQAiACsAHgA="
     },
     {
       "name": "data3/14/helpmsg.ar:item123",
@@ -39973,7 +45053,7 @@
     {
       "name": "data3/14/helpmsg.ar:item149",
       "originalSha256": "a8c07de83d9dd23fa4038e2d4275734384a7409752ec4fb67fcd902cf0990d5f",
-      "glyphs": "NQA9AFAAEwAhACcAHQArAA=="
+      "glyphs": "NQA1AFAAEwAhACcAHQArAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item151",
@@ -40048,7 +45128,7 @@
     {
       "name": "data3/14/helpmsg.ar:item173",
       "originalSha256": "2997307457cfc18e2551e9794e86ba60dabdc26003b82b6bcf81a397d18419b6",
-      "glyphs": "NAA4AFAABQAiACsAHgA="
+      "glyphs": "NAA2AFAABQAiACsAHgA="
     },
     {
       "name": "data3/14/helpmsg.ar:item174",
@@ -40058,7 +45138,7 @@
     {
       "name": "data3/14/helpmsg.ar:item175",
       "originalSha256": "816f408d9a99c22b3ead17d8312f13e1ec1dbe2000d7c4be1062139f85e59e09",
-      "glyphs": "NAA4AFAAEwAhACcAHQArAA=="
+      "glyphs": "NAA3AFAAEwAhACcAHQArAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item185",
@@ -40073,7 +45153,7 @@
     {
       "name": "data3/14/helpmsg.ar:item189",
       "originalSha256": "46179a2133a62591606296a10b2d8cc92d64c9ea82494226648f8357f2172a01",
-      "glyphs": "NQA4AFAAEwAhACcAHQArAA=="
+      "glyphs": "NQA5AFAAEwAhACcAHQArAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item191",
