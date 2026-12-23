@@ -99,7 +99,7 @@
       "name": "Kris",
       "field": "accuracy",
       "original": 30,
-      "value": 50
+      "value": 60
     },
     {
       "table": "items",
@@ -169,14 +169,6 @@
       "table": "items",
       "id": 4,
       "name": "Vespa",
-      "field": "accuracy",
-      "original": 40,
-      "value": 30
-    },
-    {
-      "table": "items",
-      "id": 4,
-      "name": "Vespa",
       "field": "effect10",
       "original": 1,
       "value": 0
@@ -220,6 +212,14 @@
       "field": "weight",
       "original": 6,
       "value": 13
+    },
+    {
+      "table": "items",
+      "id": 5,
+      "name": "Crotalus",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
     },
     {
       "table": "items",
@@ -313,6 +313,14 @@
       "table": "items",
       "id": 6,
       "name": "Tempest Knife",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -8
+    },
+    {
+      "table": "items",
+      "id": 6,
+      "name": "Tempest Knife",
       "field": "weight",
       "original": 3,
       "value": 15
@@ -361,14 +369,6 @@
       "table": "items",
       "id": 8,
       "name": "Seax",
-      "field": "accuracy",
-      "original": 40,
-      "value": 30
-    },
-    {
-      "table": "items",
-      "id": 8,
-      "name": "Seax",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -403,7 +403,7 @@
       "name": "Killer Knife",
       "field": "accuracy",
       "original": 50,
-      "value": 30
+      "value": 40
     },
     {
       "table": "items",
@@ -651,7 +651,7 @@
       "name": "Swordbreaker",
       "field": "accuracy",
       "original": 20,
-      "value": 50
+      "value": 60
     },
     {
       "table": "items",
@@ -793,6 +793,14 @@
       "table": "items",
       "id": 15,
       "name": "Throwing Knife",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 15,
+      "name": "Throwing Knife",
       "field": "critical",
       "original": 0,
       "value": 70
@@ -811,7 +819,7 @@
       "name": "Throwing Knife",
       "field": "level",
       "original": 12,
-      "value": 20
+      "value": 16
     },
     {
       "table": "items",
@@ -819,7 +827,7 @@
       "name": "Throwing Knife",
       "field": "might",
       "original": 6,
-      "value": 7
+      "value": 3
     },
     {
       "table": "items",
@@ -827,7 +835,7 @@
       "name": "Throwing Knife",
       "field": "price",
       "original": 2800,
-      "value": 5000
+      "value": 4000
     },
     {
       "table": "items",
@@ -835,7 +843,7 @@
       "name": "Throwing Knife",
       "field": "weight",
       "original": 5,
-      "value": 16
+      "value": 14
     },
     {
       "table": "items",
@@ -876,14 +884,6 @@
       "field": "weight",
       "original": 4,
       "value": 11
-    },
-    {
-      "table": "items",
-      "id": 17,
-      "name": "Air Knife",
-      "field": "accuracy",
-      "original": 40,
-      "value": 30
     },
     {
       "table": "items",
@@ -948,6 +948,14 @@
       "field": "price",
       "original": 3000,
       "value": 1630
+    },
+    {
+      "table": "items",
+      "id": 17,
+      "name": "Air Knife",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -8
     },
     {
       "table": "items",
@@ -1019,7 +1027,7 @@
       "name": "Blood Knife",
       "field": "accuracy",
       "original": 40,
-      "value": 20
+      "value": 30
     },
     {
       "table": "items",
@@ -1081,17 +1089,17 @@
       "table": "items",
       "id": 19,
       "name": "Blood Knife",
-      "field": "weight",
-      "original": 4,
-      "value": 17
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -8
     },
     {
       "table": "items",
-      "id": 20,
-      "name": "Carnwenhau",
-      "field": "accuracy",
-      "original": 60,
-      "value": 50
+      "id": 19,
+      "name": "Blood Knife",
+      "field": "weight",
+      "original": 4,
+      "value": 17
     },
     {
       "table": "items",
@@ -2260,14 +2268,6 @@
       "field": "effect47",
       "original": 0,
       "value": 1
-    },
-    {
-      "table": "items",
-      "id": 65,
-      "name": "Poison Mace",
-      "field": "accuracy",
-      "original": 50,
-      "value": 60
     },
     {
       "table": "items",
@@ -9233,6 +9233,14 @@
       "table": "items",
       "id": 410,
       "name": "Poison Arrow",
+      "field": "accuracy",
+      "original": 10,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 410,
+      "name": "Poison Arrow",
       "field": "might",
       "original": 8,
       "value": 10
@@ -14001,9 +14009,9 @@
       "table": "armyUnits",
       "id": 22000,
       "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
-      "field": "item1",
-      "original": 36,
-      "value": 49
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -14017,6 +14025,14 @@
       "table": "armyUnits",
       "id": 22000,
       "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22000,
+      "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
       "field": "item3",
       "original": 97,
       "value": 99
@@ -14025,9 +14041,33 @@
       "table": "armyUnits",
       "id": 22000,
       "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22000,
+      "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
+      "field": "item3Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 22000,
+      "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
       "field": "item4",
       "original": 0,
       "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 22000,
+      "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -14049,7 +14089,23 @@
       "table": "armyUnits",
       "id": 22000,
       "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 22000,
+      "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
       "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 22000,
+      "name": "Army 022 (Quest 74: The Supply Base), Gorzevalus",
+      "field": "skill45",
       "original": 0,
       "value": 1
     },
@@ -21633,25 +21689,17 @@
       "table": "armyUnits",
       "id": 65023,
       "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
-      "field": "item1",
-      "original": 193,
-      "value": 197
+      "field": "item2",
+      "original": 402,
+      "value": 401
     },
     {
       "table": "armyUnits",
       "id": 65023,
       "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
-      "field": "item2",
-      "original": 402,
-      "value": 406
-    },
-    {
-      "table": "armyUnits",
-      "id": 65024,
-      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
-      "field": "item1",
-      "original": 193,
-      "value": 197
+      "field": "item2Uses",
+      "original": 20,
+      "value": 3
     },
     {
       "table": "armyUnits",
@@ -21659,7 +21707,15 @@
       "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
       "field": "item2",
       "original": 405,
-      "value": 406
+      "value": 401
+    },
+    {
+      "table": "armyUnits",
+      "id": 65024,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 3
     },
     {
       "table": "armyUnits",
@@ -21873,6 +21929,534 @@
       "table": "armyUnits",
       "id": 65030,
       "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 65031,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item1",
+      "original": 166,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 65031,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item2",
+      "original": 346,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 65031,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 65031,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 65032,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 65032,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item2",
+      "original": 348,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 65032,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 65032,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 65032,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 65032,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 65032,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 65032,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 65032,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 65032,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 65032,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 65032,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 65032,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 65033,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item1",
+      "original": 280,
+      "value": 282
+    },
+    {
+      "table": "armyUnits",
+      "id": 65034,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "skill2",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 65035,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "skill2",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 65040,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Doros",
+      "field": "item1",
+      "original": 152,
+      "value": 153
+    },
+    {
+      "table": "armyUnits",
+      "id": 65040,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Doros",
+      "field": "item2",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 65040,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Doros",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 65041,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Trespasser",
+      "field": "item1",
+      "original": 151,
+      "value": 150
+    },
+    {
+      "table": "armyUnits",
+      "id": 65041,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Trespasser",
+      "field": "item1Uses",
+      "original": 49,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 65041,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Trespasser",
+      "field": "item2",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 65041,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Trespasser",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 65042,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 65042,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item2",
+      "original": 97,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 65042,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 65042,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item3",
+      "original": 346,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 65042,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item3Uses",
+      "original": 42,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 65042,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 65042,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 65043,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 103
+    },
+    {
+      "table": "armyUnits",
+      "id": 65043,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item2",
+      "original": 97,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 65043,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 65043,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item3",
+      "original": 346,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 65043,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 65043,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 67000,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item1",
+      "original": 206,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 67000,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item1Uses",
+      "original": 40,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 67000,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 67001,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item1",
+      "original": 196,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 67001,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item1Uses",
+      "original": 51,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 67001,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item2",
+      "original": 410,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 67001,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 67001,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item3",
+      "original": 404,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 67001,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 67002,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item1",
+      "original": 197,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 67002,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item1Uses",
+      "original": 44,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 67002,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item2",
+      "original": 405,
+      "value": 414
+    },
+    {
+      "table": "armyUnits",
+      "id": 67002,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item3",
+      "original": 423,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 67002,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 67003,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item1",
+      "original": 118,
+      "value": 73
+    },
+    {
+      "table": "armyUnits",
+      "id": 67003,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item2",
+      "original": 348,
+      "value": 368
+    },
+    {
+      "table": "armyUnits",
+      "id": 67003,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item3",
+      "original": 0,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 67003,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 67003,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 67003,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 67003,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 67003,
+      "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 70000,
+      "name": "Army 070 (Story mission 9: Breaking Bridges), Sophie",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 70000,
+      "name": "Army 070 (Story mission 9: Breaking Bridges), Sophie",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 70000,
+      "name": "Army 070 (Story mission 9: Breaking Bridges), Sophie",
+      "field": "item3",
+      "original": 404,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 70000,
+      "name": "Army 070 (Story mission 9: Breaking Bridges), Sophie",
       "field": "item3Uses",
       "original": 10,
       "value": 1
@@ -23188,6 +23772,430 @@
       "field": "item1Uses",
       "original": 0,
       "value": 3
+    },
+    {
+      "table": "armyUnits",
+      "id": 73000,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 73000,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item2",
+      "original": 330,
+      "value": 365
+    },
+    {
+      "table": "armyUnits",
+      "id": 73000,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 73000,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 73000,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 73000,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 73001,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 73001,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item2",
+      "original": 330,
+      "value": 366
+    },
+    {
+      "table": "armyUnits",
+      "id": 73001,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item2Uses",
+      "original": 46,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 73001,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 73001,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 73002,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Hazrij",
+      "field": "agilityBonus",
+      "original": 5,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 73002,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Hazrij",
+      "field": "defenseBonus",
+      "original": 2,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 73002,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Hazrij",
+      "field": "hpBonus",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 73002,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Hazrij",
+      "field": "item1",
+      "original": 47,
+      "value": 52
+    },
+    {
+      "table": "armyUnits",
+      "id": 73002,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Hazrij",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 73002,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Hazrij",
+      "field": "item4",
+      "original": 0,
+      "value": 50
+    },
+    {
+      "table": "armyUnits",
+      "id": 73002,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Hazrij",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 73002,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Hazrij",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 73002,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Hazrij",
+      "field": "luck",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 73002,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Hazrij",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 73002,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Hazrij",
+      "field": "strengthBonus",
+      "original": 3,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 73002,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Hazrij",
+      "field": "swordLevel",
+      "original": 283,
+      "value": 600
+    },
+    {
+      "table": "armyUnits",
+      "id": 73003,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 73003,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 73003,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 73003,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 73004,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 73004,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item1Uses",
+      "original": 58,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 73004,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 73004,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item2Uses",
+      "original": 77,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 73004,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 73004,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 73005,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 73005,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 73005,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 73005,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 73005,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 73005,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 73006,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 73006,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 73006,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 73006,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 73007,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 73007,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 73007,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item2Uses",
+      "original": 38,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 73007,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 73007,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 73008,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 73008,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 73008,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item2Uses",
+      "original": 57,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 73008,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 73008,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -33060,6 +34068,926 @@
       "field": "item3Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 194000,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Gievas",
+      "field": "agilityBonus",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "armyUnits",
+      "id": 194000,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Gievas",
+      "field": "defenseBonus",
+      "original": 2,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194000,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Gievas",
+      "field": "hpBonus",
+      "original": 11,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 194000,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Gievas",
+      "field": "item1",
+      "original": 45,
+      "value": 49
+    },
+    {
+      "table": "armyUnits",
+      "id": 194000,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Gievas",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194000,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Gievas",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 194000,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Gievas",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194000,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Gievas",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 194000,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Gievas",
+      "field": "item4",
+      "original": 0,
+      "value": 431
+    },
+    {
+      "table": "armyUnits",
+      "id": 194000,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Gievas",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194000,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Gievas",
+      "field": "luck",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 194000,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Gievas",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194000,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Gievas",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194000,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Gievas",
+      "field": "strengthBonus",
+      "original": 2,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194001,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Laon",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 194001,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Laon",
+      "field": "item4",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 194001,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Laon",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194002,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 194002,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194004,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 11,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 194004,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 11
+    },
+    {
+      "table": "armyUnits",
+      "id": 194004,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194005,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 204,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 194005,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 194005,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 194006,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3",
+      "original": 22,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 194007,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 196,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 194007,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1Uses",
+      "original": 33,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194007,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 421,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 194007,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2Uses",
+      "original": 20,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 194008,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 206,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 194008,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1Uses",
+      "original": 56,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194008,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 419,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 194008,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3",
+      "original": 403,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 194008,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194008,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item4",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 194008,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194009,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 204,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 194009,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 411,
+      "value": 414
+    },
+    {
+      "table": "armyUnits",
+      "id": 194009,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2Uses",
+      "original": 8,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 194009,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3",
+      "original": 421,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 194009,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194009,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item4",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 194009,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194010,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 206,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 194010,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 419,
+      "value": 412
+    },
+    {
+      "table": "armyUnits",
+      "id": 194010,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3",
+      "original": 403,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 194010,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194010,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item4",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 194010,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194011,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 204,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 194011,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1Uses",
+      "original": 73,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194011,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2Uses",
+      "original": 4,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 194011,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3",
+      "original": 421,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 194011,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item4",
+      "original": 613,
+      "value": 622
+    },
+    {
+      "table": "armyUnits",
+      "id": 194011,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item5",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 194011,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194012,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 154,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 194012,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 194012,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194012,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 194012,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 194013,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 194013,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194014,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 4,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 194014,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 614,
+      "value": 619
+    },
+    {
+      "table": "armyUnits",
+      "id": 194014,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 194014,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194014,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item4",
+      "original": 0,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 194014,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 194015,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 195,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 194015,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2Uses",
+      "original": 3,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 194015,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3",
+      "original": 421,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 194015,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 194016,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 175,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 194016,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 194016,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 194017,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 122,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 194017,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1Uses",
+      "original": 23,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194017,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 194017,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194018,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 196,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 194018,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1Uses",
+      "original": 53,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194018,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 423,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 194018,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "skill2",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194019,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Corrupt Priest",
+      "field": "item1",
+      "original": 254,
+      "value": 255
+    },
+    {
+      "table": "armyUnits",
+      "id": 194020,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "agilityBonus",
+      "original": 2,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 194020,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "defenseBonus",
+      "original": 2,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 194020,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "hpBonus",
+      "original": 4,
+      "value": 9
+    },
+    {
+      "table": "armyUnits",
+      "id": 194020,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 71,
+      "value": 52
+    },
+    {
+      "table": "armyUnits",
+      "id": 194020,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 194020,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194020,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "mindBonus",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 194020,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "strengthBonus",
+      "original": 2,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 194021,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 194021,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 194022,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 195,
+      "value": 207
+    },
+    {
+      "table": "armyUnits",
+      "id": 194022,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1Uses",
+      "original": 26,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194022,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 411,
+      "value": 419
+    },
+    {
+      "table": "armyUnits",
+      "id": 194022,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2Uses",
+      "original": 3,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 194022,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 194023,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Friz",
+      "field": "hpBonus",
+      "original": 14,
+      "value": 12
+    },
+    {
+      "table": "armyUnits",
+      "id": 194023,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Friz",
+      "field": "item1",
+      "original": 48,
+      "value": 59
+    },
+    {
+      "table": "armyUnits",
+      "id": 194023,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Friz",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194023,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Friz",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194023,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Friz",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 194023,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Friz",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194023,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Friz",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 194023,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Friz",
+      "field": "luck",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 194024,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 122,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 194025,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1Uses",
+      "original": 52,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194025,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 194025,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194026,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 37,
+      "value": 52
+    },
+    {
+      "table": "armyUnits",
+      "id": 194026,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1Uses",
+      "original": 72,
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -63902,7 +65830,7 @@
     {
       "name": "data3/14/helpmsg.ar:item006",
       "originalSha256": "eee7c9f03d3dec2d768344dd25a40dfd823f676d7ac0f89aa5d5df775d49836e",
-      "glyphs": "NQA4AFAAFgAiACcAHQAAgwsAKAAsAC0AUAA8AFAAEgAtACsA"
+      "glyphs": "NQA4AFAAFgAiACcAHQAAgwsAKAAsAC0AUAA7AFAAEgAtACsA"
     },
     {
       "name": "data3/14/helpmsg.ar:item007",
@@ -63952,7 +65880,7 @@
     {
       "name": "data3/14/helpmsg.ar:item017",
       "originalSha256": "086457467d904282969b430175b7a320d0625a22dba4ebf429de7d22e4eb224f",
-      "glyphs": "NAA6AFAAFgAiACcAHQA="
+      "glyphs": "NAA6AFAAFgAiACcAHQAAgwsAKAAsAB4AUAA8AFAAEgAtACsA"
     },
     {
       "name": "data3/14/helpmsg.ar:item018",
@@ -63962,7 +65890,7 @@
     {
       "name": "data3/14/helpmsg.ar:item019",
       "originalSha256": "74060ca2455a748d9bb95c17ddd31f7b7984c123e97310fa81e17f77f02c1871",
-      "glyphs": "NAA0AFAAAwAaACsAJAA\u002BAACDAwArABoAIgAnAFAABwAPAA=="
+      "glyphs": "NAA0AFAAAwAaACsAJAA\u002BAFAAAwArABoAIgAnAFAABwAPAACDCwAoACwAHgBQADsAUAASAC0AKwA="
     },
     {
       "name": "data3/14/helpmsg.ar:item020",
