@@ -1425,6 +1425,14 @@
       "table": "items",
       "id": 38,
       "name": "Holy Mace",
+      "field": "level",
+      "original": 1,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 38,
+      "name": "Holy Mace",
       "field": "might",
       "original": 1,
       "value": 0
@@ -2281,9 +2289,17 @@
       "table": "items",
       "id": 65,
       "name": "Poison Mace",
+      "field": "level",
+      "original": 1,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 65,
+      "name": "Poison Mace",
       "field": "might",
       "original": 13,
-      "value": 21
+      "value": 17
     },
     {
       "table": "items",
@@ -2291,7 +2307,7 @@
       "name": "Poison Mace",
       "field": "price",
       "original": 1000,
-      "value": 2800
+      "value": 2400
     },
     {
       "table": "items",
@@ -2299,7 +2315,7 @@
       "name": "Poison Mace",
       "field": "weight",
       "original": 7,
-      "value": 11
+      "value": 9
     },
     {
       "table": "items",
@@ -2548,6 +2564,14 @@
       "field": "holyResist",
       "original": 0,
       "value": 10
+    },
+    {
+      "table": "items",
+      "id": 74,
+      "name": "Dark Mace",
+      "field": "level",
+      "original": 6,
+      "value": 12
     },
     {
       "table": "items",
@@ -3531,15 +3555,7 @@
       "name": "Pitchfork",
       "field": "effectAmount",
       "original": 6,
-      "value": 0
-    },
-    {
-      "table": "items",
-      "id": 120,
-      "name": "Pitchfork",
-      "field": "effectKind",
-      "original": 121,
-      "value": 0
+      "value": 8
     },
     {
       "table": "items",
@@ -3587,15 +3603,7 @@
       "name": "Military Fork",
       "field": "effectAmount",
       "original": 8,
-      "value": 0
-    },
-    {
-      "table": "items",
-      "id": 121,
-      "name": "Military Fork",
-      "field": "effectKind",
-      "original": 121,
-      "value": 0
+      "value": 12
     },
     {
       "table": "items",
@@ -3603,15 +3611,15 @@
       "name": "Military Fork",
       "field": "level",
       "original": 2,
-      "value": 1
+      "value": 4
     },
     {
       "table": "items",
       "id": 121,
       "name": "Military Fork",
-      "field": "price",
-      "original": 1200,
-      "value": 800
+      "field": "might",
+      "original": 8,
+      "value": 12
     },
     {
       "table": "items",
@@ -3619,7 +3627,15 @@
       "name": "Military Fork",
       "field": "weight",
       "original": 6,
-      "value": 7
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 122,
+      "name": "Firebrand",
+      "field": "durability",
+      "original": 6,
+      "value": 5
     },
     {
       "table": "items",
@@ -3643,15 +3659,15 @@
       "name": "Firebrand",
       "field": "effectAmount",
       "original": 15,
-      "value": 13
+      "value": 16
     },
     {
       "table": "items",
       "id": 122,
       "name": "Firebrand",
-      "field": "price",
-      "original": 1600,
-      "value": 1500
+      "field": "level",
+      "original": 4,
+      "value": 8
     },
     {
       "table": "items",
@@ -3667,7 +3683,7 @@
       "name": "Firebrand",
       "field": "weight",
       "original": 4,
-      "value": 7
+      "value": 9
     },
     {
       "table": "items",
@@ -3729,6 +3745,14 @@
       "table": "items",
       "id": 125,
       "name": "Gore Fork",
+      "field": "additionalStrikes",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 125,
+      "name": "Gore Fork",
       "field": "durability",
       "original": 3,
       "value": 4
@@ -3745,6 +3769,14 @@
       "table": "items",
       "id": 125,
       "name": "Gore Fork",
+      "field": "effect2",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 125,
+      "name": "Gore Fork",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -3753,9 +3785,25 @@
       "table": "items",
       "id": 125,
       "name": "Gore Fork",
-      "field": "effectKind",
-      "original": 121,
-      "value": 0
+      "field": "effectAmount",
+      "original": 8,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 125,
+      "name": "Gore Fork",
+      "field": "level",
+      "original": 4,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 125,
+      "name": "Gore Fork",
+      "field": "might",
+      "original": 8,
+      "value": 16
     },
     {
       "table": "items",
@@ -3763,7 +3811,7 @@
       "name": "Gore Fork",
       "field": "price",
       "original": 1600,
-      "value": 2000
+      "value": 4000
     },
     {
       "table": "items",
@@ -3771,7 +3819,7 @@
       "name": "Gore Fork",
       "field": "weight",
       "original": 6,
-      "value": 7
+      "value": 11
     },
     {
       "table": "items",
@@ -9009,9 +9057,17 @@
       "table": "items",
       "id": 410,
       "name": "Poison Arrow",
+      "field": "might",
+      "original": 8,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 410,
+      "name": "Poison Arrow",
       "field": "price",
       "original": 200,
-      "value": 800
+      "value": 1000
     },
     {
       "table": "items",
@@ -15004,6 +15060,2990 @@
       "field": "item4Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26009,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 127
+    },
+    {
+      "table": "armyUnits",
+      "id": 26009,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 341
+    },
+    {
+      "table": "armyUnits",
+      "id": 26009,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 26009,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26010,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 26010,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 26010,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 26010,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26010,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26011,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 26011,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 26011,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 26011,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26011,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26012,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 207
+    },
+    {
+      "table": "armyUnits",
+      "id": 26012,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 41,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26012,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 414
+    },
+    {
+      "table": "armyUnits",
+      "id": 26012,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 26012,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26012,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26013,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 207
+    },
+    {
+      "table": "armyUnits",
+      "id": 26013,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 45,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26013,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 26013,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 26013,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26013,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26014,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 26014,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 26014,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 26014,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26014,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26015,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 208
+    },
+    {
+      "table": "armyUnits",
+      "id": 26015,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26015,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 26015,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 26015,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26015,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26016,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 26016,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 45,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26016,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 26016,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 26016,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26016,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26017,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 26017,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 26017,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 26017,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26017,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26018,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 26018,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 26018,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 26018,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26018,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26019,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 198
+    },
+    {
+      "table": "armyUnits",
+      "id": 26019,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 51,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26019,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 26019,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26019,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26020,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 166,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 26020,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 73,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26020,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 26020,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 62,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26020,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 26020,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26020,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26020,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26021,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 166,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 26021,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 26021,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 26021,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26021,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26021,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26022,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 166,
+      "value": 155
+    },
+    {
+      "table": "armyUnits",
+      "id": 26022,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 26,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26022,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 26022,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 39,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26022,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 26022,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26022,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 26022,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26023,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 166,
+      "value": 172
+    },
+    {
+      "table": "armyUnits",
+      "id": 26023,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 26023,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 36,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26023,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 26023,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26023,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26023,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26024,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 166,
+      "value": 172
+    },
+    {
+      "table": "armyUnits",
+      "id": 26024,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 64,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26024,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 26024,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 66,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26024,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 26024,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26024,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26024,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26027,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 26027,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 345,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 26027,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 59,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26027,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 26027,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26027,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 26027,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26028,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 26028,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 345,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 26028,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 26028,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26028,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 26028,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26029,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 26029,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 345,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 26029,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 78,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26029,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 26029,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26030,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 97,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 26030,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26030,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 26030,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26030,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 26030,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26030,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26030,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26031,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 97,
+      "value": 127
+    },
+    {
+      "table": "armyUnits",
+      "id": 26031,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26031,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 26031,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26031,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 26031,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26032,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 226,
+      "value": 219
+    },
+    {
+      "table": "armyUnits",
+      "id": 26032,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 57,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26032,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 26032,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 26032,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26032,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26033,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 226,
+      "value": 221
+    },
+    {
+      "table": "armyUnits",
+      "id": 26033,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 70,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26033,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 408
+    },
+    {
+      "table": "armyUnits",
+      "id": 26033,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 26033,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26033,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 26034,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 127
+    },
+    {
+      "table": "armyUnits",
+      "id": 26034,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 32,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26034,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 26034,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 26034,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26035,
+      "name": "Army 026, Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 127
+    },
+    {
+      "table": "armyUnits",
+      "id": 26035,
+      "name": "Army 026, Guard",
+      "field": "item1Uses",
+      "original": 63,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26035,
+      "name": "Army 026, Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 363
+    },
+    {
+      "table": "armyUnits",
+      "id": 26035,
+      "name": "Army 026, Guard",
+      "field": "item2Uses",
+      "original": 53,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 26035,
+      "name": "Army 026, Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 26035,
+      "name": "Army 026, Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 26035,
+      "name": "Army 026, Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 26035,
+      "name": "Army 026, Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27000,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 67,
+      "value": 37
+    },
+    {
+      "table": "armyUnits",
+      "id": 27000,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27000,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27000,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 280
+    },
+    {
+      "table": "armyUnits",
+      "id": 27000,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27000,
+      "name": "Army 027, Razite",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 27000,
+      "name": "Army 027, Razite",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27001,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 67,
+      "value": 37
+    },
+    {
+      "table": "armyUnits",
+      "id": 27001,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27001,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27001,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 27001,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27001,
+      "name": "Army 027, Razite",
+      "field": "item4",
+      "original": 0,
+      "value": 280
+    },
+    {
+      "table": "armyUnits",
+      "id": 27001,
+      "name": "Army 027, Razite",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27002,
+      "name": "Army 027, Razite",
+      "field": "hpBonus",
+      "original": 2,
+      "value": 4
+    },
+    {
+      "table": "armyUnits",
+      "id": 27002,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 74,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 27002,
+      "name": "Army 027, Razite",
+      "field": "item1Uses",
+      "original": 47,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27002,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27002,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27002,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 27002,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27002,
+      "name": "Army 027, Razite",
+      "field": "level",
+      "original": 7,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 27003,
+      "name": "Army 027, EX",
+      "field": "hpBonus",
+      "original": 1,
+      "value": 3
+    },
+    {
+      "table": "armyUnits",
+      "id": 27003,
+      "name": "Army 027, EX",
+      "field": "item1",
+      "original": 74,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 27003,
+      "name": "Army 027, EX",
+      "field": "item1Uses",
+      "original": 58,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27003,
+      "name": "Army 027, EX",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27003,
+      "name": "Army 027, EX",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27003,
+      "name": "Army 027, EX",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 27003,
+      "name": "Army 027, EX",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27003,
+      "name": "Army 027, EX",
+      "field": "level",
+      "original": 7,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 27004,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 27004,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27005,
+      "name": "Army 027, Razite",
+      "field": "item1Uses",
+      "original": 52,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27005,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 27005,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27006,
+      "name": "Army 027, EX",
+      "field": "item1",
+      "original": 74,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 27006,
+      "name": "Army 027, EX",
+      "field": "item2",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 27006,
+      "name": "Army 027, EX",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27006,
+      "name": "Army 027, EX",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27006,
+      "name": "Army 027, EX",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27006,
+      "name": "Army 027, EX",
+      "field": "item4",
+      "original": 0,
+      "value": 74
+    },
+    {
+      "table": "armyUnits",
+      "id": 27006,
+      "name": "Army 027, EX",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27007,
+      "name": "Army 027, EX",
+      "field": "item1",
+      "original": 74,
+      "value": 37
+    },
+    {
+      "table": "armyUnits",
+      "id": 27007,
+      "name": "Army 027, EX",
+      "field": "item2",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 27007,
+      "name": "Army 027, EX",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27007,
+      "name": "Army 027, EX",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27007,
+      "name": "Army 027, EX",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27008,
+      "name": "Army 027, EX",
+      "field": "item1",
+      "original": 74,
+      "value": 37
+    },
+    {
+      "table": "armyUnits",
+      "id": 27008,
+      "name": "Army 027, EX",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27008,
+      "name": "Army 027, EX",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27008,
+      "name": "Army 027, EX",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 27008,
+      "name": "Army 027, EX",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27009,
+      "name": "Army 027, EX",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27009,
+      "name": "Army 027, EX",
+      "field": "hpBonus",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 27009,
+      "name": "Army 027, EX",
+      "field": "item1",
+      "original": 74,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 27009,
+      "name": "Army 027, EX",
+      "field": "item1Uses",
+      "original": 42,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27009,
+      "name": "Army 027, EX",
+      "field": "item2",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 27009,
+      "name": "Army 027, EX",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27009,
+      "name": "Army 027, EX",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27009,
+      "name": "Army 027, EX",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27009,
+      "name": "Army 027, EX",
+      "field": "level",
+      "original": 7,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 27010,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 67,
+      "value": 37
+    },
+    {
+      "table": "armyUnits",
+      "id": 27010,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 27010,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27010,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27010,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27011,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 67,
+      "value": 37
+    },
+    {
+      "table": "armyUnits",
+      "id": 27011,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27011,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27011,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 27011,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27012,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 74,
+      "value": 37
+    },
+    {
+      "table": "armyUnits",
+      "id": 27012,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27012,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27012,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 27012,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27013,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 74,
+      "value": 37
+    },
+    {
+      "table": "armyUnits",
+      "id": 27013,
+      "name": "Army 027, Razite",
+      "field": "item1Uses",
+      "original": 62,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27013,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27013,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27013,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 27013,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27016,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 67,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 27016,
+      "name": "Army 027, Razite",
+      "field": "item1Uses",
+      "original": 56,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27016,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27016,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27017,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 74,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 27017,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27017,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27018,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 67,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 27018,
+      "name": "Army 027, Razite",
+      "field": "item1Uses",
+      "original": 30,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27018,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27018,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27019,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 74,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 27019,
+      "name": "Army 027, Razite",
+      "field": "item1Uses",
+      "original": 41,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27019,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27019,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27020,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 67,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 27020,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27020,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27021,
+      "name": "Army 027, EX",
+      "field": "item1",
+      "original": 74,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 27021,
+      "name": "Army 027, EX",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27021,
+      "name": "Army 027, EX",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27022,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27022,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27023,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 74,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 27023,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27023,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27024,
+      "name": "Army 027, Razite",
+      "field": "item1Uses",
+      "original": 50,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27024,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27024,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27025,
+      "name": "Army 027, Razite",
+      "field": "item1Uses",
+      "original": 63,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27025,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27025,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27025,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 277
+    },
+    {
+      "table": "armyUnits",
+      "id": 27025,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27026,
+      "name": "Army 027, Razite",
+      "field": "item1Uses",
+      "original": 16,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27026,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 74
+    },
+    {
+      "table": "armyUnits",
+      "id": 27026,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27026,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27026,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27027,
+      "name": "Army 027, EX",
+      "field": "item1",
+      "original": 280,
+      "value": 282
+    },
+    {
+      "table": "armyUnits",
+      "id": 27027,
+      "name": "Army 027, EX",
+      "field": "item2",
+      "original": 0,
+      "value": 74
+    },
+    {
+      "table": "armyUnits",
+      "id": 27027,
+      "name": "Army 027, EX",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27027,
+      "name": "Army 027, EX",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27027,
+      "name": "Army 027, EX",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27028,
+      "name": "Army 027, Razite",
+      "field": "item1Uses",
+      "original": 34,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27028,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 282
+    },
+    {
+      "table": "armyUnits",
+      "id": 27028,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27028,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27028,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27029,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 277
+    },
+    {
+      "table": "armyUnits",
+      "id": 27029,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27029,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27029,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27030,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 121,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 27030,
+      "name": "Army 027, Razite",
+      "field": "item1Uses",
+      "original": 66,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27030,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 27030,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27031,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 121,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 27031,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 27031,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27032,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 121,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 27032,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 27032,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27033,
+      "name": "Army 027, EX",
+      "field": "item1",
+      "original": 122,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 27033,
+      "name": "Army 027, EX",
+      "field": "item2",
+      "original": 0,
+      "value": 122
+    },
+    {
+      "table": "armyUnits",
+      "id": 27033,
+      "name": "Army 027, EX",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27033,
+      "name": "Army 027, EX",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 27033,
+      "name": "Army 027, EX",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27034,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27034,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27034,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 277
+    },
+    {
+      "table": "armyUnits",
+      "id": 27034,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27035,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 67,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 27035,
+      "name": "Army 027, Razite",
+      "field": "item1Uses",
+      "original": 29,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27035,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27035,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27035,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 280
+    },
+    {
+      "table": "armyUnits",
+      "id": 27035,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27036,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27036,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27036,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 277
+    },
+    {
+      "table": "armyUnits",
+      "id": 27036,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27037,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 286
+    },
+    {
+      "table": "armyUnits",
+      "id": 27037,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27037,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 277
+    },
+    {
+      "table": "armyUnits",
+      "id": 27037,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27038,
+      "name": "Army 027, EX",
+      "field": "item1",
+      "original": 74,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 27038,
+      "name": "Army 027, EX",
+      "field": "item1Uses",
+      "original": 60,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27038,
+      "name": "Army 027, EX",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27038,
+      "name": "Army 027, EX",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27038,
+      "name": "Army 027, EX",
+      "field": "item3",
+      "original": 0,
+      "value": 280
+    },
+    {
+      "table": "armyUnits",
+      "id": 27038,
+      "name": "Army 027, EX",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27039,
+      "name": "Army 027, EX",
+      "field": "item1",
+      "original": 74,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 27039,
+      "name": "Army 027, EX",
+      "field": "item1Uses",
+      "original": 36,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27039,
+      "name": "Army 027, EX",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27039,
+      "name": "Army 027, EX",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27039,
+      "name": "Army 027, EX",
+      "field": "item3",
+      "original": 0,
+      "value": 277
+    },
+    {
+      "table": "armyUnits",
+      "id": 27039,
+      "name": "Army 027, EX",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27040,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27040,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27040,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 287
+    },
+    {
+      "table": "armyUnits",
+      "id": 27040,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27041,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27041,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27042,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 27042,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27042,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 27042,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27043,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 27043,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27043,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 27043,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27044,
+      "name": "Army 027, EX",
+      "field": "item1",
+      "original": 204,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 27044,
+      "name": "Army 027, EX",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27044,
+      "name": "Army 027, EX",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 27044,
+      "name": "Army 027, EX",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27045,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 194,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 27045,
+      "name": "Army 027, Razite",
+      "field": "item1Uses",
+      "original": 39,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27045,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 27045,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 27046,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 27046,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 27047,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 27047,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 27048,
+      "name": "Army 027, EX",
+      "field": "item1Uses",
+      "original": 31,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27048,
+      "name": "Army 027, EX",
+      "field": "item2",
+      "original": 402,
+      "value": 410
+    },
+    {
+      "table": "armyUnits",
+      "id": 27048,
+      "name": "Army 027, EX",
+      "field": "item3",
+      "original": 0,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 27048,
+      "name": "Army 027, EX",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 27049,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 194,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 27049,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 402,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 27050,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27050,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27050,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 282
+    },
+    {
+      "table": "armyUnits",
+      "id": 27050,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27051,
+      "name": "Army 027, Razite",
+      "field": "item1",
+      "original": 74,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 27051,
+      "name": "Army 027, Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 27051,
+      "name": "Army 027, Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 27051,
+      "name": "Army 027, Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 277
+    },
+    {
+      "table": "armyUnits",
+      "id": 27051,
+      "name": "Army 027, Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
     },
     {
       "table": "armyUnits",
@@ -28945,6 +31985,14 @@
       "table": "classes",
       "id": 1,
       "name": "Lord (mounted)",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 1,
+      "name": "Lord (mounted)",
       "field": "skill49",
       "original": 1,
       "value": 0
@@ -28955,7 +32003,15 @@
       "name": "Lord",
       "field": "movementType",
       "original": 3,
-      "value": 5
+      "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 2,
+      "name": "Lord",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -28994,6 +32050,14 @@
       "id": 4,
       "name": "Knight Lord",
       "field": "skill88",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 6,
+      "name": "Spearman",
+      "field": "shieldMedium",
       "original": 0,
       "value": 1
     },
@@ -29017,7 +32081,23 @@
       "table": "classes",
       "id": 7,
       "name": "Spear Rider (mounted)",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 7,
+      "name": "Spear Rider (mounted)",
       "field": "skill42",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 8,
+      "name": "Spear Rider",
+      "field": "shieldMedium",
       "original": 0,
       "value": 1
     },
@@ -29041,6 +32121,14 @@
       "table": "classes",
       "id": 9,
       "name": "Imp. Spearman",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 9,
+      "name": "Imp. Spearman",
       "field": "skill42",
       "original": 0,
       "value": 1
@@ -29049,7 +32137,23 @@
       "table": "classes",
       "id": 10,
       "name": "Imp. Spear Rider (mounted)",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 10,
+      "name": "Imp. Spear Rider (mounted)",
       "field": "skill42",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 11,
+      "name": "Imp. Spear Rider",
+      "field": "shieldMedium",
       "original": 0,
       "value": 1
     },
@@ -29113,6 +32217,14 @@
       "table": "classes",
       "id": 13,
       "name": "Verian Knight (mounted)",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 13,
+      "name": "Verian Knight (mounted)",
       "field": "skill42",
       "original": 0,
       "value": 1
@@ -29129,6 +32241,14 @@
       "table": "classes",
       "id": 14,
       "name": "Verian Knight",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 14,
+      "name": "Verian Knight",
       "field": "skill42",
       "original": 0,
       "value": 1
@@ -29138,6 +32258,14 @@
       "id": 15,
       "name": "Verian Knight (mounted) (2)",
       "field": "movementType",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 15,
+      "name": "Verian Knight (mounted) (2)",
+      "field": "shieldMedium",
       "original": 0,
       "value": 1
     },
@@ -29156,6 +32284,14 @@
       "field": "movementType",
       "original": 3,
       "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 16,
+      "name": "Verian Knight (2)",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -29385,9 +32521,25 @@
       "table": "classes",
       "id": 25,
       "name": "Lance Knight (mounted)",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 25,
+      "name": "Lance Knight (mounted)",
       "field": "skill8",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 26,
+      "name": "Lance Knight",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -29665,14 +32817,6 @@
       "table": "classes",
       "id": 32,
       "name": "Imp. Paladin (mounted)",
-      "field": "shieldLarge",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "classes",
-      "id": 32,
-      "name": "Imp. Paladin (mounted)",
       "field": "skill42",
       "original": 0,
       "value": 1
@@ -29857,7 +33001,23 @@
       "table": "classes",
       "id": 50,
       "name": "Wyvern Knight (mounted)",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 50,
+      "name": "Wyvern Knight (mounted)",
       "field": "skill42",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 51,
+      "name": "Wyvern Knight",
+      "field": "shieldMedium",
       "original": 0,
       "value": 1
     },
@@ -29969,6 +33129,14 @@
       "table": "classes",
       "id": 60,
       "name": "Axeman",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 60,
+      "name": "Axeman",
       "field": "skill10",
       "original": 0,
       "value": 1
@@ -29978,6 +33146,14 @@
       "id": 60,
       "name": "Axeman",
       "field": "skill42",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 61,
+      "name": "Imp. Axeman",
+      "field": "shieldMedium",
       "original": 0,
       "value": 1
     },
@@ -31871,6 +35047,14 @@
     },
     {
       "table": "classes",
+      "id": 118,
+      "name": "Thunder Sage",
+      "field": "skill93",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 119,
       "name": "Wind Sage",
       "field": "skill19",
@@ -32151,6 +35335,14 @@
     },
     {
       "table": "classes",
+      "id": 135,
+      "name": "Raze War Monk",
+      "field": "skill89",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 136,
       "name": "Rogue Guard",
       "field": "skill16",
@@ -32383,6 +35575,22 @@
     },
     {
       "table": "classes",
+      "id": 148,
+      "name": "Raze War Monk (2)",
+      "field": "skill89",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 150,
+      "name": "Spear Knight (mounted)",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 150,
       "name": "Spear Knight (mounted)",
       "field": "skill42",
@@ -32402,6 +35610,14 @@
       "id": 150,
       "name": "Spear Knight (mounted)",
       "field": "skill90",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 151,
+      "name": "Spear Knight",
+      "field": "shieldMedium",
       "original": 0,
       "value": 1
     },
@@ -32521,6 +35737,14 @@
       "table": "classes",
       "id": 157,
       "name": "Cavalier (mounted)",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 157,
+      "name": "Cavalier (mounted)",
       "field": "skill42",
       "original": 0,
       "value": 1
@@ -32540,6 +35764,14 @@
       "field": "movementType",
       "original": 3,
       "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 158,
+      "name": "Cavalier",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -32594,6 +35826,14 @@
       "id": 161,
       "name": "Chevali\u00E8re (mounted)",
       "field": "movementType",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 161,
+      "name": "Chevali\u00E8re (mounted)",
+      "field": "shieldMedium",
       "original": 0,
       "value": 1
     },
@@ -32620,6 +35860,14 @@
       "field": "movementType",
       "original": 3,
       "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 162,
+      "name": "Chevali\u00E8re",
+      "field": "shieldMedium",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -33114,6 +36362,14 @@
       "id": 236,
       "name": "Raze Monk (Owen)",
       "field": "skill86",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 236,
+      "name": "Raze Monk (Owen)",
+      "field": "skill89",
       "original": 0,
       "value": 1
     },
@@ -44998,7 +48254,7 @@
     {
       "name": "data3/14/helpmsg.ar:item122",
       "originalSha256": "448568a662c0f0fcb4c8380a7fb28fd741e3b573c5559b79772b01f290d006d7",
-      "glyphs": "NAA2AFAABQAiACsAHgA="
+      "glyphs": "NAA5AFAABQAiACsAHgA="
     },
     {
       "name": "data3/14/helpmsg.ar:item123",
