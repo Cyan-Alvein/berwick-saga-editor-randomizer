@@ -40759,6 +40759,574 @@
     },
     {
       "table": "armyUnits",
+      "id": 340000,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1",
+      "original": 174,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 340000,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1Uses",
+      "original": 77,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 340000,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item2",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 340000,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 340000,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 340001,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1",
+      "original": 170,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 340001,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 340001,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 340001,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 340001,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 340002,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1",
+      "original": 154,
+      "value": 149
+    },
+    {
+      "table": "armyUnits",
+      "id": 340002,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1Uses",
+      "original": 67,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 340002,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 340002,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 340002,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 340002,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 340003,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1",
+      "original": 174,
+      "value": 157
+    },
+    {
+      "table": "armyUnits",
+      "id": 340003,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 340003,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 340003,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 340003,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 340004,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1",
+      "original": 17,
+      "value": 19
+    },
+    {
+      "table": "armyUnits",
+      "id": 340004,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 14
+    },
+    {
+      "table": "armyUnits",
+      "id": 340004,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 340005,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1",
+      "original": 204,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 340005,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item2",
+      "original": 402,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 340005,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3",
+      "original": 402,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 340005,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 340006,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1",
+      "original": 170,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 340006,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 152
+    },
+    {
+      "table": "armyUnits",
+      "id": 340006,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 340006,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 340006,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 340006,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 340006,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 340007,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1",
+      "original": 170,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 340007,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 152
+    },
+    {
+      "table": "armyUnits",
+      "id": 340007,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 340007,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 340007,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 340007,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 340007,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 340008,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1",
+      "original": 17,
+      "value": 13
+    },
+    {
+      "table": "armyUnits",
+      "id": 340008,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1Uses",
+      "original": 39,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 340008,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 17
+    },
+    {
+      "table": "armyUnits",
+      "id": 340008,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 340009,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1",
+      "original": 174,
+      "value": 149
+    },
+    {
+      "table": "armyUnits",
+      "id": 340009,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 340009,
+      "name": "Army 340 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 340010,
+      "name": "Army 340 (Quest 12: Armory Situation), Gomez",
+      "field": "item1",
+      "original": 48,
+      "value": 50
+    },
+    {
+      "table": "armyUnits",
+      "id": 340010,
+      "name": "Army 340 (Quest 12: Armory Situation), Gomez",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 340010,
+      "name": "Army 340 (Quest 12: Armory Situation), Gomez",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 3
+    },
+    {
+      "table": "armyUnits",
+      "id": 340010,
+      "name": "Army 340 (Quest 12: Armory Situation), Gomez",
+      "field": "item3",
+      "original": 0,
+      "value": 447
+    },
+    {
+      "table": "armyUnits",
+      "id": 340011,
+      "name": "Army 340 (Quest 12: Armory Situation), Slaver",
+      "field": "item1",
+      "original": 121,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 340011,
+      "name": "Army 340 (Quest 12: Armory Situation), Slaver",
+      "field": "item1Uses",
+      "original": 56,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 340011,
+      "name": "Army 340 (Quest 12: Armory Situation), Slaver",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 340011,
+      "name": "Army 340 (Quest 12: Armory Situation), Slaver",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 341000,
+      "name": "Army 341 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1",
+      "original": 174,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 341000,
+      "name": "Army 341 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1Uses",
+      "original": 72,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 341000,
+      "name": "Army 341 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 341000,
+      "name": "Army 341 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 341000,
+      "name": "Army 341 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 341000,
+      "name": "Army 341 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 341001,
+      "name": "Army 341 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1",
+      "original": 170,
+      "value": 148
+    },
+    {
+      "table": "armyUnits",
+      "id": 341001,
+      "name": "Army 341 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 341001,
+      "name": "Army 341 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 341002,
+      "name": "Army 341 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item1",
+      "original": 174,
+      "value": 149
+    },
+    {
+      "table": "armyUnits",
+      "id": 341002,
+      "name": "Army 341 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item2",
+      "original": 145,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 341002,
+      "name": "Army 341 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 341002,
+      "name": "Army 341 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 341002,
+      "name": "Army 341 (Quest 12: Armory Situation), Snow Bandit",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
       "id": 345000,
       "name": "Army 345 (Quest 32: Maiden and Mercenary), Lennox",
       "field": "item1",
