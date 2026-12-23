@@ -265,6 +265,14 @@
       "table": "items",
       "id": 6,
       "name": "Tempest Knife",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 6,
+      "name": "Tempest Knife",
       "field": "durability",
       "original": 3,
       "value": 2
@@ -467,7 +475,7 @@
       "name": "Shieldknife",
       "field": "accuracy",
       "original": 30,
-      "value": 50
+      "value": 60
     },
     {
       "table": "items",
@@ -563,7 +571,7 @@
       "name": "Main Gauche",
       "field": "accuracy",
       "original": 30,
-      "value": 50
+      "value": 60
     },
     {
       "table": "items",
@@ -1233,14 +1241,6 @@
       "table": "items",
       "id": 22,
       "name": "Assassin\u0027s Knife",
-      "field": "accuracy",
-      "original": 60,
-      "value": 50
-    },
-    {
-      "table": "items",
-      "id": 22,
-      "name": "Assassin\u0027s Knife",
       "field": "effect10",
       "original": 1,
       "value": 0
@@ -1899,7 +1899,7 @@
       "name": "Bastard Sword",
       "field": "accuracy",
       "original": 70,
-      "value": 40
+      "value": 50
     },
     {
       "table": "items",
@@ -1937,14 +1937,6 @@
       "table": "items",
       "id": 51,
       "name": "Zweihander",
-      "field": "accuracy",
-      "original": 50,
-      "value": 40
-    },
-    {
-      "table": "items",
-      "id": 51,
-      "name": "Zweihander",
       "field": "durability",
       "original": 1,
       "value": 2
@@ -1969,6 +1961,14 @@
       "table": "items",
       "id": 52,
       "name": "Greatsword",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 52,
+      "name": "Greatsword",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -1987,7 +1987,7 @@
       "name": "Brymranger",
       "field": "accuracy",
       "original": 50,
-      "value": 30
+      "value": 40
     },
     {
       "table": "items",
@@ -2145,6 +2145,14 @@
       "table": "items",
       "id": 59,
       "name": "Balmung",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 59,
+      "name": "Balmung",
       "field": "durability",
       "original": 1,
       "value": 2
@@ -2203,7 +2211,7 @@
       "name": "Nothung",
       "field": "accuracy",
       "original": 70,
-      "value": 80
+      "value": 60
     },
     {
       "table": "items",
@@ -2419,7 +2427,7 @@
       "name": "Zanbato",
       "field": "accuracy",
       "original": 50,
-      "value": 30
+      "value": 40
     },
     {
       "table": "items",
@@ -2601,6 +2609,14 @@
       "table": "items",
       "id": 75,
       "name": "Balmung (2)",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 75,
+      "name": "Balmung (2)",
       "field": "effectAmount",
       "original": 0,
       "value": 10
@@ -2628,6 +2644,14 @@
       "field": "weight",
       "original": 10,
       "value": 9
+    },
+    {
+      "table": "items",
+      "id": 76,
+      "name": "Balmung (3)",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
     },
     {
       "table": "items",
@@ -2803,7 +2827,7 @@
       "name": "Adrasteia",
       "field": "accuracy",
       "original": 60,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -3243,7 +3267,7 @@
       "name": "Wind Spear",
       "field": "accuracy",
       "original": 60,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -3300,14 +3324,6 @@
       "field": "weight",
       "original": 6,
       "value": 11
-    },
-    {
-      "table": "items",
-      "id": 114,
-      "name": "Swift Spear",
-      "field": "accuracy",
-      "original": 50,
-      "value": 40
     },
     {
       "table": "items",
@@ -3417,6 +3433,14 @@
       "table": "items",
       "id": 116,
       "name": "Euthyphro",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 116,
+      "name": "Euthyphro",
       "field": "durability",
       "original": 4,
       "value": 3
@@ -3500,6 +3524,14 @@
       "field": "weight",
       "original": 6,
       "value": 8
+    },
+    {
+      "table": "items",
+      "id": 119,
+      "name": "Partisan",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
     },
     {
       "table": "items",
@@ -3907,7 +3939,7 @@
       "name": "Angon",
       "field": "accuracy",
       "original": 60,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -3956,6 +3988,14 @@
       "field": "weight",
       "original": 12,
       "value": 10
+    },
+    {
+      "table": "items",
+      "id": 142,
+      "name": "Brionac",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
     },
     {
       "table": "items",
@@ -4371,7 +4411,7 @@
       "name": "Poleax",
       "field": "accuracy",
       "original": 60,
-      "value": 30
+      "value": 50
     },
     {
       "table": "items",
@@ -4404,14 +4444,6 @@
       "field": "weight",
       "original": 12,
       "value": 14
-    },
-    {
-      "table": "items",
-      "id": 159,
-      "name": "Hammer",
-      "field": "accuracy",
-      "original": 40,
-      "value": 30
     },
     {
       "table": "items",
@@ -4483,7 +4515,7 @@
       "name": "K\u00F6nigswolf",
       "field": "accuracy",
       "original": 60,
-      "value": 30
+      "value": 40
     },
     {
       "table": "items",
@@ -4523,7 +4555,7 @@
       "name": "Shieldaxe",
       "field": "accuracy",
       "original": 30,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -4563,7 +4595,7 @@
       "name": "Gigas Axe",
       "field": "accuracy",
       "original": 30,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -4652,6 +4684,14 @@
       "field": "level",
       "original": 1,
       "value": 12
+    },
+    {
+      "table": "items",
+      "id": 169,
+      "name": "Bhuj",
+      "field": "accuracy",
+      "original": 40,
+      "value": 50
     },
     {
       "table": "items",
@@ -5011,7 +5051,7 @@
       "name": "Mj\u00F6llnir",
       "field": "accuracy",
       "original": 60,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -5067,7 +5107,7 @@
       "name": "Gullveig",
       "field": "accuracy",
       "original": 50,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -5127,6 +5167,14 @@
     },
     {
       "table": "items",
+      "id": 199,
+      "name": "Greatbow",
+      "field": "accuracy",
+      "original": 40,
+      "value": 50
+    },
+    {
+      "table": "items",
       "id": 200,
       "name": "Pascanion",
       "field": "level",
@@ -5171,7 +5219,7 @@
       "name": "Serenia Bow",
       "field": "accuracy",
       "original": 50,
-      "value": 60
+      "value": 70
     },
     {
       "table": "items",
@@ -5395,7 +5443,7 @@
       "name": "Apeiron",
       "field": "accuracy",
       "original": 50,
-      "value": 60
+      "value": 70
     },
     {
       "table": "items",
@@ -5419,7 +5467,7 @@
       "name": "Rossweisse",
       "field": "accuracy",
       "original": 50,
-      "value": 60
+      "value": 70
     },
     {
       "table": "items",
@@ -5531,7 +5579,7 @@
       "name": "Arbalest",
       "field": "accuracy",
       "original": 60,
-      "value": 40
+      "value": 50
     },
     {
       "table": "items",
@@ -5667,7 +5715,7 @@
       "name": "Rapid Crossbow",
       "field": "accuracy",
       "original": 80,
-      "value": 30
+      "value": 40
     },
     {
       "table": "items",
@@ -5676,6 +5724,14 @@
       "field": "durability",
       "original": 0,
       "value": 2
+    },
+    {
+      "table": "items",
+      "id": 223,
+      "name": "Rapid Crossbow",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
     },
     {
       "table": "items",
@@ -5929,14 +5985,6 @@
       "table": "items",
       "id": 229,
       "name": "Hawkeye",
-      "field": "accuracy",
-      "original": 70,
-      "value": 50
-    },
-    {
-      "table": "items",
-      "id": 229,
-      "name": "Hawkeye",
       "field": "minRange",
       "original": 1,
       "value": 0
@@ -6052,6 +6100,14 @@
       "field": "weight",
       "original": 22,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 244,
+      "name": "Springald",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
     },
     {
       "table": "items",
@@ -6188,6 +6244,14 @@
       "field": "weight",
       "original": 15,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 248,
+      "name": "Prototype Springald",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
     },
     {
       "table": "items",
@@ -6339,7 +6403,7 @@
       "name": "Pallas Leia",
       "field": "accuracy",
       "original": 60,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -6635,7 +6699,7 @@
       "name": "Pallas Serenia",
       "field": "accuracy",
       "original": 60,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -6819,7 +6883,7 @@
       "name": "Pallas Riana",
       "field": "accuracy",
       "original": 60,
-      "value": 50
+      "value": 70
     },
     {
       "table": "items",
@@ -6883,7 +6947,7 @@
       "name": "Windstorm",
       "field": "accuracy",
       "original": 60,
-      "value": 40
+      "value": 50
     },
     {
       "table": "items",
@@ -7027,7 +7091,7 @@
       "name": "Tumahann",
       "field": "accuracy",
       "original": 60,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -7427,7 +7491,7 @@
       "name": "Starlight",
       "field": "accuracy",
       "original": 60,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -7436,14 +7500,6 @@
       "field": "darkResist",
       "original": 0,
       "value": 20
-    },
-    {
-      "table": "items",
-      "id": 310,
-      "name": "Starlight",
-      "field": "effect56",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "items",
@@ -7460,6 +7516,14 @@
       "field": "level",
       "original": 16,
       "value": 20
+    },
+    {
+      "table": "items",
+      "id": 310,
+      "name": "Starlight",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
     },
     {
       "table": "items",
@@ -9172,22 +9236,6 @@
       "field": "price",
       "original": 1100,
       "value": 1200
-    },
-    {
-      "table": "items",
-      "id": 407,
-      "name": "Mithril Arrow",
-      "field": "accuracy",
-      "original": 10,
-      "value": 0
-    },
-    {
-      "table": "items",
-      "id": 408,
-      "name": "Killer Arrow",
-      "field": "accuracy",
-      "original": 10,
-      "value": 0
     },
     {
       "table": "items",
@@ -25047,6 +25095,1126 @@
     },
     {
       "table": "armyUnits",
+      "id": 100000,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 97,
+      "value": 148
+    },
+    {
+      "table": "armyUnits",
+      "id": 100000,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 100000,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 100001,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 100001,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 348
+    },
+    {
+      "table": "armyUnits",
+      "id": 100001,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 100001,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 100002,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 100002,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 100002,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 42,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 100002,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 100002,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 100002,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 100002,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 100003,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 97,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 100003,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 100003,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 345,
+      "value": 348
+    },
+    {
+      "table": "armyUnits",
+      "id": 100003,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 50,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 100003,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 100003,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 100004,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 100004,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 71,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 100004,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 100004,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 100004,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 100005,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 103
+    },
+    {
+      "table": "armyUnits",
+      "id": 100005,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 60,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 100005,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 100005,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 22,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 100005,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 100005,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 100006,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 100006,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 100007,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 219
+    },
+    {
+      "table": "armyUnits",
+      "id": 100007,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 100008,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 219,
+      "value": 222
+    },
+    {
+      "table": "armyUnits",
+      "id": 100008,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 100008,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 100009,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 100009,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 66,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 100009,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 100010,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 166,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 100010,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 100010,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 46,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 100010,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 100010,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 100011,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 155,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 100011,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 56,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 100011,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 368,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 100011,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 77,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 100011,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 100011,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 100012,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 242,
+      "value": 243
+    },
+    {
+      "table": "armyUnits",
+      "id": 100012,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 53,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 100013,
+      "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 242,
+      "value": 243
+    },
+    {
+      "table": "armyUnits",
+      "id": 101000,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 150,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 101000,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 25,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101000,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101000,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 101001,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 166,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 101001,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 27,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101001,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 101001,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 38,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101001,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 101001,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101002,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Razite",
+      "field": "item4",
+      "original": 0,
+      "value": 277
+    },
+    {
+      "table": "armyUnits",
+      "id": 101002,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Razite",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101003,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 146,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 101003,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101003,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101003,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 101003,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 67,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101004,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 219
+    },
+    {
+      "table": "armyUnits",
+      "id": 101004,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 101005,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 219
+    },
+    {
+      "table": "armyUnits",
+      "id": 101005,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 78,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101005,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 101006,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 97,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 101006,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101006,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 100,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 101006,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 101,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101006,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 101006,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 21,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101006,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 101006,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 101007,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 202,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 101007,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 101008,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 115,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 101008,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 72,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101008,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 97,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 101008,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101008,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 101008,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 101008,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 101009,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 101009,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 101009,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 66,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101009,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 101009,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101009,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 101009,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 101010,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 101010,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 101010,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 101010,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101011,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 221,
+      "value": 223
+    },
+    {
+      "table": "armyUnits",
+      "id": 101011,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 53,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101011,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 101011,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 101012,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 195,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 101012,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 101012,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 101013,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 219,
+      "value": 222
+    },
+    {
+      "table": "armyUnits",
+      "id": 101013,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 53,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101013,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 101013,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 101014,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 158,
+      "value": 191
+    },
+    {
+      "table": "armyUnits",
+      "id": 101014,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 370,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 101014,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 101014,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101015,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 37,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 101015,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 348,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 101015,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 101015,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101016,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Andersen",
+      "field": "hpBonus",
+      "original": 11,
+      "value": 21
+    },
+    {
+      "table": "armyUnits",
+      "id": 101016,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Andersen",
+      "field": "item1",
+      "original": 44,
+      "value": 52
+    },
+    {
+      "table": "armyUnits",
+      "id": 101016,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Andersen",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 101016,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Andersen",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 101016,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Andersen",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 101016,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Andersen",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 101016,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Andersen",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 101017,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 218,
+      "value": 223
+    },
+    {
+      "table": "armyUnits",
+      "id": 101017,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 402,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 101017,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 101018,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 100,
+      "value": 113
+    },
+    {
+      "table": "armyUnits",
+      "id": 101018,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 32,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101018,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 97,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 101018,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101018,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 332,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 101018,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 22,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
       "id": 110000,
       "name": "Army 110, Imperial",
       "field": "item1",
@@ -34988,6 +36156,214 @@
       "field": "item1Uses",
       "original": 72,
       "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194027,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 195,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 194027,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 406,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 194027,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 194027,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194028,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 206,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 194028,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 421,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 194029,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 168,
+      "value": 163
+    },
+    {
+      "table": "armyUnits",
+      "id": 194029,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1Uses",
+      "original": 48,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194029,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 194029,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 194030,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 125,
+      "value": 141
+    },
+    {
+      "table": "armyUnits",
+      "id": 194031,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 175,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 194031,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1Uses",
+      "original": 47,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194031,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 194031,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 194032,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 156,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 194032,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 194032,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 194032,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 194032,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 194033,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1",
+      "original": 148,
+      "value": 159
+    },
+    {
+      "table": "armyUnits",
+      "id": 194033,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item1Uses",
+      "original": 48,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194033,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 148
+    },
+    {
+      "table": "armyUnits",
+      "id": 194033,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 194033,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 194033,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
