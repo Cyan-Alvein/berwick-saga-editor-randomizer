@@ -5759,6 +5759,14 @@
     },
     {
       "table": "items",
+      "id": 253,
+      "name": "Fire",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
       "id": 254,
       "name": "Hellfire",
       "field": "effect86",
@@ -5785,6 +5793,14 @@
       "table": "items",
       "id": 254,
       "name": "Hellfire",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 254,
+      "name": "Hellfire",
       "field": "price",
       "original": 2100,
       "value": 2000
@@ -5803,15 +5819,7 @@
       "name": "Earthblaze",
       "field": "effectAmount",
       "original": 12,
-      "value": 16
-    },
-    {
-      "table": "items",
-      "id": 255,
-      "name": "Earthblaze",
-      "field": "might",
-      "original": 20,
-      "value": 16
+      "value": 20
     },
     {
       "table": "items",
@@ -5819,7 +5827,7 @@
       "name": "Earthblaze",
       "field": "price",
       "original": 5400,
-      "value": 2000
+      "value": 2500
     },
     {
       "table": "items",
@@ -5852,6 +5860,14 @@
       "field": "effectAmount",
       "original": 16,
       "value": 24
+    },
+    {
+      "table": "items",
+      "id": 256,
+      "name": "Pallas Leia",
+      "field": "level",
+      "original": 16,
+      "value": 20
     },
     {
       "table": "items",
@@ -6009,15 +6025,7 @@
       "table": "items",
       "id": 263,
       "name": "Dire Thunder",
-      "field": "additionalStrikes",
-      "original": 1,
-      "value": 0
-    },
-    {
-      "table": "items",
-      "id": 263,
-      "name": "Dire Thunder",
-      "field": "effect2",
+      "field": "effect32",
       "original": 0,
       "value": 1
     },
@@ -6025,9 +6033,17 @@
       "table": "items",
       "id": 263,
       "name": "Dire Thunder",
+      "field": "level",
+      "original": 1,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 263,
+      "name": "Dire Thunder",
       "field": "might",
       "original": 15,
-      "value": 8
+      "value": 20
     },
     {
       "table": "items",
@@ -6035,7 +6051,7 @@
       "name": "Dire Thunder",
       "field": "price",
       "original": 4500,
-      "value": 2000
+      "value": 2500
     },
     {
       "table": "items",
@@ -6060,6 +6076,14 @@
       "field": "effectAmount",
       "original": 16,
       "value": 24
+    },
+    {
+      "table": "items",
+      "id": 264,
+      "name": "Pallas Serenia",
+      "field": "level",
+      "original": 16,
+      "value": 20
     },
     {
       "table": "items",
@@ -6129,17 +6153,9 @@
       "table": "items",
       "id": 269,
       "name": "Airblade",
-      "field": "effectAmount",
-      "original": 8,
-      "value": 4
-    },
-    {
-      "table": "items",
-      "id": 269,
-      "name": "Airblade",
-      "field": "might",
-      "original": 8,
-      "value": 4
+      "field": "level",
+      "original": 1,
+      "value": 8
     },
     {
       "table": "items",
@@ -6155,7 +6171,7 @@
       "name": "Airblade",
       "field": "price",
       "original": 1200,
-      "value": 1000
+      "value": 2000
     },
     {
       "table": "items",
@@ -6163,7 +6179,7 @@
       "name": "Blizzard",
       "field": "might",
       "original": 20,
-      "value": 16
+      "value": 8
     },
     {
       "table": "items",
@@ -6179,7 +6195,7 @@
       "name": "Blizzard",
       "field": "price",
       "original": 4500,
-      "value": 2000
+      "value": 1000
     },
     {
       "table": "items",
@@ -6209,9 +6225,25 @@
       "table": "items",
       "id": 271,
       "name": "Pallas Riana",
+      "field": "level",
+      "original": 16,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 271,
+      "name": "Pallas Riana",
       "field": "might",
       "original": 7,
       "value": 6
+    },
+    {
+      "table": "items",
+      "id": 271,
+      "name": "Pallas Riana",
+      "field": "price",
+      "original": 8000,
+      "value": 5000
     },
     {
       "table": "items",
@@ -6243,15 +6275,15 @@
       "name": "Windstorm",
       "field": "effectAmount",
       "original": 8,
-      "value": 5
+      "value": 7
     },
     {
       "table": "items",
       "id": 272,
       "name": "Windstorm",
-      "field": "might",
-      "original": 7,
-      "value": 5
+      "field": "level",
+      "original": 8,
+      "value": 12
     },
     {
       "table": "items",
@@ -6260,6 +6292,14 @@
       "field": "minRange",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 272,
+      "name": "Windstorm",
+      "field": "price",
+      "original": 2400,
+      "value": 2500
     },
     {
       "table": "items",
@@ -6275,7 +6315,15 @@
       "name": "Scylla",
       "field": "might",
       "original": 3,
-      "value": 7
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 277,
+      "name": "Scylla",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -6289,9 +6337,17 @@
       "table": "items",
       "id": 278,
       "name": "Nosferatu",
+      "field": "level",
+      "original": 3,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 278,
+      "name": "Nosferatu",
       "field": "might",
       "original": 10,
-      "value": 12
+      "value": 8
     },
     {
       "table": "items",
@@ -6305,9 +6361,25 @@
       "table": "items",
       "id": 279,
       "name": "Tumahann",
+      "field": "level",
+      "original": 16,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 279,
+      "name": "Tumahann",
       "field": "might",
       "original": 25,
-      "value": 32
+      "value": 24
+    },
+    {
+      "table": "items",
+      "id": 279,
+      "name": "Tumahann",
+      "field": "price",
+      "original": 4000,
+      "value": 5000
     },
     {
       "table": "items",
@@ -6323,7 +6395,7 @@
       "name": "Swarm",
       "field": "might",
       "original": 15,
-      "value": 16
+      "value": 8
     },
     {
       "table": "items",
@@ -6339,7 +6411,15 @@
       "name": "Kishar\u0027s Wrath",
       "field": "might",
       "original": 20,
-      "value": 24
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 282,
+      "name": "Kishar\u0027s Wrath",
+      "field": "price",
+      "original": 3000,
+      "value": 2000
     },
     {
       "table": "items",
@@ -6403,7 +6483,7 @@
       "name": "Nosferatu\u002B",
       "field": "might",
       "original": 10,
-      "value": 11
+      "value": 8
     },
     {
       "table": "items",
@@ -6423,6 +6503,46 @@
     },
     {
       "table": "items",
+      "id": 298,
+      "name": "Physic",
+      "field": "level",
+      "original": 7,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 298,
+      "name": "Physic",
+      "field": "uses",
+      "original": 15,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 299,
+      "name": "Fortify",
+      "field": "level",
+      "original": 15,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 299,
+      "name": "Fortify",
+      "field": "price",
+      "original": 6000,
+      "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 299,
+      "name": "Fortify",
+      "field": "uses",
+      "original": 30,
+      "value": 20
+    },
+    {
+      "table": "items",
       "id": 300,
       "name": "Awaken",
       "field": "effect86",
@@ -6433,9 +6553,25 @@
       "table": "items",
       "id": 300,
       "name": "Awaken",
+      "field": "level",
+      "original": 9,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 300,
+      "name": "Awaken",
       "field": "might",
       "original": 0,
       "value": 3
+    },
+    {
+      "table": "items",
+      "id": 301,
+      "name": "Pacify",
+      "field": "level",
+      "original": 15,
+      "value": 12
     },
     {
       "table": "items",
@@ -6455,6 +6591,14 @@
     },
     {
       "table": "items",
+      "id": 302,
+      "name": "Mend",
+      "field": "level",
+      "original": 5,
+      "value": 4
+    },
+    {
+      "table": "items",
       "id": 303,
       "name": "Rehabilitate",
       "field": "might",
@@ -6471,19 +6615,27 @@
     },
     {
       "table": "items",
+      "id": 304,
+      "name": "Escape",
+      "field": "level",
+      "original": 8,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 305,
+      "name": "Detoxify",
+      "field": "level",
+      "original": 13,
+      "value": 8
+    },
+    {
+      "table": "items",
       "id": 305,
       "name": "Detoxify",
       "field": "might",
       "original": 0,
       "value": 3
-    },
-    {
-      "table": "items",
-      "id": 306,
-      "name": "Holy",
-      "field": "accuracy",
-      "original": 60,
-      "value": 50
     },
     {
       "table": "items",
@@ -6497,9 +6649,49 @@
       "table": "items",
       "id": 306,
       "name": "Holy",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 306,
+      "name": "Holy",
+      "field": "effectKind",
+      "original": 0,
+      "value": 121
+    },
+    {
+      "table": "items",
+      "id": 306,
+      "name": "Holy",
+      "field": "level",
+      "original": 3,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 306,
+      "name": "Holy",
       "field": "might",
       "original": 15,
       "value": 8
+    },
+    {
+      "table": "items",
+      "id": 306,
+      "name": "Holy",
+      "field": "price",
+      "original": 3600,
+      "value": 1000
+    },
+    {
+      "table": "items",
+      "id": 310,
+      "name": "Starlight",
+      "field": "accuracy",
+      "original": 60,
+      "value": 70
     },
     {
       "table": "items",
@@ -6513,9 +6705,25 @@
       "table": "items",
       "id": 310,
       "name": "Starlight",
+      "field": "effectAmount",
+      "original": 16,
+      "value": 24
+    },
+    {
+      "table": "items",
+      "id": 310,
+      "name": "Starlight",
+      "field": "level",
+      "original": 16,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 310,
+      "name": "Starlight",
       "field": "might",
       "original": 25,
-      "value": 32
+      "value": 24
     },
     {
       "table": "items",
@@ -6583,11 +6791,27 @@
     },
     {
       "table": "items",
+      "id": 319,
+      "name": "(Again)",
+      "field": "level",
+      "original": 8,
+      "value": 1
+    },
+    {
+      "table": "items",
       "id": 321,
       "name": "(Warp)",
       "field": "durability",
       "original": 7,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 321,
+      "name": "(Warp)",
+      "field": "level",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -10303,6 +10527,14 @@
     },
     {
       "table": "characters",
+      "id": 131,
+      "name": "Izerna",
+      "field": "skill70",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "characters",
       "id": 132,
       "name": "Enid",
       "field": "skill19",
@@ -10372,6 +10604,14 @@
       "field": "offhandSlot",
       "original": 0,
       "value": 8
+    },
+    {
+      "table": "characters",
+      "id": 135,
+      "name": "Saphira",
+      "field": "skill70",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "characters",
@@ -10508,6 +10748,14 @@
       "field": "mindBonus",
       "original": 8,
       "value": 4
+    },
+    {
+      "table": "characters",
+      "id": 150,
+      "name": "Owen",
+      "field": "skill70",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "characters",
@@ -10796,6 +11044,22 @@
       "field": "mindGrowth",
       "original": 2,
       "value": 6
+    },
+    {
+      "table": "growths",
+      "id": 131,
+      "name": "Izerna",
+      "field": "learned1Level",
+      "original": 6,
+      "value": 0
+    },
+    {
+      "table": "growths",
+      "id": 131,
+      "name": "Izerna",
+      "field": "learned1Skill",
+      "original": 66,
+      "value": 255
     },
     {
       "table": "growths",
@@ -12233,25 +12497,9 @@
       "table": "armyUnits",
       "id": 90014,
       "name": "Army 090 (Story mission 2: Bandit Suppression), Neam Bandit",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 90014,
-      "name": "Army 090 (Story mission 2: Bandit Suppression), Neam Bandit",
       "field": "item2",
       "original": 146,
       "value": 145
-    },
-    {
-      "table": "armyUnits",
-      "id": 90014,
-      "name": "Army 090 (Story mission 2: Bandit Suppression), Neam Bandit",
-      "field": "item2Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -12263,35 +12511,11 @@
     },
     {
       "table": "armyUnits",
-      "id": 90014,
-      "name": "Army 090 (Story mission 2: Bandit Suppression), Neam Bandit",
-      "field": "item3Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 90015,
-      "name": "Army 090 (Story mission 2: Bandit Suppression), Zacharro",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
       "id": 90015,
       "name": "Army 090 (Story mission 2: Bandit Suppression), Zacharro",
       "field": "item2",
       "original": 0,
       "value": 9
-    },
-    {
-      "table": "armyUnits",
-      "id": 90015,
-      "name": "Army 090 (Story mission 2: Bandit Suppression), Zacharro",
-      "field": "item2Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -12313,25 +12537,9 @@
       "table": "armyUnits",
       "id": 90016,
       "name": "Army 090 (Story mission 2: Bandit Suppression), Ortega",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 90016,
-      "name": "Army 090 (Story mission 2: Bandit Suppression), Ortega",
       "field": "item2",
       "original": 0,
       "value": 152
-    },
-    {
-      "table": "armyUnits",
-      "id": 90016,
-      "name": "Army 090 (Story mission 2: Bandit Suppression), Ortega",
-      "field": "item2Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -12348,14 +12556,6 @@
       "field": "item3",
       "original": 0,
       "value": 146
-    },
-    {
-      "table": "armyUnits",
-      "id": 90016,
-      "name": "Army 090 (Story mission 2: Bandit Suppression), Ortega",
-      "field": "item3Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -12657,6 +12857,14 @@
       "table": "armyUnits",
       "id": 132003,
       "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2Drop",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 132003,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item3",
       "original": 0,
       "value": 98
@@ -12692,6 +12900,14 @@
       "field": "item1",
       "original": 118,
       "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 132004,
+      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item1Drop",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "armyUnits",
@@ -13257,17 +13473,25 @@
       "table": "armyUnits",
       "id": 158005,
       "name": "Army 158 (Story mission 1: A Reason to Fight), Benner",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
+      "field": "item2",
+      "original": 353,
+      "value": 355
     },
     {
       "table": "armyUnits",
       "id": 158005,
       "name": "Army 158 (Story mission 1: A Reason to Fight), Benner",
-      "field": "item2",
-      "original": 353,
-      "value": 355
+      "field": "item2Drop",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 158005,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Benner",
+      "field": "item3Drop",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "armyUnits",
@@ -13548,14 +13772,6 @@
       "field": "item3",
       "original": 0,
       "value": 97
-    },
-    {
-      "table": "armyUnits",
-      "id": 158017,
-      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
-      "field": "item3Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -15849,14 +16065,6 @@
       "table": "armyUnits",
       "id": 200002,
       "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 200002,
-      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item2",
       "original": 339,
       "value": 345
@@ -15865,25 +16073,9 @@
       "table": "armyUnits",
       "id": 200002,
       "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item2Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 200002,
-      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item3",
       "original": 0,
       "value": 339
-    },
-    {
-      "table": "armyUnits",
-      "id": 200002,
-      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item3Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -15905,14 +16097,6 @@
       "table": "armyUnits",
       "id": 200002,
       "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item4Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 200002,
-      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item4Uses",
       "original": 0,
       "value": 6
@@ -15924,14 +16108,6 @@
       "field": "item5",
       "original": 0,
       "value": 461
-    },
-    {
-      "table": "armyUnits",
-      "id": 200002,
-      "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item5Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -16153,14 +16329,6 @@
       "table": "armyUnits",
       "id": 201001,
       "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 201001,
-      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item2",
       "original": 339,
       "value": 346
@@ -16169,17 +16337,17 @@
       "table": "armyUnits",
       "id": 201001,
       "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item3",
-      "original": 0,
-      "value": 98
+      "field": "item2Drop",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "armyUnits",
       "id": 201001,
       "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item3Drop",
+      "field": "item3",
       "original": 0,
-      "value": 1
+      "value": 98
     },
     {
       "table": "armyUnits",
@@ -16201,14 +16369,6 @@
       "table": "armyUnits",
       "id": 201001,
       "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item4Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 201001,
-      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item4Uses",
       "original": 0,
       "value": 1
@@ -16220,14 +16380,6 @@
       "field": "item5",
       "original": 0,
       "value": 339
-    },
-    {
-      "table": "armyUnits",
-      "id": 201001,
-      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item5Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -16369,17 +16521,17 @@
       "table": "armyUnits",
       "id": 201004,
       "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item4",
-      "original": 0,
-      "value": 102
+      "field": "item3Drop",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "armyUnits",
       "id": 201004,
       "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item4Drop",
+      "field": "item4",
       "original": 0,
-      "value": 1
+      "value": 102
     },
     {
       "table": "armyUnits",
@@ -16401,14 +16553,6 @@
       "table": "armyUnits",
       "id": 201004,
       "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item5Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 201004,
-      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item5Uses",
       "original": 0,
       "value": 6
@@ -16420,14 +16564,6 @@
       "field": "item6",
       "original": 0,
       "value": 462
-    },
-    {
-      "table": "armyUnits",
-      "id": 201004,
-      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item6Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -16737,14 +16873,6 @@
       "table": "armyUnits",
       "id": 203000,
       "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item3Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 203000,
-      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item3Uses",
       "original": 0,
       "value": 101
@@ -16761,14 +16889,6 @@
       "table": "armyUnits",
       "id": 203000,
       "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item4Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 203000,
-      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item4Uses",
       "original": 0,
       "value": 6
@@ -16780,14 +16900,6 @@
       "field": "item5",
       "original": 0,
       "value": 462
-    },
-    {
-      "table": "armyUnits",
-      "id": 203000,
-      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item5Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -16881,14 +16993,6 @@
       "table": "armyUnits",
       "id": 203004,
       "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 203004,
-      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item1Uses",
       "original": 60,
       "value": 101
@@ -16897,25 +17001,9 @@
       "table": "armyUnits",
       "id": 203004,
       "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item2Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 203004,
-      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item3",
       "original": 0,
       "value": 115
-    },
-    {
-      "table": "armyUnits",
-      "id": 203004,
-      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item3Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -16937,14 +17025,6 @@
       "table": "armyUnits",
       "id": 203004,
       "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item4Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 203004,
-      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item4Uses",
       "original": 0,
       "value": 6
@@ -16956,14 +17036,6 @@
       "field": "item5",
       "original": 0,
       "value": 462
-    },
-    {
-      "table": "armyUnits",
-      "id": 203004,
-      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item5Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -17788,6 +17860,1654 @@
       "field": "level",
       "original": 7,
       "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 211003,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item2",
+      "original": 403,
+      "value": 402
+    },
+    {
+      "table": "armyUnits",
+      "id": 211003,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 211003,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 211004,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item2",
+      "original": 403,
+      "value": 402
+    },
+    {
+      "table": "armyUnits",
+      "id": 211004,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 211004,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 211005,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item1",
+      "original": 117,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 211005,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item2",
+      "original": 329,
+      "value": 332
+    },
+    {
+      "table": "armyUnits",
+      "id": 211005,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 211005,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 211005,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 211005,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 211006,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item1",
+      "original": 97,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 211006,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 211006,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item2",
+      "original": 329,
+      "value": 332
+    },
+    {
+      "table": "armyUnits",
+      "id": 211006,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 211006,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 211006,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 211006,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 211007,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Erec",
+      "field": "item1",
+      "original": 126,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 211007,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Erec",
+      "field": "item2",
+      "original": 329,
+      "value": 336
+    },
+    {
+      "table": "armyUnits",
+      "id": 211007,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Erec",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 211007,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Erec",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 211008,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item1",
+      "original": 100,
+      "value": 40
+    },
+    {
+      "table": "armyUnits",
+      "id": 211008,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item2",
+      "original": 331,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 211008,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item3",
+      "original": 0,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 211008,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 211008,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 211008,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 211008,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 211008,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 211009,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item2",
+      "original": 403,
+      "value": 402
+    },
+    {
+      "table": "armyUnits",
+      "id": 211009,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 211009,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 211012,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Bowen",
+      "field": "item1",
+      "original": 100,
+      "value": 41
+    },
+    {
+      "table": "armyUnits",
+      "id": 211012,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Bowen",
+      "field": "item1Uses",
+      "original": 42,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 211012,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Bowen",
+      "field": "item2",
+      "original": 331,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 211012,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Bowen",
+      "field": "item2Uses",
+      "original": 35,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 211012,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Bowen",
+      "field": "item3",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 211012,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Bowen",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 211012,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Bowen",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 211012,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Bowen",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 211012,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Bowen",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 211012,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Bowen",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 212000,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 212000,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 212000,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 212000,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 212000,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 212000,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 212001,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 212001,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 336
+    },
+    {
+      "table": "armyUnits",
+      "id": 212001,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 488,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 212001,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 212001,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 212001,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 212002,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 212002,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "hpBonus",
+      "original": 5,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 212002,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 103
+    },
+    {
+      "table": "armyUnits",
+      "id": 212002,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 340
+    },
+    {
+      "table": "armyUnits",
+      "id": 212002,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 212002,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 212002,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "level",
+      "original": 11,
+      "value": 12
+    },
+    {
+      "table": "armyUnits",
+      "id": 212003,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 277
+    },
+    {
+      "table": "armyUnits",
+      "id": 212003,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 212003,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Razite",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 212003,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Razite",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 212003,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Razite",
+      "field": "item5",
+      "original": 0,
+      "value": 431
+    },
+    {
+      "table": "armyUnits",
+      "id": 212004,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 212004,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 56,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 212004,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 212004,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 34,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 212004,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 212004,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 212004,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 212004,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 212005,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 212005,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 39,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 212005,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 331,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 212005,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 212005,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 212005,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 212005,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 212006,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Arnold",
+      "field": "item1",
+      "original": 117,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 212006,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Arnold",
+      "field": "item2",
+      "original": 329,
+      "value": 336
+    },
+    {
+      "table": "armyUnits",
+      "id": 212006,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Arnold",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 212006,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Arnold",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 212006,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Arnold",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 212006,
+      "name": "Army 212 (Story mission 5: Hold the Fort), Arnold",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 213000,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 213000,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 77,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 213000,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 213000,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 46,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 213000,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 488,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 213000,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 213000,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 213000,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 213001,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 97,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 213001,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 213001,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 213001,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 213001,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 213001,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 213002,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 100,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 213002,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 61,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 213002,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 331,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 213002,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 213002,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 213002,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 213002,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 213003,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 201,
+      "value": 207
+    },
+    {
+      "table": "armyUnits",
+      "id": 213003,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 36,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 213003,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 421,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 213003,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 213003,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 214000,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 214000,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 77,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 214000,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 214000,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 27,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 214000,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 332
+    },
+    {
+      "table": "armyUnits",
+      "id": 214000,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 214000,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 214000,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 214001,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 214001,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 214001,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 332
+    },
+    {
+      "table": "armyUnits",
+      "id": 214001,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 214001,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 214001,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item5",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 214001,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 214002,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 214002,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 332
+    },
+    {
+      "table": "armyUnits",
+      "id": 214002,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 214002,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 214002,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 214002,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 214003,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 280
+    },
+    {
+      "table": "armyUnits",
+      "id": 214003,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 214003,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Razite",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 214003,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Razite",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 214004,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 214004,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 41,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 214004,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 214004,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 101,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 214004,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 332
+    },
+    {
+      "table": "armyUnits",
+      "id": 214004,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 214004,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 214004,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 214005,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 214005,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 331,
+      "value": 332
+    },
+    {
+      "table": "armyUnits",
+      "id": 214005,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 214005,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 214005,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 214005,
+      "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 222000,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 103
+    },
+    {
+      "table": "armyUnits",
+      "id": 222000,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 222000,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 222000,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 222001,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 222001,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 222001,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 101,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 222001,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 222001,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 222001,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 222001,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 222002,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 35,
+      "value": 42
+    },
+    {
+      "table": "armyUnits",
+      "id": 222002,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 222002,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 45,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 222002,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 336,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 222002,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 222002,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 71,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 222002,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 222002,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 222002,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 222002,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 222002,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 222002,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 222002,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 222002,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "spearLevel",
+      "original": 138,
+      "value": 200
+    },
+    {
+      "table": "armyUnits",
+      "id": 222002,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "swordLevel",
+      "original": 138,
+      "value": 200
+    },
+    {
+      "table": "armyUnits",
+      "id": 315000,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item1",
+      "original": 165,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 315000,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2",
+      "original": 488,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 315000,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2Uses",
+      "original": 2,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 315000,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 315000,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 315001,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item1Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 315001,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 315001,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 315001,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 315001,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 315002,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item1",
+      "original": 152,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 315002,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 152
+    },
+    {
+      "table": "armyUnits",
+      "id": 315002,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 315002,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item4",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 315002,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 315002,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 315002,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 315003,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item1",
+      "original": 154,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 315003,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 315003,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 315003,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 315003,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 315004,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 315004,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 315004,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 315004,
+      "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -19673,25 +21393,9 @@
       "table": "armyUnits",
       "id": 345002,
       "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 345002,
-      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
       "field": "item2",
       "original": 339,
       "value": 345
-    },
-    {
-      "table": "armyUnits",
-      "id": 345002,
-      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
-      "field": "item2Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -19713,14 +21417,6 @@
       "table": "armyUnits",
       "id": 345002,
       "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
-      "field": "item3Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 345002,
-      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
       "field": "item3Uses",
       "original": 0,
       "value": 101
@@ -19732,14 +21428,6 @@
       "field": "item4",
       "original": 0,
       "value": 339
-    },
-    {
-      "table": "armyUnits",
-      "id": 345002,
-      "name": "Army 345 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
-      "field": "item4Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -19985,25 +21673,9 @@
       "table": "armyUnits",
       "id": 347005,
       "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 347005,
-      "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
       "field": "item2",
       "original": 339,
       "value": 345
-    },
-    {
-      "table": "armyUnits",
-      "id": 347005,
-      "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
-      "field": "item2Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -20020,14 +21692,6 @@
       "field": "item3",
       "original": 0,
       "value": 339
-    },
-    {
-      "table": "armyUnits",
-      "id": 347005,
-      "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
-      "field": "item3Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -20137,25 +21801,9 @@
       "table": "armyUnits",
       "id": 347007,
       "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 347007,
-      "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
       "field": "item2",
       "original": 339,
       "value": 350
-    },
-    {
-      "table": "armyUnits",
-      "id": 347007,
-      "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
-      "field": "item2Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -20177,14 +21825,6 @@
       "table": "armyUnits",
       "id": 347007,
       "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
-      "field": "item3Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 347007,
-      "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
       "field": "item3Uses",
       "original": 0,
       "value": 6
@@ -20196,14 +21836,6 @@
       "field": "item4",
       "original": 0,
       "value": 339
-    },
-    {
-      "table": "armyUnits",
-      "id": 347007,
-      "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
-      "field": "item4Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -20777,9 +22409,9 @@
       "table": "armyUnits",
       "id": 370003,
       "name": "Army 370 (Quest 6: Cruel Brothers), Muthay Gang",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
+      "field": "item2Drop",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "armyUnits",
@@ -20857,17 +22489,17 @@
       "table": "armyUnits",
       "id": 371002,
       "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
+      "field": "item1Uses",
+      "original": 71,
+      "value": 101
     },
     {
       "table": "armyUnits",
       "id": 371002,
       "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
-      "field": "item1Uses",
-      "original": 71,
-      "value": 101
+      "field": "item2Drop",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "armyUnits",
@@ -20876,14 +22508,6 @@
       "field": "item1",
       "original": 120,
       "value": 121
-    },
-    {
-      "table": "armyUnits",
-      "id": 371003,
-      "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -20900,14 +22524,6 @@
       "field": "item2",
       "original": 0,
       "value": 461
-    },
-    {
-      "table": "armyUnits",
-      "id": 371003,
-      "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
-      "field": "item2Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -22516,6 +24132,14 @@
       "field": "skill16",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 18,
+      "name": "Swordfighter (male)",
+      "field": "skill40",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -24233,6 +25857,14 @@
       "table": "classes",
       "id": 85,
       "name": "Swordmaster",
+      "field": "skill40",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 85,
+      "name": "Swordmaster",
       "field": "skill93",
       "original": 1,
       "value": 0
@@ -24908,6 +26540,14 @@
       "field": "defense",
       "original": 6,
       "value": 5
+    },
+    {
+      "table": "classes",
+      "id": 104,
+      "name": "Assassin",
+      "field": "skill40",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
