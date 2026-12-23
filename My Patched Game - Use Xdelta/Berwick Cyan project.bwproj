@@ -5465,6 +5465,14 @@
       "table": "items",
       "id": 217,
       "name": "Iron Crossbow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 217,
+      "name": "Iron Crossbow",
       "field": "weight",
       "original": 12,
       "value": 7
@@ -5476,6 +5484,14 @@
       "field": "accuracy",
       "original": 70,
       "value": 50
+    },
+    {
+      "table": "items",
+      "id": 218,
+      "name": "Gastraphetes",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -5497,6 +5513,14 @@
       "table": "items",
       "id": 219,
       "name": "Heavy Crossbow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 219,
+      "name": "Heavy Crossbow",
       "field": "weight",
       "original": 14,
       "value": 13
@@ -5508,6 +5532,14 @@
       "field": "accuracy",
       "original": 60,
       "value": 40
+    },
+    {
+      "table": "items",
+      "id": 220,
+      "name": "Arbalest",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -5548,6 +5580,14 @@
       "field": "might",
       "original": 11,
       "value": 21
+    },
+    {
+      "table": "items",
+      "id": 221,
+      "name": "Brave Crossbow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -5601,6 +5641,14 @@
       "table": "items",
       "id": 222,
       "name": "Chu-ko-nu",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 222,
+      "name": "Chu-ko-nu",
       "field": "price",
       "original": 3000,
       "value": 5400
@@ -5636,6 +5684,14 @@
       "field": "might",
       "original": 11,
       "value": 17
+    },
+    {
+      "table": "items",
+      "id": 223,
+      "name": "Rapid Crossbow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -5697,6 +5753,14 @@
       "table": "items",
       "id": 224,
       "name": "Killer Crossbow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 224,
+      "name": "Killer Crossbow",
       "field": "weight",
       "original": 14,
       "value": 16
@@ -5721,6 +5785,14 @@
       "table": "items",
       "id": 225,
       "name": "Verian Crossbow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 225,
+      "name": "Verian Crossbow",
       "field": "weight",
       "original": 12,
       "value": 7
@@ -5740,6 +5812,14 @@
       "field": "level",
       "original": 1,
       "value": 4
+    },
+    {
+      "table": "items",
+      "id": 226,
+      "name": "Imperial Crossbow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -5785,6 +5865,14 @@
       "table": "items",
       "id": 227,
       "name": "Bowgun",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 227,
+      "name": "Bowgun",
       "field": "price",
       "original": 1000,
       "value": 700
@@ -5817,6 +5905,14 @@
       "table": "items",
       "id": 228,
       "name": "Old Imp. Crossbow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 228,
+      "name": "Old Imp. Crossbow",
       "field": "uses",
       "original": 101,
       "value": 50
@@ -5841,6 +5937,14 @@
       "table": "items",
       "id": 229,
       "name": "Hawkeye",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 229,
+      "name": "Hawkeye",
       "field": "price",
       "original": 5000,
       "value": 6000
@@ -5860,6 +5964,14 @@
       "field": "accuracy",
       "original": 70,
       "value": 60
+    },
+    {
+      "table": "items",
+      "id": 239,
+      "name": "Ollerus",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -6193,6 +6305,14 @@
       "table": "items",
       "id": 255,
       "name": "Earthblaze",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 255,
+      "name": "Earthblaze",
       "field": "price",
       "original": 5400,
       "value": 2500
@@ -6260,6 +6380,14 @@
       "field": "might",
       "original": 25,
       "value": 24
+    },
+    {
+      "table": "items",
+      "id": 256,
+      "name": "Pallas Leia",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -6356,6 +6484,14 @@
       "field": "might",
       "original": 15,
       "value": 8
+    },
+    {
+      "table": "items",
+      "id": 261,
+      "name": "Thunder",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -6465,6 +6601,14 @@
       "table": "items",
       "id": 263,
       "name": "Dire Thunder",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 263,
+      "name": "Dire Thunder",
       "field": "price",
       "original": 4500,
       "value": 2500
@@ -6524,6 +6668,14 @@
       "field": "might",
       "original": 25,
       "value": 24
+    },
+    {
+      "table": "items",
+      "id": 264,
+      "name": "Pallas Serenia",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -6700,6 +6852,14 @@
       "field": "might",
       "original": 7,
       "value": 6
+    },
+    {
+      "table": "items",
+      "id": 271,
+      "name": "Pallas Riana",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -6927,6 +7087,14 @@
     },
     {
       "table": "items",
+      "id": 280,
+      "name": "Swarm",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
       "id": 282,
       "name": "Kishar\u0027s Wrath",
       "field": "accuracy",
@@ -6948,6 +7116,14 @@
       "field": "might",
       "original": 20,
       "value": 24
+    },
+    {
+      "table": "items",
+      "id": 282,
+      "name": "Kishar\u0027s Wrath",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -26063,6 +26239,1542 @@
     },
     {
       "table": "armyUnits",
+      "id": 154002,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 423,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 154003,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 218,
+      "value": 219
+    },
+    {
+      "table": "armyUnits",
+      "id": 154003,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 45,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154003,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 154004,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 166,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 154004,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 21,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154004,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 154004,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 76,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154004,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 154004,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154004,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 154004,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 154005,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 166,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 154005,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 60,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154005,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 154006,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 166,
+      "value": 157
+    },
+    {
+      "table": "armyUnits",
+      "id": 154006,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 64,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154006,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 345,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 154006,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 47,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154006,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 154006,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154007,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 166,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 154007,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 41,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154007,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 154007,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 38,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154007,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 154007,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154008,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Razite",
+      "field": "item2",
+      "original": 277,
+      "value": 282
+    },
+    {
+      "table": "armyUnits",
+      "id": 154009,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 154,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 154009,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 154009,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 154009,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154010,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 154010,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 154011,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 154011,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 154012,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 101,
+      "value": 127
+    },
+    {
+      "table": "armyUnits",
+      "id": 154012,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 74,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154012,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 97,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 154012,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 346,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 154013,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 196,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 154013,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 73,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154013,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 154014,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 154014,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 154015,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 97,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 154015,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154015,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 154015,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 154015,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154016,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 154016,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 33,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154016,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 154016,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 59,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154016,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 154016,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154017,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 101,
+      "value": 127
+    },
+    {
+      "table": "armyUnits",
+      "id": 154017,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 48,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154017,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 154017,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 154017,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154018,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 154018,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 154019,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Kay",
+      "field": "item1",
+      "original": 219,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 154019,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Kay",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 154019,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Kay",
+      "field": "item2",
+      "original": 422,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 154019,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Kay",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 154019,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Kay",
+      "field": "item3",
+      "original": 54,
+      "value": 89
+    },
+    {
+      "table": "armyUnits",
+      "id": 154019,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Kay",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 154019,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Kay",
+      "field": "item4",
+      "original": 461,
+      "value": 498
+    },
+    {
+      "table": "armyUnits",
+      "id": 154019,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Kay",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 154019,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Kay",
+      "field": "item4Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154020,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 115,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 154020,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 332,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 154020,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 41,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154020,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 154020,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154020,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 154020,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154020,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 154020,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 154021,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 146,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 154021,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154021,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 331,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 154021,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 21,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154021,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 154021,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154021,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 154021,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 154022,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 153,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 154022,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 354,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 154022,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 30,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154022,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 154022,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154023,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 412
+    },
+    {
+      "table": "armyUnits",
+      "id": 154024,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 100,
+      "value": 127
+    },
+    {
+      "table": "armyUnits",
+      "id": 154024,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 73,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154024,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 154024,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 154024,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154026,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 154,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 154026,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 345,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 154026,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 51,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154026,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 154026,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154027,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 154027,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 97,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 154027,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 348,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 154027,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 154027,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154027,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 154027,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 154028,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 219
+    },
+    {
+      "table": "armyUnits",
+      "id": 154028,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 65,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154028,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 154029,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 166,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 154029,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 61,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154029,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 154029,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154029,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 154029,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 154030,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 156,
+      "value": 159
+    },
+    {
+      "table": "armyUnits",
+      "id": 154030,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 356,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 154030,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 65,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154030,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 154030,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154031,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 101,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 154031,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 154031,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 614,
+      "value": 621
+    },
+    {
+      "table": "armyUnits",
+      "id": 154031,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 154031,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154032,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 195,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 154032,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 29,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154032,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 154033,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 206,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 154033,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 419,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 154033,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 404,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 154034,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 106,
+      "value": 139
+    },
+    {
+      "table": "armyUnits",
+      "id": 154034,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 348,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 154034,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 103
+    },
+    {
+      "table": "armyUnits",
+      "id": 154034,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154034,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 154034,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154035,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 97,
+      "value": 103
+    },
+    {
+      "table": "armyUnits",
+      "id": 154035,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154035,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 115,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 154035,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 37,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154035,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 346,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 154035,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 70,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154036,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 101,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 154036,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154036,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 37,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 154036,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 348,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 154036,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 154036,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154036,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 154036,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 154037,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 97,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 154037,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154037,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 101,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 154037,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 71,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154037,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 336,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 154037,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 25,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154037,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 154037,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154037,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 154037,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 154038,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 115,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 154038,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 154038,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 25,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154038,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 154038,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154038,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 154038,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 154039,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 103
+    },
+    {
+      "table": "armyUnits",
+      "id": 154039,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 345,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 154039,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 23,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154039,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 154039,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154039,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 154039,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 154040,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 423,
+      "value": 414
+    },
+    {
+      "table": "armyUnits",
+      "id": 154041,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Razite",
+      "field": "item1",
+      "original": 280,
+      "value": 282
+    },
+    {
+      "table": "armyUnits",
+      "id": 154042,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 219,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 154042,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 80,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154042,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 154043,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Von Beck",
+      "field": "hpBonus",
+      "original": 7,
+      "value": 17
+    },
+    {
+      "table": "armyUnits",
+      "id": 154043,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Von Beck",
+      "field": "item1",
+      "original": 36,
+      "value": 52
+    },
+    {
+      "table": "armyUnits",
+      "id": 154043,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Von Beck",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 154043,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Von Beck",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 154043,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Von Beck",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 154043,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Von Beck",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 4
+    },
+    {
+      "table": "armyUnits",
       "id": 156000,
       "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
       "field": "item1Drop",
@@ -33111,6 +34823,270 @@
     },
     {
       "table": "armyUnits",
+      "id": 219002,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Vasquez",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 219002,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Vasquez",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 219002,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Vasquez",
+      "field": "hpBonus",
+      "original": 1,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 219002,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Vasquez",
+      "field": "item1",
+      "original": 34,
+      "value": 48
+    },
+    {
+      "table": "armyUnits",
+      "id": 219002,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Vasquez",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 219002,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Vasquez",
+      "field": "item2",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 219002,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Vasquez",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 219002,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Vasquez",
+      "field": "item3",
+      "original": 0,
+      "value": 432
+    },
+    {
+      "table": "armyUnits",
+      "id": 219002,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Vasquez",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 219002,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Vasquez",
+      "field": "level",
+      "original": 3,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 219002,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Vasquez",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 219002,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Vasquez",
+      "field": "strengthBonus",
+      "original": 1,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 219002,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Vasquez",
+      "field": "swordLevel",
+      "original": 50,
+      "value": 400
+    },
+    {
+      "table": "armyUnits",
+      "id": 219003,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "hpBonus",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 219003,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "knifeLevel",
+      "original": 36,
+      "value": 300
+    },
+    {
+      "table": "armyUnits",
+      "id": 219003,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "level",
+      "original": 2,
+      "value": 12
+    },
+    {
+      "table": "armyUnits",
+      "id": 219003,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "mindBonus",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 219004,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "hpBonus",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 219004,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "item1",
+      "original": 11,
+      "value": 13
+    },
+    {
+      "table": "armyUnits",
+      "id": 219004,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 219004,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "item2",
+      "original": 0,
+      "value": 11
+    },
+    {
+      "table": "armyUnits",
+      "id": 219004,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 219004,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 219004,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "knifeLevel",
+      "original": 22,
+      "value": 300
+    },
+    {
+      "table": "armyUnits",
+      "id": 219004,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "level",
+      "original": 1,
+      "value": 12
+    },
+    {
+      "table": "armyUnits",
+      "id": 219005,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "hpBonus",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 219005,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "item1",
+      "original": 16,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 219005,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 219005,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "item1Uses",
+      "original": 38,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 219005,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "knifeLevel",
+      "original": 12,
+      "value": 300
+    },
+    {
+      "table": "armyUnits",
+      "id": 219005,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "level",
+      "original": 1,
+      "value": 11
+    },
+    {
+      "table": "armyUnits",
+      "id": 219006,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "item1",
+      "original": 122,
+      "value": 120
+    },
+    {
+      "table": "armyUnits",
+      "id": 219006,
+      "name": "Army 219 (Story mission 8: The Wooden Cavalry), Trespasser",
+      "field": "item1Uses",
+      "original": 68,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
       "id": 222000,
       "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
       "field": "item1",
@@ -33316,6 +35292,542 @@
       "field": "swordLevel",
       "original": 138,
       "value": 200
+    },
+    {
+      "table": "armyUnits",
+      "id": 298000,
+      "name": "Army 298 (Quest 25: The Veterans), Funca",
+      "field": "item1",
+      "original": 40,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 298000,
+      "name": "Army 298 (Quest 25: The Veterans), Funca",
+      "field": "item2",
+      "original": 334,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 298000,
+      "name": "Army 298 (Quest 25: The Veterans), Funca",
+      "field": "item3",
+      "original": 98,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 298000,
+      "name": "Army 298 (Quest 25: The Veterans), Funca",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 298000,
+      "name": "Army 298 (Quest 25: The Veterans), Funca",
+      "field": "item5",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 298000,
+      "name": "Army 298 (Quest 25: The Veterans), Funca",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 298001,
+      "name": "Army 298 (Quest 25: The Veterans), Lawson",
+      "field": "item1",
+      "original": 153,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 298001,
+      "name": "Army 298 (Quest 25: The Veterans), Lawson",
+      "field": "item2",
+      "original": 380,
+      "value": 383
+    },
+    {
+      "table": "armyUnits",
+      "id": 298001,
+      "name": "Army 298 (Quest 25: The Veterans), Lawson",
+      "field": "item3",
+      "original": 146,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 298001,
+      "name": "Army 298 (Quest 25: The Veterans), Lawson",
+      "field": "item3Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 298001,
+      "name": "Army 298 (Quest 25: The Veterans), Lawson",
+      "field": "item4",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 298001,
+      "name": "Army 298 (Quest 25: The Veterans), Lawson",
+      "field": "item4Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 298002,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item1",
+      "original": 100,
+      "value": 103
+    },
+    {
+      "table": "armyUnits",
+      "id": 298002,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 298002,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 72,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 298002,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 298002,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 298003,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item1",
+      "original": 100,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 298003,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 298003,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 298003,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 298004,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item1",
+      "original": 100,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 298004,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 40,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 298004,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item2",
+      "original": 97,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 298004,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item3",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 298004,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item3Uses",
+      "original": 28,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 298004,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 298004,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 298005,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item1",
+      "original": 100,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 298005,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 74,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 298005,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item2",
+      "original": 330,
+      "value": 368
+    },
+    {
+      "table": "armyUnits",
+      "id": 298005,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 298005,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 298006,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item1",
+      "original": 100,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 298006,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 298006,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 298007,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item1",
+      "original": 100,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 298007,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 39,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 298007,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item2",
+      "original": 333,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 298007,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 298007,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 298007,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 298007,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 298007,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 298008,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item2",
+      "original": 402,
+      "value": 420
+    },
+    {
+      "table": "armyUnits",
+      "id": 298009,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item1",
+      "original": 219,
+      "value": 221
+    },
+    {
+      "table": "armyUnits",
+      "id": 298009,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item2",
+      "original": 404,
+      "value": 419
+    },
+    {
+      "table": "armyUnits",
+      "id": 298009,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 298009,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item3",
+      "original": 405,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 298009,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 298010,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 298010,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item2",
+      "original": 402,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 298011,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 298011,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 80,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 298011,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 2,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 298012,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item1",
+      "original": 202,
+      "value": 207
+    },
+    {
+      "table": "armyUnits",
+      "id": 298012,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 62,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 298012,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item2",
+      "original": 403,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 301002,
+      "name": "Army 301 (Quest 24: A Knight\u0027s Pride and Quest 25: The Veterans), Imperial Porter",
+      "field": "item1Uses",
+      "original": 75,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 301004,
+      "name": "Army 301 (Quest 24: A Knight\u0027s Pride and Quest 25: The Veterans), Zalem Bandit",
+      "field": "item1",
+      "original": 150,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 301004,
+      "name": "Army 301 (Quest 24: A Knight\u0027s Pride and Quest 25: The Veterans), Zalem Bandit",
+      "field": "item1Uses",
+      "original": 21,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 301004,
+      "name": "Army 301 (Quest 24: A Knight\u0027s Pride and Quest 25: The Veterans), Zalem Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 301004,
+      "name": "Army 301 (Quest 24: A Knight\u0027s Pride and Quest 25: The Veterans), Zalem Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 301005,
+      "name": "Army 301 (Quest 24: A Knight\u0027s Pride and Quest 25: The Veterans), Zalem Bandit",
+      "field": "item1",
+      "original": 150,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 301005,
+      "name": "Army 301 (Quest 24: A Knight\u0027s Pride and Quest 25: The Veterans), Zalem Bandit",
+      "field": "item1Uses",
+      "original": 57,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 301005,
+      "name": "Army 301 (Quest 24: A Knight\u0027s Pride and Quest 25: The Veterans), Zalem Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 301005,
+      "name": "Army 301 (Quest 24: A Knight\u0027s Pride and Quest 25: The Veterans), Zalem Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "armyUnits",
