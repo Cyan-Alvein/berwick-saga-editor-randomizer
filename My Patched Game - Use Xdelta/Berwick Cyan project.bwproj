@@ -20929,6 +20929,30 @@
       "table": "armyUnits",
       "id": 91005,
       "name": "Army 091, Zalius",
+      "field": "agilityBonus",
+      "original": 4,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 91005,
+      "name": "Army 091, Zalius",
+      "field": "defenseBonus",
+      "original": 2,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 91005,
+      "name": "Army 091, Zalius",
+      "field": "hpBonus",
+      "original": 8,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 91005,
+      "name": "Army 091, Zalius",
       "field": "item1",
       "original": 37,
       "value": 40
@@ -20969,9 +20993,41 @@
       "table": "armyUnits",
       "id": 91005,
       "name": "Army 091, Zalius",
+      "field": "luck",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 91005,
+      "name": "Army 091, Zalius",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 4
+    },
+    {
+      "table": "armyUnits",
+      "id": 91005,
+      "name": "Army 091, Zalius",
       "field": "skill45",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 91005,
+      "name": "Army 091, Zalius",
+      "field": "strengthBonus",
+      "original": 1,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 91005,
+      "name": "Army 091, Zalius",
+      "field": "swordLevel",
+      "original": 240,
+      "value": 600
     },
     {
       "table": "armyUnits",
@@ -22633,6 +22689,30 @@
       "table": "armyUnits",
       "id": 110037,
       "name": "Army 110, Imperial",
+      "field": "agilityBonus",
+      "original": 1,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 110037,
+      "name": "Army 110, Imperial",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 110037,
+      "name": "Army 110, Imperial",
+      "field": "hpBonus",
+      "original": 4,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 110037,
+      "name": "Army 110, Imperial",
       "field": "item1",
       "original": 37,
       "value": 73
@@ -22671,6 +22751,54 @@
     },
     {
       "table": "armyUnits",
+      "id": 110037,
+      "name": "Army 110, Imperial",
+      "field": "mindBonus",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 110037,
+      "name": "Army 110, Imperial",
+      "field": "strengthBonus",
+      "original": 4,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 110037,
+      "name": "Army 110, Imperial",
+      "field": "swordLevel",
+      "original": 114,
+      "value": 500
+    },
+    {
+      "table": "armyUnits",
+      "id": 110038,
+      "name": "Army 110, Imperial",
+      "field": "agilityBonus",
+      "original": 2,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 110038,
+      "name": "Army 110, Imperial",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 110038,
+      "name": "Army 110, Imperial",
+      "field": "hpBonus",
+      "original": 5,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
       "id": 110038,
       "name": "Army 110, Imperial",
       "field": "item1",
@@ -22692,6 +22820,54 @@
       "field": "item3",
       "original": 0,
       "value": 451
+    },
+    {
+      "table": "armyUnits",
+      "id": 110038,
+      "name": "Army 110, Imperial",
+      "field": "mindBonus",
+      "original": 1,
+      "value": 4
+    },
+    {
+      "table": "armyUnits",
+      "id": 110038,
+      "name": "Army 110, Imperial",
+      "field": "strengthBonus",
+      "original": 3,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 110038,
+      "name": "Army 110, Imperial",
+      "field": "swordLevel",
+      "original": 114,
+      "value": 500
+    },
+    {
+      "table": "armyUnits",
+      "id": 110039,
+      "name": "Army 110, Imperial",
+      "field": "agilityBonus",
+      "original": 2,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 110039,
+      "name": "Army 110, Imperial",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 110039,
+      "name": "Army 110, Imperial",
+      "field": "hpBonus",
+      "original": 5,
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -22724,6 +22900,30 @@
       "field": "item3",
       "original": 0,
       "value": 453
+    },
+    {
+      "table": "armyUnits",
+      "id": 110039,
+      "name": "Army 110, Imperial",
+      "field": "mindBonus",
+      "original": 1,
+      "value": 3
+    },
+    {
+      "table": "armyUnits",
+      "id": 110039,
+      "name": "Army 110, Imperial",
+      "field": "strengthBonus",
+      "original": 3,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 110039,
+      "name": "Army 110, Imperial",
+      "field": "swordLevel",
+      "original": 114,
+      "value": 500
     },
     {
       "table": "armyUnits",
@@ -24236,6 +24436,1342 @@
       "field": "item4Uses",
       "original": 0,
       "value": 3
+    },
+    {
+      "table": "armyUnits",
+      "id": 156000,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156000,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
+      "field": "item2",
+      "original": 332,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 156000,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156000,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 156000,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156000,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156000,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 156000,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156000,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156000,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
+      "field": "item5",
+      "original": 0,
+      "value": 127
+    },
+    {
+      "table": "armyUnits",
+      "id": 156000,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156000,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156000,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156000,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
+      "field": "skill46",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 156001,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1Uses",
+      "original": 32,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156001,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 331,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 156001,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 156001,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156001,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 156001,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156002,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 219,
+      "value": 218
+    },
+    {
+      "table": "armyUnits",
+      "id": 156002,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1Uses",
+      "original": 66,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156002,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 413,
+      "value": 420
+    },
+    {
+      "table": "armyUnits",
+      "id": 156002,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 156003,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 221,
+      "value": 222
+    },
+    {
+      "table": "armyUnits",
+      "id": 156003,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1Uses",
+      "original": 25,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156003,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 421,
+      "value": 414
+    },
+    {
+      "table": "armyUnits",
+      "id": 156003,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 156003,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156004,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 150,
+      "value": 148
+    },
+    {
+      "table": "armyUnits",
+      "id": 156004,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 355,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 156004,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 156004,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156005,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 195,
+      "value": 196
+    },
+    {
+      "table": "armyUnits",
+      "id": 156006,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 165,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 156006,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1Uses",
+      "original": 36,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156006,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 156006,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2Uses",
+      "original": 60,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156006,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 156006,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156006,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 156006,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156007,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 151,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 156007,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1Uses",
+      "original": 46,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156007,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 0,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 156007,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156007,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 156007,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156007,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 156007,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156008,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Lebrus",
+      "field": "agilityBonus",
+      "original": 3,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 156008,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Lebrus",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 4
+    },
+    {
+      "table": "armyUnits",
+      "id": 156008,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Lebrus",
+      "field": "item1",
+      "original": 35,
+      "value": 52
+    },
+    {
+      "table": "armyUnits",
+      "id": 156008,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Lebrus",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156008,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Lebrus",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 156008,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Lebrus",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156008,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Lebrus",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156008,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Lebrus",
+      "field": "item4",
+      "original": 0,
+      "value": 432
+    },
+    {
+      "table": "armyUnits",
+      "id": 156008,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Lebrus",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156008,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Lebrus",
+      "field": "level",
+      "original": 15,
+      "value": 16
+    },
+    {
+      "table": "armyUnits",
+      "id": 156008,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Lebrus",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156008,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Lebrus",
+      "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156008,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Lebrus",
+      "field": "skill61",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156008,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Lebrus",
+      "field": "swordLevel",
+      "original": 150,
+      "value": 600
+    },
+    {
+      "table": "armyUnits",
+      "id": 156009,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 156009,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 156009,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2Uses",
+      "original": 69,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156009,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 156009,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156010,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 165,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 156010,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 157
+    },
+    {
+      "table": "armyUnits",
+      "id": 156010,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2Uses",
+      "original": 34,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156010,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 156010,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156010,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 156010,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156011,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 225,
+      "value": 221
+    },
+    {
+      "table": "armyUnits",
+      "id": 156011,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1Uses",
+      "original": 27,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156011,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 402,
+      "value": 414
+    },
+    {
+      "table": "armyUnits",
+      "id": 156012,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 150,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 156012,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1Uses",
+      "original": 37,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156012,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 156012,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156012,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 156012,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156013,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 156013,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 156013,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156013,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 156013,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156013,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 156013,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156014,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 403,
+      "value": 420
+    },
+    {
+      "table": "armyUnits",
+      "id": 156015,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 127
+    },
+    {
+      "table": "armyUnits",
+      "id": 156015,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 156015,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2Uses",
+      "original": 48,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156015,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 156015,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156015,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 156015,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156016,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 156016,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1Uses",
+      "original": 28,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156016,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 0,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 156016,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156016,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 156016,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156016,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 156016,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156017,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 156017,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 332,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 156017,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3",
+      "original": 488,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 156017,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156017,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 156017,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156017,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 156017,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156018,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 423,
+      "value": 412
+    },
+    {
+      "table": "armyUnits",
+      "id": 156019,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Nielsen",
+      "field": "hpBonus",
+      "original": 22,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 156019,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Nielsen",
+      "field": "item1",
+      "original": 40,
+      "value": 51
+    },
+    {
+      "table": "armyUnits",
+      "id": 156019,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Nielsen",
+      "field": "item2",
+      "original": 380,
+      "value": 384
+    },
+    {
+      "table": "armyUnits",
+      "id": 156019,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Nielsen",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156019,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Nielsen",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 156019,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Nielsen",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156019,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Nielsen",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156019,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Nielsen",
+      "field": "luck",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 156019,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Nielsen",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 156019,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Nielsen",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156019,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Nielsen",
+      "field": "strengthBonus",
+      "original": -1,
+      "value": 4
+    },
+    {
+      "table": "armyUnits",
+      "id": 156020,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 201,
+      "value": 207
+    },
+    {
+      "table": "armyUnits",
+      "id": 156020,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1Uses",
+      "original": 40,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156020,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 421,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 156021,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 156021,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1Uses",
+      "original": 36,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156021,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 156021,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 156021,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156022,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 100,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 156022,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1Uses",
+      "original": 66,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156022,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 0,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 156022,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 156022,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 156022,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156023,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Gilgamesh",
+      "field": "item1Uses",
+      "original": 5,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 156023,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Gilgamesh",
+      "field": "item2",
+      "original": 280,
+      "value": 282
+    },
+    {
+      "table": "armyUnits",
+      "id": 156023,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Gilgamesh",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 156023,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Gilgamesh",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156023,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Gilgamesh",
+      "field": "item5",
+      "original": 0,
+      "value": 449
+    },
+    {
+      "table": "armyUnits",
+      "id": 156023,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Gilgamesh",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156024,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 127
+    },
+    {
+      "table": "armyUnits",
+      "id": 156024,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 156024,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 156024,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156024,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 156024,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156025,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 156025,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 4
+    },
+    {
+      "table": "armyUnits",
+      "id": 156025,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "hpBonus",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 156025,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item1",
+      "original": 63,
+      "value": 52
+    },
+    {
+      "table": "armyUnits",
+      "id": 156025,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2",
+      "original": 377,
+      "value": 383
+    },
+    {
+      "table": "armyUnits",
+      "id": 156025,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156025,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 442
+    },
+    {
+      "table": "armyUnits",
+      "id": 156025,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156025,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "largeshieldLevel",
+      "original": 80,
+      "value": 500
+    },
+    {
+      "table": "armyUnits",
+      "id": 156025,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "luck",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 156025,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 156025,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": 4
+    },
+    {
+      "table": "armyUnits",
+      "id": 156025,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "swordLevel",
+      "original": 80,
+      "value": 500
     },
     {
       "table": "armyUnits",
@@ -30369,6 +31905,30 @@
       "table": "armyUnits",
       "id": 315005,
       "name": "Army 315 (Quest 17: Lumiere), Krishna",
+      "field": "agilityBonus",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 315005,
+      "name": "Army 315 (Quest 17: Lumiere), Krishna",
+      "field": "defenseBonus",
+      "original": 2,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 315005,
+      "name": "Army 315 (Quest 17: Lumiere), Krishna",
+      "field": "hpBonus",
+      "original": 10,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 315005,
+      "name": "Army 315 (Quest 17: Lumiere), Krishna",
       "field": "item1",
       "original": 48,
       "value": 93
@@ -30428,6 +31988,22 @@
       "field": "skill45",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 315005,
+      "name": "Army 315 (Quest 17: Lumiere), Krishna",
+      "field": "strengthBonus",
+      "original": 4,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 315005,
+      "name": "Army 315 (Quest 17: Lumiere), Krishna",
+      "field": "swordLevel",
+      "original": 333,
+      "value": 600
     },
     {
       "table": "armyUnits",
@@ -34417,6 +35993,30 @@
       "table": "armyUnits",
       "id": 361003,
       "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
+      "field": "agilityBonus",
+      "original": -2,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 361003,
+      "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 361003,
+      "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
+      "field": "hpBonus",
+      "original": 3,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 361003,
+      "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
       "field": "item1",
       "original": 35,
       "value": 45
@@ -34431,11 +36031,67 @@
     },
     {
       "table": "armyUnits",
+      "id": 361003,
+      "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
+      "field": "strengthBonus",
+      "original": 2,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 361003,
+      "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
+      "field": "swordLevel",
+      "original": 98,
+      "value": 600
+    },
+    {
+      "table": "armyUnits",
+      "id": 361004,
+      "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
+      "field": "agilityBonus",
+      "original": -1,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 361004,
+      "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 361004,
+      "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
+      "field": "hpBonus",
+      "original": 4,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
       "id": 361004,
       "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
       "field": "item1",
       "original": 64,
       "value": 44
+    },
+    {
+      "table": "armyUnits",
+      "id": 361004,
+      "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
+      "field": "strengthBonus",
+      "original": 4,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 361004,
+      "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
+      "field": "swordLevel",
+      "original": 122,
+      "value": 600
     },
     {
       "table": "armyUnits",
@@ -34971,23 +36627,23 @@
       "name": "Army 362 (Quest 21: The Phantom Corps), Imperial 13th",
       "field": "item1",
       "original": 64,
-      "value": 207
+      "value": 48
     },
     {
       "table": "armyUnits",
       "id": 362001,
       "name": "Army 362 (Quest 21: The Phantom Corps), Imperial 13th",
-      "field": "item3",
+      "field": "skill61",
       "original": 0,
-      "value": 406
+      "value": 1
     },
     {
       "table": "armyUnits",
       "id": 362001,
       "name": "Army 362 (Quest 21: The Phantom Corps), Imperial 13th",
-      "field": "item3Uses",
-      "original": 0,
-      "value": 20
+      "field": "swordLevel",
+      "original": 114,
+      "value": 600
     },
     {
       "table": "armyUnits",
@@ -34995,7 +36651,7 @@
       "name": "Army 362 (Quest 21: The Phantom Corps), Imperial 13th",
       "field": "item1",
       "original": 64,
-      "value": 197
+      "value": 48
     },
     {
       "table": "armyUnits",
@@ -35003,7 +36659,7 @@
       "name": "Army 362 (Quest 21: The Phantom Corps), Imperial 13th",
       "field": "item2",
       "original": 0,
-      "value": 411
+      "value": 462
     },
     {
       "table": "armyUnits",
@@ -35011,7 +36667,23 @@
       "name": "Army 362 (Quest 21: The Phantom Corps), Imperial 13th",
       "field": "item2Uses",
       "original": 0,
-      "value": 20
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 362002,
+      "name": "Army 362 (Quest 21: The Phantom Corps), Imperial 13th",
+      "field": "skill61",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 362002,
+      "name": "Army 362 (Quest 21: The Phantom Corps), Imperial 13th",
+      "field": "swordLevel",
+      "original": 130,
+      "value": 600
     },
     {
       "table": "armyUnits",
@@ -38180,6 +39852,14 @@
       "field": "skill19",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 29,
+      "name": "Guardian",
+      "field": "skill5",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
