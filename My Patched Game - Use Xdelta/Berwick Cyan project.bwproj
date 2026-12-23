@@ -7945,9 +7945,25 @@
       "table": "items",
       "id": 379,
       "name": "Wide Shield",
+      "field": "level",
+      "original": 5,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 379,
+      "name": "Wide Shield",
       "field": "price",
       "original": 4500,
       "value": 3500
+    },
+    {
+      "table": "items",
+      "id": 380,
+      "name": "Iron Shield",
+      "field": "level",
+      "original": 10,
+      "value": 12
     },
     {
       "table": "items",
@@ -7964,6 +7980,14 @@
       "field": "price",
       "original": 3000,
       "value": 2400
+    },
+    {
+      "table": "items",
+      "id": 383,
+      "name": "Greatshield",
+      "field": "level",
+      "original": 15,
+      "value": 16
     },
     {
       "table": "items",
@@ -8057,6 +8081,14 @@
       "table": "items",
       "id": 390,
       "name": "Imp. Soldier LShd\u002B",
+      "field": "level",
+      "original": 5,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 390,
+      "name": "Imp. Soldier LShd\u002B",
       "field": "price",
       "original": 4500,
       "value": 3500
@@ -8065,9 +8097,25 @@
       "table": "items",
       "id": 391,
       "name": "Imp. Officer LShd",
+      "field": "level",
+      "original": 10,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 391,
+      "name": "Imp. Officer LShd",
       "field": "price",
       "original": 6000,
       "value": 4700
+    },
+    {
+      "table": "items",
+      "id": 392,
+      "name": "Imp. Knight LShd",
+      "field": "level",
+      "original": 15,
+      "value": 16
     },
     {
       "table": "items",
@@ -13687,6 +13735,1814 @@
     },
     {
       "table": "armyUnits",
+      "id": 164000,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Lyarc",
+      "field": "item1",
+      "original": 72,
+      "value": 43
+    },
+    {
+      "table": "armyUnits",
+      "id": 164000,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Lyarc",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164000,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Lyarc",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164000,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Lyarc",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164001,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 97,
+      "value": 40
+    },
+    {
+      "table": "armyUnits",
+      "id": 164001,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164001,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 97,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 164001,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164001,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 332,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 164001,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 74,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164001,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164001,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item5",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 164001,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164002,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 101,
+      "value": 40
+    },
+    {
+      "table": "armyUnits",
+      "id": 164002,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 52,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164002,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 97,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 164002,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164002,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 332,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 164002,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 64,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164002,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item5",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 164002,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164003,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Goebbels",
+      "field": "item1",
+      "original": 153,
+      "value": 175
+    },
+    {
+      "table": "armyUnits",
+      "id": 164003,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Goebbels",
+      "field": "item2",
+      "original": 391,
+      "value": 368
+    },
+    {
+      "table": "armyUnits",
+      "id": 164003,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Goebbels",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164003,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Goebbels",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164004,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164004,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 332
+    },
+    {
+      "table": "armyUnits",
+      "id": 164004,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 69,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164004,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 164004,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164004,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164004,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164005,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 164005,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 78,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164005,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 164005,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 164005,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164005,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164005,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164006,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 97,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164006,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164006,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 332
+    },
+    {
+      "table": "armyUnits",
+      "id": 164006,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 65,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164006,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 164006,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164006,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 164006,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164007,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 164007,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164007,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 51,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164007,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 332
+    },
+    {
+      "table": "armyUnits",
+      "id": 164007,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 64,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164007,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 164007,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 164007,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164007,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "level",
+      "original": 4,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164008,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164008,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 100,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164008,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 331,
+      "value": 332
+    },
+    {
+      "table": "armyUnits",
+      "id": 164008,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164008,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 164008,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164008,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 164008,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164008,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "level",
+      "original": 5,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164009,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164009,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 100,
+      "value": 37
+    },
+    {
+      "table": "armyUnits",
+      "id": 164009,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164009,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164009,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 332
+    },
+    {
+      "table": "armyUnits",
+      "id": 164009,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164009,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item5",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 164009,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164009,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "level",
+      "original": 5,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164009,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164010,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 164010,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164011,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164011,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "crossbowLevel",
+      "original": 52,
+      "value": 100
+    },
+    {
+      "table": "armyUnits",
+      "id": 164011,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164011,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "hpBonus",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "armyUnits",
+      "id": 164011,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 402,
+      "value": 403
+    },
+    {
+      "table": "armyUnits",
+      "id": 164011,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164011,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164011,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "level",
+      "original": 5,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 164012,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "agilityBonus",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 164012,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 164012,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "hpBonus",
+      "original": 4,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 164012,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 225,
+      "value": 221
+    },
+    {
+      "table": "armyUnits",
+      "id": 164012,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 58,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164012,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 403,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 164012,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164012,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164012,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "level",
+      "original": 8,
+      "value": 12
+    },
+    {
+      "table": "armyUnits",
+      "id": 164013,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 164013,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "hpBonus",
+      "original": 4,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 164013,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 164013,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 70,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164013,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164013,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 21,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164013,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 164013,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164013,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 164013,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164013,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "level",
+      "original": 9,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 164014,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 164014,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 164014,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 164014,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164014,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164014,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164015,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 100,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 164015,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 336
+    },
+    {
+      "table": "armyUnits",
+      "id": 164015,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 164015,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164015,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164015,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164016,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 164016,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 336
+    },
+    {
+      "table": "armyUnits",
+      "id": 164016,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 164016,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164016,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164016,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164017,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 164017,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 73,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164017,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 336
+    },
+    {
+      "table": "armyUnits",
+      "id": 164017,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 164017,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164017,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164017,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164018,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 164018,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 78,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164018,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 331,
+      "value": 336
+    },
+    {
+      "table": "armyUnits",
+      "id": 164018,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164018,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 164018,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164018,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164018,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164019,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 164019,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164019,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 331,
+      "value": 332
+    },
+    {
+      "table": "armyUnits",
+      "id": 164019,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 39,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164019,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 164019,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164019,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164019,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164020,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 164020,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "hpBonus",
+      "original": 4,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 164020,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 102,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 164020,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 345,
+      "value": 342
+    },
+    {
+      "table": "armyUnits",
+      "id": 164020,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 488,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 164020,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164020,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164020,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164020,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "level",
+      "original": 11,
+      "value": 12
+    },
+    {
+      "table": "armyUnits",
+      "id": 164021,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "hpBonus",
+      "original": 3,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 164021,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 164021,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 331,
+      "value": 340
+    },
+    {
+      "table": "armyUnits",
+      "id": 164021,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 53,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164021,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 164021,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164021,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164021,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164021,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "level",
+      "original": 10,
+      "value": 12
+    },
+    {
+      "table": "armyUnits",
+      "id": 164021,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "strengthBonus",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 164022,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 164022,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 331,
+      "value": 336
+    },
+    {
+      "table": "armyUnits",
+      "id": 164022,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 164022,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164022,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164022,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164023,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 164023,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 331,
+      "value": 336
+    },
+    {
+      "table": "armyUnits",
+      "id": 164023,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 46,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164023,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 164023,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164023,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164023,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164024,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 201,
+      "value": 196
+    },
+    {
+      "table": "armyUnits",
+      "id": 164024,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 421,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 164024,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 164024,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164024,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164025,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 201,
+      "value": 196
+    },
+    {
+      "table": "armyUnits",
+      "id": 164025,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 32,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164025,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 402,
+      "value": 403
+    },
+    {
+      "table": "armyUnits",
+      "id": 164025,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164025,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164026,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164027,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 165,
+      "value": 154
+    },
+    {
+      "table": "armyUnits",
+      "id": 164027,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 164027,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164027,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 164027,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164027,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164027,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164028,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 165,
+      "value": 154
+    },
+    {
+      "table": "armyUnits",
+      "id": 164028,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 58,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164028,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 336
+    },
+    {
+      "table": "armyUnits",
+      "id": 164028,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 164028,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164028,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164028,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164029,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 154,
+      "value": 157
+    },
+    {
+      "table": "armyUnits",
+      "id": 164029,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 355,
+      "value": 363
+    },
+    {
+      "table": "armyUnits",
+      "id": 164029,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 148
+    },
+    {
+      "table": "armyUnits",
+      "id": 164029,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164030,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 146,
+      "value": 154
+    },
+    {
+      "table": "armyUnits",
+      "id": 164030,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164030,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 331,
+      "value": 336
+    },
+    {
+      "table": "armyUnits",
+      "id": 164030,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 59,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164030,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164030,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164031,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1",
+      "original": 195,
+      "value": 196
+    },
+    {
+      "table": "armyUnits",
+      "id": 164031,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164031,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164031,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164032,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 44,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 164032,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 20,
+      "value": 40
+    },
+    {
+      "table": "armyUnits",
+      "id": 164032,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 416,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164032,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164033,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2Uses",
+      "original": 20,
+      "value": 40
+    },
+    {
+      "table": "armyUnits",
+      "id": 164033,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 164033,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164036,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Munver",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164036,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Munver",
+      "field": "level",
+      "original": 7,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
       "id": 191001,
       "name": "Army 191 (Quest 37: In Pursuit of Thieves), Neam Bandit",
       "field": "item1",
@@ -15860,6 +17716,78 @@
       "field": "item3Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 211001,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item1",
+      "original": 35,
+      "value": 40
+    },
+    {
+      "table": "armyUnits",
+      "id": 211001,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item2",
+      "original": 332,
+      "value": 336
+    },
+    {
+      "table": "armyUnits",
+      "id": 211001,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item3",
+      "original": 0,
+      "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 211001,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 211001,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 211001,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 211001,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 211001,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 211001,
+      "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
+      "field": "level",
+      "original": 7,
+      "value": 8
     },
     {
       "table": "armyUnits",
@@ -24527,6 +26455,94 @@
     },
     {
       "table": "rules",
+      "id": 20,
+      "name": "Experience bonus, enemy 8 or more below",
+      "field": "expLevelGap0",
+      "original": -40,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 21,
+      "name": "Experience bonus, enemy 7 below",
+      "field": "expLevelGap1",
+      "original": -35,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 22,
+      "name": "Experience bonus, enemy 6 below",
+      "field": "expLevelGap2",
+      "original": -30,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 23,
+      "name": "Experience bonus, enemy 5 below",
+      "field": "expLevelGap3",
+      "original": -25,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 24,
+      "name": "Experience bonus, enemy 4 below",
+      "field": "expLevelGap4",
+      "original": -20,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 25,
+      "name": "Experience bonus, enemy 3 below",
+      "field": "expLevelGap5",
+      "original": -15,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 26,
+      "name": "Experience bonus, enemy 2 below",
+      "field": "expLevelGap6",
+      "original": -10,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 27,
+      "name": "Experience bonus, enemy 1 below",
+      "field": "expLevelGap7",
+      "original": -5,
+      "value": 0
+    },
+    {
+      "table": "rules",
+      "id": 35,
+      "name": "Experience bonus, enemy 7 or more above",
+      "field": "expLevelGap15",
+      "original": 15,
+      "value": 16
+    },
+    {
+      "table": "rules",
+      "id": 37,
+      "name": "Staff experience base",
+      "field": "staffBase",
+      "original": 6,
+      "value": 9
+    },
+    {
+      "table": "rules",
+      "id": 38,
+      "name": "Staff experience random bonus",
+      "field": "staffRandom",
+      "original": 3,
+      "value": 5
+    },
+    {
+      "table": "rules",
       "id": 40,
       "name": "Iaido base chance",
       "field": "iaidoBase",
@@ -24955,7 +26971,15 @@
       "name": "Luck from an empty level up",
       "field": "luckLevelUp",
       "original": 1,
-      "value": 2
+      "value": 3
+    },
+    {
+      "table": "rules",
+      "id": 245,
+      "name": "Deer Mount: critical avoid",
+      "field": "furnitureCritAvoid",
+      "original": 3,
+      "value": 33
     },
     {
       "table": "stablePrices",
