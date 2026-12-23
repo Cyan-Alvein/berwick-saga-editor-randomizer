@@ -6947,7 +6947,7 @@
       "name": "Kishar\u0027s Wrath",
       "field": "might",
       "original": 20,
-      "value": 16
+      "value": 24
     },
     {
       "table": "items",
@@ -6955,7 +6955,7 @@
       "name": "Kishar\u0027s Wrath",
       "field": "price",
       "original": 3000,
-      "value": 2000
+      "value": 2400
     },
     {
       "table": "items",
@@ -20311,6 +20311,1318 @@
     },
     {
       "table": "armyUnits",
+      "id": 71000,
+      "name": "Army 071 (Quest 70: The Visitor), Dallas",
+      "field": "defenseBonus",
+      "original": 2,
+      "value": 4
+    },
+    {
+      "table": "armyUnits",
+      "id": 71000,
+      "name": "Army 071 (Quest 70: The Visitor), Dallas",
+      "field": "item1",
+      "original": 54,
+      "value": 66
+    },
+    {
+      "table": "armyUnits",
+      "id": 71000,
+      "name": "Army 071 (Quest 70: The Visitor), Dallas",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 71000,
+      "name": "Army 071 (Quest 70: The Visitor), Dallas",
+      "field": "item3",
+      "original": 99,
+      "value": 141
+    },
+    {
+      "table": "armyUnits",
+      "id": 71000,
+      "name": "Army 071 (Quest 70: The Visitor), Dallas",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 71000,
+      "name": "Army 071 (Quest 70: The Visitor), Dallas",
+      "field": "item4",
+      "original": 332,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 71000,
+      "name": "Army 071 (Quest 70: The Visitor), Dallas",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 71000,
+      "name": "Army 071 (Quest 70: The Visitor), Dallas",
+      "field": "level",
+      "original": 24,
+      "value": 30
+    },
+    {
+      "table": "armyUnits",
+      "id": 71000,
+      "name": "Army 071 (Quest 70: The Visitor), Dallas",
+      "field": "luck",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 71000,
+      "name": "Army 071 (Quest 70: The Visitor), Dallas",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 71000,
+      "name": "Army 071 (Quest 70: The Visitor), Dallas",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 71001,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item1",
+      "original": 43,
+      "value": 52
+    },
+    {
+      "table": "armyUnits",
+      "id": 71001,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item2",
+      "original": 330,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 71001,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 71001,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 71001,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 71001,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 71002,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item1",
+      "original": 166,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 71002,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item1Uses",
+      "original": 65,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71002,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item2",
+      "original": 357,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 71002,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 71002,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 71002,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 71002,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 71003,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item1",
+      "original": 64,
+      "value": 69
+    },
+    {
+      "table": "armyUnits",
+      "id": 71003,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item1Uses",
+      "original": 76,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71003,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item2",
+      "original": 332,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 71003,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 71003,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 71003,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 71003,
+      "name": "Army 071 (Quest 70: The Visitor), Overseer",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 71004,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 207
+    },
+    {
+      "table": "armyUnits",
+      "id": 71004,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1Uses",
+      "original": 49,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71004,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 71004,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71005,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 195,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 71005,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 1,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71005,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 71005,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71006,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 196,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 71006,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 71006,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71007,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 71007,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 71007,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71008,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 219,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 71008,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1Uses",
+      "original": 27,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71008,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 1,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71008,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 71008,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71009,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 202,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 71009,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2",
+      "original": 405,
+      "value": 414
+    },
+    {
+      "table": "armyUnits",
+      "id": 71009,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71010,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 195,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 71010,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1Uses",
+      "original": 48,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71010,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2",
+      "original": 403,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 71012,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 154,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 71012,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2",
+      "original": 378,
+      "value": 383
+    },
+    {
+      "table": "armyUnits",
+      "id": 71012,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 71012,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 71012,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 71012,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 71013,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 0,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 71013,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71013,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2",
+      "original": 0,
+      "value": 420
+    },
+    {
+      "table": "armyUnits",
+      "id": 71013,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71014,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 228,
+      "value": 219
+    },
+    {
+      "table": "armyUnits",
+      "id": 71014,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 1,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 71014,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3",
+      "original": 405,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 71015,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 0,
+      "value": 219
+    },
+    {
+      "table": "armyUnits",
+      "id": 71015,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71015,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2",
+      "original": 0,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 71015,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71016,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 228,
+      "value": 219
+    },
+    {
+      "table": "armyUnits",
+      "id": 71016,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 1,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 71016,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3",
+      "original": 405,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 71017,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 64,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 71017,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2",
+      "original": 332,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 71017,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 65,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71017,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 71017,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71017,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item5",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 71017,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 71017,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item6",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 71017,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item6Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 71018,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 152,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 71018,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2",
+      "original": 330,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 71018,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 35,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71018,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 71018,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 71019,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 71019,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71019,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 282
+    },
+    {
+      "table": "armyUnits",
+      "id": 71019,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71020,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 166,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 71020,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2",
+      "original": 146,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 71020,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 71020,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71020,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 71020,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 71021,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "agilityBonus",
+      "original": 2,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 71021,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 71021,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "hpBonus",
+      "original": 5,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 71021,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "item1",
+      "original": 0,
+      "value": 48
+    },
+    {
+      "table": "armyUnits",
+      "id": 71021,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "item1Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71021,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 71021,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 71021,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 71021,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 71021,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "skill61",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 71021,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "strengthBonus",
+      "original": 3,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 71021,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "swordLevel",
+      "original": 104,
+      "value": 500
+    },
+    {
+      "table": "armyUnits",
+      "id": 71023,
+      "name": "Army 071 (Quest 70: The Visitor), Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 277
+    },
+    {
+      "table": "armyUnits",
+      "id": 71023,
+      "name": "Army 071 (Quest 70: The Visitor), Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71023,
+      "name": "Army 071 (Quest 70: The Visitor), Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 287
+    },
+    {
+      "table": "armyUnits",
+      "id": 71023,
+      "name": "Army 071 (Quest 70: The Visitor), Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71024,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "agilityBonus",
+      "original": 2,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 71024,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 71024,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "hpBonus",
+      "original": 5,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 71024,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "item1",
+      "original": 0,
+      "value": 48
+    },
+    {
+      "table": "armyUnits",
+      "id": 71024,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "item1Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71024,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "mindBonus",
+      "original": 1,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 71024,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "strengthBonus",
+      "original": 5,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 71024,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "swordLevel",
+      "original": 138,
+      "value": 450
+    },
+    {
+      "table": "armyUnits",
+      "id": 71025,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 71025,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2",
+      "original": 0,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 71025,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71025,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 71025,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 71026,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 226,
+      "value": 219
+    },
+    {
+      "table": "armyUnits",
+      "id": 71026,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1Uses",
+      "original": 43,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71026,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 71027,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 71027,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1Uses",
+      "original": 35,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71027,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2",
+      "original": 0,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 71027,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71027,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 71027,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 71028,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "agilityBonus",
+      "original": 3,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 71028,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 71028,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "hpBonus",
+      "original": 4,
+      "value": 14
+    },
+    {
+      "table": "armyUnits",
+      "id": 71028,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "item1",
+      "original": 35,
+      "value": 48
+    },
+    {
+      "table": "armyUnits",
+      "id": 71028,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "item1Uses",
+      "original": 34,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71028,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "mindBonus",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 71028,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "strengthBonus",
+      "original": 4,
+      "value": 9
+    },
+    {
+      "table": "armyUnits",
+      "id": 71028,
+      "name": "Army 071 (Quest 70: The Visitor), Hazrij\u0027s Unit",
+      "field": "swordLevel",
+      "original": 130,
+      "value": 450
+    },
+    {
+      "table": "armyUnits",
+      "id": 71029,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 193,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 71029,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 1,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71029,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3",
+      "original": 404,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 71029,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 71030,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 193,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 71030,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 419
+    },
+    {
+      "table": "armyUnits",
+      "id": 71030,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71031,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 193,
+      "value": 207
+    },
+    {
+      "table": "armyUnits",
+      "id": 71031,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1Uses",
+      "original": 65,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71031,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 1,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 71031,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3",
+      "original": 404,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 71031,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 71032,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1",
+      "original": 0,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 71032,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item1Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 71032,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2",
+      "original": 0,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 71032,
+      "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 72000,
+      "name": "Army 072 (Quest 70: The Visitor), Fyodor",
+      "field": "item1",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 72000,
+      "name": "Army 072 (Quest 70: The Visitor), Fyodor",
+      "field": "item1Uses",
+      "original": 0,
+      "value": 3
+    },
+    {
+      "table": "armyUnits",
       "id": 90000,
       "name": "Army 090 (Story mission 2: Bandit Suppression), Bengriton",
       "field": "item1",
@@ -24436,6 +25748,318 @@
       "field": "item4Uses",
       "original": 0,
       "value": 3
+    },
+    {
+      "table": "armyUnits",
+      "id": 153000,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 153000,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 153000,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 153000,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 153000,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 153001,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 153001,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 153001,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 24,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 153001,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 153001,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 153001,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 153001,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 153002,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 153002,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 153002,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 153002,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 153003,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 127
+    },
+    {
+      "table": "armyUnits",
+      "id": 153003,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 58,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 153003,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 153003,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 153003,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 153003,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 153004,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 153004,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 345,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 153004,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Uses",
+      "original": 101,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 153004,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 153004,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 153005,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 153005,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 48,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 153005,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 153005,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 153005,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 154000,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 219
+    },
+    {
+      "table": "armyUnits",
+      "id": 154000,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 154000,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 154000,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 154001,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 221
+    },
+    {
+      "table": "armyUnits",
+      "id": 154001,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item1Uses",
+      "original": 63,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 154001,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 406
     },
     {
       "table": "armyUnits",
@@ -31692,6 +33316,870 @@
       "field": "swordLevel",
       "original": 138,
       "value": 200
+    },
+    {
+      "table": "armyUnits",
+      "id": 309000,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1",
+      "original": 173,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 309000,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1Uses",
+      "original": 63,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 309000,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item2",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 309000,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 309001,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1",
+      "original": 158,
+      "value": 191
+    },
+    {
+      "table": "armyUnits",
+      "id": 309001,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 309001,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 309002,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Gorras",
+      "field": "item1",
+      "original": 154,
+      "value": 169
+    },
+    {
+      "table": "armyUnits",
+      "id": 309002,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Gorras",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 309002,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Gorras",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 309002,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Gorras",
+      "field": "item3",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 309002,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Gorras",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 309002,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Gorras",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 309002,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Gorras",
+      "field": "item4",
+      "original": 461,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 309002,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Gorras",
+      "field": "item4Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 309003,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1",
+      "original": 173,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 309003,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item2",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 309003,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 309003,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 309003,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 309004,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1",
+      "original": 16,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 309004,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 309004,
+      "name": "Army 309 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 311000,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Riddle",
+      "field": "item1",
+      "original": 21,
+      "value": 22
+    },
+    {
+      "table": "armyUnits",
+      "id": 311000,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Riddle",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 311000,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Riddle",
+      "field": "item2",
+      "original": 2,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 311000,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Riddle",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 311000,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Riddle",
+      "field": "item3",
+      "original": 22,
+      "value": 21
+    },
+    {
+      "table": "armyUnits",
+      "id": 311000,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Riddle",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 311000,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Riddle",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 311000,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Riddle",
+      "field": "item5",
+      "original": 18,
+      "value": 12
+    },
+    {
+      "table": "armyUnits",
+      "id": 311000,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Riddle",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 311000,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Riddle",
+      "field": "item6Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 311000,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Riddle",
+      "field": "item7",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 311000,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Riddle",
+      "field": "item7Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 311001,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1",
+      "original": 18,
+      "value": 13
+    },
+    {
+      "table": "armyUnits",
+      "id": 311001,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1Uses",
+      "original": 52,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 311002,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1Uses",
+      "original": 42,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 311002,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 311002,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 311003,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1",
+      "original": 196,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 311003,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 311003,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1Uses",
+      "original": 64,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 311003,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item2Uses",
+      "original": 1,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 311003,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item3Uses",
+      "original": 2,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 311003,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 311003,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item4Uses",
+      "original": 1,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 311003,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 311003,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item5Uses",
+      "original": 1,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 311003,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item6",
+      "original": 422,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 311003,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item6Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 311003,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item6Uses",
+      "original": 3,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 311004,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1",
+      "original": 173,
+      "value": 149
+    },
+    {
+      "table": "armyUnits",
+      "id": 311004,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1Uses",
+      "original": 48,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 311004,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 311004,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 311005,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1",
+      "original": 173,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 311005,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 311005,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 311006,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1",
+      "original": 173,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 311006,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 311006,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 311007,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 13
+    },
+    {
+      "table": "armyUnits",
+      "id": 311007,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 311008,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1",
+      "original": 173,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 311008,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 311008,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 311008,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 173
+    },
+    {
+      "table": "armyUnits",
+      "id": 311008,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 311008,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 311008,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item4",
+      "original": 0,
+      "value": 173
+    },
+    {
+      "table": "armyUnits",
+      "id": 311008,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 311008,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 311009,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1Uses",
+      "original": 33,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 311009,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item2Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 311009,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 311010,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item1",
+      "original": 173,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 311010,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item2",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 311010,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Desert Clan",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 311011,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Flamewyrm",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 311011,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Flamewyrm",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 311011,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Flamewyrm",
+      "field": "hpBonus",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 311011,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Flamewyrm",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 311011,
+      "name": "Army 311 (Quest 19: Ancient Treasure), Flamewyrm",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 312000,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item1",
+      "original": 35,
+      "value": 48
+    },
+    {
+      "table": "armyUnits",
+      "id": 312000,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item1Uses",
+      "original": 75,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 312001,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item1",
+      "original": 72,
+      "value": 52
+    },
+    {
+      "table": "armyUnits",
+      "id": 312001,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 312001,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 312002,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item1",
+      "original": 47,
+      "value": 44
+    },
+    {
+      "table": "armyUnits",
+      "id": 312002,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 312002,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 312003,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item1",
+      "original": 37,
+      "value": 70
+    },
+    {
+      "table": "armyUnits",
+      "id": 312003,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item1Uses",
+      "original": 80,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 312003,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 312003,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 312004,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item1",
+      "original": 47,
+      "value": 50
+    },
+    {
+      "table": "armyUnits",
+      "id": 312004,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item1Uses",
+      "original": 74,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 312004,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 312004,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 312005,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item1",
+      "original": 48,
+      "value": 52
+    },
+    {
+      "table": "armyUnits",
+      "id": 312006,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item1",
+      "original": 73,
+      "value": 50
+    },
+    {
+      "table": "armyUnits",
+      "id": 312006,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 312006,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 312007,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item1",
+      "original": 54,
+      "value": 55
+    },
+    {
+      "table": "armyUnits",
+      "id": 312007,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 312007,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 312007,
+      "name": "Army 312 (Quest 18: Hero of the Sea and Quest 19: Ancient Treasure), Sea Mouse",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -40977,7 +43465,23 @@
       "table": "classes",
       "id": 79,
       "name": "Mercenary",
+      "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 79,
+      "name": "Mercenary",
       "field": "skill53",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 79,
+      "name": "Mercenary",
+      "field": "skill61",
       "original": 0,
       "value": 1
     },
@@ -43137,6 +45641,14 @@
       "table": "classes",
       "id": 163,
       "name": "Axe Soldier",
+      "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 163,
+      "name": "Axe Soldier",
       "field": "strength",
       "original": 7,
       "value": 11
@@ -43372,6 +45884,14 @@
       "field": "skill43",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 228,
+      "name": "Axefighter",
+      "field": "skill5",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
