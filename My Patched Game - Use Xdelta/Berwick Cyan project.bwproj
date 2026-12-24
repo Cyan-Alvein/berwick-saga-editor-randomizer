@@ -6211,7 +6211,7 @@
       "name": "Brave Crossbow",
       "field": "might",
       "original": 11,
-      "value": 7
+      "value": 9
     },
     {
       "table": "items",
@@ -6225,17 +6225,17 @@
       "table": "items",
       "id": 221,
       "name": "Brave Crossbow",
-      "field": "uses",
-      "original": 101,
-      "value": 78
+      "field": "price",
+      "original": 2000,
+      "value": 2600
     },
     {
       "table": "items",
       "id": 221,
       "name": "Brave Crossbow",
-      "field": "weight",
-      "original": 13,
-      "value": 10
+      "field": "uses",
+      "original": 101,
+      "value": 78
     },
     {
       "table": "items",
@@ -6273,9 +6273,25 @@
       "table": "items",
       "id": 222,
       "name": "Chu-ko-nu",
+      "field": "level",
+      "original": 12,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 222,
+      "name": "Chu-ko-nu",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 222,
+      "name": "Chu-ko-nu",
       "field": "might",
       "original": 7,
-      "value": 9
+      "value": 11
     },
     {
       "table": "items",
@@ -6291,7 +6307,7 @@
       "name": "Chu-ko-nu",
       "field": "price",
       "original": 3000,
-      "value": 2600
+      "value": 3300
     },
     {
       "table": "items",
@@ -6307,7 +6323,7 @@
       "name": "Chu-ko-nu",
       "field": "weight",
       "original": 14,
-      "value": 13
+      "value": 16
     },
     {
       "table": "items",
@@ -7123,7 +7139,7 @@
       "name": "Pallas Leia",
       "field": "maxRange",
       "original": 2,
-      "value": 3
+      "value": 4
     },
     {
       "table": "items",
@@ -7435,7 +7451,7 @@
       "name": "Pallas Serenia",
       "field": "maxRange",
       "original": 2,
-      "value": 3
+      "value": 4
     },
     {
       "table": "items",
@@ -7636,6 +7652,14 @@
       "field": "level",
       "original": 16,
       "value": 20
+    },
+    {
+      "table": "items",
+      "id": 271,
+      "name": "Pallas Riana",
+      "field": "maxRange",
+      "original": 3,
+      "value": 4
     },
     {
       "table": "items",
@@ -7867,7 +7891,7 @@
       "name": "Tumahann",
       "field": "maxRange",
       "original": 2,
-      "value": 3
+      "value": 4
     },
     {
       "table": "items",
@@ -7993,6 +8017,14 @@
       "table": "items",
       "id": 285,
       "name": "Darkmend",
+      "field": "maxRange",
+      "original": 5,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 285,
+      "name": "Darkmend",
       "field": "uses",
       "original": 20,
       "value": 30
@@ -8001,9 +8033,25 @@
       "table": "items",
       "id": 286,
       "name": "Sleep",
+      "field": "maxRange",
+      "original": 3,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 286,
+      "name": "Sleep",
       "field": "uses",
       "original": 5,
       "value": 30
+    },
+    {
+      "table": "items",
+      "id": 287,
+      "name": "Berserk",
+      "field": "maxRange",
+      "original": 3,
+      "value": 6
     },
     {
       "table": "items",
@@ -8073,6 +8121,14 @@
       "table": "items",
       "id": 298,
       "name": "Physic",
+      "field": "maxRange",
+      "original": 5,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 298,
+      "name": "Physic",
       "field": "uses",
       "original": 15,
       "value": 20
@@ -8121,6 +8177,14 @@
       "table": "items",
       "id": 300,
       "name": "Awaken",
+      "field": "maxRange",
+      "original": 3,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 300,
+      "name": "Awaken",
       "field": "might",
       "original": 0,
       "value": 3
@@ -8132,6 +8196,14 @@
       "field": "level",
       "original": 15,
       "value": 12
+    },
+    {
+      "table": "items",
+      "id": 301,
+      "name": "Pacify",
+      "field": "maxRange",
+      "original": 3,
+      "value": 6
     },
     {
       "table": "items",
@@ -8161,6 +8233,14 @@
       "table": "items",
       "id": 303,
       "name": "Rehabilitate",
+      "field": "maxRange",
+      "original": 3,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 303,
+      "name": "Rehabilitate",
       "field": "might",
       "original": 0,
       "value": 3
@@ -8183,11 +8263,27 @@
     },
     {
       "table": "items",
+      "id": 304,
+      "name": "Escape",
+      "field": "maxRange",
+      "original": 3,
+      "value": 6
+    },
+    {
+      "table": "items",
       "id": 305,
       "name": "Detoxify",
       "field": "level",
       "original": 13,
       "value": 8
+    },
+    {
+      "table": "items",
+      "id": 305,
+      "name": "Detoxify",
+      "field": "maxRange",
+      "original": 3,
+      "value": 6
     },
     {
       "table": "items",
@@ -8299,7 +8395,7 @@
       "name": "Starlight",
       "field": "maxRange",
       "original": 2,
-      "value": 3
+      "value": 4
     },
     {
       "table": "items",
@@ -8380,6 +8476,14 @@
       "field": "level",
       "original": 8,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 319,
+      "name": "(Again)",
+      "field": "maxRange",
+      "original": 2,
+      "value": 6
     },
     {
       "table": "items",
@@ -11777,9 +11881,25 @@
       "table": "characters",
       "id": 97,
       "name": "Daoud",
+      "field": "item2",
+      "original": 350,
+      "value": 332
+    },
+    {
+      "table": "characters",
+      "id": 97,
+      "name": "Daoud",
       "field": "item4",
       "original": 146,
       "value": 145
+    },
+    {
+      "table": "characters",
+      "id": 97,
+      "name": "Daoud",
+      "field": "item5",
+      "original": 150,
+      "value": 155
     },
     {
       "table": "characters",
@@ -11897,6 +12017,22 @@
       "table": "characters",
       "id": 113,
       "name": "Perceval",
+      "field": "item3",
+      "original": 269,
+      "value": 270
+    },
+    {
+      "table": "characters",
+      "id": 113,
+      "name": "Perceval",
+      "field": "item3Uses",
+      "original": 15,
+      "value": 20
+    },
+    {
+      "table": "characters",
+      "id": 113,
+      "name": "Perceval",
       "field": "item4",
       "original": 270,
       "value": 461
@@ -11979,7 +12115,7 @@
       "name": "Christine",
       "field": "item8",
       "original": 474,
-      "value": 194
+      "value": 218
     },
     {
       "table": "characters",
@@ -12028,6 +12164,38 @@
       "field": "skill43",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 127,
+      "name": "Aegina",
+      "field": "item1",
+      "original": 269,
+      "value": 270
+    },
+    {
+      "table": "characters",
+      "id": 127,
+      "name": "Aegina",
+      "field": "item1Uses",
+      "original": 40,
+      "value": 20
+    },
+    {
+      "table": "characters",
+      "id": 127,
+      "name": "Aegina",
+      "field": "item2",
+      "original": 270,
+      "value": 269
+    },
+    {
+      "table": "characters",
+      "id": 127,
+      "name": "Aegina",
+      "field": "item2Uses",
+      "original": 15,
+      "value": 40
     },
     {
       "table": "characters",
@@ -12411,7 +12579,7 @@
       "name": "Thaddy",
       "field": "item1",
       "original": 1,
-      "value": 4
+      "value": 8
     },
     {
       "table": "characters",
@@ -12435,7 +12603,15 @@
       "name": "Thaddy",
       "field": "item5",
       "original": 4,
-      "value": 12
+      "value": 17
+    },
+    {
+      "table": "characters",
+      "id": 153,
+      "name": "Thaddy",
+      "field": "item6",
+      "original": 15,
+      "value": 21
     },
     {
       "table": "characters",
@@ -23313,17 +23489,17 @@
       "table": "armyUnits",
       "id": 71000,
       "name": "Army 071 (Quest 70: The Visitor), Dallas",
-      "field": "item3",
-      "original": 99,
-      "value": 141
+      "field": "item2Drop",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "armyUnits",
       "id": 71000,
       "name": "Army 071 (Quest 70: The Visitor), Dallas",
-      "field": "item3Drop",
-      "original": 0,
-      "value": 1
+      "field": "item3Uses",
+      "original": 6,
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -23331,15 +23507,7 @@
       "name": "Army 071 (Quest 70: The Visitor), Dallas",
       "field": "item4",
       "original": 332,
-      "value": 360
-    },
-    {
-      "table": "armyUnits",
-      "id": 71000,
-      "name": "Army 071 (Quest 70: The Visitor), Dallas",
-      "field": "item4Drop",
-      "original": 0,
-      "value": 1
+      "value": 371
     },
     {
       "table": "armyUnits",
@@ -23627,7 +23795,7 @@
       "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
       "field": "item1",
       "original": 202,
-      "value": 199
+      "value": 198
     },
     {
       "table": "armyUnits",
@@ -23635,7 +23803,7 @@
       "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
       "field": "item2",
       "original": 404,
-      "value": 411
+      "value": 413
     },
     {
       "table": "armyUnits",
@@ -23651,7 +23819,7 @@
       "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
       "field": "item1",
       "original": 219,
-      "value": 220
+      "value": 222
     },
     {
       "table": "armyUnits",
@@ -23747,7 +23915,7 @@
       "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
       "field": "item2",
       "original": 378,
-      "value": 383
+      "value": 262
     },
     {
       "table": "armyUnits",
@@ -23843,7 +24011,7 @@
       "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
       "field": "item1",
       "original": 0,
-      "value": 219
+      "value": 221
     },
     {
       "table": "armyUnits",
@@ -33955,7 +34123,7 @@
       "name": "Army 110, Imperial",
       "field": "item1",
       "original": 97,
-      "value": 115
+      "value": 103
     },
     {
       "table": "armyUnits",
@@ -33987,7 +34155,7 @@
       "name": "Army 110, Imperial",
       "field": "item3Uses",
       "original": 0,
-      "value": 6
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -34011,7 +34179,7 @@
       "name": "Army 110, Imperial",
       "field": "item1",
       "original": 118,
-      "value": 115
+      "value": 127
     },
     {
       "table": "armyUnits",
@@ -34980,6 +35148,22 @@
       "field": "item5Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 110028,
+      "name": "Army 110, Ortmann",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 110028,
+      "name": "Army 110, Ortmann",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -42347,7 +42531,7 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Nielsen",
       "field": "item1",
       "original": 40,
-      "value": 51
+      "value": 44
     },
     {
       "table": "armyUnits",
@@ -43307,7 +43491,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Lyarc",
       "field": "item1",
       "original": 72,
-      "value": 43
+      "value": 535
     },
     {
       "table": "armyUnits",
@@ -43330,6 +43514,22 @@
       "id": 164000,
       "name": "Army 164 (Story mission 5: Hold the Fort), Lyarc",
       "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164000,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Lyarc",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164000,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Lyarc",
+      "field": "skill45",
       "original": 0,
       "value": 1
     },
@@ -55891,7 +56091,7 @@
       "name": "Army 301 (Quest 24: A Knight\u0027s Pride and Quest 25: The Veterans), Zalem Bandit",
       "field": "item3",
       "original": 0,
-      "value": 146
+      "value": 148
     },
     {
       "table": "armyUnits",
@@ -55899,7 +56099,7 @@
       "name": "Army 301 (Quest 24: A Knight\u0027s Pride and Quest 25: The Veterans), Zalem Bandit",
       "field": "item3Uses",
       "original": 0,
-      "value": 10
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -56019,7 +56219,7 @@
       "name": "Army 301 (Quest 24: A Knight\u0027s Pride and Quest 25: The Veterans), Zalem Bandit",
       "field": "item1",
       "original": 152,
-      "value": 167
+      "value": 168
     },
     {
       "table": "armyUnits",
@@ -56073,14 +56273,6 @@
       "table": "armyUnits",
       "id": 302000,
       "name": "Army 302 (Quest 24: A Knight\u0027s Pride), Imperial Porter",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 302000,
-      "name": "Army 302 (Quest 24: A Knight\u0027s Pride), Imperial Porter",
       "field": "item2",
       "original": 333,
       "value": 360
@@ -56129,14 +56321,6 @@
       "table": "armyUnits",
       "id": 302000,
       "name": "Army 302 (Quest 24: A Knight\u0027s Pride), Imperial Porter",
-      "field": "item4Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 302000,
-      "name": "Army 302 (Quest 24: A Knight\u0027s Pride), Imperial Porter",
       "field": "item4Uses",
       "original": 0,
       "value": 10
@@ -56148,14 +56332,6 @@
       "field": "item5",
       "original": 0,
       "value": 462
-    },
-    {
-      "table": "armyUnits",
-      "id": 302000,
-      "name": "Army 302 (Quest 24: A Knight\u0027s Pride), Imperial Porter",
-      "field": "item5Drop",
-      "original": 0,
-      "value": 1
     },
     {
       "table": "armyUnits",
@@ -56243,7 +56419,7 @@
       "name": "Army 302 (Quest 24: A Knight\u0027s Pride), Imperial Porter",
       "field": "item1",
       "original": 166,
-      "value": 161
+      "value": 163
     },
     {
       "table": "armyUnits",
@@ -56259,7 +56435,7 @@
       "name": "Army 302 (Quest 24: A Knight\u0027s Pride), Imperial Porter",
       "field": "item2",
       "original": 378,
-      "value": 384
+      "value": 383
     },
     {
       "table": "armyUnits",
@@ -56475,7 +56651,7 @@
       "name": "Army 303 (Quest 24: A Knight\u0027s Pride), Zalem Bandit",
       "field": "item2",
       "original": 0,
-      "value": 146
+      "value": 148
     },
     {
       "table": "armyUnits",
@@ -56483,7 +56659,7 @@
       "name": "Army 303 (Quest 24: A Knight\u0027s Pride), Zalem Bandit",
       "field": "item2Uses",
       "original": 0,
-      "value": 6
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -56491,7 +56667,7 @@
       "name": "Army 303 (Quest 24: A Knight\u0027s Pride), Zalem Bandit",
       "field": "item1",
       "original": 152,
-      "value": 173
+      "value": 149
     },
     {
       "table": "armyUnits",
@@ -56499,6 +56675,22 @@
       "name": "Army 303 (Quest 24: A Knight\u0027s Pride), Zalem Bandit",
       "field": "item1Uses",
       "original": 72,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 303002,
+      "name": "Army 303 (Quest 24: A Knight\u0027s Pride), Zalem Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 148
+    },
+    {
+      "table": "armyUnits",
+      "id": 303002,
+      "name": "Army 303 (Quest 24: A Knight\u0027s Pride), Zalem Bandit",
+      "field": "item2Uses",
+      "original": 0,
       "value": 101
     },
     {
@@ -56587,7 +56779,7 @@
       "name": "Army 303 (Quest 24: A Knight\u0027s Pride), Zalem Bandit",
       "field": "item3",
       "original": 0,
-      "value": 146
+      "value": 148
     },
     {
       "table": "armyUnits",
@@ -56603,7 +56795,7 @@
       "name": "Army 303 (Quest 24: A Knight\u0027s Pride), Zalem Bandit",
       "field": "item3Uses",
       "original": 0,
-      "value": 10
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -58011,7 +58203,7 @@
       "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
       "field": "item1",
       "original": 165,
-      "value": 167
+      "value": 148
     },
     {
       "table": "armyUnits",
@@ -58019,7 +58211,7 @@
       "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
       "field": "item2",
       "original": 488,
-      "value": 146
+      "value": 152
     },
     {
       "table": "armyUnits",
@@ -58027,7 +58219,7 @@
       "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
       "field": "item2Uses",
       "original": 2,
-      "value": 6
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -58275,7 +58467,7 @@
       "name": "Army 315 (Quest 17: Lumiere), Krishna",
       "field": "item2Uses",
       "original": 0,
-      "value": 1
+      "value": 6
     },
     {
       "table": "armyUnits",
@@ -61339,7 +61531,7 @@
       "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
       "field": "item2",
       "original": 0,
-      "value": 13
+      "value": 7
     },
     {
       "table": "armyUnits",
@@ -61347,7 +61539,7 @@
       "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
       "field": "item2Uses",
       "original": 0,
-      "value": 101
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -61633,9 +61825,25 @@
       "table": "armyUnits",
       "id": 339012,
       "name": "Army 339 (Quest 13: Color Chord), Penelo",
+      "field": "hpBonus",
+      "original": 3,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 339012,
+      "name": "Army 339 (Quest 13: Color Chord), Penelo",
       "field": "item1",
       "original": 15,
       "value": 13
+    },
+    {
+      "table": "armyUnits",
+      "id": 339012,
+      "name": "Army 339 (Quest 13: Color Chord), Penelo",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -61652,6 +61860,14 @@
       "field": "item3Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 339012,
+      "name": "Army 339 (Quest 13: Color Chord), Penelo",
+      "field": "level",
+      "original": 11,
+      "value": 12
     },
     {
       "table": "armyUnits",
@@ -63625,9 +63841,25 @@
       "table": "armyUnits",
       "id": 354003,
       "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
-      "field": "item1",
-      "original": 71,
-      "value": 36
+      "field": "agilityBonus",
+      "original": 2,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 354003,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 354003,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "hpBonus",
+      "original": 5,
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -63671,6 +63903,22 @@
     },
     {
       "table": "armyUnits",
+      "id": 354003,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "mindBonus",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 354003,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "strengthBonus",
+      "original": 4,
+      "value": 9
+    },
+    {
+      "table": "armyUnits",
       "id": 354004,
       "name": "Army 354 (Quest 34: Mountain Hunt), Feruz",
       "field": "item1",
@@ -63687,11 +63935,27 @@
     },
     {
       "table": "armyUnits",
+      "id": 354004,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Feruz",
+      "field": "item4",
+      "original": 0,
+      "value": 431
+    },
+    {
+      "table": "armyUnits",
+      "id": 354004,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Feruz",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
       "id": 355000,
       "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
       "field": "item1",
       "original": 166,
-      "value": 169
+      "value": 159
     },
     {
       "table": "armyUnits",
@@ -63723,7 +63987,7 @@
       "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
       "field": "item3",
       "original": 0,
-      "value": 191
+      "value": 147
     },
     {
       "table": "armyUnits",
@@ -63731,7 +63995,7 @@
       "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
       "field": "item3Uses",
       "original": 0,
-      "value": 101
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -63779,7 +64043,7 @@
       "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
       "field": "item3Uses",
       "original": 0,
-      "value": 6
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -63843,7 +64107,7 @@
       "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
       "field": "item1",
       "original": 226,
-      "value": 220
+      "value": 229
     },
     {
       "table": "armyUnits",
@@ -63851,7 +64115,7 @@
       "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
       "field": "item2",
       "original": 405,
-      "value": 407
+      "value": 408
     },
     {
       "table": "armyUnits",
@@ -63883,7 +64147,7 @@
       "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
       "field": "item1",
       "original": 118,
-      "value": 89
+      "value": 43
     },
     {
       "table": "armyUnits",
@@ -63891,7 +64155,7 @@
       "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
       "field": "item2",
       "original": 330,
-      "value": 113
+      "value": 119
     },
     {
       "table": "armyUnits",
@@ -63900,6 +64164,14 @@
       "field": "item3",
       "original": 0,
       "value": 361
+    },
+    {
+      "table": "armyUnits",
+      "id": 355004,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -63915,7 +64187,7 @@
       "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
       "field": "item4",
       "original": 0,
-      "value": 463
+      "value": 99
     },
     {
       "table": "armyUnits",
@@ -63923,7 +64195,31 @@
       "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
       "field": "item4Uses",
       "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 355004,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item5",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 355004,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item5Uses",
+      "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 355004,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -63947,7 +64243,7 @@
       "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
       "field": "item1",
       "original": 202,
-      "value": 198
+      "value": 207
     },
     {
       "table": "armyUnits",
@@ -64291,7 +64587,7 @@
       "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
       "field": "item1",
       "original": 226,
-      "value": 219
+      "value": 221
     },
     {
       "table": "armyUnits",
@@ -64379,7 +64675,15 @@
       "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial Seaman",
       "field": "item1",
       "original": 153,
-      "value": 161
+      "value": 164
+    },
+    {
+      "table": "armyUnits",
+      "id": 361014,
+      "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial Seaman",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -64403,7 +64707,7 @@
       "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial Seaman",
       "field": "item3",
       "original": 0,
-      "value": 191
+      "value": 147
     },
     {
       "table": "armyUnits",
@@ -64411,7 +64715,7 @@
       "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial Seaman",
       "field": "item3Uses",
       "original": 0,
-      "value": 101
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -64419,7 +64723,7 @@
       "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial Seaman",
       "field": "item4",
       "original": 0,
-      "value": 362
+      "value": 357
     },
     {
       "table": "armyUnits",
@@ -64428,6 +64732,30 @@
       "field": "item4Uses",
       "original": 0,
       "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 361014,
+      "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial Seaman",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 361014,
+      "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial Seaman",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 361014,
+      "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial Seaman",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -64491,7 +64819,7 @@
       "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial Seaman",
       "field": "item1",
       "original": 167,
-      "value": 188
+      "value": 155
     },
     {
       "table": "armyUnits",
@@ -64529,9 +64857,25 @@
       "table": "armyUnits",
       "id": 361016,
       "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial Seaman",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 361016,
+      "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial Seaman",
       "field": "item4Uses",
       "original": 0,
       "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 361016,
+      "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial Seaman",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -65297,6 +65641,22 @@
       "table": "armyUnits",
       "id": 369004,
       "name": "Army 369 (Quest 4: Food Supply), Imperial Scout",
+      "field": "item1",
+      "original": 208,
+      "value": 206
+    },
+    {
+      "table": "armyUnits",
+      "id": 369004,
+      "name": "Army 369 (Quest 4: Food Supply), Imperial Scout",
+      "field": "item1Uses",
+      "original": 43,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 369004,
+      "name": "Army 369 (Quest 4: Food Supply), Imperial Scout",
       "field": "item2",
       "original": 409,
       "value": 413
@@ -65707,7 +66067,7 @@
       "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
       "field": "item2",
       "original": 378,
-      "value": 384
+      "value": 383
     },
     {
       "table": "armyUnits",
@@ -65755,7 +66115,7 @@
       "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
       "field": "item4",
       "original": 0,
-      "value": 191
+      "value": 147
     },
     {
       "table": "armyUnits",
@@ -65771,7 +66131,7 @@
       "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
       "field": "item4Uses",
       "original": 0,
-      "value": 101
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -65795,7 +66155,7 @@
       "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
       "field": "item2",
       "original": 354,
-      "value": 360
+      "value": 357
     },
     {
       "table": "armyUnits",
@@ -65905,14 +66265,6 @@
       "table": "armyUnits",
       "id": 372004,
       "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
-      "field": "item1",
-      "original": 36,
-      "value": 92
-    },
-    {
-      "table": "armyUnits",
-      "id": 372004,
-      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
       "field": "item1Drop",
       "original": 0,
       "value": 1
@@ -65923,7 +66275,7 @@
       "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
       "field": "item2",
       "original": 348,
-      "value": 141
+      "value": 119
     },
     {
       "table": "armyUnits",
@@ -65945,9 +66297,25 @@
       "table": "armyUnits",
       "id": 372004,
       "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
+      "field": "item3",
+      "original": 462,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 372004,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 372004,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
       "field": "item4",
       "original": 0,
-      "value": 362
+      "value": 360
     },
     {
       "table": "armyUnits",
@@ -65971,7 +66339,15 @@
       "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
       "field": "item5",
       "original": 0,
-      "value": 462
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 372004,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -65979,7 +66355,15 @@
       "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
       "field": "item5Uses",
       "original": 0,
-      "value": 3
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 372004,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Officer",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -65987,7 +66371,7 @@
       "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
       "field": "item1",
       "original": 219,
-      "value": 220
+      "value": 222
     },
     {
       "table": "armyUnits",
@@ -65995,7 +66379,7 @@
       "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
       "field": "item2",
       "original": 404,
-      "value": 407
+      "value": 413
     },
     {
       "table": "armyUnits",
@@ -66035,7 +66419,7 @@
       "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
       "field": "item2",
       "original": 354,
-      "value": 362
+      "value": 360
     },
     {
       "table": "armyUnits",
@@ -66068,6 +66452,14 @@
       "field": "item4",
       "original": 0,
       "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 372006,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
