@@ -1441,6 +1441,14 @@
       "table": "items",
       "id": 39,
       "name": "Lady Sword",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 39,
+      "name": "Lady Sword",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -1497,6 +1505,22 @@
       "table": "items",
       "id": 41,
       "name": "Mithril Sword",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 41,
+      "name": "Mithril Sword",
+      "field": "durability",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 41,
+      "name": "Mithril Sword",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -1515,7 +1539,7 @@
       "name": "Mithril Sword",
       "field": "price",
       "original": 3000,
-      "value": 5400
+      "value": 4300
     },
     {
       "table": "items",
@@ -1809,6 +1833,14 @@
       "table": "items",
       "id": 49,
       "name": "Holy Sword",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 49,
+      "name": "Holy Sword",
       "field": "darkResist",
       "original": 5,
       "value": 10
@@ -2083,7 +2115,7 @@
       "name": "Vajra",
       "field": "accuracy",
       "original": 50,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -2145,17 +2177,9 @@
       "table": "items",
       "id": 58,
       "name": "Vritra",
-      "field": "accuracy",
-      "original": 80,
-      "value": 70
-    },
-    {
-      "table": "items",
-      "id": 58,
-      "name": "Vritra",
       "field": "critical",
       "original": 18,
-      "value": 53
+      "value": 0
     },
     {
       "table": "items",
@@ -2187,7 +2211,7 @@
       "name": "Vritra",
       "field": "might",
       "original": 16,
-      "value": 17
+      "value": 8
     },
     {
       "table": "items",
@@ -2195,7 +2219,7 @@
       "name": "Vritra",
       "field": "price",
       "original": 8000,
-      "value": 11000
+      "value": 10000
     },
     {
       "table": "items",
@@ -2275,7 +2299,7 @@
       "name": "Nothung",
       "field": "accuracy",
       "original": 70,
-      "value": 60
+      "value": 80
     },
     {
       "table": "items",
@@ -2977,6 +3001,14 @@
       "table": "items",
       "id": 93,
       "name": "Adrasteia",
+      "field": "effect24",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 93,
+      "name": "Adrasteia",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -3001,6 +3033,14 @@
       "table": "items",
       "id": 97,
       "name": "Pilum",
+      "field": "chargeMight",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 97,
+      "name": "Pilum",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -3011,7 +3051,7 @@
       "name": "Pilum",
       "field": "might",
       "original": 12,
-      "value": 8
+      "value": 10
     },
     {
       "table": "items",
@@ -3023,6 +3063,22 @@
     },
     {
       "table": "items",
+      "id": 97,
+      "name": "Pilum",
+      "field": "weight",
+      "original": 8,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 98,
+      "name": "Verutum",
+      "field": "chargeMight",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
       "id": 98,
       "name": "Verutum",
       "field": "effect83",
@@ -3033,17 +3089,9 @@
       "table": "items",
       "id": 98,
       "name": "Verutum",
-      "field": "might",
-      "original": 18,
-      "value": 16
-    },
-    {
-      "table": "items",
-      "id": 98,
-      "name": "Verutum",
       "field": "price",
       "original": 2400,
-      "value": 2000
+      "value": 1750
     },
     {
       "table": "items",
@@ -3059,7 +3107,7 @@
       "name": "Javelin",
       "field": "chargeMight",
       "original": 1,
-      "value": 2
+      "value": 0
     },
     {
       "table": "items",
@@ -3075,7 +3123,7 @@
       "name": "Javelin",
       "field": "might",
       "original": 24,
-      "value": 16
+      "value": 26
     },
     {
       "table": "items",
@@ -3083,7 +3131,15 @@
       "name": "Javelin",
       "field": "price",
       "original": 3200,
-      "value": 3000
+      "value": 2500
+    },
+    {
+      "table": "items",
+      "id": 99,
+      "name": "Javelin",
+      "field": "weight",
+      "original": 14,
+      "value": 15
     },
     {
       "table": "items",
@@ -4147,7 +4203,7 @@
       "name": "Angon",
       "field": "chargeMight",
       "original": 1,
-      "value": 2
+      "value": 0
     },
     {
       "table": "items",
@@ -4171,7 +4227,7 @@
       "name": "Angon",
       "field": "might",
       "original": 24,
-      "value": 16
+      "value": 26
     },
     {
       "table": "items",
@@ -4179,7 +4235,7 @@
       "name": "Angon",
       "field": "price",
       "original": 3000,
-      "value": 6000
+      "value": 5000
     },
     {
       "table": "items",
@@ -4187,7 +4243,7 @@
       "name": "Angon",
       "field": "weight",
       "original": 12,
-      "value": 10
+      "value": 11
     },
     {
       "table": "items",
@@ -4315,7 +4371,7 @@
       "name": "Hatchet",
       "field": "accuracy",
       "original": 40,
-      "value": 50
+      "value": 60
     },
     {
       "table": "items",
@@ -5553,6 +5609,14 @@
       "table": "items",
       "id": 200,
       "name": "Pascanion",
+      "field": "accuracy",
+      "original": 50,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 200,
+      "name": "Pascanion",
       "field": "level",
       "original": 20,
       "value": 1
@@ -5820,6 +5884,14 @@
       "field": "weight",
       "original": 7,
       "value": 3
+    },
+    {
+      "table": "items",
+      "id": 209,
+      "name": "Pascanion (2)",
+      "field": "accuracy",
+      "original": 50,
+      "value": 70
     },
     {
       "table": "items",
@@ -32279,6 +32351,94 @@
     },
     {
       "table": "armyUnits",
+      "id": 152001,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Almachus",
+      "field": "item1",
+      "original": 280,
+      "value": 279
+    },
+    {
+      "table": "armyUnits",
+      "id": 152001,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Almachus",
+      "field": "item4",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 152001,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Almachus",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152002,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 152002,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 152003,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Barnhardt",
+      "field": "item2",
+      "original": 357,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 152003,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Barnhardt",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 152003,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Barnhardt",
+      "field": "item4",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 152003,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Barnhardt",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 152003,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Barnhardt",
+      "field": "item5",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 152003,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Barnhardt",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
       "id": 153000,
       "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
       "field": "item1",
@@ -37863,6 +38023,830 @@
     },
     {
       "table": "armyUnits",
+      "id": 184001,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 202,
+      "value": 215
+    },
+    {
+      "table": "armyUnits",
+      "id": 184001,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 36,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 184001,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 184001,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 184002,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 196,
+      "value": 198
+    },
+    {
+      "table": "armyUnits",
+      "id": 184002,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 421,
+      "value": 408
+    },
+    {
+      "table": "armyUnits",
+      "id": 184003,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 195,
+      "value": 208
+    },
+    {
+      "table": "armyUnits",
+      "id": 184003,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 61,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 184003,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 419,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 184004,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 202,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 184004,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 34,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 184004,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2Uses",
+      "original": 4,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 184004,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 405,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 184004,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 184005,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 202,
+      "value": 203
+    },
+    {
+      "table": "armyUnits",
+      "id": 184005,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 71,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 184005,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 405,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 184005,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 184006,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 195,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 184006,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 422,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 184006,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 184007,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 196,
+      "value": 200
+    },
+    {
+      "table": "armyUnits",
+      "id": 184007,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 421,
+      "value": 408
+    },
+    {
+      "table": "armyUnits",
+      "id": 184007,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 184007,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 184008,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 196,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 184009,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 195,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 184009,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 419,
+      "value": 414
+    },
+    {
+      "table": "armyUnits",
+      "id": 184009,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 184010,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 207,
+      "value": 198
+    },
+    {
+      "table": "armyUnits",
+      "id": 184010,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 412,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 184010,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2Uses",
+      "original": 3,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 184010,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 405,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 184010,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 184011,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 202,
+      "value": 200
+    },
+    {
+      "table": "armyUnits",
+      "id": 184011,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 52,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 184011,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 405,
+      "value": 408
+    },
+    {
+      "table": "armyUnits",
+      "id": 184011,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 184011,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 184011,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 184012,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 196,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 184012,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 421,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 184012,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 184012,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 184013,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 195,
+      "value": 215
+    },
+    {
+      "table": "armyUnits",
+      "id": 184013,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 25,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 184013,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 419,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 184013,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 184013,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 184014,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 202,
+      "value": 198
+    },
+    {
+      "table": "armyUnits",
+      "id": 184014,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 405,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 184014,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 184014,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 184015,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 202,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 184015,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 54,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 184015,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 184015,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 184015,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 184015,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 184016,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 197,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 184016,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 29,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 184016,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 422,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 184016,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 184016,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 184017,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 196,
+      "value": 200
+    },
+    {
+      "table": "armyUnits",
+      "id": 184017,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 421,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 184017,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 184018,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 196,
+      "value": 215
+    },
+    {
+      "table": "armyUnits",
+      "id": 184018,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 53,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 184018,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 184018,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 184019,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 195,
+      "value": 203
+    },
+    {
+      "table": "armyUnits",
+      "id": 184019,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 419,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 184019,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 184019,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 184020,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 207,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 184020,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 80,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 184020,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2Uses",
+      "original": 3,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 184020,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3Uses",
+      "original": 3,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 184021,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Black Rider",
+      "field": "item1",
+      "original": 119,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 184021,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Black Rider",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 184021,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Black Rider",
+      "field": "item3",
+      "original": 462,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 184021,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Black Rider",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 184021,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Black Rider",
+      "field": "item4",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 184021,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Black Rider",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 184021,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Black Rider",
+      "field": "item5",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 184021,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Black Rider",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 184022,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 202,
+      "value": 198
+    },
+    {
+      "table": "armyUnits",
+      "id": 184022,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 405,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 184022,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 184023,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 202,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 184023,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 184023,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 184024,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 202,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 184024,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 184024,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 184025,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 202,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 184025,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 184025,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 184026,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 195,
+      "value": 198
+    },
+    {
+      "table": "armyUnits",
+      "id": 184026,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 42,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 184026,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 419,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 184026,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
       "id": 187000,
       "name": "Army 187 (Quest 84: The Heretic God), Rasputin",
       "field": "item4Drop",
@@ -40012,6 +40996,446 @@
       "field": "item3Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 197000,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Luveil",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 197000,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Luveil",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 197000,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Luveil",
+      "field": "hpBonus",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 197000,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Luveil",
+      "field": "item1",
+      "original": 33,
+      "value": 39
+    },
+    {
+      "table": "armyUnits",
+      "id": 197000,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Luveil",
+      "field": "item2",
+      "original": 0,
+      "value": 223
+    },
+    {
+      "table": "armyUnits",
+      "id": 197000,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Luveil",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 197000,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Luveil",
+      "field": "item3",
+      "original": 0,
+      "value": 412
+    },
+    {
+      "table": "armyUnits",
+      "id": 197000,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Luveil",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 197000,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Luveil",
+      "field": "item4",
+      "original": 0,
+      "value": 414
+    },
+    {
+      "table": "armyUnits",
+      "id": 197000,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Luveil",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 197000,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Luveil",
+      "field": "item5",
+      "original": 0,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 197000,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Luveil",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 197000,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Luveil",
+      "field": "level",
+      "original": 1,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 197000,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Luveil",
+      "field": "luck",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 197000,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Luveil",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 197000,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Luveil",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 197001,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Sophie",
+      "field": "agilityBonus",
+      "original": 3,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 197001,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Sophie",
+      "field": "defenseBonus",
+      "original": 2,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 197001,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Sophie",
+      "field": "hpBonus",
+      "original": 8,
+      "value": 12
+    },
+    {
+      "table": "armyUnits",
+      "id": 197001,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Sophie",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 197001,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Sophie",
+      "field": "strengthBonus",
+      "original": 3,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 197002,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 197,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 197002,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 49,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 197002,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 422,
+      "value": 408
+    },
+    {
+      "table": "armyUnits",
+      "id": 197002,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 197003,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 195,
+      "value": 208
+    },
+    {
+      "table": "armyUnits",
+      "id": 197003,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 49,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 197003,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 422,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 197003,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 197003,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 197004,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 196,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 197004,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 197004,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 421,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 197004,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 197005,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 196,
+      "value": 198
+    },
+    {
+      "table": "armyUnits",
+      "id": 197005,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 411,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 197005,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 197006,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 195,
+      "value": 207
+    },
+    {
+      "table": "armyUnits",
+      "id": 197006,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 41,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 197006,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 419,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 197006,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item3",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 197007,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 195,
+      "value": 198
+    },
+    {
+      "table": "armyUnits",
+      "id": 197007,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 74,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 197007,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 422,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 197008,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 196,
+      "value": 198
+    },
+    {
+      "table": "armyUnits",
+      "id": 197008,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2",
+      "original": 421,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 197009,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 196,
+      "value": 208
+    },
+    {
+      "table": "armyUnits",
+      "id": 197010,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 195,
+      "value": 207
+    },
+    {
+      "table": "armyUnits",
+      "id": 197010,
+      "name": "Army 197 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 31,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 198001,
+      "name": "Army 198 (Quest 71: Scorpion\u0027s Sting), Rescue Corps",
+      "field": "item1",
+      "original": 117,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 198001,
+      "name": "Army 198 (Quest 71: Scorpion\u0027s Sting), Rescue Corps",
+      "field": "item1Uses",
+      "original": 20,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 198001,
+      "name": "Army 198 (Quest 71: Scorpion\u0027s Sting), Rescue Corps",
+      "field": "item2",
+      "original": 332,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 198001,
+      "name": "Army 198 (Quest 71: Scorpion\u0027s Sting), Rescue Corps",
+      "field": "item2Uses",
+      "original": 38,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 198001,
+      "name": "Army 198 (Quest 71: Scorpion\u0027s Sting), Rescue Corps",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 198001,
+      "name": "Army 198 (Quest 71: Scorpion\u0027s Sting), Rescue Corps",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -72024,7 +73448,7 @@
     {
       "name": "data3/14/helpmsg.ar:item058",
       "originalSha256": "f09337d1b32ea77390143c2129629ba4fb177cb9f05e4fee7c3e0710c14dd6d8",
-      "glyphs": "OAA2AFAAAgArACIALQA\u002BAFAADQAeACAAGgAtAB4ALABQABUAGgAjACsAGgAAg0oANAA9AE0AUAAPABoAKwArADIAPgBQAAwAIgArABoAHAAlAB4ASwAHAB4AGgAlAC0AIQA="
+      "glyphs": "DQAeACAAGgAtAB4ALABQABUAGgAjACsAGgAAg0oANAA9AE0AUAAPABoAKwArADIAPgBQAAwAIgArABoAHAAlAB4A"
     },
     {
       "name": "data3/14/helpmsg.ar:item059",
@@ -72119,7 +73543,7 @@
     {
       "name": "data3/14/helpmsg.ar:item093",
       "originalSha256": "a9e8cb3749fb77c6248d6cd54123dbbdc852b63898f50e1c1cb37f172ee52cc7",
-      "glyphs": ""
+      "glyphs": "NgA2AE0AUAACACEAGgAnABwAHgBQAC0AKABQACAAHgAtAFAANAA9AFAAAwAeAB8A"
     },
     {
       "name": "data3/14/helpmsg.ar:item100",
