@@ -1289,6 +1289,14 @@
       "table": "items",
       "id": 34,
       "name": "Bronze Sword",
+      "field": "durability",
+      "original": 6,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 34,
+      "name": "Bronze Sword",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -4017,6 +4025,14 @@
       "table": "items",
       "id": 123,
       "name": "Harpoon",
+      "field": "durability",
+      "original": 6,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 123,
+      "name": "Harpoon",
       "field": "weight",
       "original": 11,
       "value": 12
@@ -4556,6 +4572,14 @@
       "field": "accuracy",
       "original": 30,
       "value": 40
+    },
+    {
+      "table": "items",
+      "id": 151,
+      "name": "Log Splitter",
+      "field": "durability",
+      "original": 6,
+      "value": 4
     },
     {
       "table": "items",
@@ -5596,6 +5620,14 @@
       "field": "weight",
       "original": 8,
       "value": 11
+    },
+    {
+      "table": "items",
+      "id": 194,
+      "name": "Shortbow",
+      "field": "durability",
+      "original": 6,
+      "value": 3
     },
     {
       "table": "items",
@@ -70900,6 +70932,14 @@
       "field": "skill86",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 111,
+      "name": "Bishop",
+      "field": "skill88",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "classes",
