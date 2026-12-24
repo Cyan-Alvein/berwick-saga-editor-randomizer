@@ -7049,6 +7049,14 @@
       "table": "items",
       "id": 255,
       "name": "Earthblaze",
+      "field": "level",
+      "original": 8,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 255,
+      "name": "Earthblaze",
       "field": "minRange",
       "original": 1,
       "value": 0
@@ -7329,6 +7337,22 @@
       "table": "items",
       "id": 263,
       "name": "Dire Thunder",
+      "field": "additionalStrikes",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 263,
+      "name": "Dire Thunder",
+      "field": "effect2",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 263,
+      "name": "Dire Thunder",
       "field": "effect32",
       "original": 0,
       "value": 1
@@ -7347,7 +7371,7 @@
       "name": "Dire Thunder",
       "field": "might",
       "original": 15,
-      "value": 20
+      "value": 10
     },
     {
       "table": "items",
@@ -14435,7 +14459,7 @@
       "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
       "field": "item1",
       "original": 261,
-      "value": 263
+      "value": 264
     },
     {
       "table": "armyUnits",
@@ -14627,7 +14651,7 @@
       "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
       "field": "item3",
       "original": 0,
-      "value": 272
+      "value": 271
     },
     {
       "table": "armyUnits",
@@ -24996,6 +25020,1934 @@
       "field": "item3Uses",
       "original": 0,
       "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75000,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 97,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 75000,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75000,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 102,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 75000,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2Uses",
+      "original": 54,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75000,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 346,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 75001,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 75001,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1Uses",
+      "original": 41,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75001,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 75001,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2Uses",
+      "original": 77,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75001,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 75001,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75001,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 75001,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75002,
+      "name": "Army 075 (Story mission 13: Silent City), Razite",
+      "field": "item2",
+      "original": 278,
+      "value": 279
+    },
+    {
+      "table": "armyUnits",
+      "id": 75002,
+      "name": "Army 075 (Story mission 13: Silent City), Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 75002,
+      "name": "Army 075 (Story mission 13: Silent City), Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75003,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 97,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 75003,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75003,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 102,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 75003,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2Uses",
+      "original": 101,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75003,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 332,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 75003,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3Uses",
+      "original": 27,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75003,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 75003,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75004,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 75004,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 75004,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2Uses",
+      "original": 39,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75004,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 75004,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75006,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 229
+    },
+    {
+      "table": "armyUnits",
+      "id": 75007,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 223
+    },
+    {
+      "table": "armyUnits",
+      "id": 75007,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 419,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 75008,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 423,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 75008,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 404,
+      "value": 239
+    },
+    {
+      "table": "armyUnits",
+      "id": 75008,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75008,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75009,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 75009,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 414
+    },
+    {
+      "table": "armyUnits",
+      "id": 75010,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 166,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 75010,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 146,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 75010,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75010,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 346,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 75011,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 154,
+      "value": 159
+    },
+    {
+      "table": "armyUnits",
+      "id": 75011,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 346,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 75011,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3Uses",
+      "original": 31,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75011,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 75011,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75012,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 166,
+      "value": 162
+    },
+    {
+      "table": "armyUnits",
+      "id": 75012,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 146,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 75012,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75012,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 75012,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 75012,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75013,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 166,
+      "value": 164
+    },
+    {
+      "table": "armyUnits",
+      "id": 75013,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1Uses",
+      "original": 49,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75013,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 146,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 75013,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75013,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 75013,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3Uses",
+      "original": 26,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75013,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 75013,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75014,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 166,
+      "value": 163
+    },
+    {
+      "table": "armyUnits",
+      "id": 75014,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1Uses",
+      "original": 63,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75014,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 146,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 75014,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75014,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 75014,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 75014,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75016,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 75016,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1Uses",
+      "original": 55,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75016,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 75017,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 224
+    },
+    {
+      "table": "armyUnits",
+      "id": 75017,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 75017,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 75018,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 142
+    },
+    {
+      "table": "armyUnits",
+      "id": 75018,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1Uses",
+      "original": 26,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75018,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 75018,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 75018,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75018,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 75018,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75019,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 202,
+      "value": 200
+    },
+    {
+      "table": "armyUnits",
+      "id": 75019,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1Uses",
+      "original": 37,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75019,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 403,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 75019,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 75019,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75020,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 97,
+      "value": 114
+    },
+    {
+      "table": "armyUnits",
+      "id": 75020,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75020,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 97,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 75020,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75020,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 75020,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 75020,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75021,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 75021,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1Uses",
+      "original": 20,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75021,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 75021,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2Uses",
+      "original": 63,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75021,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 75021,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75021,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 75021,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75022,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 75022,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1Uses",
+      "original": 52,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75022,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 75022,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2Uses",
+      "original": 75,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75022,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 75022,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75022,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 75022,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75023,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 221,
+      "value": 229
+    },
+    {
+      "table": "armyUnits",
+      "id": 75023,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 75023,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3Uses",
+      "original": 8,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75025,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 222,
+      "value": 223
+    },
+    {
+      "table": "armyUnits",
+      "id": 75025,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 75025,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 75025,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 239
+    },
+    {
+      "table": "armyUnits",
+      "id": 75025,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75025,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 75026,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 161,
+      "value": 169
+    },
+    {
+      "table": "armyUnits",
+      "id": 75026,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 356,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 75026,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 75026,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75026,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 75026,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75027,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item1",
+      "original": 115,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 75027,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 75027,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 75027,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 75027,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 75027,
+      "name": "Army 075 (Story mission 13: Silent City), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75028,
+      "name": "Army 075 (Story mission 13: Silent City), Conan",
+      "field": "item1",
+      "original": 36,
+      "value": 51
+    },
+    {
+      "table": "armyUnits",
+      "id": 75028,
+      "name": "Army 075 (Story mission 13: Silent City), Conan",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75028,
+      "name": "Army 075 (Story mission 13: Silent City), Conan",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75028,
+      "name": "Army 075 (Story mission 13: Silent City), Conan",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 75028,
+      "name": "Army 075 (Story mission 13: Silent City), Conan",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75028,
+      "name": "Army 075 (Story mission 13: Silent City), Conan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 75028,
+      "name": "Army 075 (Story mission 13: Silent City), Conan",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 75029,
+      "name": "Army 075 (Story mission 13: Silent City), Trespasser",
+      "field": "item1",
+      "original": 122,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 76000,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1",
+      "original": 220,
+      "value": 229
+    },
+    {
+      "table": "armyUnits",
+      "id": 76000,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 76001,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1",
+      "original": 99,
+      "value": 110
+    },
+    {
+      "table": "armyUnits",
+      "id": 76001,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76001,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2",
+      "original": 118,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76001,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2Uses",
+      "original": 63,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76001,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 76001,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76001,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76002,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1",
+      "original": 221,
+      "value": 223
+    },
+    {
+      "table": "armyUnits",
+      "id": 76002,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1Uses",
+      "original": 34,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76002,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2",
+      "original": 422,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 76002,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76002,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76003,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1",
+      "original": 155,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 76003,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1Uses",
+      "original": 48,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76003,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2",
+      "original": 357,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 76003,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 76003,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76003,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76003,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76004,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1",
+      "original": 98,
+      "value": 43
+    },
+    {
+      "table": "armyUnits",
+      "id": 76004,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1Uses",
+      "original": 20,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76004,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2",
+      "original": 72,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 76004,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 336,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76004,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3Uses",
+      "original": 101,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76004,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 76004,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76004,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 76004,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76005,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item2",
+      "original": 254,
+      "value": 256
+    },
+    {
+      "table": "armyUnits",
+      "id": 76005,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item2Uses",
+      "original": 14,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 76005,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 76005,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76005,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 76005,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76006,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1",
+      "original": 160,
+      "value": 159
+    },
+    {
+      "table": "armyUnits",
+      "id": 76006,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2",
+      "original": 378,
+      "value": 388
+    },
+    {
+      "table": "armyUnits",
+      "id": 76006,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2Uses",
+      "original": 53,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76006,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 76006,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76007,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2",
+      "original": 378,
+      "value": 388
+    },
+    {
+      "table": "armyUnits",
+      "id": 76007,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 76007,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 76008,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1",
+      "original": 197,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 76008,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2",
+      "original": 415,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 76008,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 415
+    },
+    {
+      "table": "armyUnits",
+      "id": 76008,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76009,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1",
+      "original": 196,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 76009,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 415
+    },
+    {
+      "table": "armyUnits",
+      "id": 76009,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76010,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1",
+      "original": 196,
+      "value": 215
+    },
+    {
+      "table": "armyUnits",
+      "id": 76010,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 76010,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76011,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1",
+      "original": 196,
+      "value": 203
+    },
+    {
+      "table": "armyUnits",
+      "id": 76011,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1Uses",
+      "original": 50,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76011,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 414
+    },
+    {
+      "table": "armyUnits",
+      "id": 76011,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76012,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1",
+      "original": 110,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 76012,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1Uses",
+      "original": 28,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76012,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2",
+      "original": 348,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 76012,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2Uses",
+      "original": 23,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76012,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 110
+    },
+    {
+      "table": "armyUnits",
+      "id": 76012,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76012,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76012,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76012,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item6",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76012,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item6Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76013,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item1",
+      "original": 262,
+      "value": 256
+    },
+    {
+      "table": "armyUnits",
+      "id": 76013,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item1Uses",
+      "original": 15,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 76013,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76013,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 262
+    },
+    {
+      "table": "armyUnits",
+      "id": 76013,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 76014,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 271
+    },
+    {
+      "table": "armyUnits",
+      "id": 76014,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 60
+    },
+    {
+      "table": "armyUnits",
+      "id": 76018,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Amoy",
+      "field": "item1Uses",
+      "original": 8,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 76018,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Amoy",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 76018,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Amoy",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 76018,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Amoy",
+      "field": "item3",
+      "original": 0,
+      "value": 264
+    },
+    {
+      "table": "armyUnits",
+      "id": 76018,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Amoy",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 76018,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Amoy",
+      "field": "item4",
+      "original": 0,
+      "value": 444
+    },
+    {
+      "table": "armyUnits",
+      "id": 76018,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Amoy",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76023,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Nazgul",
+      "field": "item1",
+      "original": 107,
+      "value": 108
+    },
+    {
+      "table": "armyUnits",
+      "id": 76023,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Nazgul",
+      "field": "item3",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 76023,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Nazgul",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76023,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Nazgul",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76023,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Nazgul",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76023,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Nazgul",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76023,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Nazgul",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76029,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Richthofen",
+      "field": "item2",
+      "original": 334,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 76029,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Richthofen",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76029,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Richthofen",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76029,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Richthofen",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76029,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Richthofen",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80000,
+      "name": "Army 080 (Story mission 14: The Gathering), Piers",
+      "field": "item4Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 81009,
+      "name": "Army 081 (Story mission 14: The Gathering), Leticia",
+      "field": "item1",
+      "original": 302,
+      "value": 298
+    },
+    {
+      "table": "armyUnits",
+      "id": 81009,
+      "name": "Army 081 (Story mission 14: The Gathering), Leticia",
+      "field": "item2",
+      "original": 0,
+      "value": 299
+    },
+    {
+      "table": "armyUnits",
+      "id": 81009,
+      "name": "Army 081 (Story mission 14: The Gathering), Leticia",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 82000,
+      "name": "Army 082 (Story mission 14: The Gathering), Vester",
+      "field": "item2",
+      "original": 359,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 82000,
+      "name": "Army 082 (Story mission 14: The Gathering), Vester",
+      "field": "item3",
+      "original": 462,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 82000,
+      "name": "Army 082 (Story mission 14: The Gathering), Vester",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 83002,
+      "name": "Army 083 (Story mission 14: The Gathering and Story mission 2: Bandit Suppression), Gordova",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 83002,
+      "name": "Army 083 (Story mission 14: The Gathering and Story mission 2: Bandit Suppression), Gordova",
+      "field": "item4Uses",
+      "original": 1,
+      "value": 6
     },
     {
       "table": "armyUnits",
@@ -41023,6 +42975,326 @@
     },
     {
       "table": "armyUnits",
+      "id": 188011,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 188011,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 188012,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188012,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 74
+    },
+    {
+      "table": "armyUnits",
+      "id": 188012,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188012,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item4",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 188012,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 188013,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1",
+      "original": 74,
+      "value": 66
+    },
+    {
+      "table": "armyUnits",
+      "id": 188013,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 188013,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 188013,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 188013,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 188013,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 188014,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1",
+      "original": 74,
+      "value": 46
+    },
+    {
+      "table": "armyUnits",
+      "id": 188014,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 188014,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 188014,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 188015,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 188015,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 188016,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2",
+      "original": 0,
+      "value": 279
+    },
+    {
+      "table": "armyUnits",
+      "id": 188016,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 188016,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 188016,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 188017,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1Uses",
+      "original": 48,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188017,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 188017,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 188018,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1",
+      "original": 74,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 188018,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1Uses",
+      "original": 32,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188018,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 188018,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 188019,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1",
+      "original": 74,
+      "value": 43
+    },
+    {
+      "table": "armyUnits",
+      "id": 188019,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1Uses",
+      "original": 69,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188019,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 188019,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 188019,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 74
+    },
+    {
+      "table": "armyUnits",
+      "id": 188019,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188020,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2",
+      "original": 0,
+      "value": 282
+    },
+    {
+      "table": "armyUnits",
+      "id": 188020,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 188020,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 188020,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
       "id": 191000,
       "name": "Army 191 (Quest 37: In Pursuit of Thieves), Gariad",
       "field": "item1",
@@ -50873,6 +53145,14 @@
       "table": "armyUnits",
       "id": 320009,
       "name": "Army 320 (Quest 15: The Altar of Raze), Nizal",
+      "field": "item1",
+      "original": 272,
+      "value": 264
+    },
+    {
+      "table": "armyUnits",
+      "id": 320009,
+      "name": "Army 320 (Quest 15: The Altar of Raze), Nizal",
       "field": "item1Drop",
       "original": 0,
       "value": 1
@@ -52268,6 +54548,798 @@
       "field": "item2Uses",
       "original": 0,
       "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 327001,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 195,
+      "value": 208
+    },
+    {
+      "table": "armyUnits",
+      "id": 327001,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2",
+      "original": 403,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 327001,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 327001,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 327002,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 206,
+      "value": 208
+    },
+    {
+      "table": "armyUnits",
+      "id": 327002,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1Uses",
+      "original": 28,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 327002,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2",
+      "original": 421,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 327002,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 327002,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 327004,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 173,
+      "value": 164
+    },
+    {
+      "table": "armyUnits",
+      "id": 327004,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 327004,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 327005,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 327005,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 327006,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2",
+      "original": 420,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 327006,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 22
+    },
+    {
+      "table": "armyUnits",
+      "id": 327006,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 327007,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 196,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 327007,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2",
+      "original": 413,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 327007,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2Uses",
+      "original": 2,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 327007,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3",
+      "original": 423,
+      "value": 414
+    },
+    {
+      "table": "armyUnits",
+      "id": 327007,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 327007,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item4",
+      "original": 0,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 327007,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 327008,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 13,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 327008,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2",
+      "original": 613,
+      "value": 622
+    },
+    {
+      "table": "armyUnits",
+      "id": 327008,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 327008,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 327008,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item4",
+      "original": 0,
+      "value": 157
+    },
+    {
+      "table": "armyUnits",
+      "id": 327008,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 327008,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 327008,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 328005,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 121,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 328005,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1Uses",
+      "original": 75,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 328005,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2",
+      "original": 0,
+      "value": 122
+    },
+    {
+      "table": "armyUnits",
+      "id": 328005,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 328006,
+      "name": "Army 328 (Quest 29: Impossible Dream), Wyrmspeaker",
+      "field": "item1Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 328006,
+      "name": "Army 328 (Quest 29: Impossible Dream), Wyrmspeaker",
+      "field": "item2Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 328006,
+      "name": "Army 328 (Quest 29: Impossible Dream), Wyrmspeaker",
+      "field": "item4",
+      "original": 0,
+      "value": 298
+    },
+    {
+      "table": "armyUnits",
+      "id": 328006,
+      "name": "Army 328 (Quest 29: Impossible Dream), Wyrmspeaker",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 328007,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 121,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 328008,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 156,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 328008,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1Uses",
+      "original": 21,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 328008,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 328008,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 328009,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 122,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 328009,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1Uses",
+      "original": 65,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 328010,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1Uses",
+      "original": 54,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 328010,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 328010,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 328011,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2",
+      "original": 421,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 328011,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 328011,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 328012,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 150,
+      "value": 155
+    },
+    {
+      "table": "armyUnits",
+      "id": 328012,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 328012,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 328012,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 328013,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 173,
+      "value": 157
+    },
+    {
+      "table": "armyUnits",
+      "id": 328013,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1Uses",
+      "original": 20,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 328013,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 328013,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 328013,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 328013,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 328014,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 195,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 328014,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2",
+      "original": 403,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 328014,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 328014,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 328014,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 328014,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 328016,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 121,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 328017,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 173,
+      "value": 159
+    },
+    {
+      "table": "armyUnits",
+      "id": 328017,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1Uses",
+      "original": 74,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 328017,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 328017,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 328017,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 328017,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 328018,
+      "name": "Army 328 (Quest 29: Impossible Dream), Sandrov",
+      "field": "item1",
+      "original": 70,
+      "value": 93
+    },
+    {
+      "table": "armyUnits",
+      "id": 328018,
+      "name": "Army 328 (Quest 29: Impossible Dream), Sandrov",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 328018,
+      "name": "Army 328 (Quest 29: Impossible Dream), Sandrov",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 328019,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 153,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 328019,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1Uses",
+      "original": 33,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 328019,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 328019,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 328019,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 328019,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 328020,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 196,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 328020,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2",
+      "original": 403,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 328020,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3",
+      "original": 613,
+      "value": 620
+    },
+    {
+      "table": "armyUnits",
+      "id": 328021,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 4,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 328021,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2",
+      "original": 0,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 328021,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 328021,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 328021,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 328022,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 122,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 328023,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 173,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 328023,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 328023,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 328023,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 328023,
+      "name": "Army 328 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
