@@ -1983,6 +1983,22 @@
     },
     {
       "table": "items",
+      "id": 54,
+      "name": "Killing Edge",
+      "field": "level",
+      "original": 8,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 54,
+      "name": "Killing Edge",
+      "field": "price",
+      "original": 2000,
+      "value": 2800
+    },
+    {
+      "table": "items",
       "id": 55,
       "name": "Brymranger",
       "field": "accuracy",
@@ -2423,6 +2439,30 @@
     },
     {
       "table": "items",
+      "id": 69,
+      "name": "Albatross",
+      "field": "level",
+      "original": 1,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 69,
+      "name": "Albatross",
+      "field": "price",
+      "original": 3000,
+      "value": 3300
+    },
+    {
+      "table": "items",
+      "id": 69,
+      "name": "Albatross",
+      "field": "weight",
+      "original": 10,
+      "value": 9
+    },
+    {
+      "table": "items",
       "id": 70,
       "name": "Zanbato",
       "field": "accuracy",
@@ -2761,6 +2801,14 @@
       "table": "items",
       "id": 91,
       "name": "Grimhild",
+      "field": "durability",
+      "original": 2,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 91,
+      "name": "Grimhild",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -2779,7 +2827,7 @@
       "name": "Grimhild",
       "field": "price",
       "original": 5000,
-      "value": 6000
+      "value": 7000
     },
     {
       "table": "items",
@@ -2787,7 +2835,7 @@
       "name": "Grimhild",
       "field": "weight",
       "original": 8,
-      "value": 6
+      "value": 5
     },
     {
       "table": "items",
@@ -2857,14 +2905,6 @@
       "table": "items",
       "id": 97,
       "name": "Pilum",
-      "field": "chargeMight",
-      "original": 1,
-      "value": 0
-    },
-    {
-      "table": "items",
-      "id": 97,
-      "name": "Pilum",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -2875,7 +2915,7 @@
       "name": "Pilum",
       "field": "might",
       "original": 12,
-      "value": 9
+      "value": 8
     },
     {
       "table": "items",
@@ -2883,23 +2923,7 @@
       "name": "Pilum",
       "field": "price",
       "original": 1600,
-      "value": 950
-    },
-    {
-      "table": "items",
-      "id": 97,
-      "name": "Pilum",
-      "field": "weight",
-      "original": 8,
-      "value": 6
-    },
-    {
-      "table": "items",
-      "id": 98,
-      "name": "Verutum",
-      "field": "chargeMight",
-      "original": 1,
-      "value": 0
+      "value": 1000
     },
     {
       "table": "items",
@@ -2915,7 +2939,7 @@
       "name": "Verutum",
       "field": "might",
       "original": 18,
-      "value": 17
+      "value": 16
     },
     {
       "table": "items",
@@ -2923,15 +2947,23 @@
       "name": "Verutum",
       "field": "price",
       "original": 2400,
-      "value": 1750
+      "value": 2000
     },
     {
       "table": "items",
-      "id": 98,
-      "name": "Verutum",
-      "field": "weight",
-      "original": 11,
-      "value": 10
+      "id": 99,
+      "name": "Javelin",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 99,
+      "name": "Javelin",
+      "field": "chargeMight",
+      "original": 1,
+      "value": 2
     },
     {
       "table": "items",
@@ -2947,7 +2979,7 @@
       "name": "Javelin",
       "field": "might",
       "original": 24,
-      "value": 25
+      "value": 16
     },
     {
       "table": "items",
@@ -2955,7 +2987,7 @@
       "name": "Javelin",
       "field": "price",
       "original": 3200,
-      "value": 2600
+      "value": 3000
     },
     {
       "table": "items",
@@ -3193,14 +3225,6 @@
       "table": "items",
       "id": 110,
       "name": "Killer Spear",
-      "field": "durability",
-      "original": 4,
-      "value": 3
-    },
-    {
-      "table": "items",
-      "id": 110,
-      "name": "Killer Spear",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -3209,9 +3233,9 @@
       "table": "items",
       "id": 110,
       "name": "Killer Spear",
-      "field": "might",
+      "field": "level",
       "original": 8,
-      "value": 9
+      "value": 4
     },
     {
       "table": "items",
@@ -3219,7 +3243,7 @@
       "name": "Killer Spear",
       "field": "price",
       "original": 1600,
-      "value": 2000
+      "value": 2500
     },
     {
       "table": "items",
@@ -3227,7 +3251,7 @@
       "name": "Killer Spear",
       "field": "weight",
       "original": 8,
-      "value": 7
+      "value": 9
     },
     {
       "table": "items",
@@ -3947,7 +3971,7 @@
       "name": "Angon",
       "field": "chargeMight",
       "original": 1,
-      "value": 0
+      "value": 2
     },
     {
       "table": "items",
@@ -3971,7 +3995,7 @@
       "name": "Angon",
       "field": "might",
       "original": 24,
-      "value": 25
+      "value": 16
     },
     {
       "table": "items",
@@ -3979,7 +4003,7 @@
       "name": "Angon",
       "field": "price",
       "original": 3000,
-      "value": 5000
+      "value": 6000
     },
     {
       "table": "items",
@@ -4035,7 +4059,7 @@
       "name": "Brionac",
       "field": "price",
       "original": 4000,
-      "value": 5000
+      "value": 6000
     },
     {
       "table": "items",
@@ -4043,7 +4067,7 @@
       "name": "Brionac",
       "field": "weight",
       "original": 9,
-      "value": 8
+      "value": 7
     },
     {
       "table": "items",
@@ -4348,6 +4372,30 @@
       "field": "accuracy",
       "original": 50,
       "value": 60
+    },
+    {
+      "table": "items",
+      "id": 155,
+      "name": "Killer Axe",
+      "field": "level",
+      "original": 8,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 155,
+      "name": "Killer Axe",
+      "field": "price",
+      "original": 1400,
+      "value": 2400
+    },
+    {
+      "table": "items",
+      "id": 155,
+      "name": "Killer Axe",
+      "field": "weight",
+      "original": 6,
+      "value": 8
     },
     {
       "table": "items",
@@ -4683,7 +4731,23 @@
       "name": "Crooked Axe",
       "field": "level",
       "original": 1,
-      "value": 12
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 168,
+      "name": "Crooked Axe",
+      "field": "price",
+      "original": 2000,
+      "value": 2800
+    },
+    {
+      "table": "items",
+      "id": 168,
+      "name": "Crooked Axe",
+      "field": "weight",
+      "original": 12,
+      "value": 10
     },
     {
       "table": "items",
@@ -5131,15 +5195,7 @@
       "name": "Killer Bow",
       "field": "critical",
       "original": 30,
-      "value": 44
-    },
-    {
-      "table": "items",
-      "id": 198,
-      "name": "Killer Bow",
-      "field": "level",
-      "original": 8,
-      "value": 16
+      "value": 50
     },
     {
       "table": "items",
@@ -5163,7 +5219,7 @@
       "name": "Killer Bow",
       "field": "weight",
       "original": 9,
-      "value": 11
+      "value": 7
     },
     {
       "table": "items",
@@ -5771,7 +5827,7 @@
       "name": "Killer Crossbow",
       "field": "accuracy",
       "original": 70,
-      "value": 40
+      "value": 50
     },
     {
       "table": "items",
@@ -5787,15 +5843,7 @@
       "name": "Killer Crossbow",
       "field": "level",
       "original": 12,
-      "value": 16
-    },
-    {
-      "table": "items",
-      "id": 224,
-      "name": "Killer Crossbow",
-      "field": "maxRange",
-      "original": 2,
-      "value": 3
+      "value": 8
     },
     {
       "table": "items",
@@ -5803,7 +5851,7 @@
       "name": "Killer Crossbow",
       "field": "might",
       "original": 15,
-      "value": 6
+      "value": 8
     },
     {
       "table": "items",
@@ -5817,9 +5865,17 @@
       "table": "items",
       "id": 224,
       "name": "Killer Crossbow",
+      "field": "price",
+      "original": 2600,
+      "value": 3000
+    },
+    {
+      "table": "items",
+      "id": 224,
+      "name": "Killer Crossbow",
       "field": "weight",
       "original": 14,
-      "value": 16
+      "value": 10
     },
     {
       "table": "items",
@@ -26215,6 +26271,1094 @@
     },
     {
       "table": "armyUnits",
+      "id": 101019,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 221,
+      "value": 222
+    },
+    {
+      "table": "armyUnits",
+      "id": 101019,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 101019,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 101020,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 102,
+      "value": 43
+    },
+    {
+      "table": "armyUnits",
+      "id": 101020,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 40,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101020,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101020,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 348,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 101020,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 57,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101020,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 101020,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101020,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 101020,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 101021,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 102,
+      "value": 43
+    },
+    {
+      "table": "armyUnits",
+      "id": 101021,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 27,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101021,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101021,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 336,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 101021,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 101021,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101021,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 101021,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 101022,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 218,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 101022,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 57,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101022,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 410,
+      "value": 414
+    },
+    {
+      "table": "armyUnits",
+      "id": 101022,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 101023,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 154,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 101023,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 62,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101023,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 378,
+      "value": 384
+    },
+    {
+      "table": "armyUnits",
+      "id": 101023,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 75,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101023,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 101023,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101024,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 168,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 101024,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 391,
+      "value": 384
+    },
+    {
+      "table": "armyUnits",
+      "id": 101024,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 101024,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101025,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 52,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101025,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 348,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 101025,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 74,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101025,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 101025,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101026,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 195,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 101026,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 23,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101026,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 413,
+      "value": 408
+    },
+    {
+      "table": "armyUnits",
+      "id": 101026,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 101027,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 196,
+      "value": 203
+    },
+    {
+      "table": "armyUnits",
+      "id": 101027,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 101027,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 101028,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 106,
+      "value": 108
+    },
+    {
+      "table": "armyUnits",
+      "id": 101028,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 52,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101028,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 348,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 101028,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 615,
+      "value": 618
+    },
+    {
+      "table": "armyUnits",
+      "id": 101028,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 101028,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101029,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 115,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 101029,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 101029,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 101029,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101029,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 101029,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 101030,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Razite",
+      "field": "item1",
+      "original": 277,
+      "value": 279
+    },
+    {
+      "table": "armyUnits",
+      "id": 101031,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 102,
+      "value": 91
+    },
+    {
+      "table": "armyUnits",
+      "id": 101031,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101031,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 348,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 101031,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 101031,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101031,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 101031,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 101032,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 102,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 101032,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101032,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 348,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 101032,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 116
+    },
+    {
+      "table": "armyUnits",
+      "id": 101032,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101032,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 101032,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 101033,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 102,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 101033,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1Uses",
+      "original": 26,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101033,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101033,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 348,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 101033,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 101033,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101033,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 101033,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 101034,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 101034,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 101034,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 101034,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101035,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 219,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 101035,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 412
+    },
+    {
+      "table": "armyUnits",
+      "id": 101035,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 101036,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 222,
+      "value": 239
+    },
+    {
+      "table": "armyUnits",
+      "id": 101036,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 101036,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 101037,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item1",
+      "original": 221,
+      "value": 223
+    },
+    {
+      "table": "armyUnits",
+      "id": 101037,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3",
+      "original": 405,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 101037,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 101038,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 101038,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 101038,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 101038,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 101038,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 102000,
+      "name": "Army 102, Jimukha",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 102000,
+      "name": "Army 102, Jimukha",
+      "field": "item1Uses",
+      "original": 8,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 102000,
+      "name": "Army 102, Jimukha",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 102000,
+      "name": "Army 102, Jimukha",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 102000,
+      "name": "Army 102, Jimukha",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 102001,
+      "name": "Army 102, Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 102001,
+      "name": "Army 102, Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 102001,
+      "name": "Army 102, Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 102001,
+      "name": "Army 102, Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 102002,
+      "name": "Army 102, Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 102002,
+      "name": "Army 102, Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 102002,
+      "name": "Army 102, Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 102002,
+      "name": "Army 102, Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 102003,
+      "name": "Army 102, Wallenstein",
+      "field": "item1",
+      "original": 107,
+      "value": 108
+    },
+    {
+      "table": "armyUnits",
+      "id": 102003,
+      "name": "Army 102, Wallenstein",
+      "field": "item3",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 102003,
+      "name": "Army 102, Wallenstein",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 102003,
+      "name": "Army 102, Wallenstein",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 102003,
+      "name": "Army 102, Wallenstein",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 102004,
+      "name": "Army 102, Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 102004,
+      "name": "Army 102, Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 102004,
+      "name": "Army 102, Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 102004,
+      "name": "Army 102, Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 102005,
+      "name": "Army 102, Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 102005,
+      "name": "Army 102, Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 102005,
+      "name": "Army 102, Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 102005,
+      "name": "Army 102, Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 102006,
+      "name": "Army 102, Trimier",
+      "field": "item2",
+      "original": 405,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 102006,
+      "name": "Army 102, Trimier",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 102006,
+      "name": "Army 102, Trimier",
+      "field": "item3",
+      "original": 404,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 102006,
+      "name": "Army 102, Trimier",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 102006,
+      "name": "Army 102, Trimier",
+      "field": "item4",
+      "original": 404,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 102006,
+      "name": "Army 102, Trimier",
+      "field": "item4Uses",
+      "original": 10,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 102007,
+      "name": "Army 102, Imperial",
+      "field": "item1",
+      "original": 196,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 102008,
+      "name": "Army 102, Imperial",
+      "field": "item1",
+      "original": 196,
+      "value": 200
+    },
+    {
+      "table": "armyUnits",
+      "id": 102008,
+      "name": "Army 102, Imperial",
+      "field": "item2",
+      "original": 411,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 102008,
+      "name": "Army 102, Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 102008,
+      "name": "Army 102, Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
       "id": 110000,
       "name": "Army 110, Imperial",
       "field": "item1",
@@ -29492,6 +30636,1174 @@
       "field": "item4Uses",
       "original": 0,
       "value": 3
+    },
+    {
+      "table": "armyUnits",
+      "id": 149000,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 149000,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 34,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 149000,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 149000,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 149000,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 149001,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 202,
+      "value": 203
+    },
+    {
+      "table": "armyUnits",
+      "id": 149001,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 149001,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 149002,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 118,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 149002,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 149002,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 149002,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 149003,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 166,
+      "value": 159
+    },
+    {
+      "table": "armyUnits",
+      "id": 149003,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 149003,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 64,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 149003,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 149003,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 149004,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 150,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 149004,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 73,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 149004,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 345,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 149004,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 149004,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 149004,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 149004,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 149005,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 160,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 149005,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 41,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 149005,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 371,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 149005,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 36,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 149005,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 149005,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 149006,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 102,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 149006,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 39,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 149006,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 149006,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 61,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 149006,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 149006,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 149006,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 149006,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 149007,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 102,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 149007,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 149007,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 149007,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 149008,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 348,
+      "value": 362
+    },
+    {
+      "table": "armyUnits",
+      "id": 149008,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 73,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 149008,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 149008,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 149008,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 149008,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 149009,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 174,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 149009,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 345,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 149009,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 24,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 149009,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 149009,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 149009,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 149009,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 149010,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 60,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 149010,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 149010,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 53,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 149010,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 149010,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 149010,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 149010,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 149011,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 149011,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 149012,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 222
+    },
+    {
+      "table": "armyUnits",
+      "id": 149012,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 64,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 149012,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 149012,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 149013,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 222
+    },
+    {
+      "table": "armyUnits",
+      "id": 149013,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 34,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 149013,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 422,
+      "value": 408
+    },
+    {
+      "table": "armyUnits",
+      "id": 149013,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 20,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 149013,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 149013,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 149014,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 154,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 149014,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 378,
+      "value": 384
+    },
+    {
+      "table": "armyUnits",
+      "id": 149014,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 149014,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 149014,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 149014,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 149015,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 172,
+      "value": 189
+    },
+    {
+      "table": "armyUnits",
+      "id": 149015,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 378,
+      "value": 392
+    },
+    {
+      "table": "armyUnits",
+      "id": 149015,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 149015,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 149015,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 149015,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 149016,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 156,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 149016,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 30,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 149016,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 391,
+      "value": 392
+    },
+    {
+      "table": "armyUnits",
+      "id": 149016,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 149016,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 149016,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item6",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 149016,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item6Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 149017,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Vandal",
+      "field": "item1",
+      "original": 149,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 149017,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Vandal",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 149017,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Vandal",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 149017,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Vandal",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 149017,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Vandal",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 149017,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Vandal",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 149017,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Vandal",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 149017,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Vandal",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 149018,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Bornian",
+      "field": "item2",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 149018,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Bornian",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 149019,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Bornian",
+      "field": "item2",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 149020,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Bornian",
+      "field": "item2",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 149021,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Bornian",
+      "field": "item2",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 149022,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Pentland",
+      "field": "item1",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 149022,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Pentland",
+      "field": "item2",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 149022,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Pentland",
+      "field": "item3",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 149022,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Pentland",
+      "field": "item4",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 149023,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Almachus",
+      "field": "item4",
+      "original": 0,
+      "value": 279
+    },
+    {
+      "table": "armyUnits",
+      "id": 149023,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Almachus",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 149023,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Almachus",
+      "field": "item5",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 149023,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Almachus",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 149023,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Almachus",
+      "field": "item6",
+      "original": 0,
+      "value": 445
+    },
+    {
+      "table": "armyUnits",
+      "id": 149023,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Almachus",
+      "field": "item6Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 150000,
+      "name": "Army 150 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 102,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 150000,
+      "name": "Army 150 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 33,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 150000,
+      "name": "Army 150 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 150000,
+      "name": "Army 150 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 150000,
+      "name": "Army 150 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 150000,
+      "name": "Army 150 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 150001,
+      "name": "Army 150 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 197,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 150001,
+      "name": "Army 150 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 42,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 150001,
+      "name": "Army 150 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 150001,
+      "name": "Army 150 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 151000,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Vester",
+      "field": "item3",
+      "original": 0,
+      "value": 139
+    },
+    {
+      "table": "armyUnits",
+      "id": 151000,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Vester",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 151000,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Vester",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 151000,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Vester",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 151001,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Villager",
+      "field": "item1",
+      "original": 120,
+      "value": 121
+    },
+    {
+      "table": "armyUnits",
+      "id": 151002,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Villager",
+      "field": "item1",
+      "original": 120,
+      "value": 121
+    },
+    {
+      "table": "armyUnits",
+      "id": 151003,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Trador",
+      "field": "item1",
+      "original": 120,
+      "value": 121
+    },
+    {
+      "table": "armyUnits",
+      "id": 151005,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Villager",
+      "field": "item1",
+      "original": 120,
+      "value": 121
+    },
+    {
+      "table": "armyUnits",
+      "id": 151005,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Villager",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 151005,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Villager",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 151006,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Villager",
+      "field": "item1",
+      "original": 120,
+      "value": 121
+    },
+    {
+      "table": "armyUnits",
+      "id": 151006,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Villager",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 151006,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Villager",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 151009,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Scarro",
+      "field": "fireLevel",
+      "original": 66,
+      "value": 150
+    },
+    {
+      "table": "armyUnits",
+      "id": 151009,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Scarro",
+      "field": "holyLevel",
+      "original": 133,
+      "value": 300
+    },
+    {
+      "table": "armyUnits",
+      "id": 151009,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Scarro",
+      "field": "item1Uses",
+      "original": 15,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 151009,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Scarro",
+      "field": "item2",
+      "original": 0,
+      "value": 272
+    },
+    {
+      "table": "armyUnits",
+      "id": 151009,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Scarro",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 151009,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Scarro",
+      "field": "thunderLevel",
+      "original": 66,
+      "value": 150
+    },
+    {
+      "table": "armyUnits",
+      "id": 151009,
+      "name": "Army 151 (Story mission 12: The Dark Cardinal), Scarro",
+      "field": "windLevel",
+      "original": 66,
+      "value": 150
     },
     {
       "table": "armyUnits",
@@ -39780,6 +42092,798 @@
       "field": "item1Uses",
       "original": 68,
       "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220000,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 99,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 220000,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 220000,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 330,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 220000,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 75,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220000,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 220000,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 220001,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 208,
+      "value": 203
+    },
+    {
+      "table": "armyUnits",
+      "id": 220001,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 66,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220001,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 422,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 220001,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 411,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 220001,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 6,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 220002,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Razite",
+      "field": "item1",
+      "original": 277,
+      "value": 279
+    },
+    {
+      "table": "armyUnits",
+      "id": 220002,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Razite",
+      "field": "item4",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 220002,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Razite",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 220003,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 154,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 220003,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 220003,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 44,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220003,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 220003,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 220003,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 220003,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 220004,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 30,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220004,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 220004,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 220004,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 220005,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 147,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 220005,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 220005,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 346,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 220005,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 60,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220006,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 226,
+      "value": 221
+    },
+    {
+      "table": "armyUnits",
+      "id": 220006,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 407,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 220007,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 42,
+      "value": 90
+    },
+    {
+      "table": "armyUnits",
+      "id": 220007,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 45,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 220007,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 101,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 220007,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 220007,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220007,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 220007,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220007,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 220007,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 220008,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 167,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 220008,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 0,
+      "value": 384
+    },
+    {
+      "table": "armyUnits",
+      "id": 220008,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220008,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 220008,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 220008,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 220008,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 220009,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 219,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 220009,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 413,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 220009,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 220010,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 146,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 220010,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220010,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 354,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 220010,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220010,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 220010,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 220010,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 220010,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 220011,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 154,
+      "value": 159
+    },
+    {
+      "table": "armyUnits",
+      "id": 220011,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 378,
+      "value": 384
+    },
+    {
+      "table": "armyUnits",
+      "id": 220011,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 220011,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 220011,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 220011,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 220012,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Razite",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 220012,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Razite",
+      "field": "item4",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 220012,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Razite",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220013,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 196,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 220013,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 220013,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 220014,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 115,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 220014,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 75,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220014,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 332,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 220014,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 32,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220014,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 220014,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 220014,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 220015,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 156,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 220015,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 75,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220015,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 220015,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 220015,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 220015,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 220015,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 220016,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 221,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 220016,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 69,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220016,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 406,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 220017,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1",
+      "original": 153,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 220017,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 33,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220017,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 220017,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 220017,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 220018,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Razite",
+      "field": "item1",
+      "original": 277,
+      "value": 282
+    },
+    {
+      "table": "armyUnits",
+      "id": 220018,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Razite",
+      "field": "item1Uses",
+      "original": 3,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 220019,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item1Uses",
+      "original": 60,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 220019,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 220019,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 220019,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3",
+      "original": 404,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 220019,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -51444,6 +54548,14 @@
       "field": "skill42",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 12,
+      "name": "Farmer",
+      "field": "skill58",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "classes",
