@@ -2019,7 +2019,7 @@
       "name": "Killing Edge",
       "field": "accuracy",
       "original": 60,
-      "value": 40
+      "value": 30
     },
     {
       "table": "items",
@@ -2523,7 +2523,7 @@
       "name": "Albatross",
       "field": "durability",
       "original": 3,
-      "value": 5
+      "value": 1
     },
     {
       "table": "items",
@@ -2555,7 +2555,7 @@
       "name": "Albatross",
       "field": "price",
       "original": 3000,
-      "value": 4000
+      "value": 5600
     },
     {
       "table": "items",
@@ -3411,7 +3411,7 @@
       "name": "Killer Spear",
       "field": "accuracy",
       "original": 60,
-      "value": 40
+      "value": 30
     },
     {
       "table": "items",
@@ -3425,9 +3425,41 @@
       "table": "items",
       "id": 110,
       "name": "Killer Spear",
+      "field": "durability",
+      "original": 4,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 110,
+      "name": "Killer Spear",
+      "field": "effect19",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 110,
+      "name": "Killer Spear",
+      "field": "effect2",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 110,
+      "name": "Killer Spear",
       "field": "effect83",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 110,
+      "name": "Killer Spear",
+      "field": "level",
+      "original": 8,
+      "value": 16
     },
     {
       "table": "items",
@@ -3443,7 +3475,15 @@
       "name": "Killer Spear",
       "field": "price",
       "original": 1600,
-      "value": 3000
+      "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 110,
+      "name": "Killer Spear",
+      "field": "uses",
+      "original": 101,
+      "value": 42
     },
     {
       "table": "items",
@@ -4257,14 +4297,6 @@
       "table": "items",
       "id": 142,
       "name": "Brionac",
-      "field": "additionalStrikes",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 142,
-      "name": "Brionac",
       "field": "darkResist",
       "original": 5,
       "value": 10
@@ -4275,7 +4307,15 @@
       "name": "Brionac",
       "field": "durability",
       "original": 3,
-      "value": 2
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 142,
+      "name": "Brionac",
+      "field": "effect2",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -4299,7 +4339,15 @@
       "name": "Brionac",
       "field": "price",
       "original": 4000,
-      "value": 8000
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 142,
+      "name": "Brionac",
+      "field": "uses",
+      "original": 101,
+      "value": 42
     },
     {
       "table": "items",
@@ -5019,7 +5067,15 @@
       "name": "Crooked Axe",
       "field": "durability",
       "original": 4,
-      "value": 5
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 168,
+      "name": "Crooked Axe",
+      "field": "effect19",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -5027,7 +5083,7 @@
       "name": "Crooked Axe",
       "field": "level",
       "original": 1,
-      "value": 12
+      "value": 16
     },
     {
       "table": "items",
@@ -5043,7 +5099,15 @@
       "name": "Crooked Axe",
       "field": "price",
       "original": 2000,
-      "value": 4000
+      "value": 3600
+    },
+    {
+      "table": "items",
+      "id": 168,
+      "name": "Crooked Axe",
+      "field": "uses",
+      "original": 101,
+      "value": 42
     },
     {
       "table": "items",
@@ -6881,6 +6945,14 @@
       "table": "items",
       "id": 253,
       "name": "Fire",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 253,
+      "name": "Fire",
       "field": "might",
       "original": 15,
       "value": 8
@@ -6916,6 +6988,14 @@
       "field": "effectAmount",
       "original": 12,
       "value": 16
+    },
+    {
+      "table": "items",
+      "id": 254,
+      "name": "Hellfire",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
     },
     {
       "table": "items",
@@ -7193,6 +7273,14 @@
       "table": "items",
       "id": 262,
       "name": "Lightning",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 262,
+      "name": "Lightning",
       "field": "might",
       "original": 20,
       "value": 16
@@ -7425,6 +7513,14 @@
       "table": "items",
       "id": 269,
       "name": "Airblade",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 269,
+      "name": "Airblade",
       "field": "minRange",
       "original": 1,
       "value": 0
@@ -7444,6 +7540,14 @@
       "field": "fireResist",
       "original": 0,
       "value": 10
+    },
+    {
+      "table": "items",
+      "id": 270,
+      "name": "Blizzard",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
     },
     {
       "table": "items",
@@ -7585,6 +7689,14 @@
       "table": "items",
       "id": 272,
       "name": "Windstorm",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 272,
+      "name": "Windstorm",
       "field": "minRange",
       "original": 1,
       "value": 0
@@ -7641,6 +7753,14 @@
       "table": "items",
       "id": 277,
       "name": "Scylla",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 277,
+      "name": "Scylla",
       "field": "might",
       "original": 3,
       "value": 0
@@ -7681,6 +7801,14 @@
       "table": "items",
       "id": 278,
       "name": "Nosferatu",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 278,
+      "name": "Nosferatu",
       "field": "might",
       "original": 10,
       "value": 8
@@ -7708,6 +7836,14 @@
       "field": "level",
       "original": 16,
       "value": 20
+    },
+    {
+      "table": "items",
+      "id": 279,
+      "name": "Tumahann",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
     },
     {
       "table": "items",
@@ -7868,6 +8004,14 @@
       "field": "holyResist",
       "original": 0,
       "value": 10
+    },
+    {
+      "table": "items",
+      "id": 288,
+      "name": "Nosferatu\u002B",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
     },
     {
       "table": "items",
@@ -8068,6 +8212,14 @@
       "field": "level",
       "original": 3,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 306,
+      "name": "Holy",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
     },
     {
       "table": "items",
@@ -32439,6 +32591,1198 @@
     },
     {
       "table": "armyUnits",
+      "id": 152004,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 207,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 152004,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1Uses",
+      "original": 24,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 152004,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2Uses",
+      "original": 3,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 152004,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3Uses",
+      "original": 3,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 152004,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4Uses",
+      "original": 2,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 152005,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Lester",
+      "field": "item1",
+      "original": 199,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 152005,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Lester",
+      "field": "item2",
+      "original": 413,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 152005,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Lester",
+      "field": "item3Uses",
+      "original": 5,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152005,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Lester",
+      "field": "item4",
+      "original": 196,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 152005,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Lester",
+      "field": "item4Uses",
+      "original": 101,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152005,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Lester",
+      "field": "item5",
+      "original": 421,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 152005,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Lester",
+      "field": "item5Uses",
+      "original": 20,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 152006,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 197,
+      "value": 198
+    },
+    {
+      "table": "armyUnits",
+      "id": 152006,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1Uses",
+      "original": 25,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 152006,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 409,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 152006,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2Uses",
+      "original": 8,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152006,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3",
+      "original": 422,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 152006,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3Uses",
+      "original": 8,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152007,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Pratton",
+      "field": "agilityBonus",
+      "original": 4,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 152007,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Pratton",
+      "field": "defenseBonus",
+      "original": 2,
+      "value": 4
+    },
+    {
+      "table": "armyUnits",
+      "id": 152007,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Pratton",
+      "field": "hpBonus",
+      "original": 9,
+      "value": 14
+    },
+    {
+      "table": "armyUnits",
+      "id": 152007,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Pratton",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152007,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Pratton",
+      "field": "item2",
+      "original": 383,
+      "value": 384
+    },
+    {
+      "table": "armyUnits",
+      "id": 152007,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Pratton",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152007,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Pratton",
+      "field": "item3",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 152007,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Pratton",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152007,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Pratton",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 152007,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Pratton",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 152007,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Pratton",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152007,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Pratton",
+      "field": "strengthBonus",
+      "original": 4,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 152008,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "agilityBonus",
+      "original": 2,
+      "value": 4
+    },
+    {
+      "table": "armyUnits",
+      "id": 152008,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 3
+    },
+    {
+      "table": "armyUnits",
+      "id": 152008,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "hpBonus",
+      "original": 5,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152008,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 37,
+      "value": 50
+    },
+    {
+      "table": "armyUnits",
+      "id": 152008,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1Uses",
+      "original": 29,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 152008,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 152008,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152008,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 70
+    },
+    {
+      "table": "armyUnits",
+      "id": 152008,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 152008,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 152008,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "strengthBonus",
+      "original": 5,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 152009,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 195,
+      "value": 207
+    },
+    {
+      "table": "armyUnits",
+      "id": 152009,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1Uses",
+      "original": 35,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 152009,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3",
+      "original": 403,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 152009,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3Uses",
+      "original": 20,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152010,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Yalong",
+      "field": "item1",
+      "original": 199,
+      "value": 203
+    },
+    {
+      "table": "armyUnits",
+      "id": 152010,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Yalong",
+      "field": "item2",
+      "original": 421,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 152010,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Yalong",
+      "field": "item2Uses",
+      "original": 20,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152011,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 221,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 152011,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 403,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 152011,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2Uses",
+      "original": 20,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152011,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 414
+    },
+    {
+      "table": "armyUnits",
+      "id": 152011,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152012,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 160,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 152012,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1Uses",
+      "original": 52,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 152012,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 158,
+      "value": 159
+    },
+    {
+      "table": "armyUnits",
+      "id": 152012,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 152012,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152013,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 196,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 152013,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1Uses",
+      "original": 80,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 152013,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3",
+      "original": 403,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 152014,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Razite",
+      "field": "item2",
+      "original": 280,
+      "value": 282
+    },
+    {
+      "table": "armyUnits",
+      "id": 152015,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 225,
+      "value": 224
+    },
+    {
+      "table": "armyUnits",
+      "id": 152015,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1Uses",
+      "original": 40,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 152015,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 421,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 152015,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2Uses",
+      "original": 20,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152015,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 152015,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152016,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 224,
+      "value": 223
+    },
+    {
+      "table": "armyUnits",
+      "id": 152016,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152016,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 406,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 152016,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2Drop",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 152016,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152016,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 152016,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 152017,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Ishmat",
+      "field": "item3",
+      "original": 261,
+      "value": 272
+    },
+    {
+      "table": "armyUnits",
+      "id": 152018,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 221,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 152018,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 421,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 152019,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 152020,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "agilityBonus",
+      "original": 3,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 152020,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 152020,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "hpBonus",
+      "original": 4,
+      "value": 9
+    },
+    {
+      "table": "armyUnits",
+      "id": 152020,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 54,
+      "value": 69
+    },
+    {
+      "table": "armyUnits",
+      "id": 152020,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 152020,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "mindBonus",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 152020,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "strengthBonus",
+      "original": 5,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 152021,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 153,
+      "value": 157
+    },
+    {
+      "table": "armyUnits",
+      "id": 152021,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 152021,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152022,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 222,
+      "value": 229
+    },
+    {
+      "table": "armyUnits",
+      "id": 152022,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1Uses",
+      "original": 46,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 152022,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2Uses",
+      "original": 20,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152022,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 152022,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152023,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 221,
+      "value": 224
+    },
+    {
+      "table": "armyUnits",
+      "id": 152023,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 421,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 152024,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 224,
+      "value": 223
+    },
+    {
+      "table": "armyUnits",
+      "id": 152024,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1Uses",
+      "original": 37,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 152024,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 422,
+      "value": 414
+    },
+    {
+      "table": "armyUnits",
+      "id": 152024,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2Uses",
+      "original": 20,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152024,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 152024,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152025,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Danfar",
+      "field": "item2",
+      "original": 359,
+      "value": 349
+    },
+    {
+      "table": "armyUnits",
+      "id": 152025,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Danfar",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152025,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Danfar",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 152025,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Danfar",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152025,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Danfar",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 152025,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Danfar",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 152025,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Danfar",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152026,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Murin",
+      "field": "item2",
+      "original": 359,
+      "value": 349
+    },
+    {
+      "table": "armyUnits",
+      "id": 152026,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Murin",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152026,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Murin",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 152026,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Murin",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 152026,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Murin",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152027,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 104,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 152027,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 336,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 152027,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2Uses",
+      "original": 20,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 152027,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 152027,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152027,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 152027,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152028,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 104,
+      "value": 110
+    },
+    {
+      "table": "armyUnits",
+      "id": 152028,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 336,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 152028,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2Uses",
+      "original": 32,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 152028,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 152028,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152028,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 152028,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152029,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 104,
+      "value": 110
+    },
+    {
+      "table": "armyUnits",
+      "id": 152029,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1Uses",
+      "original": 49,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 152029,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 336,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 152029,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 152029,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152029,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 152029,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152030,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 106,
+      "value": 108
+    },
+    {
+      "table": "armyUnits",
+      "id": 152030,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1Uses",
+      "original": 63,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 152030,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 336,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 152030,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 152030,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152030,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 152030,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152031,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item1",
+      "original": 106,
+      "value": 108
+    },
+    {
+      "table": "armyUnits",
+      "id": 152031,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2",
+      "original": 336,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 152031,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item2Uses",
+      "original": 51,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 152031,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 152031,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152031,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 152031,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
       "id": 153000,
       "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
       "field": "item1",
@@ -44591,6 +45935,134 @@
     },
     {
       "table": "armyUnits",
+      "id": 217001,
+      "name": "Army 217 (Story mission 10: A Paladin\u0027s Duty), Vester\u0027s Unit",
+      "field": "item1",
+      "original": 102,
+      "value": 110
+    },
+    {
+      "table": "armyUnits",
+      "id": 217001,
+      "name": "Army 217 (Story mission 10: A Paladin\u0027s Duty), Vester\u0027s Unit",
+      "field": "item2",
+      "original": 332,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 217001,
+      "name": "Army 217 (Story mission 10: A Paladin\u0027s Duty), Vester\u0027s Unit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 217001,
+      "name": "Army 217 (Story mission 10: A Paladin\u0027s Duty), Vester\u0027s Unit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 217002,
+      "name": "Army 217 (Story mission 10: A Paladin\u0027s Duty), Vester\u0027s Unit",
+      "field": "item1",
+      "original": 101,
+      "value": 110
+    },
+    {
+      "table": "armyUnits",
+      "id": 217002,
+      "name": "Army 217 (Story mission 10: A Paladin\u0027s Duty), Vester\u0027s Unit",
+      "field": "item2",
+      "original": 332,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 217002,
+      "name": "Army 217 (Story mission 10: A Paladin\u0027s Duty), Vester\u0027s Unit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 217002,
+      "name": "Army 217 (Story mission 10: A Paladin\u0027s Duty), Vester\u0027s Unit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 217003,
+      "name": "Army 217 (Story mission 10: A Paladin\u0027s Duty), Vester\u0027s Unit",
+      "field": "item1",
+      "original": 101,
+      "value": 334
+    },
+    {
+      "table": "armyUnits",
+      "id": 217003,
+      "name": "Army 217 (Story mission 10: A Paladin\u0027s Duty), Vester\u0027s Unit",
+      "field": "item2",
+      "original": 332,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 217003,
+      "name": "Army 217 (Story mission 10: A Paladin\u0027s Duty), Vester\u0027s Unit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 217003,
+      "name": "Army 217 (Story mission 10: A Paladin\u0027s Duty), Vester\u0027s Unit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 217004,
+      "name": "Army 217 (Story mission 10: A Paladin\u0027s Duty), Vester\u0027s Unit",
+      "field": "item1",
+      "original": 101,
+      "value": 110
+    },
+    {
+      "table": "armyUnits",
+      "id": 217004,
+      "name": "Army 217 (Story mission 10: A Paladin\u0027s Duty), Vester\u0027s Unit",
+      "field": "item2",
+      "original": 332,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 217004,
+      "name": "Army 217 (Story mission 10: A Paladin\u0027s Duty), Vester\u0027s Unit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 217004,
+      "name": "Army 217 (Story mission 10: A Paladin\u0027s Duty), Vester\u0027s Unit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
       "id": 219002,
       "name": "Army 219 (Story mission 8: The Wooden Cavalry), Vasquez",
       "field": "agilityBonus",
@@ -50764,6 +52236,38 @@
       "field": "item3Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 327000,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1",
+      "original": 168,
+      "value": 163
+    },
+    {
+      "table": "armyUnits",
+      "id": 327000,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item1Uses",
+      "original": 26,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 327000,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 327000,
+      "name": "Army 327 (Quest 29: Impossible Dream), Desert Clan",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -73593,7 +75097,7 @@
     {
       "name": "data3/14/helpmsg.ar:item110",
       "originalSha256": "8da20a2653dfc881efe54ddaf1953910547e6a89506acbfb8538b5dc72bc3c2e",
-      "glyphs": "SgA2AD0AUAACACsAIgAtAA=="
+      "glyphs": "SgA6AD0AUAACACsAIgAtAACDMQA1AA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item111",
@@ -73678,7 +75182,7 @@
     {
       "name": "data3/14/helpmsg.ar:item142",
       "originalSha256": "6f048168d11d9887be68016d5d1e98f3bb66ed300156b866695b00a6dc8a30a7",
-      "glyphs": "OgA9AFAAAgArACIALQA\u002BAFAANAA9AFAAAwAaACsAJABQABEAHgAsAACDSgA0AA=="
+      "glyphs": "OgA9AFAAAgArACIALQA\u002BAFAANAA9AFAAAwAaACsAJABQABEAHgAsAACDMQA1AA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item147",
