@@ -113,14 +113,6 @@
       "table": "items",
       "id": 3,
       "name": "Kris",
-      "field": "durability",
-      "original": 3,
-      "value": 2
-    },
-    {
-      "table": "items",
-      "id": 3,
-      "name": "Kris",
       "field": "effect10",
       "original": 1,
       "value": 0
@@ -137,9 +129,17 @@
       "table": "items",
       "id": 3,
       "name": "Kris",
-      "field": "might",
+      "field": "effectAmount",
       "original": 0,
-      "value": 7
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 3,
+      "name": "Kris",
+      "field": "effectKind",
+      "original": 0,
+      "value": 112
     },
     {
       "table": "items",
@@ -147,7 +147,7 @@
       "name": "Kris",
       "field": "mindBonus",
       "original": 6,
-      "value": 10
+      "value": 14
     },
     {
       "table": "items",
@@ -155,7 +155,7 @@
       "name": "Kris",
       "field": "price",
       "original": 2800,
-      "value": 4700
+      "value": 5000
     },
     {
       "table": "items",
@@ -220,14 +220,6 @@
       "field": "accuracy",
       "original": 50,
       "value": 60
-    },
-    {
-      "table": "items",
-      "id": 5,
-      "name": "Crotalus",
-      "field": "durability",
-      "original": 1,
-      "value": 2
     },
     {
       "table": "items",
@@ -587,7 +579,7 @@
       "name": "Main Gauche",
       "field": "defenseBonus",
       "original": 6,
-      "value": 0
+      "value": 14
     },
     {
       "table": "items",
@@ -628,14 +620,6 @@
       "field": "level",
       "original": 12,
       "value": 20
-    },
-    {
-      "table": "items",
-      "id": 12,
-      "name": "Main Gauche",
-      "field": "might",
-      "original": 0,
-      "value": 7
     },
     {
       "table": "items",
@@ -1113,14 +1097,6 @@
       "table": "items",
       "id": 20,
       "name": "Carnwenhau",
-      "field": "durability",
-      "original": 1,
-      "value": 2
-    },
-    {
-      "table": "items",
-      "id": 20,
-      "name": "Carnwenhau",
       "field": "effect10",
       "original": 1,
       "value": 0
@@ -1337,17 +1313,17 @@
       "table": "items",
       "id": 36,
       "name": "Knight Sword",
-      "field": "durability",
-      "original": 1,
-      "value": 3
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
       "id": 36,
       "name": "Knight Sword",
-      "field": "effect47",
-      "original": 0,
-      "value": 1
+      "field": "level",
+      "original": 12,
+      "value": 16
     },
     {
       "table": "items",
@@ -1585,14 +1561,6 @@
       "table": "items",
       "id": 43,
       "name": "Estoc",
-      "field": "durability",
-      "original": 1,
-      "value": 3
-    },
-    {
-      "table": "items",
-      "id": 43,
-      "name": "Estoc",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -1603,7 +1571,7 @@
       "name": "Estoc",
       "field": "level",
       "original": 8,
-      "value": 12
+      "value": 16
     },
     {
       "table": "items",
@@ -1753,14 +1721,6 @@
       "table": "items",
       "id": 46,
       "name": "Cutlass",
-      "field": "durability",
-      "original": 1,
-      "value": 2
-    },
-    {
-      "table": "items",
-      "id": 46,
-      "name": "Cutlass",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -1771,7 +1731,7 @@
       "name": "Cutlass",
       "field": "level",
       "original": 12,
-      "value": 18
+      "value": 16
     },
     {
       "table": "items",
@@ -1937,6 +1897,22 @@
       "table": "items",
       "id": 51,
       "name": "Zweihander",
+      "field": "accuracy",
+      "original": 50,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 51,
+      "name": "Zweihander",
+      "field": "defenseBonus",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 51,
+      "name": "Zweihander",
       "field": "durability",
       "original": 1,
       "value": 2
@@ -1953,9 +1929,41 @@
       "table": "items",
       "id": 51,
       "name": "Zweihander",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 51,
+      "name": "Zweihander",
+      "field": "effectKind",
+      "original": 0,
+      "value": 112
+    },
+    {
+      "table": "items",
+      "id": 51,
+      "name": "Zweihander",
+      "field": "might",
+      "original": 25,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 51,
+      "name": "Zweihander",
       "field": "price",
       "original": 5000,
-      "value": 8000
+      "value": 7000
+    },
+    {
+      "table": "items",
+      "id": 51,
+      "name": "Zweihander",
+      "field": "weight",
+      "original": 13,
+      "value": 9
     },
     {
       "table": "items",
@@ -2001,14 +2009,6 @@
       "table": "items",
       "id": 54,
       "name": "Killing Edge",
-      "field": "level",
-      "original": 8,
-      "value": 4
-    },
-    {
-      "table": "items",
-      "id": 54,
-      "name": "Killing Edge",
       "field": "might",
       "original": 9,
       "value": 7
@@ -2035,7 +2035,15 @@
       "name": "Brymranger",
       "field": "accuracy",
       "original": 50,
-      "value": 40
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 55,
+      "name": "Brymranger",
+      "field": "additionalStrikes",
+      "original": 2,
+      "value": 0
     },
     {
       "table": "items",
@@ -2057,9 +2065,17 @@
       "table": "items",
       "id": 55,
       "name": "Brymranger",
-      "field": "price",
-      "original": 7000,
-      "value": 10000
+      "field": "might",
+      "original": 25,
+      "value": 29
+    },
+    {
+      "table": "items",
+      "id": 55,
+      "name": "Brymranger",
+      "field": "weight",
+      "original": 13,
+      "value": 11
     },
     {
       "table": "items",
@@ -2377,17 +2393,17 @@
       "table": "items",
       "id": 66,
       "name": "Cutlass\u002B",
-      "field": "durability",
-      "original": 1,
-      "value": 2
+      "field": "effect47",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
       "id": 66,
       "name": "Cutlass\u002B",
-      "field": "effect47",
-      "original": 0,
-      "value": 1
+      "field": "level",
+      "original": 16,
+      "value": 20
     },
     {
       "table": "items",
@@ -2499,7 +2515,7 @@
       "name": "Albatross",
       "field": "level",
       "original": 1,
-      "value": 12
+      "value": 16
     },
     {
       "table": "items",
@@ -2585,6 +2601,14 @@
       "table": "items",
       "id": 71,
       "name": "Scimitar\u002B",
+      "field": "durability",
+      "original": 3,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 71,
+      "name": "Scimitar\u002B",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -2593,9 +2617,17 @@
       "table": "items",
       "id": 71,
       "name": "Scimitar\u002B",
-      "field": "might",
-      "original": 9,
-      "value": 4
+      "field": "level",
+      "original": 4,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 71,
+      "name": "Scimitar\u002B",
+      "field": "price",
+      "original": 1000,
+      "value": 2400
     },
     {
       "table": "items",
@@ -2825,14 +2857,6 @@
       "table": "items",
       "id": 90,
       "name": "Colichemarde",
-      "field": "durability",
-      "original": 1,
-      "value": 2
-    },
-    {
-      "table": "items",
-      "id": 90,
-      "name": "Colichemarde",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -2916,14 +2940,6 @@
       "field": "weight",
       "original": 8,
       "value": 5
-    },
-    {
-      "table": "items",
-      "id": 92,
-      "name": "Harperia",
-      "field": "durability",
-      "original": 1,
-      "value": 2
     },
     {
       "table": "items",
@@ -3273,9 +3289,33 @@
       "table": "items",
       "id": 109,
       "name": "Fauchard",
+      "field": "durability",
+      "original": 2,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 109,
+      "name": "Fauchard",
+      "field": "effect19",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 109,
+      "name": "Fauchard",
       "field": "effect83",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 109,
+      "name": "Fauchard",
+      "field": "level",
+      "original": 16,
+      "value": 20
     },
     {
       "table": "items",
@@ -3292,6 +3332,14 @@
       "field": "price",
       "original": 4000,
       "value": 7000
+    },
+    {
+      "table": "items",
+      "id": 109,
+      "name": "Fauchard",
+      "field": "uses",
+      "original": 101,
+      "value": 42
     },
     {
       "table": "items",
@@ -3449,6 +3497,14 @@
       "table": "items",
       "id": 114,
       "name": "Swift Spear",
+      "field": "accuracy",
+      "original": 50,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 114,
+      "name": "Swift Spear",
       "field": "additionalStrikes",
       "original": 1,
       "value": 0
@@ -3457,9 +3513,17 @@
       "table": "items",
       "id": 114,
       "name": "Swift Spear",
-      "field": "chargeMight",
-      "original": 1,
-      "value": 2
+      "field": "durability",
+      "original": 2,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 114,
+      "name": "Swift Spear",
+      "field": "effect19",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -3481,6 +3545,14 @@
       "table": "items",
       "id": 114,
       "name": "Swift Spear",
+      "field": "level",
+      "original": 1,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 114,
+      "name": "Swift Spear",
       "field": "might",
       "original": 24,
       "value": 16
@@ -3491,7 +3563,15 @@
       "name": "Swift Spear",
       "field": "price",
       "original": 5000,
-      "value": 5600
+      "value": 7000
+    },
+    {
+      "table": "items",
+      "id": 114,
+      "name": "Swift Spear",
+      "field": "uses",
+      "original": 101,
+      "value": 42
     },
     {
       "table": "items",
@@ -3499,7 +3579,7 @@
       "name": "Swift Spear",
       "field": "weight",
       "original": 14,
-      "value": 11
+      "value": 7
     },
     {
       "table": "items",
@@ -3907,7 +3987,7 @@
       "name": "Gore Fork",
       "field": "durability",
       "original": 3,
-      "value": 4
+      "value": 2
     },
     {
       "table": "items",
@@ -3947,7 +4027,7 @@
       "name": "Gore Fork",
       "field": "level",
       "original": 4,
-      "value": 12
+      "value": 16
     },
     {
       "table": "items",
@@ -4675,7 +4755,15 @@
       "name": "K\u00F6nigswolf",
       "field": "accuracy",
       "original": 60,
-      "value": 40
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 162,
+      "name": "K\u00F6nigswolf",
+      "field": "additionalStrikes",
+      "original": 2,
+      "value": 1
     },
     {
       "table": "items",
@@ -4683,7 +4771,23 @@
       "name": "K\u00F6nigswolf",
       "field": "durability",
       "original": 2,
-      "value": 3
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 162,
+      "name": "K\u00F6nigswolf",
+      "field": "effect19",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 162,
+      "name": "K\u00F6nigswolf",
+      "field": "level",
+      "original": 1,
+      "value": 20
     },
     {
       "table": "items",
@@ -4691,7 +4795,7 @@
       "name": "K\u00F6nigswolf",
       "field": "might",
       "original": 14,
-      "value": 26
+      "value": 18
     },
     {
       "table": "items",
@@ -4699,7 +4803,15 @@
       "name": "K\u00F6nigswolf",
       "field": "price",
       "original": 6000,
-      "value": 8000
+      "value": 7000
+    },
+    {
+      "table": "items",
+      "id": 162,
+      "name": "K\u00F6nigswolf",
+      "field": "uses",
+      "original": 101,
+      "value": 42
     },
     {
       "table": "items",
@@ -4707,7 +4819,7 @@
       "name": "K\u00F6nigswolf",
       "field": "weight",
       "original": 5,
-      "value": 13
+      "value": 6
     },
     {
       "table": "items",
@@ -4891,7 +5003,7 @@
       "name": "Bhuj",
       "field": "accuracy",
       "original": 40,
-      "value": 50
+      "value": 80
     },
     {
       "table": "items",
@@ -4899,7 +5011,23 @@
       "name": "Bhuj",
       "field": "durability",
       "original": 2,
-      "value": 3
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 169,
+      "name": "Bhuj",
+      "field": "effect19",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 169,
+      "name": "Bhuj",
+      "field": "might",
+      "original": 26,
+      "value": 18
     },
     {
       "table": "items",
@@ -4907,7 +5035,15 @@
       "name": "Bhuj",
       "field": "price",
       "original": 6000,
-      "value": 9000
+      "value": 7000
+    },
+    {
+      "table": "items",
+      "id": 169,
+      "name": "Bhuj",
+      "field": "uses",
+      "original": 101,
+      "value": 42
     },
     {
       "table": "items",
@@ -4915,7 +5051,7 @@
       "name": "Bhuj",
       "field": "weight",
       "original": 14,
-      "value": 13
+      "value": 6
     },
     {
       "table": "items",
@@ -5227,7 +5363,15 @@
       "name": "Tabarzin",
       "field": "durability",
       "original": 2,
-      "value": 3
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 188,
+      "name": "Tabarzin",
+      "field": "effect19",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -5244,6 +5388,14 @@
       "field": "price",
       "original": 4000,
       "value": 6500
+    },
+    {
+      "table": "items",
+      "id": 188,
+      "name": "Tabarzin",
+      "field": "uses",
+      "original": 101,
+      "value": 42
     },
     {
       "table": "items",
@@ -5331,7 +5483,7 @@
       "name": "Killer Bow",
       "field": "accuracy",
       "original": 50,
-      "value": 20
+      "value": 30
     },
     {
       "table": "items",
@@ -5339,7 +5491,15 @@
       "name": "Killer Bow",
       "field": "critical",
       "original": 30,
-      "value": 70
+      "value": 33
+    },
+    {
+      "table": "items",
+      "id": 198,
+      "name": "Killer Bow",
+      "field": "durability",
+      "original": 3,
+      "value": 1
     },
     {
       "table": "items",
@@ -5355,7 +5515,7 @@
       "name": "Killer Bow",
       "field": "level",
       "original": 8,
-      "value": 12
+      "value": 16
     },
     {
       "table": "items",
@@ -5371,15 +5531,7 @@
       "name": "Killer Bow",
       "field": "price",
       "original": 2000,
-      "value": 2700
-    },
-    {
-      "table": "items",
-      "id": 198,
-      "name": "Killer Bow",
-      "field": "strengthBonus",
-      "original": 0,
-      "value": -4
+      "value": 3700
     },
     {
       "table": "items",
@@ -5387,7 +5539,7 @@
       "name": "Killer Bow",
       "field": "weight",
       "original": 9,
-      "value": 8
+      "value": 7
     },
     {
       "table": "items",
@@ -5419,7 +5571,7 @@
       "name": "Pascanion",
       "field": "price",
       "original": 12000,
-      "value": 7000
+      "value": 6000
     },
     {
       "table": "items",
@@ -5441,9 +5593,25 @@
       "table": "items",
       "id": 203,
       "name": "Serenia Bow",
-      "field": "accuracy",
-      "original": 50,
-      "value": 70
+      "field": "critical",
+      "original": 0,
+      "value": 33
+    },
+    {
+      "table": "items",
+      "id": 203,
+      "name": "Serenia Bow",
+      "field": "durability",
+      "original": 2,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 203,
+      "name": "Serenia Bow",
+      "field": "effect2",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -5451,7 +5619,7 @@
       "name": "Serenia Bow",
       "field": "might",
       "original": 10,
-      "value": 11
+      "value": 0
     },
     {
       "table": "items",
@@ -5459,7 +5627,7 @@
       "name": "Serenia Bow",
       "field": "price",
       "original": 4600,
-      "value": 6000
+      "value": 5700
     },
     {
       "table": "items",
@@ -5467,7 +5635,7 @@
       "name": "Serenia Bow",
       "field": "weight",
       "original": 8,
-      "value": 6
+      "value": 3
     },
     {
       "table": "items",
@@ -5521,14 +5689,6 @@
       "table": "items",
       "id": 206,
       "name": "Swift Bow",
-      "field": "additionalStrikes",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 206,
-      "name": "Swift Bow",
       "field": "durability",
       "original": 5,
       "value": 1
@@ -5537,9 +5697,25 @@
       "table": "items",
       "id": 206,
       "name": "Swift Bow",
-      "field": "effect2",
+      "field": "level",
+      "original": 4,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 206,
+      "name": "Swift Bow",
+      "field": "might",
       "original": 1,
-      "value": 0
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 206,
+      "name": "Swift Bow",
+      "field": "price",
+      "original": 1000,
+      "value": 1440
     },
     {
       "table": "items",
@@ -5547,7 +5723,7 @@
       "name": "Swift Bow",
       "field": "weight",
       "original": 6,
-      "value": 5
+      "value": 3
     },
     {
       "table": "items",
@@ -5603,7 +5779,7 @@
       "name": "Triple-Fire Bow",
       "field": "accuracy",
       "original": 50,
-      "value": 30
+      "value": 40
     },
     {
       "table": "items",
@@ -5611,7 +5787,7 @@
       "name": "Triple-Fire Bow",
       "field": "durability",
       "original": 6,
-      "value": 2
+      "value": 1
     },
     {
       "table": "items",
@@ -5619,7 +5795,23 @@
       "name": "Triple-Fire Bow",
       "field": "level",
       "original": 4,
-      "value": 8
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 208,
+      "name": "Triple-Fire Bow",
+      "field": "might",
+      "original": 1,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 208,
+      "name": "Triple-Fire Bow",
+      "field": "price",
+      "original": 1000,
+      "value": 2000
     },
     {
       "table": "items",
@@ -5627,7 +5819,7 @@
       "name": "Triple-Fire Bow",
       "field": "weight",
       "original": 7,
-      "value": 5
+      "value": 3
     },
     {
       "table": "items",
@@ -5651,7 +5843,7 @@
       "name": "Pascanion (2)",
       "field": "price",
       "original": 12000,
-      "value": 7000
+      "value": 6000
     },
     {
       "table": "items",
@@ -5673,14 +5865,6 @@
       "table": "items",
       "id": 214,
       "name": "Apeiron",
-      "field": "price",
-      "original": 5000,
-      "value": 6000
-    },
-    {
-      "table": "items",
-      "id": 214,
-      "name": "Apeiron",
       "field": "weight",
       "original": 8,
       "value": 6
@@ -5691,7 +5875,31 @@
       "name": "Rossweisse",
       "field": "accuracy",
       "original": 50,
-      "value": 70
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 215,
+      "name": "Rossweisse",
+      "field": "durability",
+      "original": 2,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 215,
+      "name": "Rossweisse",
+      "field": "effect2",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 215,
+      "name": "Rossweisse",
+      "field": "might",
+      "original": 11,
+      "value": 5
     },
     {
       "table": "items",
@@ -5707,7 +5915,7 @@
       "name": "Rossweisse",
       "field": "price",
       "original": 4600,
-      "value": 6000
+      "value": 5000
     },
     {
       "table": "items",
@@ -5715,7 +5923,7 @@
       "name": "Rossweisse",
       "field": "weight",
       "original": 8,
-      "value": 6
+      "value": 3
     },
     {
       "table": "items",
@@ -5835,15 +6043,31 @@
       "name": "Brave Crossbow",
       "field": "durability",
       "original": 1,
-      "value": 3
+      "value": 0
     },
     {
       "table": "items",
       "id": 221,
       "name": "Brave Crossbow",
-      "field": "level",
-      "original": 8,
-      "value": 12
+      "field": "effect19",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 221,
+      "name": "Brave Crossbow",
+      "field": "effect2",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 221,
+      "name": "Brave Crossbow",
+      "field": "effect3",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -5851,7 +6075,7 @@
       "name": "Brave Crossbow",
       "field": "might",
       "original": 11,
-      "value": 21
+      "value": 7
     },
     {
       "table": "items",
@@ -5865,9 +6089,9 @@
       "table": "items",
       "id": 221,
       "name": "Brave Crossbow",
-      "field": "price",
-      "original": 2000,
-      "value": 4000
+      "field": "uses",
+      "original": 101,
+      "value": 78
     },
     {
       "table": "items",
@@ -5889,17 +6113,25 @@
       "table": "items",
       "id": 222,
       "name": "Chu-ko-nu",
-      "field": "durability",
+      "field": "effect19",
       "original": 0,
-      "value": 3
+      "value": 1
     },
     {
       "table": "items",
       "id": 222,
       "name": "Chu-ko-nu",
-      "field": "level",
-      "original": 12,
-      "value": 16
+      "field": "effect3",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 222,
+      "name": "Chu-ko-nu",
+      "field": "effect4",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -5907,7 +6139,7 @@
       "name": "Chu-ko-nu",
       "field": "might",
       "original": 7,
-      "value": 14
+      "value": 9
     },
     {
       "table": "items",
@@ -5923,7 +6155,15 @@
       "name": "Chu-ko-nu",
       "field": "price",
       "original": 3000,
-      "value": 5400
+      "value": 2600
+    },
+    {
+      "table": "items",
+      "id": 222,
+      "name": "Chu-ko-nu",
+      "field": "uses",
+      "original": 101,
+      "value": 78
     },
     {
       "table": "items",
@@ -5939,15 +6179,31 @@
       "name": "Rapid Crossbow",
       "field": "accuracy",
       "original": 80,
-      "value": 40
+      "value": 60
     },
     {
       "table": "items",
       "id": 223,
       "name": "Rapid Crossbow",
-      "field": "durability",
+      "field": "effect19",
       "original": 0,
-      "value": 2
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 223,
+      "name": "Rapid Crossbow",
+      "field": "effect3",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 223,
+      "name": "Rapid Crossbow",
+      "field": "effect4",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -5961,14 +6217,6 @@
       "table": "items",
       "id": 223,
       "name": "Rapid Crossbow",
-      "field": "might",
-      "original": 11,
-      "value": 17
-    },
-    {
-      "table": "items",
-      "id": 223,
-      "name": "Rapid Crossbow",
       "field": "minRange",
       "original": 1,
       "value": 0
@@ -5977,9 +6225,9 @@
       "table": "items",
       "id": 223,
       "name": "Rapid Crossbow",
-      "field": "price",
-      "original": 5000,
-      "value": 8600
+      "field": "uses",
+      "original": 101,
+      "value": 78
     },
     {
       "table": "items",
@@ -5987,7 +6235,7 @@
       "name": "Rapid Crossbow",
       "field": "weight",
       "original": 11,
-      "value": 14
+      "value": 12
     },
     {
       "table": "items",
@@ -6009,7 +6257,15 @@
       "table": "items",
       "id": 224,
       "name": "Killer Crossbow",
-      "field": "effect2",
+      "field": "durability",
+      "original": 3,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 224,
+      "name": "Killer Crossbow",
+      "field": "effect19",
       "original": 0,
       "value": 1
     },
@@ -6017,9 +6273,33 @@
       "table": "items",
       "id": 224,
       "name": "Killer Crossbow",
+      "field": "effect3",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 224,
+      "name": "Killer Crossbow",
+      "field": "level",
+      "original": 12,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 224,
+      "name": "Killer Crossbow",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 224,
+      "name": "Killer Crossbow",
       "field": "might",
       "original": 15,
-      "value": 11
+      "value": 1
     },
     {
       "table": "items",
@@ -6041,9 +6321,17 @@
       "table": "items",
       "id": 224,
       "name": "Killer Crossbow",
+      "field": "uses",
+      "original": 101,
+      "value": 78
+    },
+    {
+      "table": "items",
+      "id": 224,
+      "name": "Killer Crossbow",
       "field": "weight",
       "original": 14,
-      "value": 10
+      "value": 16
     },
     {
       "table": "items",
@@ -6209,6 +6497,22 @@
       "table": "items",
       "id": 229,
       "name": "Hawkeye",
+      "field": "critical",
+      "original": 0,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 229,
+      "name": "Hawkeye",
+      "field": "might",
+      "original": 33,
+      "value": 23
+    },
+    {
+      "table": "items",
+      "id": 229,
+      "name": "Hawkeye",
       "field": "minRange",
       "original": 1,
       "value": 0
@@ -6219,7 +6523,7 @@
       "name": "Hawkeye",
       "field": "price",
       "original": 5000,
-      "value": 6000
+      "value": 7000
     },
     {
       "table": "items",
@@ -37535,6 +37839,870 @@
     },
     {
       "table": "armyUnits",
+      "id": 184000,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1",
+      "original": 207,
+      "value": 198
+    },
+    {
+      "table": "armyUnits",
+      "id": 184000,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item1Uses",
+      "original": 73,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 184000,
+      "name": "Army 184 (Quest 71: Scorpion\u0027s Sting), Imperial Archer",
+      "field": "item2Uses",
+      "original": 3,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 187000,
+      "name": "Army 187 (Quest 84: The Heretic God), Rasputin",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 187001,
+      "name": "Army 187 (Quest 84: The Heretic God), Alfons",
+      "field": "item5",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 187001,
+      "name": "Army 187 (Quest 84: The Heretic God), Alfons",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 187006,
+      "name": "Army 187 (Quest 84: The Heretic God), Razenclaw",
+      "field": "item1Uses",
+      "original": 8,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 187006,
+      "name": "Army 187 (Quest 84: The Heretic God), Razenclaw",
+      "field": "item2Uses",
+      "original": 8,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 187007,
+      "name": "Army 187 (Quest 84: The Heretic God), Razenclaw",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 187007,
+      "name": "Army 187 (Quest 84: The Heretic God), Razenclaw",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 187008,
+      "name": "Army 187 (Quest 84: The Heretic God), Razenclaw",
+      "field": "item4",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 187008,
+      "name": "Army 187 (Quest 84: The Heretic God), Razenclaw",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 187009,
+      "name": "Army 187 (Quest 84: The Heretic God), Razenclaw",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 187009,
+      "name": "Army 187 (Quest 84: The Heretic God), Razenclaw",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 187010,
+      "name": "Army 187 (Quest 84: The Heretic God), Razenclaw",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 187010,
+      "name": "Army 187 (Quest 84: The Heretic God), Razenclaw",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 187011,
+      "name": "Army 187 (Quest 84: The Heretic God), Razenclaw",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 187011,
+      "name": "Army 187 (Quest 84: The Heretic God), Razenclaw",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 187014,
+      "name": "Army 187 (Quest 84: The Heretic God), Imperial",
+      "field": "item1",
+      "original": 147,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 187014,
+      "name": "Army 187 (Quest 84: The Heretic God), Imperial",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 187014,
+      "name": "Army 187 (Quest 84: The Heretic God), Imperial",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 187014,
+      "name": "Army 187 (Quest 84: The Heretic God), Imperial",
+      "field": "item3",
+      "original": 380,
+      "value": 384
+    },
+    {
+      "table": "armyUnits",
+      "id": 187014,
+      "name": "Army 187 (Quest 84: The Heretic God), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 187014,
+      "name": "Army 187 (Quest 84: The Heretic God), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 187015,
+      "name": "Army 187 (Quest 84: The Heretic God), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 187015,
+      "name": "Army 187 (Quest 84: The Heretic God), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 187015,
+      "name": "Army 187 (Quest 84: The Heretic God), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 187015,
+      "name": "Army 187 (Quest 84: The Heretic God), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 187016,
+      "name": "Army 187 (Quest 84: The Heretic God), Imperial",
+      "field": "item1",
+      "original": 173,
+      "value": 164
+    },
+    {
+      "table": "armyUnits",
+      "id": 187016,
+      "name": "Army 187 (Quest 84: The Heretic God), Imperial",
+      "field": "item2",
+      "original": 392,
+      "value": 383
+    },
+    {
+      "table": "armyUnits",
+      "id": 187016,
+      "name": "Army 187 (Quest 84: The Heretic God), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 187016,
+      "name": "Army 187 (Quest 84: The Heretic God), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 187016,
+      "name": "Army 187 (Quest 84: The Heretic God), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 187016,
+      "name": "Army 187 (Quest 84: The Heretic God), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 187017,
+      "name": "Army 187 (Quest 84: The Heretic God), Semdallion",
+      "field": "item1",
+      "original": 70,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 187017,
+      "name": "Army 187 (Quest 84: The Heretic God), Semdallion",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 187017,
+      "name": "Army 187 (Quest 84: The Heretic God), Semdallion",
+      "field": "item2",
+      "original": 71,
+      "value": 70
+    },
+    {
+      "table": "armyUnits",
+      "id": 187017,
+      "name": "Army 187 (Quest 84: The Heretic God), Semdallion",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 187017,
+      "name": "Army 187 (Quest 84: The Heretic God), Semdallion",
+      "field": "item3",
+      "original": 45,
+      "value": 89
+    },
+    {
+      "table": "armyUnits",
+      "id": 187017,
+      "name": "Army 187 (Quest 84: The Heretic God), Semdallion",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 187017,
+      "name": "Army 187 (Quest 84: The Heretic God), Semdallion",
+      "field": "item4",
+      "original": 0,
+      "value": 440
+    },
+    {
+      "table": "armyUnits",
+      "id": 187017,
+      "name": "Army 187 (Quest 84: The Heretic God), Semdallion",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 187018,
+      "name": "Army 187 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 187018,
+      "name": "Army 187 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 187019,
+      "name": "Army 187 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item1Uses",
+      "original": 41,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 187019,
+      "name": "Army 187 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 187019,
+      "name": "Army 187 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 187020,
+      "name": "Army 187 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 187020,
+      "name": "Army 187 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 187021,
+      "name": "Army 187 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item1",
+      "original": 11,
+      "value": 12
+    },
+    {
+      "table": "armyUnits",
+      "id": 187021,
+      "name": "Army 187 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 187021,
+      "name": "Army 187 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 187021,
+      "name": "Army 187 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 187021,
+      "name": "Army 187 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 187022,
+      "name": "Army 187 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 187022,
+      "name": "Army 187 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188000,
+      "name": "Army 188 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item1",
+      "original": 19,
+      "value": 12
+    },
+    {
+      "table": "armyUnits",
+      "id": 188000,
+      "name": "Army 188 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item2",
+      "original": 0,
+      "value": 19
+    },
+    {
+      "table": "armyUnits",
+      "id": 188000,
+      "name": "Army 188 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188000,
+      "name": "Army 188 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 188000,
+      "name": "Army 188 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188001,
+      "name": "Army 188 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item1",
+      "original": 22,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 188001,
+      "name": "Army 188 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 188001,
+      "name": "Army 188 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item1Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188001,
+      "name": "Army 188 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 188001,
+      "name": "Army 188 (Quest 84: The Heretic God), Danae Bandit",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 188002,
+      "name": "Army 188 (Quest 84: The Heretic God), Razenclaw",
+      "field": "item2",
+      "original": 269,
+      "value": 272
+    },
+    {
+      "table": "armyUnits",
+      "id": 188002,
+      "name": "Army 188 (Quest 84: The Heretic God), Razenclaw",
+      "field": "item4",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 188002,
+      "name": "Army 188 (Quest 84: The Heretic God), Razenclaw",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 188003,
+      "name": "Army 188 (Quest 84: The Heretic God), Imperial",
+      "field": "item1",
+      "original": 148,
+      "value": 191
+    },
+    {
+      "table": "armyUnits",
+      "id": 188004,
+      "name": "Army 188 (Quest 84: The Heretic God), Imperial",
+      "field": "item1",
+      "original": 172,
+      "value": 159
+    },
+    {
+      "table": "armyUnits",
+      "id": 188004,
+      "name": "Army 188 (Quest 84: The Heretic God), Imperial",
+      "field": "item1Uses",
+      "original": 57,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188004,
+      "name": "Army 188 (Quest 84: The Heretic God), Imperial",
+      "field": "item2",
+      "original": 378,
+      "value": 392
+    },
+    {
+      "table": "armyUnits",
+      "id": 188004,
+      "name": "Army 188 (Quest 84: The Heretic God), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 188004,
+      "name": "Army 188 (Quest 84: The Heretic God), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 188005,
+      "name": "Army 188 (Quest 84: The Heretic God), Imperial",
+      "field": "item1",
+      "original": 160,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 188005,
+      "name": "Army 188 (Quest 84: The Heretic God), Imperial",
+      "field": "item2",
+      "original": 378,
+      "value": 384
+    },
+    {
+      "table": "armyUnits",
+      "id": 188005,
+      "name": "Army 188 (Quest 84: The Heretic God), Imperial",
+      "field": "item2Uses",
+      "original": 24,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188005,
+      "name": "Army 188 (Quest 84: The Heretic God), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 188005,
+      "name": "Army 188 (Quest 84: The Heretic God), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 188006,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1",
+      "original": 65,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 188006,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 188006,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 188006,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 188006,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188007,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1",
+      "original": 65,
+      "value": 90
+    },
+    {
+      "table": "armyUnits",
+      "id": 188007,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2",
+      "original": 0,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 188007,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188007,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 188007,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 188008,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1",
+      "original": 74,
+      "value": 43
+    },
+    {
+      "table": "armyUnits",
+      "id": 188008,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1Uses",
+      "original": 70,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188008,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2",
+      "original": 0,
+      "value": 74
+    },
+    {
+      "table": "armyUnits",
+      "id": 188008,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188008,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 188008,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 188009,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1",
+      "original": 65,
+      "value": 69
+    },
+    {
+      "table": "armyUnits",
+      "id": 188009,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2",
+      "original": 0,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 188009,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188009,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 188009,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 188010,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1",
+      "original": 65,
+      "value": 92
+    },
+    {
+      "table": "armyUnits",
+      "id": 188010,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item1Uses",
+      "original": 46,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188010,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2",
+      "original": 0,
+      "value": 65
+    },
+    {
+      "table": "armyUnits",
+      "id": 188010,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 188010,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 188010,
+      "name": "Army 188 (Quest 84: The Heretic God), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 191000,
+      "name": "Army 191 (Quest 37: In Pursuit of Thieves), Gariad",
+      "field": "item1",
+      "original": 47,
+      "value": 54
+    },
+    {
+      "table": "armyUnits",
       "id": 191001,
       "name": "Army 191 (Quest 37: In Pursuit of Thieves), Neam Bandit",
       "field": "item1",
@@ -55503,6 +56671,14 @@
     },
     {
       "table": "classes",
+      "id": 48,
+      "name": "Fencer",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 49,
       "name": "General",
       "field": "skill19",
@@ -56809,6 +57985,14 @@
       "table": "classes",
       "id": 87,
       "name": "Burglar (male)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 87,
+      "name": "Burglar (male)",
       "field": "strength",
       "original": 2,
       "value": 5
@@ -56874,6 +58058,14 @@
       "id": 88,
       "name": "Thief (female)",
       "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 88,
+      "name": "Thief (female)",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -56977,6 +58169,14 @@
       "table": "classes",
       "id": 91,
       "name": "Grassrunner (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 91,
+      "name": "Grassrunner (mounted)",
       "field": "strength",
       "original": 2,
       "value": 5
@@ -57073,6 +58273,14 @@
       "table": "classes",
       "id": 92,
       "name": "Grassrunner",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 92,
+      "name": "Grassrunner",
       "field": "strength",
       "original": 2,
       "value": 5
@@ -57114,6 +58322,14 @@
       "id": 93,
       "name": "Hunter",
       "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 93,
+      "name": "Hunter",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -57263,6 +58479,14 @@
     },
     {
       "table": "classes",
+      "id": 99,
+      "name": "Ruffian (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 100,
       "name": "Ruffian",
       "field": "agility",
@@ -57295,6 +58519,14 @@
     },
     {
       "table": "classes",
+      "id": 100,
+      "name": "Ruffian",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 101,
       "name": "Pickpocket",
       "field": "agility",
@@ -57322,6 +58554,14 @@
       "id": 101,
       "name": "Pickpocket",
       "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 101,
+      "name": "Pickpocket",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -57401,6 +58641,14 @@
       "table": "classes",
       "id": 104,
       "name": "Assassin",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 104,
+      "name": "Assassin",
       "field": "strength",
       "original": 8,
       "value": 7
@@ -57463,11 +58711,27 @@
     },
     {
       "table": "classes",
+      "id": 111,
+      "name": "Bishop",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 112,
       "name": "Priest",
       "field": "movementType",
       "original": 12,
       "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 112,
+      "name": "Priest",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -57482,6 +58746,14 @@
       "id": 113,
       "name": "Cleric",
       "field": "skill86",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 113,
+      "name": "Cleric",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -57519,6 +58791,14 @@
     },
     {
       "table": "classes",
+      "id": 114,
+      "name": "Priestess",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 115,
       "name": "Acolyte",
       "field": "movementType",
@@ -57538,6 +58818,14 @@
       "id": 115,
       "name": "Acolyte",
       "field": "skill86",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 115,
+      "name": "Acolyte",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -57567,6 +58855,14 @@
     },
     {
       "table": "classes",
+      "id": 116,
+      "name": "Thunder Mage",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 117,
       "name": "Wind Mage",
       "field": "skill65",
@@ -57578,6 +58874,14 @@
       "id": 117,
       "name": "Wind Mage",
       "field": "skill86",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 117,
+      "name": "Wind Mage",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -57618,6 +58922,14 @@
       "id": 118,
       "name": "Thunder Sage",
       "field": "skill89",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 118,
+      "name": "Thunder Sage",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -57663,6 +58975,14 @@
     },
     {
       "table": "classes",
+      "id": 119,
+      "name": "Wind Sage",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 121,
       "name": "Flame Fencer",
       "field": "skill19",
@@ -57690,6 +59010,14 @@
       "id": 121,
       "name": "Flame Fencer",
       "field": "skill89",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 121,
+      "name": "Flame Fencer",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -57783,6 +59111,14 @@
     },
     {
       "table": "classes",
+      "id": 129,
+      "name": "Raze Monk",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 130,
       "name": "Raze Priest",
       "field": "movementType",
@@ -57791,11 +59127,27 @@
     },
     {
       "table": "classes",
+      "id": 130,
+      "name": "Raze Priest",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 131,
       "name": "Raze Bishop",
       "field": "movementType",
       "original": 12,
       "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 131,
+      "name": "Raze Bishop",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -58871,6 +60223,14 @@
     },
     {
       "table": "classes",
+      "id": 232,
+      "name": "Raze Bishop (2)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 233,
       "name": "Apostle",
       "field": "movementType",
@@ -58914,6 +60274,14 @@
       "id": 233,
       "name": "Apostle",
       "field": "skill79",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 233,
+      "name": "Apostle",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -70471,7 +71839,7 @@
     {
       "name": "data3/14/helpmsg.ar:item003",
       "originalSha256": "f25a368cf17a5a2d488e9f2d30ee35dc15257f9f04f3310ce522fc9f1c4fd4a1",
-      "glyphs": "NAA9AFAADAAaACAAPgBQADoAPQBQAAIAKwAiAC0A"
+      "glyphs": "NAA6AFAADAAaACAAPgBQADoAPQBQAAIAKwAiAC0AAIM0AD0ATQBQAA8AGgArACsAMgA="
     },
     {
       "name": "data3/14/helpmsg.ar:item004",
@@ -70516,7 +71884,7 @@
     {
       "name": "data3/14/helpmsg.ar:item012",
       "originalSha256": "66caba8dc6b3a946af311872ed969d6706aaf2b74218a12cf1b0824472b71b3a",
-      "glyphs": "SgA0AD0ATQBQAA8AGgArACsAMgA\u002BAACDAgArACIALQBQADoAPQA="
+      "glyphs": "SgA0AD0ATQBQAA8AGgArACsAMgA\u002BAFAAAIMCACsAIgAtAFAAOgA9AD4AUAA0ADcAUAADAB4AHwA="
     },
     {
       "name": "data3/14/helpmsg.ar:item014",
@@ -70636,7 +72004,7 @@
     {
       "name": "data3/14/helpmsg.ar:item051",
       "originalSha256": "b842b9b4283970f215c2deb48be1e93f83c2a6199babd9e2e93b373a6ea242ff",
-      "glyphs": "SgA0AA=="
+      "glyphs": "NQA9AFAAAwAeAB8AAIM0AD0ATQBQAA8AGgArACsAMgA="
     },
     {
       "name": "data3/14/helpmsg.ar:item054",
@@ -70821,7 +72189,7 @@
     {
       "name": "data3/14/helpmsg.ar:item114",
       "originalSha256": "3dac0e7b1e504b7cfc24d0c5db33337acef27aa10afe89b6e86cdbb2ce870ffb",
-      "glyphs": "MQA1AFAALAAtACsAIgAkAB4ALAA="
+      "glyphs": "MQA1AA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item116",
@@ -71021,7 +72389,7 @@
     {
       "name": "data3/14/helpmsg.ar:item203",
       "originalSha256": "c38d3f4a7c09ad51889b9150a8609e7d0721d5ffad04e9519db72d200ef2d8f2",
-      "glyphs": ""
+      "glyphs": "OAA9AFAAAgArACIALQAAgzEANQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item206",
@@ -71041,7 +72409,7 @@
     {
       "name": "data3/14/helpmsg.ar:item215",
       "originalSha256": "dcdf0b672aa18e5416cee0545bf8c496956461b8226216b1d388f7d0b26fcf17",
-      "glyphs": ""
+      "glyphs": "MQA1AA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item221",
@@ -71061,12 +72429,12 @@
     {
       "name": "data3/14/helpmsg.ar:item224",
       "originalSha256": "bf56b890179f6e24e12c69f8e7fae55d6a8a58b35be3a43e1ec3d778ead68893",
-      "glyphs": "OgA9AFAAAgArACIALQAAgzEANQA="
+      "glyphs": "OgA9AFAAAgArACIALQAAgzEANgA="
     },
     {
       "name": "data3/14/helpmsg.ar:item229",
       "originalSha256": "2252fa62b5098bdf79c7d42b8ac5979865237025b215bba25109359a5a435191",
-      "glyphs": ""
+      "glyphs": "OgA9AFAAAgArACIALQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item241",
