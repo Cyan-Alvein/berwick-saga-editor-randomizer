@@ -26547,7 +26547,7 @@
       "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
       "field": "item3",
       "original": 0,
-      "value": 407
+      "value": 408
     },
     {
       "table": "armyUnits",
@@ -26727,6 +26727,198 @@
     },
     {
       "table": "armyUnits",
+      "id": 76015,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1",
+      "original": 99,
+      "value": 69
+    },
+    {
+      "table": "armyUnits",
+      "id": 76015,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76015,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2",
+      "original": 101,
+      "value": 110
+    },
+    {
+      "table": "armyUnits",
+      "id": 76015,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2Uses",
+      "original": 74,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76015,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 346,
+      "value": 362
+    },
+    {
+      "table": "armyUnits",
+      "id": 76015,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3Uses",
+      "original": 35,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76015,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76015,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76015,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76015,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76016,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1",
+      "original": 104,
+      "value": 46
+    },
+    {
+      "table": "armyUnits",
+      "id": 76016,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2",
+      "original": 348,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 76016,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2Uses",
+      "original": 57,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76016,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 110
+    },
+    {
+      "table": "armyUnits",
+      "id": 76016,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76016,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76016,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76017,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1",
+      "original": 104,
+      "value": 66
+    },
+    {
+      "table": "armyUnits",
+      "id": 76017,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2",
+      "original": 348,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 76017,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2Uses",
+      "original": 77,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76017,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 76017,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76017,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76017,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
       "id": 76018,
       "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Amoy",
       "field": "item1Uses",
@@ -26783,11 +26975,195 @@
     },
     {
       "table": "armyUnits",
+      "id": 76019,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1",
+      "original": 243,
+      "value": 244
+    },
+    {
+      "table": "armyUnits",
+      "id": 76019,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76019,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item2",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 76020,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 76020,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76020,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76020,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76020,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76020,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76021,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 76021,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76021,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76021,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76021,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76021,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76022,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 76022,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76022,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76022,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76022,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76022,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
       "id": 76023,
       "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Nazgul",
       "field": "item1",
       "original": 107,
-      "value": 108
+      "value": 111
+    },
+    {
+      "table": "armyUnits",
+      "id": 76023,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Nazgul",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76023,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Nazgul",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -26827,7 +27203,7 @@
       "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Nazgul",
       "field": "item5",
       "original": 0,
-      "value": 462
+      "value": 463
     },
     {
       "table": "armyUnits",
@@ -26835,7 +27211,263 @@
       "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Nazgul",
       "field": "item5Uses",
       "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 76024,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 43
+    },
+    {
+      "table": "armyUnits",
+      "id": 76024,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76024,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76024,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76024,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76024,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5Uses",
+      "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76025,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 43
+    },
+    {
+      "table": "armyUnits",
+      "id": 76025,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76025,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76025,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76025,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76025,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76026,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 69
+    },
+    {
+      "table": "armyUnits",
+      "id": 76026,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76026,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76026,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76026,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76026,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76027,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1",
+      "original": 108,
+      "value": 139
+    },
+    {
+      "table": "armyUnits",
+      "id": 76027,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item1Uses",
+      "original": 49,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76027,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 76027,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76027,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76027,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76027,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76027,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76028,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item1",
+      "original": 110,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 76028,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item2",
+      "original": 334,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 76028,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76028,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76028,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76028,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -26843,7 +27475,7 @@
       "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Richthofen",
       "field": "item2",
       "original": 334,
-      "value": 371
+      "value": 360
     },
     {
       "table": "armyUnits",
@@ -26879,11 +27511,2587 @@
     },
     {
       "table": "armyUnits",
+      "id": 76029,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Richthofen",
+      "field": "item5",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 76029,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Richthofen",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 76030,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item1",
+      "original": 110,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 76030,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item1Uses",
+      "original": 60,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76030,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item2",
+      "original": 334,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 76030,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76030,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76030,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item4",
+      "original": 0,
+      "value": 142
+    },
+    {
+      "table": "armyUnits",
+      "id": 76030,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76030,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76030,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76030,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76031,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item1",
+      "original": 110,
+      "value": 114
+    },
+    {
+      "table": "armyUnits",
+      "id": 76031,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item1Uses",
+      "original": 36,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76031,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item2",
+      "original": 334,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 76031,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item2Uses",
+      "original": 20,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76031,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item3",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 76031,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76031,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76031,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76031,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76031,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76032,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item1",
+      "original": 110,
+      "value": 109
+    },
+    {
+      "table": "armyUnits",
+      "id": 76032,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item2",
+      "original": 334,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 76032,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item2Uses",
+      "original": 33,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76032,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item3",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 76032,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76032,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76032,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76032,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76032,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76033,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item1Uses",
+      "original": 73,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76033,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item2",
+      "original": 334,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 76033,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item2Uses",
+      "original": 30,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 76033,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 76033,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 76033,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 76033,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80000,
+      "name": "Army 080 (Story mission 14: The Gathering), Piers",
+      "field": "item1",
+      "original": 52,
+      "value": 51
+    },
+    {
+      "table": "armyUnits",
+      "id": 80000,
+      "name": "Army 080 (Story mission 14: The Gathering), Piers",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80000,
+      "name": "Army 080 (Story mission 14: The Gathering), Piers",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
       "id": 80000,
       "name": "Army 080 (Story mission 14: The Gathering), Piers",
       "field": "item4Uses",
       "original": 1,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 80000,
+      "name": "Army 080 (Story mission 14: The Gathering), Piers",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80001,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 80001,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 80001,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "skill2",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80002,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 80002,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 80002,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "skill2",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80003,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 80003,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 80003,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "skill2",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80004,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 80004,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 80004,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "skill2",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80005,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item1",
+      "original": 107,
+      "value": 111
+    },
+    {
+      "table": "armyUnits",
+      "id": 80005,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80005,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 80005,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80005,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item5",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 80005,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 80006,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item1",
+      "original": 107,
+      "value": 111
+    },
+    {
+      "table": "armyUnits",
+      "id": 80006,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80006,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 80006,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80006,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item5",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 80006,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 80007,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item1",
+      "original": 107,
+      "value": 111
+    },
+    {
+      "table": "armyUnits",
+      "id": 80007,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80007,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 80007,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 80007,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item5",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 80007,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80008,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item1",
+      "original": 107,
+      "value": 111
+    },
+    {
+      "table": "armyUnits",
+      "id": 80008,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80008,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 80008,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80008,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item5",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 80008,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 80009,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 221,
+      "value": 224
+    },
+    {
+      "table": "armyUnits",
+      "id": 80009,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 48,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80009,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 408,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 80009,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 405,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80009,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80010,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 196,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 80010,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 80010,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80010,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80011,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 102,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 80011,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 46,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80011,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 333,
+      "value": 361
+    },
+    {
+      "table": "armyUnits",
+      "id": 80011,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80011,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2Uses",
+      "original": 37,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80011,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 461,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 80011,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 80011,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80011,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item5",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 80011,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80011,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80012,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 196,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 80012,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 80012,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 80013,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 196,
+      "value": 203
+    },
+    {
+      "table": "armyUnits",
+      "id": 80013,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 62,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80013,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 405,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 80013,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 40
+    },
+    {
+      "table": "armyUnits",
+      "id": 80013,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80013,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80014,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 219,
+      "value": 229
+    },
+    {
+      "table": "armyUnits",
+      "id": 80014,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 62,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80014,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 405,
+      "value": 408
+    },
+    {
+      "table": "armyUnits",
+      "id": 80014,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 80014,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80014,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80015,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 198,
+      "value": 215
+    },
+    {
+      "table": "armyUnits",
+      "id": 80015,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 47,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80015,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 415,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 80015,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 80015,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 415
+    },
+    {
+      "table": "armyUnits",
+      "id": 80015,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80016,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 220,
+      "value": 239
+    },
+    {
+      "table": "armyUnits",
+      "id": 80016,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80016,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 405,
+      "value": 408
+    },
+    {
+      "table": "armyUnits",
+      "id": 80016,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 80016,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 80016,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80016,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80016,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80017,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 220,
+      "value": 223
+    },
+    {
+      "table": "armyUnits",
+      "id": 80017,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 65,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80017,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 405,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 80017,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 80017,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80017,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80018,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 101,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 80018,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 38,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80018,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80018,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 345,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 80018,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 80018,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80019,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 195,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 80019,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 80019,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80020,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 115,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 80020,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 101,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80020,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 346,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 80020,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 80020,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80020,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 80020,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80020,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item5",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 80020,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80021,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 159,
+      "value": 169
+    },
+    {
+      "table": "armyUnits",
+      "id": 80021,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 80021,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 80021,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80021,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 80021,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80022,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 115,
+      "value": 109
+    },
+    {
+      "table": "armyUnits",
+      "id": 80022,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 62,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80022,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 80022,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2Uses",
+      "original": 64,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80022,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 80022,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80022,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 80022,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80023,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 222,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 80023,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 52,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80023,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 404,
+      "value": 239
+    },
+    {
+      "table": "armyUnits",
+      "id": 80023,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80023,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80024,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 196,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 80024,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 80024,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 80024,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 80024,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80025,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 285,
+      "value": 256
+    },
+    {
+      "table": "armyUnits",
+      "id": 80025,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80026,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 100,
+      "value": 90
+    },
+    {
+      "table": "armyUnits",
+      "id": 80026,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80026,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 62,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80026,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 348,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 80026,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2Uses",
+      "original": 61,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80026,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 461,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 80026,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80026,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 80026,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item5",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 80026,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80026,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80027,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 115,
+      "value": 113
+    },
+    {
+      "table": "armyUnits",
+      "id": 80027,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80027,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 80027,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 80027,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80027,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80027,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80028,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 224,
+      "value": 229
+    },
+    {
+      "table": "armyUnits",
+      "id": 80028,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80028,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 80028,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80028,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80028,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80029,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 98,
+      "value": 116
+    },
+    {
+      "table": "armyUnits",
+      "id": 80029,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80029,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 20,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80029,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 80029,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2Uses",
+      "original": 72,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80029,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 80029,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80029,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80029,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80030,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 221,
+      "value": 223
+    },
+    {
+      "table": "armyUnits",
+      "id": 80030,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80030,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 405,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 80030,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 80030,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 80030,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 80030,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 461,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80031,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 154,
+      "value": 164
+    },
+    {
+      "table": "armyUnits",
+      "id": 80031,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80031,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 27,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80031,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 146,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 80031,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80031,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80031,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80032,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 99,
+      "value": 89
+    },
+    {
+      "table": "armyUnits",
+      "id": 80032,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80032,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80032,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 36,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 80032,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2Uses",
+      "original": 20,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80032,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 348,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 80032,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 35,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80032,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 80032,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80032,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item5",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80032,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80033,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3",
+      "original": 255,
+      "value": 271
+    },
+    {
+      "table": "armyUnits",
+      "id": 80033,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80033,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Uses",
+      "original": 18,
+      "value": 60
+    },
+    {
+      "table": "armyUnits",
+      "id": 80033,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item5",
+      "original": 0,
+      "value": 440
+    },
+    {
+      "table": "armyUnits",
+      "id": 80033,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80034,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item1",
+      "original": 161,
+      "value": 163
+    },
+    {
+      "table": "armyUnits",
+      "id": 80034,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80034,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80034,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 80034,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80035,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item1",
+      "original": 157,
+      "value": 163
+    },
+    {
+      "table": "armyUnits",
+      "id": 80035,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 80035,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80035,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80035,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80036,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 80036,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80036,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80036,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80037,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 80037,
+      "name": "Army 080 (Story mission 14: The Gathering), Road Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 80038,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 196,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 80038,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 77,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80038,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 80038,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 80038,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80038,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80039,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 196,
+      "value": 203
+    },
+    {
+      "table": "armyUnits",
+      "id": 80039,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 406,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 80039,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80039,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80040,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 207,
+      "value": 215
+    },
+    {
+      "table": "armyUnits",
+      "id": 80040,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item2",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 80041,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 196,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 80041,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 80041,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 80042,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 80042,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80043,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 207,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 80043,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 20,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 80044,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1",
+      "original": 207,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 80044,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item1Uses",
+      "original": 57,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 81000,
+      "name": "Army 081 (Story mission 14: The Gathering), Vanmilion",
+      "field": "item2",
+      "original": 360,
+      "value": 361
+    },
+    {
+      "table": "armyUnits",
+      "id": 81000,
+      "name": "Army 081 (Story mission 14: The Gathering), Vanmilion",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 81000,
+      "name": "Army 081 (Story mission 14: The Gathering), Vanmilion",
+      "field": "item4",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 81000,
+      "name": "Army 081 (Story mission 14: The Gathering), Vanmilion",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 81000,
+      "name": "Army 081 (Story mission 14: The Gathering), Vanmilion",
+      "field": "item5",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 81000,
+      "name": "Army 081 (Story mission 14: The Gathering), Vanmilion",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 81001,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item2",
+      "original": 333,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 81001,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item3",
+      "original": 461,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 81001,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item4",
+      "original": 0,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 81001,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 81001,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item5",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 81001,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 81002,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item1",
+      "original": 201,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 81002,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item2",
+      "original": 403,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 81002,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 81002,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 81003,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item1",
+      "original": 225,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 81003,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item2",
+      "original": 403,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 81003,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 81003,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 81004,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item1",
+      "original": 225,
+      "value": 224
+    },
+    {
+      "table": "armyUnits",
+      "id": 81004,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item2",
+      "original": 403,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 81004,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 81004,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 81005,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item1",
+      "original": 101,
+      "value": 110
+    },
+    {
+      "table": "armyUnits",
+      "id": 81005,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 81005,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item3",
+      "original": 329,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 81005,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 81005,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 81006,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item1",
+      "original": 201,
+      "value": 198
+    },
+    {
+      "table": "armyUnits",
+      "id": 81006,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item2",
+      "original": 403,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 81006,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 81006,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 81007,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item1",
+      "original": 115,
+      "value": 110
+    },
+    {
+      "table": "armyUnits",
+      "id": 81007,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item2",
+      "original": 329,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 81007,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 81007,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 81007,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 81007,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 81008,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item1",
+      "original": 115,
+      "value": 110
+    },
+    {
+      "table": "armyUnits",
+      "id": 81008,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item2",
+      "original": 329,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 81008,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 81008,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 81008,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 81008,
+      "name": "Army 081 (Story mission 14: The Gathering), Narvian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -26915,7 +30123,7 @@
       "name": "Army 082 (Story mission 14: The Gathering), Vester",
       "field": "item2",
       "original": 359,
-      "value": 360
+      "value": 361
     },
     {
       "table": "armyUnits",
@@ -26932,6 +30140,614 @@
       "field": "item3Uses",
       "original": 1,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 82000,
+      "name": "Army 082 (Story mission 14: The Gathering), Vester",
+      "field": "item4",
+      "original": 0,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 82000,
+      "name": "Army 082 (Story mission 14: The Gathering), Vester",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 82000,
+      "name": "Army 082 (Story mission 14: The Gathering), Vester",
+      "field": "item5",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 82000,
+      "name": "Army 082 (Story mission 14: The Gathering), Vester",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 82001,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item2",
+      "original": 356,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 82001,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 82001,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 82001,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 82001,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 82002,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item1",
+      "original": 153,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 82002,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item2",
+      "original": 356,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 82002,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3",
+      "original": 461,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 82002,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 82002,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 82003,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item1",
+      "original": 165,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 82003,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 82003,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 82003,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 82003,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 82003,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 82004,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item1",
+      "original": 201,
+      "value": 200
+    },
+    {
+      "table": "armyUnits",
+      "id": 82004,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 82004,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item2",
+      "original": 421,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 82005,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item1",
+      "original": 225,
+      "value": 223
+    },
+    {
+      "table": "armyUnits",
+      "id": 82005,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 82005,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item2",
+      "original": 421,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 82005,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 82005,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 82005,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 239
+    },
+    {
+      "table": "armyUnits",
+      "id": 82005,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 82006,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item1",
+      "original": 195,
+      "value": 203
+    },
+    {
+      "table": "armyUnits",
+      "id": 82006,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item2",
+      "original": 403,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 82006,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 82006,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 82007,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 299
+    },
+    {
+      "table": "armyUnits",
+      "id": 82007,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 82007,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 271
+    },
+    {
+      "table": "armyUnits",
+      "id": 82007,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 60
+    },
+    {
+      "table": "armyUnits",
+      "id": 82008,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item1",
+      "original": 225,
+      "value": 224
+    },
+    {
+      "table": "armyUnits",
+      "id": 82008,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item2",
+      "original": 403,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 82008,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 82008,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 82009,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item1",
+      "original": 165,
+      "value": 162
+    },
+    {
+      "table": "armyUnits",
+      "id": 82009,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 82009,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 82009,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 82009,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 82010,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item1",
+      "original": 195,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 82010,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item2",
+      "original": 403,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 82010,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 82010,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 82011,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item1",
+      "original": 102,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 82011,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item2",
+      "original": 336,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 82011,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3",
+      "original": 461,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 82011,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 82011,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 82011,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 82011,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item5",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 82011,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 82011,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 82012,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item1",
+      "original": 201,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 82012,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item2",
+      "original": 403,
+      "value": 408
+    },
+    {
+      "table": "armyUnits",
+      "id": 82012,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 82012,
+      "name": "Army 082 (Story mission 14: The Gathering), Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 83000,
+      "name": "Army 083 (Story mission 14: The Gathering and Story mission 2: Bandit Suppression), Reserve Corps",
+      "field": "item1",
+      "original": 104,
+      "value": 110
+    },
+    {
+      "table": "armyUnits",
+      "id": 83000,
+      "name": "Army 083 (Story mission 14: The Gathering and Story mission 2: Bandit Suppression), Reserve Corps",
+      "field": "item2",
+      "original": 330,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 83000,
+      "name": "Army 083 (Story mission 14: The Gathering and Story mission 2: Bandit Suppression), Reserve Corps",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 83000,
+      "name": "Army 083 (Story mission 14: The Gathering and Story mission 2: Bandit Suppression), Reserve Corps",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 83000,
+      "name": "Army 083 (Story mission 14: The Gathering and Story mission 2: Bandit Suppression), Reserve Corps",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 83000,
+      "name": "Army 083 (Story mission 14: The Gathering and Story mission 2: Bandit Suppression), Reserve Corps",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 83001,
+      "name": "Army 083 (Story mission 14: The Gathering and Story mission 2: Bandit Suppression), Reserve Corps",
+      "field": "item1",
+      "original": 202,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 83001,
+      "name": "Army 083 (Story mission 14: The Gathering and Story mission 2: Bandit Suppression), Reserve Corps",
+      "field": "item1Uses",
+      "original": 26,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 83001,
+      "name": "Army 083 (Story mission 14: The Gathering and Story mission 2: Bandit Suppression), Reserve Corps",
+      "field": "item2",
+      "original": 405,
+      "value": 408
+    },
+    {
+      "table": "armyUnits",
+      "id": 83001,
+      "name": "Army 083 (Story mission 14: The Gathering and Story mission 2: Bandit Suppression), Reserve Corps",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 83001,
+      "name": "Army 083 (Story mission 14: The Gathering and Story mission 2: Bandit Suppression), Reserve Corps",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 83001,
+      "name": "Army 083 (Story mission 14: The Gathering and Story mission 2: Bandit Suppression), Reserve Corps",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -49599,6 +53415,1990 @@
     },
     {
       "table": "armyUnits",
+      "id": 250003,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item1",
+      "original": 280,
+      "value": 279
+    },
+    {
+      "table": "armyUnits",
+      "id": 250003,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item2",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 250003,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 250004,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "hpBonus",
+      "original": 4,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250004,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item2",
+      "original": 0,
+      "value": 271
+    },
+    {
+      "table": "armyUnits",
+      "id": 250004,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 60
+    },
+    {
+      "table": "armyUnits",
+      "id": 250004,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item3",
+      "original": 0,
+      "value": 445
+    },
+    {
+      "table": "armyUnits",
+      "id": 250004,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 250004,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "level",
+      "original": 19,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 250005,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item2",
+      "original": 0,
+      "value": 256
+    },
+    {
+      "table": "armyUnits",
+      "id": 250005,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 250005,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 250005,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 250006,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item2",
+      "original": 0,
+      "value": 264
+    },
+    {
+      "table": "armyUnits",
+      "id": 250006,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 250006,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item3",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 250006,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 250007,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Chaos",
+      "field": "item3",
+      "original": 462,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250007,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Chaos",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250008,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item1",
+      "original": 43,
+      "value": 90
+    },
+    {
+      "table": "armyUnits",
+      "id": 250008,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 250008,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item1Uses",
+      "original": 37,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250008,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item2",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250008,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250008,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item3",
+      "original": 0,
+      "value": 442
+    },
+    {
+      "table": "armyUnits",
+      "id": 250008,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 250009,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item1",
+      "original": 44,
+      "value": 89
+    },
+    {
+      "table": "armyUnits",
+      "id": 250009,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item2",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250009,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250009,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item3",
+      "original": 0,
+      "value": 449
+    },
+    {
+      "table": "armyUnits",
+      "id": 250009,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 250010,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item1",
+      "original": 74,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 250010,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item2",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250010,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250011,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item1",
+      "original": 72,
+      "value": 57
+    },
+    {
+      "table": "armyUnits",
+      "id": 250011,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 250011,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250011,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250012,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item1",
+      "original": 71,
+      "value": 69
+    },
+    {
+      "table": "armyUnits",
+      "id": 250012,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item2",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250012,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenfang",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250013,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 250013,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 250014,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 160,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 250014,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item2",
+      "original": 392,
+      "value": 388
+    },
+    {
+      "table": "armyUnits",
+      "id": 250014,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item2Uses",
+      "original": 80,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250014,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 250014,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 250015,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 148,
+      "value": 191
+    },
+    {
+      "table": "armyUnits",
+      "id": 250015,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1Uses",
+      "original": 34,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250015,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item2Uses",
+      "original": 60,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250015,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 250015,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 250015,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250015,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250016,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 149,
+      "value": 189
+    },
+    {
+      "table": "armyUnits",
+      "id": 250016,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1Uses",
+      "original": 70,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250016,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 250016,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 250016,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250016,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250017,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 160,
+      "value": 162
+    },
+    {
+      "table": "armyUnits",
+      "id": 250017,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1Uses",
+      "original": 23,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250017,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item2Uses",
+      "original": 67,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250017,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 250017,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 250017,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250017,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250018,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 155,
+      "value": 168
+    },
+    {
+      "table": "armyUnits",
+      "id": 250018,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item2Uses",
+      "original": 65,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250018,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 250018,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 250018,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250018,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250019,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 156,
+      "value": 158
+    },
+    {
+      "table": "armyUnits",
+      "id": 250019,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item2",
+      "original": 392,
+      "value": 388
+    },
+    {
+      "table": "armyUnits",
+      "id": 250019,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 250019,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 250019,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250019,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250020,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 160,
+      "value": 191
+    },
+    {
+      "table": "armyUnits",
+      "id": 250020,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250020,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250021,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 250021,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 250021,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250021,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250022,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 158,
+      "value": 169
+    },
+    {
+      "table": "armyUnits",
+      "id": 250022,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 250022,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 250022,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250022,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250023,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 250023,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item2",
+      "original": 462,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250023,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item2Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250023,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 462,
+      "value": 498
+    },
+    {
+      "table": "armyUnits",
+      "id": 250023,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 250023,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250023,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 191
+    },
+    {
+      "table": "armyUnits",
+      "id": 250023,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 250023,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250023,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "skill45",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 250024,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item1Uses",
+      "original": 8,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 250024,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item2",
+      "original": 278,
+      "value": 271
+    },
+    {
+      "table": "armyUnits",
+      "id": 250024,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item2Uses",
+      "original": 20,
+      "value": 80
+    },
+    {
+      "table": "armyUnits",
+      "id": 250024,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 250024,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 250025,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item3",
+      "original": 461,
+      "value": 264
+    },
+    {
+      "table": "armyUnits",
+      "id": 250025,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 250026,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item2",
+      "original": 254,
+      "value": 256
+    },
+    {
+      "table": "armyUnits",
+      "id": 250026,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item2Uses",
+      "original": 14,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 250026,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item4",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 250026,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 250027,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item2",
+      "original": 285,
+      "value": 282
+    },
+    {
+      "table": "armyUnits",
+      "id": 250027,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item3",
+      "original": 0,
+      "value": 432
+    },
+    {
+      "table": "armyUnits",
+      "id": 250028,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 250028,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 250029,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item1Uses",
+      "original": 8,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 250029,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item2",
+      "original": 270,
+      "value": 279
+    },
+    {
+      "table": "armyUnits",
+      "id": 250029,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item2Uses",
+      "original": 15,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 250029,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 250029,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Razenhorn",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 250030,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Mercenary",
+      "field": "item1",
+      "original": 71,
+      "value": 93
+    },
+    {
+      "table": "armyUnits",
+      "id": 250030,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Mercenary",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 250031,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Mercenary",
+      "field": "item1",
+      "original": 69,
+      "value": 59
+    },
+    {
+      "table": "armyUnits",
+      "id": 250031,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Mercenary",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 250031,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Mercenary",
+      "field": "item1Uses",
+      "original": 38,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250032,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 64,
+      "value": 91
+    },
+    {
+      "table": "armyUnits",
+      "id": 250032,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item2",
+      "original": 348,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 250032,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item2Uses",
+      "original": 52,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250032,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 461,
+      "value": 110
+    },
+    {
+      "table": "armyUnits",
+      "id": 250032,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250032,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 250032,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 250032,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250032,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250033,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 64,
+      "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 250033,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item2",
+      "original": 348,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 250033,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 461,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 250033,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250033,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4",
+      "original": 462,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 250033,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Uses",
+      "original": 1,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 250033,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item5",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250033,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250034,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 107,
+      "value": 111
+    },
+    {
+      "table": "armyUnits",
+      "id": 250034,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 462,
+      "value": 141
+    },
+    {
+      "table": "armyUnits",
+      "id": 250034,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250034,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250034,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250035,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 107,
+      "value": 111
+    },
+    {
+      "table": "armyUnits",
+      "id": 250035,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1Uses",
+      "original": 51,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250035,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 462,
+      "value": 141
+    },
+    {
+      "table": "armyUnits",
+      "id": 250035,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250035,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250035,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250036,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 107,
+      "value": 111
+    },
+    {
+      "table": "armyUnits",
+      "id": 250036,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1Uses",
+      "original": 50,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250036,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 462,
+      "value": 141
+    },
+    {
+      "table": "armyUnits",
+      "id": 250036,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250036,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250036,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250037,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 197,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 250037,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item2",
+      "original": 413,
+      "value": 408
+    },
+    {
+      "table": "armyUnits",
+      "id": 250037,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 250038,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 196,
+      "value": 203
+    },
+    {
+      "table": "armyUnits",
+      "id": 250038,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1Uses",
+      "original": 24,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250038,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 405,
+      "value": 413
+    },
+    {
+      "table": "armyUnits",
+      "id": 250039,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 196,
+      "value": 215
+    },
+    {
+      "table": "armyUnits",
+      "id": 250039,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 250040,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 207,
+      "value": 200
+    },
+    {
+      "table": "armyUnits",
+      "id": 250040,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 405,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 250041,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 107,
+      "value": 111
+    },
+    {
+      "table": "armyUnits",
+      "id": 250041,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 462,
+      "value": 141
+    },
+    {
+      "table": "armyUnits",
+      "id": 250041,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250041,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250041,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250042,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 107,
+      "value": 111
+    },
+    {
+      "table": "armyUnits",
+      "id": 250042,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 462,
+      "value": 141
+    },
+    {
+      "table": "armyUnits",
+      "id": 250042,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250042,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 250042,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250043,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 196,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 250044,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1",
+      "original": 207,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 250044,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item1Uses",
+      "original": 22,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250044,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item3",
+      "original": 405,
+      "value": 408
+    },
+    {
+      "table": "armyUnits",
+      "id": 251006,
+      "name": "Army 251, Imperial",
+      "field": "item1",
+      "original": 196,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 251006,
+      "name": "Army 251, Imperial",
+      "field": "item1Uses",
+      "original": 71,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 251007,
+      "name": "Army 251, Imperial",
+      "field": "item1",
+      "original": 224,
+      "value": 229
+    },
+    {
+      "table": "armyUnits",
+      "id": 251008,
+      "name": "Army 251, Imperial",
+      "field": "item1",
+      "original": 196,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 251008,
+      "name": "Army 251, Imperial",
+      "field": "item1Uses",
+      "original": 56,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 251008,
+      "name": "Army 251, Imperial",
+      "field": "item2",
+      "original": 413,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 251008,
+      "name": "Army 251, Imperial",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 251009,
+      "name": "Army 251, Imperial",
+      "field": "item1",
+      "original": 224,
+      "value": 214
+    },
+    {
+      "table": "armyUnits",
+      "id": 251009,
+      "name": "Army 251, Imperial",
+      "field": "item1Uses",
+      "original": 42,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 251010,
+      "name": "Army 251, Imperial",
+      "field": "item1",
+      "original": 224,
+      "value": 229
+    },
+    {
+      "table": "armyUnits",
+      "id": 251010,
+      "name": "Army 251, Imperial",
+      "field": "item1Uses",
+      "original": 66,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 251011,
+      "name": "Army 251, Razenfang",
+      "field": "item1Uses",
+      "original": 69,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 251016,
+      "name": "Army 251, Executioner",
+      "field": "agilityBonus",
+      "original": 9,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 251016,
+      "name": "Army 251, Executioner",
+      "field": "defenseBonus",
+      "original": 2,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 251016,
+      "name": "Army 251, Executioner",
+      "field": "hpBonus",
+      "original": 5,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 251016,
+      "name": "Army 251, Executioner",
+      "field": "item2Uses",
+      "original": 101,
+      "value": 35
+    },
+    {
+      "table": "armyUnits",
+      "id": 251016,
+      "name": "Army 251, Executioner",
+      "field": "level",
+      "original": 25,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 251016,
+      "name": "Army 251, Executioner",
+      "field": "strengthBonus",
+      "original": 4,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 252001,
+      "name": "Army 252, Reserve Corps",
+      "field": "item2",
+      "original": 0,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 252001,
+      "name": "Army 252, Reserve Corps",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 252002,
+      "name": "Army 252, Reserve Corps",
+      "field": "item3",
+      "original": 0,
+      "value": 285
+    },
+    {
+      "table": "armyUnits",
+      "id": 252002,
+      "name": "Army 252, Reserve Corps",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 252003,
+      "name": "Army 252, Reserve Corps",
+      "field": "item1",
+      "original": 104,
+      "value": 119
+    },
+    {
+      "table": "armyUnits",
+      "id": 252003,
+      "name": "Army 252, Reserve Corps",
+      "field": "item1Uses",
+      "original": 64,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 252003,
+      "name": "Army 252, Reserve Corps",
+      "field": "item2",
+      "original": 330,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 252003,
+      "name": "Army 252, Reserve Corps",
+      "field": "item2Uses",
+      "original": 69,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 252003,
+      "name": "Army 252, Reserve Corps",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 252003,
+      "name": "Army 252, Reserve Corps",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 252003,
+      "name": "Army 252, Reserve Corps",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 252003,
+      "name": "Army 252, Reserve Corps",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 252004,
+      "name": "Army 252, Reserve Corps",
+      "field": "item1",
+      "original": 104,
+      "value": 109
+    },
+    {
+      "table": "armyUnits",
+      "id": 252004,
+      "name": "Army 252, Reserve Corps",
+      "field": "item1Uses",
+      "original": 40,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 252004,
+      "name": "Army 252, Reserve Corps",
+      "field": "item2",
+      "original": 346,
+      "value": 371
+    },
+    {
+      "table": "armyUnits",
+      "id": 252004,
+      "name": "Army 252, Reserve Corps",
+      "field": "item2Uses",
+      "original": 61,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 252004,
+      "name": "Army 252, Reserve Corps",
+      "field": "item3",
+      "original": 461,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 252004,
+      "name": "Army 252, Reserve Corps",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 252005,
+      "name": "Army 252, Reserve Corps",
+      "field": "item1",
+      "original": 222,
+      "value": 223
+    },
+    {
+      "table": "armyUnits",
+      "id": 252005,
+      "name": "Army 252, Reserve Corps",
+      "field": "item1Uses",
+      "original": 31,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 252005,
+      "name": "Army 252, Reserve Corps",
+      "field": "item2",
+      "original": 405,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 252005,
+      "name": "Army 252, Reserve Corps",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 252006,
+      "name": "Army 252, Reserve Corps",
+      "field": "item1",
+      "original": 196,
+      "value": 200
+    },
+    {
+      "table": "armyUnits",
+      "id": 252006,
+      "name": "Army 252, Reserve Corps",
+      "field": "item1Uses",
+      "original": 34,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 252006,
+      "name": "Army 252, Reserve Corps",
+      "field": "item2",
+      "original": 405,
+      "value": 408
+    },
+    {
+      "table": "armyUnits",
+      "id": 252006,
+      "name": "Army 252, Reserve Corps",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 252007,
+      "name": "Army 252, Reserve Corps",
+      "field": "item1",
+      "original": 153,
+      "value": 163
+    },
+    {
+      "table": "armyUnits",
+      "id": 252007,
+      "name": "Army 252, Reserve Corps",
+      "field": "item1Uses",
+      "original": 80,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 252007,
+      "name": "Army 252, Reserve Corps",
+      "field": "item2",
+      "original": 371,
+      "value": 360
+    },
+    {
+      "table": "armyUnits",
+      "id": 252007,
+      "name": "Army 252, Reserve Corps",
+      "field": "item3",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 252007,
+      "name": "Army 252, Reserve Corps",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 252007,
+      "name": "Army 252, Reserve Corps",
+      "field": "item4",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 252007,
+      "name": "Army 252, Reserve Corps",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 252008,
+      "name": "Army 252, Reserve Corps",
+      "field": "item3",
+      "original": 0,
+      "value": 279
+    },
+    {
+      "table": "armyUnits",
+      "id": 252008,
+      "name": "Army 252, Reserve Corps",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 253000,
+      "name": "Army 253 (Story mission 15: Hero of the Sagas), Sienna",
+      "field": "item1",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 253000,
+      "name": "Army 253 (Story mission 15: Hero of the Sagas), Sienna",
+      "field": "item1Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 253001,
+      "name": "Army 253 (Story mission 15: Hero of the Sagas), Roswick",
+      "field": "item1",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 253001,
+      "name": "Army 253 (Story mission 15: Hero of the Sagas), Roswick",
+      "field": "item1Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 253002,
+      "name": "Army 253 (Story mission 15: Hero of the Sagas), Reed",
+      "field": "item1",
+      "original": 0,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 253002,
+      "name": "Army 253 (Story mission 15: Hero of the Sagas), Reed",
+      "field": "item1Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 253004,
+      "name": "Army 253 (Story mission 15: Hero of the Sagas), Minas",
+      "field": "item1",
+      "original": 218,
+      "value": 239
+    },
+    {
+      "table": "armyUnits",
+      "id": 253004,
+      "name": "Army 253 (Story mission 15: Hero of the Sagas), Minas",
+      "field": "item2",
+      "original": 403,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 253004,
+      "name": "Army 253 (Story mission 15: Hero of the Sagas), Minas",
+      "field": "item3",
+      "original": 461,
+      "value": 463
+    },
+    {
+      "table": "armyUnits",
+      "id": 253004,
+      "name": "Army 253 (Story mission 15: Hero of the Sagas), Minas",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
       "id": 298000,
       "name": "Army 298 (Quest 25: The Veterans), Funca",
       "field": "item1",
@@ -65212,6 +71012,14 @@
       "field": "hp",
       "original": 24,
       "value": 27
+    },
+    {
+      "table": "classes",
+      "id": 134,
+      "name": "Ballistician",
+      "field": "skill2",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
