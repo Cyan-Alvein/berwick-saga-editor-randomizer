@@ -1977,6 +1977,22 @@
       "table": "items",
       "id": 54,
       "name": "Killing Edge",
+      "field": "accuracy",
+      "original": 60,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 54,
+      "name": "Killing Edge",
+      "field": "critical",
+      "original": 30,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 54,
+      "name": "Killing Edge",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -1993,9 +2009,25 @@
       "table": "items",
       "id": 54,
       "name": "Killing Edge",
+      "field": "might",
+      "original": 9,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 54,
+      "name": "Killing Edge",
       "field": "price",
       "original": 2000,
-      "value": 2800
+      "value": 3200
+    },
+    {
+      "table": "items",
+      "id": 54,
+      "name": "Killing Edge",
+      "field": "weight",
+      "original": 7,
+      "value": 9
     },
     {
       "table": "items",
@@ -2433,6 +2465,30 @@
       "table": "items",
       "id": 69,
       "name": "Albatross",
+      "field": "accuracy",
+      "original": 60,
+      "value": 30
+    },
+    {
+      "table": "items",
+      "id": 69,
+      "name": "Albatross",
+      "field": "additionalStrikes",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 69,
+      "name": "Albatross",
+      "field": "durability",
+      "original": 3,
+      "value": 5
+    },
+    {
+      "table": "items",
+      "id": 69,
+      "name": "Albatross",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -2443,7 +2499,15 @@
       "name": "Albatross",
       "field": "level",
       "original": 1,
-      "value": 8
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 69,
+      "name": "Albatross",
+      "field": "might",
+      "original": 9,
+      "value": 7
     },
     {
       "table": "items",
@@ -2451,7 +2515,7 @@
       "name": "Albatross",
       "field": "price",
       "original": 3000,
-      "value": 3300
+      "value": 4000
     },
     {
       "table": "items",
@@ -2795,7 +2859,15 @@
       "name": "Grimhild",
       "field": "accuracy",
       "original": 70,
-      "value": 80
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 91,
+      "name": "Grimhild",
+      "field": "additionalStrikes",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -2803,7 +2875,7 @@
       "name": "Grimhild",
       "field": "durability",
       "original": 2,
-      "value": 1
+      "value": 3
     },
     {
       "table": "items",
@@ -2817,9 +2889,17 @@
       "table": "items",
       "id": 91,
       "name": "Grimhild",
+      "field": "effectKind",
+      "original": 0,
+      "value": 102
+    },
+    {
+      "table": "items",
+      "id": 91,
+      "name": "Grimhild",
       "field": "might",
       "original": 8,
-      "value": 9
+      "value": 7
     },
     {
       "table": "items",
@@ -2827,7 +2907,7 @@
       "name": "Grimhild",
       "field": "price",
       "original": 5000,
-      "value": 7000
+      "value": 6500
     },
     {
       "table": "items",
@@ -3225,6 +3305,22 @@
       "table": "items",
       "id": 110,
       "name": "Killer Spear",
+      "field": "accuracy",
+      "original": 60,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 110,
+      "name": "Killer Spear",
+      "field": "critical",
+      "original": 30,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 110,
+      "name": "Killer Spear",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -3233,9 +3329,9 @@
       "table": "items",
       "id": 110,
       "name": "Killer Spear",
-      "field": "level",
+      "field": "might",
       "original": 8,
-      "value": 4
+      "value": 6
     },
     {
       "table": "items",
@@ -3243,7 +3339,7 @@
       "name": "Killer Spear",
       "field": "price",
       "original": 1600,
-      "value": 2500
+      "value": 3000
     },
     {
       "table": "items",
@@ -3251,7 +3347,7 @@
       "name": "Killer Spear",
       "field": "weight",
       "original": 8,
-      "value": 9
+      "value": 11
     },
     {
       "table": "items",
@@ -4019,15 +4115,15 @@
       "name": "Brionac",
       "field": "accuracy",
       "original": 70,
-      "value": 80
+      "value": 50
     },
     {
       "table": "items",
       "id": 142,
       "name": "Brionac",
-      "field": "chargeMight",
-      "original": 1,
-      "value": 0
+      "field": "additionalStrikes",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -4057,9 +4153,17 @@
       "table": "items",
       "id": 142,
       "name": "Brionac",
+      "field": "might",
+      "original": 8,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 142,
+      "name": "Brionac",
       "field": "price",
       "original": 4000,
-      "value": 6000
+      "value": 8000
     },
     {
       "table": "items",
@@ -4371,15 +4475,23 @@
       "name": "Killer Axe",
       "field": "accuracy",
       "original": 50,
-      "value": 60
+      "value": 40
     },
     {
       "table": "items",
       "id": 155,
       "name": "Killer Axe",
-      "field": "level",
-      "original": 8,
-      "value": 4
+      "field": "critical",
+      "original": 30,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 155,
+      "name": "Killer Axe",
+      "field": "might",
+      "original": 10,
+      "value": 8
     },
     {
       "table": "items",
@@ -4387,7 +4499,7 @@
       "name": "Killer Axe",
       "field": "price",
       "original": 1400,
-      "value": 2400
+      "value": 2800
     },
     {
       "table": "items",
@@ -4395,7 +4507,7 @@
       "name": "Killer Axe",
       "field": "weight",
       "original": 6,
-      "value": 8
+      "value": 10
     },
     {
       "table": "items",
@@ -4723,7 +4835,23 @@
       "name": "Crooked Axe",
       "field": "accuracy",
       "original": 50,
-      "value": 60
+      "value": 30
+    },
+    {
+      "table": "items",
+      "id": 168,
+      "name": "Crooked Axe",
+      "field": "additionalStrikes",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 168,
+      "name": "Crooked Axe",
+      "field": "durability",
+      "original": 4,
+      "value": 5
     },
     {
       "table": "items",
@@ -4731,6 +4859,14 @@
       "name": "Crooked Axe",
       "field": "level",
       "original": 1,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 168,
+      "name": "Crooked Axe",
+      "field": "might",
+      "original": 10,
       "value": 8
     },
     {
@@ -4739,7 +4875,7 @@
       "name": "Crooked Axe",
       "field": "price",
       "original": 2000,
-      "value": 2800
+      "value": 4000
     },
     {
       "table": "items",
@@ -5193,9 +5329,33 @@
       "table": "items",
       "id": 198,
       "name": "Killer Bow",
+      "field": "accuracy",
+      "original": 50,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 198,
+      "name": "Killer Bow",
       "field": "critical",
       "original": 30,
-      "value": 50
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 198,
+      "name": "Killer Bow",
+      "field": "effect2",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 198,
+      "name": "Killer Bow",
+      "field": "level",
+      "original": 8,
+      "value": 12
     },
     {
       "table": "items",
@@ -5217,9 +5377,17 @@
       "table": "items",
       "id": 198,
       "name": "Killer Bow",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -4
+    },
+    {
+      "table": "items",
+      "id": 198,
+      "name": "Killer Bow",
       "field": "weight",
       "original": 9,
-      "value": 7
+      "value": 8
     },
     {
       "table": "items",
@@ -5827,7 +5995,7 @@
       "name": "Killer Crossbow",
       "field": "accuracy",
       "original": 70,
-      "value": 50
+      "value": 20
     },
     {
       "table": "items",
@@ -5835,15 +6003,15 @@
       "name": "Killer Crossbow",
       "field": "critical",
       "original": 80,
-      "value": 90
+      "value": 70
     },
     {
       "table": "items",
       "id": 224,
       "name": "Killer Crossbow",
-      "field": "level",
-      "original": 12,
-      "value": 8
+      "field": "effect2",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
@@ -5851,7 +6019,7 @@
       "name": "Killer Crossbow",
       "field": "might",
       "original": 15,
-      "value": 8
+      "value": 11
     },
     {
       "table": "items",
@@ -5867,7 +6035,7 @@
       "name": "Killer Crossbow",
       "field": "price",
       "original": 2600,
-      "value": 3000
+      "value": 4000
     },
     {
       "table": "items",
@@ -9297,17 +9465,25 @@
       "table": "items",
       "id": 408,
       "name": "Killer Arrow",
-      "field": "critical",
-      "original": 30,
-      "value": 47
+      "field": "accuracy",
+      "original": 10,
+      "value": 0
     },
     {
       "table": "items",
       "id": 408,
       "name": "Killer Arrow",
-      "field": "might",
-      "original": 4,
-      "value": 0
+      "field": "critical",
+      "original": 30,
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 408,
+      "name": "Killer Arrow",
+      "field": "hitBonus",
+      "original": 0,
+      "value": -10
     },
     {
       "table": "items",
@@ -9315,7 +9491,15 @@
       "name": "Killer Arrow",
       "field": "price",
       "original": 800,
-      "value": 1400
+      "value": 2400
+    },
+    {
+      "table": "items",
+      "id": 409,
+      "name": "Sleep Arrow",
+      "field": "accuracy",
+      "original": 10,
+      "value": 0
     },
     {
       "table": "items",
@@ -9323,7 +9507,7 @@
       "name": "Sleep Arrow",
       "field": "might",
       "original": 1,
-      "value": 8
+      "value": 10
     },
     {
       "table": "items",
@@ -9331,7 +9515,7 @@
       "name": "Sleep Arrow",
       "field": "price",
       "original": 1200,
-      "value": 800
+      "value": 1000
     },
     {
       "table": "items",
@@ -9411,7 +9595,7 @@
       "name": "Broadhead Arrow",
       "field": "hitBonus",
       "original": 0,
-      "value": -20
+      "value": -10
     },
     {
       "table": "items",
@@ -9441,17 +9625,9 @@
       "table": "items",
       "id": 413,
       "name": "Sniper Arrow",
-      "field": "might",
-      "original": 5,
-      "value": 8
-    },
-    {
-      "table": "items",
-      "id": 413,
-      "name": "Sniper Arrow",
       "field": "price",
       "original": 1200,
-      "value": 800
+      "value": 1400
     },
     {
       "table": "items",
@@ -9460,14 +9636,6 @@
       "field": "accuracy",
       "original": 10,
       "value": 0
-    },
-    {
-      "table": "items",
-      "id": 414,
-      "name": "Bodkin Arrow",
-      "field": "hitBonus",
-      "original": 0,
-      "value": -10
     },
     {
       "table": "items",
@@ -70523,7 +70691,7 @@
     {
       "name": "data3/14/helpmsg.ar:item069",
       "originalSha256": "e5f1e50ea37dcd52a2799dace18fed1d8525e22f6ce69c469289949a7a1b8339",
-      "glyphs": "OgA9AFAAAgArACIALQA="
+      "glyphs": "OgA9AFAAAgArACIALQAAg0oANAA="
     },
     {
       "name": "data3/14/helpmsg.ar:item070",
@@ -70573,7 +70741,7 @@
     {
       "name": "data3/14/helpmsg.ar:item091",
       "originalSha256": "e9668c270812dc39e4b0f7202d64d4b2fa37fd080d5369eb8f4407edfeb6e92d",
-      "glyphs": "OgA9AFAAAgArACIALQA="
+      "glyphs": "OgA9AFAAAgArACIALQAAg0oANAA="
     },
     {
       "name": "data3/14/helpmsg.ar:item092",
@@ -70718,7 +70886,7 @@
     {
       "name": "data3/14/helpmsg.ar:item142",
       "originalSha256": "6f048168d11d9887be68016d5d1e98f3bb66ed300156b866695b00a6dc8a30a7",
-      "glyphs": "OgA9AFAAAgArACIALQA\u002BAFAANAA9AFAAAwAaACsAJABQABEAHgAsAA=="
+      "glyphs": "OgA9AFAAAgArACIALQA\u002BAFAANAA9AFAAAwAaACsAJABQABEAHgAsAACDSgA0AA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item147",
@@ -70788,7 +70956,7 @@
     {
       "name": "data3/14/helpmsg.ar:item168",
       "originalSha256": "23e9f02c6571c19109608cfed0bdf036b4c25e24d94af1214acd85dffe1fbe60",
-      "glyphs": "OgA9AFAAAgArACIALQA="
+      "glyphs": "OgA9AFAAAgArACIALQAAg0oANAA="
     },
     {
       "name": "data3/14/helpmsg.ar:item169",
@@ -70848,7 +71016,7 @@
     {
       "name": "data3/14/helpmsg.ar:item198",
       "originalSha256": "24811e977310babd9853628e5b72a875502cfde47fb102426c5f69946c2d0413",
-      "glyphs": "NwA3AFAAAgArACIALQA="
+      "glyphs": "OgA9AFAAAgArACIALQAAgzEANQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item203",
@@ -70893,7 +71061,7 @@
     {
       "name": "data3/14/helpmsg.ar:item224",
       "originalSha256": "bf56b890179f6e24e12c69f8e7fae55d6a8a58b35be3a43e1ec3d778ead68893",
-      "glyphs": "OwA9AFAAAgArACIALQA="
+      "glyphs": "OgA9AFAAAgArACIALQAAgzEANQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item229",
@@ -71443,7 +71611,7 @@
     {
       "name": "data3/14/helpmsg.ar:item408",
       "originalSha256": "001d8641005a217a078ea3122c9fe47a6969c61a3bffcb5f2479b7dfad79e756",
-      "glyphs": "NwA6AFAAAgArACIALQA="
+      "glyphs": "OgA9AFAAAgArACIALQAAgwsAKAAsAB4AUAA0AD0AUAAHACIALQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item409",
@@ -71463,7 +71631,7 @@
     {
       "name": "data3/14/helpmsg.ar:item412",
       "originalSha256": "b438816542086f7b0aac672432ee9824b5cf958d40ebed9ed2e062da0aa8c598",
-      "glyphs": "CAAgACcAKAArAB4AUAAAACsAJgAoACsAAIMLACgALAAeAFAANgBQABIALQArAFAAGgAnAB0AUAA1AD0AUAAHACIALQA="
+      "glyphs": "CAAgACcAKAArAB4AUAAAACsAJgAoACsAAIMLACgALAAeAFAANgBQABIALQArAFAAGgAnAB0AUAA0AD0AUAAHACIALQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item413",
@@ -71473,7 +71641,7 @@
     {
       "name": "data3/14/helpmsg.ar:item414",
       "originalSha256": "364ffc25ffe385c29faee1e372a434d11d50b75decb69197f6948fab4ce16621",
-      "glyphs": "CAAgACcAKAArAB4AUAAsACEAIgAeACUAHQAAgwsAKAAsAB4AUAA0AD0AUAAHACIALQA="
+      "glyphs": "CAAgACcAKAArAB4AUAAsACEAIgAeACUAHQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item415",
