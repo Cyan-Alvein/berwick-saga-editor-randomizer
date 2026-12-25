@@ -467,7 +467,7 @@
       "name": "Shieldknife",
       "field": "accuracy",
       "original": 30,
-      "value": 60
+      "value": 40
     },
     {
       "table": "items",
@@ -491,7 +491,7 @@
       "name": "Shieldknife",
       "field": "might",
       "original": 1,
-      "value": 9
+      "value": 0
     },
     {
       "table": "items",
@@ -507,7 +507,7 @@
       "name": "Shieldknife",
       "field": "weight",
       "original": 8,
-      "value": 15
+      "value": 16
     },
     {
       "table": "items",
@@ -579,7 +579,7 @@
       "name": "Main Gauche",
       "field": "defenseBonus",
       "original": 6,
-      "value": 14
+      "value": 0
     },
     {
       "table": "items",
@@ -625,9 +625,17 @@
       "table": "items",
       "id": 12,
       "name": "Main Gauche",
+      "field": "might",
+      "original": 0,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 12,
+      "name": "Main Gauche",
       "field": "price",
       "original": 2800,
-      "value": 5000
+      "value": 4000
     },
     {
       "table": "items",
@@ -1939,7 +1947,15 @@
       "name": "Zweihander",
       "field": "accuracy",
       "original": 50,
-      "value": 80
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 51,
+      "name": "Zweihander",
+      "field": "additionalStrikes",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -1947,7 +1963,7 @@
       "name": "Zweihander",
       "field": "defenseBonus",
       "original": 0,
-      "value": 20
+      "value": 8
     },
     {
       "table": "items",
@@ -1971,7 +1987,7 @@
       "name": "Zweihander",
       "field": "effectAmount",
       "original": 0,
-      "value": 10
+      "value": 100
     },
     {
       "table": "items",
@@ -1979,7 +1995,7 @@
       "name": "Zweihander",
       "field": "effectKind",
       "original": 0,
-      "value": 112
+      "value": 100
     },
     {
       "table": "items",
@@ -1987,7 +2003,7 @@
       "name": "Zweihander",
       "field": "might",
       "original": 25,
-      "value": 15
+      "value": 12
     },
     {
       "table": "items",
@@ -2121,17 +2137,17 @@
       "table": "items",
       "id": 56,
       "name": "Vajra",
-      "field": "accuracy",
-      "original": 50,
-      "value": 80
+      "field": "critical",
+      "original": 3,
+      "value": 0
     },
     {
       "table": "items",
       "id": 56,
       "name": "Vajra",
-      "field": "critical",
-      "original": 3,
-      "value": 0
+      "field": "might",
+      "original": 8,
+      "value": 5
     },
     {
       "table": "items",
@@ -2236,14 +2252,6 @@
       "field": "weight",
       "original": 5,
       "value": 9
-    },
-    {
-      "table": "items",
-      "id": 59,
-      "name": "Balmung",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
     },
     {
       "table": "items",
@@ -2777,14 +2785,6 @@
       "table": "items",
       "id": 75,
       "name": "Balmung (2)",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
-    },
-    {
-      "table": "items",
-      "id": 75,
-      "name": "Balmung (2)",
       "field": "effectAmount",
       "original": 0,
       "value": 10
@@ -2812,14 +2812,6 @@
       "field": "weight",
       "original": 10,
       "value": 9
-    },
-    {
-      "table": "items",
-      "id": 76,
-      "name": "Balmung (3)",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
     },
     {
       "table": "items",
@@ -4955,7 +4947,7 @@
       "name": "Shieldaxe",
       "field": "accuracy",
       "original": 30,
-      "value": 80
+      "value": 60
     },
     {
       "table": "items",
@@ -4969,9 +4961,33 @@
       "table": "items",
       "id": 163,
       "name": "Shieldaxe",
+      "field": "effect24",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 163,
+      "name": "Shieldaxe",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 100
+    },
+    {
+      "table": "items",
+      "id": 163,
+      "name": "Shieldaxe",
+      "field": "effectKind",
+      "original": 0,
+      "value": 100
+    },
+    {
+      "table": "items",
+      "id": 163,
+      "name": "Shieldaxe",
       "field": "might",
       "original": 10,
-      "value": 26
+      "value": 13
     },
     {
       "table": "items",
@@ -5011,7 +5027,7 @@
       "name": "Gigas Axe",
       "field": "price",
       "original": 4000,
-      "value": 6000
+      "value": 7000
     },
     {
       "table": "items",
@@ -9865,9 +9881,73 @@
       "table": "items",
       "id": 377,
       "name": "Verian LShd",
+      "field": "darkResist",
+      "original": 10,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 377,
+      "name": "Verian LShd",
+      "field": "fireResist",
+      "original": 10,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 377,
+      "name": "Verian LShd",
+      "field": "holyResist",
+      "original": 10,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 377,
+      "name": "Verian LShd",
       "field": "price",
       "original": 3000,
       "value": 2400
+    },
+    {
+      "table": "items",
+      "id": 377,
+      "name": "Verian LShd",
+      "field": "thunderResist",
+      "original": 10,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 377,
+      "name": "Verian LShd",
+      "field": "windResist",
+      "original": 10,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 378,
+      "name": "Imp. Soldier LShd",
+      "field": "darkResist",
+      "original": 10,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 378,
+      "name": "Imp. Soldier LShd",
+      "field": "fireResist",
+      "original": 10,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 378,
+      "name": "Imp. Soldier LShd",
+      "field": "holyResist",
+      "original": 10,
+      "value": 7
     },
     {
       "table": "items",
@@ -9876,6 +9956,46 @@
       "field": "price",
       "original": 3000,
       "value": 2400
+    },
+    {
+      "table": "items",
+      "id": 378,
+      "name": "Imp. Soldier LShd",
+      "field": "thunderResist",
+      "original": 10,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 378,
+      "name": "Imp. Soldier LShd",
+      "field": "windResist",
+      "original": 10,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 379,
+      "name": "Wide Shield",
+      "field": "darkResist",
+      "original": 13,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 379,
+      "name": "Wide Shield",
+      "field": "fireResist",
+      "original": 13,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 379,
+      "name": "Wide Shield",
+      "field": "holyResist",
+      "original": 13,
+      "value": 10
     },
     {
       "table": "items",
@@ -9892,6 +10012,46 @@
       "field": "price",
       "original": 4500,
       "value": 3500
+    },
+    {
+      "table": "items",
+      "id": 379,
+      "name": "Wide Shield",
+      "field": "thunderResist",
+      "original": 13,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 379,
+      "name": "Wide Shield",
+      "field": "windResist",
+      "original": 13,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 380,
+      "name": "Iron Shield",
+      "field": "darkResist",
+      "original": 16,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 380,
+      "name": "Iron Shield",
+      "field": "fireResist",
+      "original": 16,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 380,
+      "name": "Iron Shield",
+      "field": "holyResist",
+      "original": 16,
+      "value": 12
     },
     {
       "table": "items",
@@ -9911,11 +10071,91 @@
     },
     {
       "table": "items",
+      "id": 380,
+      "name": "Iron Shield",
+      "field": "thunderResist",
+      "original": 16,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 380,
+      "name": "Iron Shield",
+      "field": "windResist",
+      "original": 16,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 382,
+      "name": "Leather LShd",
+      "field": "darkResist",
+      "original": 10,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 382,
+      "name": "Leather LShd",
+      "field": "fireResist",
+      "original": 10,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 382,
+      "name": "Leather LShd",
+      "field": "holyResist",
+      "original": 10,
+      "value": 7
+    },
+    {
+      "table": "items",
       "id": 382,
       "name": "Leather LShd",
       "field": "price",
       "original": 3000,
       "value": 2400
+    },
+    {
+      "table": "items",
+      "id": 382,
+      "name": "Leather LShd",
+      "field": "thunderResist",
+      "original": 10,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 382,
+      "name": "Leather LShd",
+      "field": "windResist",
+      "original": 10,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 383,
+      "name": "Greatshield",
+      "field": "darkResist",
+      "original": 19,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 383,
+      "name": "Greatshield",
+      "field": "fireResist",
+      "original": 19,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 383,
+      "name": "Greatshield",
+      "field": "holyResist",
+      "original": 19,
+      "value": 15
     },
     {
       "table": "items",
@@ -9935,6 +10175,30 @@
     },
     {
       "table": "items",
+      "id": 383,
+      "name": "Greatshield",
+      "field": "thunderResist",
+      "original": 19,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 383,
+      "name": "Greatshield",
+      "field": "windResist",
+      "original": 19,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 384,
+      "name": "General Shield",
+      "field": "darkResist",
+      "original": 19,
+      "value": 15
+    },
+    {
+      "table": "items",
       "id": 384,
       "name": "General Shield",
       "field": "effect16",
@@ -9953,9 +10217,33 @@
       "table": "items",
       "id": 384,
       "name": "General Shield",
+      "field": "fireResist",
+      "original": 19,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 384,
+      "name": "General Shield",
+      "field": "holyResist",
+      "original": 19,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 384,
+      "name": "General Shield",
       "field": "price",
       "original": 23000,
       "value": 12000
+    },
+    {
+      "table": "items",
+      "id": 384,
+      "name": "General Shield",
+      "field": "thunderResist",
+      "original": 19,
+      "value": 15
     },
     {
       "table": "items",
@@ -9967,11 +10255,83 @@
     },
     {
       "table": "items",
+      "id": 384,
+      "name": "General Shield",
+      "field": "windResist",
+      "original": 19,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 385,
+      "name": "Kojin Shield",
+      "field": "darkResist",
+      "original": 6,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 385,
+      "name": "Kojin Shield",
+      "field": "fireResist",
+      "original": 26,
+      "value": 22
+    },
+    {
+      "table": "items",
+      "id": 385,
+      "name": "Kojin Shield",
+      "field": "holyResist",
+      "original": 6,
+      "value": 2
+    },
+    {
+      "table": "items",
       "id": 385,
       "name": "Kojin Shield",
       "field": "price",
       "original": 10000,
       "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 385,
+      "name": "Kojin Shield",
+      "field": "thunderResist",
+      "original": 6,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 385,
+      "name": "Kojin Shield",
+      "field": "windResist",
+      "original": 6,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 386,
+      "name": "Fujin Shield",
+      "field": "darkResist",
+      "original": 6,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 386,
+      "name": "Fujin Shield",
+      "field": "fireResist",
+      "original": 6,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 386,
+      "name": "Fujin Shield",
+      "field": "holyResist",
+      "original": 6,
+      "value": 2
     },
     {
       "table": "items",
@@ -9983,11 +10343,67 @@
     },
     {
       "table": "items",
+      "id": 386,
+      "name": "Fujin Shield",
+      "field": "thunderResist",
+      "original": 6,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 386,
+      "name": "Fujin Shield",
+      "field": "windResist",
+      "original": 26,
+      "value": 22
+    },
+    {
+      "table": "items",
+      "id": 387,
+      "name": "Raijin Shield",
+      "field": "darkResist",
+      "original": 6,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 387,
+      "name": "Raijin Shield",
+      "field": "fireResist",
+      "original": 6,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 387,
+      "name": "Raijin Shield",
+      "field": "holyResist",
+      "original": 6,
+      "value": 2
+    },
+    {
+      "table": "items",
       "id": 387,
       "name": "Raijin Shield",
       "field": "price",
       "original": 10000,
       "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 387,
+      "name": "Raijin Shield",
+      "field": "thunderResist",
+      "original": 26,
+      "value": 22
+    },
+    {
+      "table": "items",
+      "id": 387,
+      "name": "Raijin Shield",
+      "field": "windResist",
+      "original": 6,
+      "value": 2
     },
     {
       "table": "items",
@@ -10009,9 +10425,41 @@
       "table": "items",
       "id": 388,
       "name": "Amaterasu Shield",
+      "field": "mindBonus",
+      "original": 9,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 388,
+      "name": "Amaterasu Shield",
       "field": "price",
       "original": 23000,
       "value": 12000
+    },
+    {
+      "table": "items",
+      "id": 390,
+      "name": "Imp. Soldier LShd\u002B",
+      "field": "darkResist",
+      "original": 13,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 390,
+      "name": "Imp. Soldier LShd\u002B",
+      "field": "fireResist",
+      "original": 13,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 390,
+      "name": "Imp. Soldier LShd\u002B",
+      "field": "holyResist",
+      "original": 13,
+      "value": 10
     },
     {
       "table": "items",
@@ -10031,6 +10479,46 @@
     },
     {
       "table": "items",
+      "id": 390,
+      "name": "Imp. Soldier LShd\u002B",
+      "field": "thunderResist",
+      "original": 13,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 390,
+      "name": "Imp. Soldier LShd\u002B",
+      "field": "windResist",
+      "original": 13,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 391,
+      "name": "Imp. Officer LShd",
+      "field": "darkResist",
+      "original": 16,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 391,
+      "name": "Imp. Officer LShd",
+      "field": "fireResist",
+      "original": 16,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 391,
+      "name": "Imp. Officer LShd",
+      "field": "holyResist",
+      "original": 16,
+      "value": 12
+    },
+    {
+      "table": "items",
       "id": 391,
       "name": "Imp. Officer LShd",
       "field": "level",
@@ -10047,6 +10535,46 @@
     },
     {
       "table": "items",
+      "id": 391,
+      "name": "Imp. Officer LShd",
+      "field": "thunderResist",
+      "original": 16,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 391,
+      "name": "Imp. Officer LShd",
+      "field": "windResist",
+      "original": 16,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 392,
+      "name": "Imp. Knight LShd",
+      "field": "darkResist",
+      "original": 19,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 392,
+      "name": "Imp. Knight LShd",
+      "field": "fireResist",
+      "original": 19,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 392,
+      "name": "Imp. Knight LShd",
+      "field": "holyResist",
+      "original": 19,
+      "value": 15
+    },
+    {
+      "table": "items",
       "id": 392,
       "name": "Imp. Knight LShd",
       "field": "level",
@@ -10060,6 +10588,22 @@
       "field": "price",
       "original": 7500,
       "value": 5800
+    },
+    {
+      "table": "items",
+      "id": 392,
+      "name": "Imp. Knight LShd",
+      "field": "thunderResist",
+      "original": 19,
+      "value": 15
+    },
+    {
+      "table": "items",
+      "id": 392,
+      "name": "Imp. Knight LShd",
+      "field": "windResist",
+      "original": 19,
+      "value": 15
     },
     {
       "table": "items",
@@ -12265,9 +12809,25 @@
       "table": "characters",
       "id": 130,
       "name": "Czene",
+      "field": "skill15",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "characters",
+      "id": 130,
+      "name": "Czene",
       "field": "skill19",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 130,
+      "name": "Czene",
+      "field": "skill24",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "characters",
@@ -84324,7 +84884,7 @@
     {
       "name": "data3/14/helpmsg.ar:item012",
       "originalSha256": "66caba8dc6b3a946af311872ed969d6706aaf2b74218a12cf1b0824472b71b3a",
-      "glyphs": "SgA0AD0ATQBQAA8AGgArACsAMgA\u002BAFAAAIMCACsAIgAtAFAAOgA9AD4AUAA0ADcAUAADAB4AHwA="
+      "glyphs": "SgA0AD0ATQBQAA8AGgArACsAMgA\u002BAFAAAIMCACsAIgAtAFAAOgA9AA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item014",
@@ -84444,7 +85004,7 @@
     {
       "name": "data3/14/helpmsg.ar:item051",
       "originalSha256": "b842b9b4283970f215c2deb48be1e93f83c2a6199babd9e2e93b373a6ea242ff",
-      "glyphs": "NQA9AFAAAwAeAB8AAIM0AD0ATQBQAA8AGgArACsAMgA="
+      "glyphs": "BwAaACUAHwBQAB0AGgAmABoAIAAeAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item054",
@@ -84754,7 +85314,7 @@
     {
       "name": "data3/14/helpmsg.ar:item163",
       "originalSha256": "39732fa75496b1e3912f8749252dde2a8e259e9ee20f1c2c4188dd661e05387d",
-      "glyphs": "NgA2AE0AUAACACEAGgAnABwAHgBQAC0AKABQACAAHgAtAFAANAA9AFAAAwAeAB8A"
+      "glyphs": "BgArABoAJwAtAFAADwAaACsAKwAyAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item164",
