@@ -7737,6 +7737,22 @@
       "table": "items",
       "id": 272,
       "name": "Windstorm",
+      "field": "effect2",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 272,
+      "name": "Windstorm",
+      "field": "effect3",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 272,
+      "name": "Windstorm",
       "field": "effect86",
       "original": 1,
       "value": 0
@@ -7747,7 +7763,7 @@
       "name": "Windstorm",
       "field": "effectAmount",
       "original": 8,
-      "value": 7
+      "value": 10
     },
     {
       "table": "items",
@@ -7772,6 +7788,14 @@
       "field": "maxRange",
       "original": 2,
       "value": 3
+    },
+    {
+      "table": "items",
+      "id": 272,
+      "name": "Windstorm",
+      "field": "might",
+      "original": 7,
+      "value": 10
     },
     {
       "table": "items",
@@ -7887,14 +7911,6 @@
     },
     {
       "table": "items",
-      "id": 278,
-      "name": "Nosferatu",
-      "field": "might",
-      "original": 10,
-      "value": 8
-    },
-    {
-      "table": "items",
       "id": 279,
       "name": "Tumahann",
       "field": "accuracy",
@@ -7993,14 +8009,6 @@
       "table": "items",
       "id": 282,
       "name": "Kishar\u0027s Wrath",
-      "field": "might",
-      "original": 20,
-      "value": 24
-    },
-    {
-      "table": "items",
-      "id": 282,
-      "name": "Kishar\u0027s Wrath",
       "field": "minRange",
       "original": 1,
       "value": 0
@@ -8019,7 +8027,7 @@
       "name": "Wormwood",
       "field": "accuracy",
       "original": 60,
-      "value": 40
+      "value": 10
     },
     {
       "table": "items",
@@ -8033,9 +8041,17 @@
       "table": "items",
       "id": 283,
       "name": "Wormwood",
+      "field": "level",
+      "original": 18,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 283,
+      "name": "Wormwood",
       "field": "might",
       "original": 15,
-      "value": 16
+      "value": 24
     },
     {
       "table": "items",
@@ -8065,25 +8081,9 @@
       "table": "items",
       "id": 286,
       "name": "Sleep",
-      "field": "maxRange",
-      "original": 3,
-      "value": 6
-    },
-    {
-      "table": "items",
-      "id": 286,
-      "name": "Sleep",
       "field": "uses",
       "original": 5,
       "value": 30
-    },
-    {
-      "table": "items",
-      "id": 287,
-      "name": "Berserk",
-      "field": "maxRange",
-      "original": 3,
-      "value": 6
     },
     {
       "table": "items",
@@ -8116,14 +8116,6 @@
       "field": "maxRange",
       "original": 2,
       "value": 3
-    },
-    {
-      "table": "items",
-      "id": 288,
-      "name": "Nosferatu\u002B",
-      "field": "might",
-      "original": 10,
-      "value": 8
     },
     {
       "table": "items",
@@ -8379,7 +8371,7 @@
       "name": "Holy",
       "field": "might",
       "original": 15,
-      "value": 8
+      "value": 1
     },
     {
       "table": "items",
@@ -8515,7 +8507,7 @@
       "name": "(Again)",
       "field": "maxRange",
       "original": 2,
-      "value": 6
+      "value": 3
     },
     {
       "table": "items",
@@ -25351,6 +25343,22 @@
     },
     {
       "table": "armyUnits",
+      "id": 75002,
+      "name": "Army 075 (Story mission 13: Silent City), Razite",
+      "field": "item4",
+      "original": 0,
+      "value": 283
+    },
+    {
+      "table": "armyUnits",
+      "id": 75002,
+      "name": "Army 075 (Story mission 13: Silent City), Razite",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
       "id": 75003,
       "name": "Army 075 (Story mission 13: Silent City), Imperial",
       "field": "item1",
@@ -26615,6 +26623,22 @@
     },
     {
       "table": "armyUnits",
+      "id": 76005,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item5",
+      "original": 0,
+      "value": 283
+    },
+    {
+      "table": "armyUnits",
+      "id": 76005,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
       "id": 76006,
       "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
       "field": "item1",
@@ -26911,6 +26935,22 @@
     },
     {
       "table": "armyUnits",
+      "id": 76013,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item4",
+      "original": 0,
+      "value": 283
+    },
+    {
+      "table": "armyUnits",
+      "id": 76013,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
       "id": 76014,
       "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
       "field": "item2",
@@ -26924,6 +26964,22 @@
       "field": "item2Uses",
       "original": 0,
       "value": 60
+    },
+    {
+      "table": "armyUnits",
+      "id": 76014,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item3",
+      "original": 0,
+      "value": 283
+    },
+    {
+      "table": "armyUnits",
+      "id": 76014,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Razite",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 20
     },
     {
       "table": "armyUnits",
@@ -27172,6 +27228,22 @@
       "field": "item4Drop",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76018,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Amoy",
+      "field": "item5",
+      "original": 0,
+      "value": 283
+    },
+    {
+      "table": "armyUnits",
+      "id": 76018,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Amoy",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 20
     },
     {
       "table": "armyUnits",
@@ -29135,6 +29207,22 @@
     },
     {
       "table": "armyUnits",
+      "id": 80025,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4",
+      "original": 0,
+      "value": 283
+    },
+    {
+      "table": "armyUnits",
+      "id": 80025,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
       "id": 80026,
       "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
       "field": "item1",
@@ -30964,6 +31052,22 @@
       "field": "item4Uses",
       "original": 1,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 83002,
+      "name": "Army 083 (Story mission 14: The Gathering and Story mission 2: Bandit Suppression), Gordova",
+      "field": "item5",
+      "original": 0,
+      "value": 283
+    },
+    {
+      "table": "armyUnits",
+      "id": 83002,
+      "name": "Army 083 (Story mission 14: The Gathering and Story mission 2: Bandit Suppression), Gordova",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 20
     },
     {
       "table": "armyUnits",
@@ -38247,6 +38351,22 @@
     },
     {
       "table": "armyUnits",
+      "id": 149023,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Almachus",
+      "field": "item7",
+      "original": 0,
+      "value": 283
+    },
+    {
+      "table": "armyUnits",
+      "id": 149023,
+      "name": "Army 149 (Story mission 12: The Dark Cardinal), Almachus",
+      "field": "item7Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
       "id": 150000,
       "name": "Army 150 (Story mission 12: The Dark Cardinal), Imperial",
       "field": "item1",
@@ -38508,6 +38628,22 @@
       "field": "item4Uses",
       "original": 0,
       "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 152001,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Almachus",
+      "field": "item5",
+      "original": 0,
+      "value": 283
+    },
+    {
+      "table": "armyUnits",
+      "id": 152001,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Almachus",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 20
     },
     {
       "table": "armyUnits",
@@ -39180,6 +39316,22 @@
       "field": "item3",
       "original": 261,
       "value": 272
+    },
+    {
+      "table": "armyUnits",
+      "id": 152017,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Ishmat",
+      "field": "item5",
+      "original": 0,
+      "value": 283
+    },
+    {
+      "table": "armyUnits",
+      "id": 152017,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Ishmat",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 20
     },
     {
       "table": "armyUnits",
@@ -55271,6 +55423,22 @@
     },
     {
       "table": "armyUnits",
+      "id": 252000,
+      "name": "Army 252, Jacharam",
+      "field": "item6",
+      "original": 0,
+      "value": 283
+    },
+    {
+      "table": "armyUnits",
+      "id": 252000,
+      "name": "Army 252, Jacharam",
+      "field": "item6Uses",
+      "original": 0,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
       "id": 252001,
       "name": "Army 252, Reserve Corps",
       "field": "item2",
@@ -58939,7 +59107,7 @@
       "name": "Army 320 (Quest 15: The Altar of Raze), Arzovy",
       "field": "item5",
       "original": 0,
-      "value": 280
+      "value": 282
     },
     {
       "table": "armyUnits",
@@ -58947,7 +59115,7 @@
       "name": "Army 320 (Quest 15: The Altar of Raze), Arzovy",
       "field": "item5Uses",
       "original": 0,
-      "value": 5
+      "value": 20
     },
     {
       "table": "armyUnits",
@@ -58964,6 +59132,22 @@
       "field": "item6Uses",
       "original": 0,
       "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 320000,
+      "name": "Army 320 (Quest 15: The Altar of Raze), Arzovy",
+      "field": "item7",
+      "original": 0,
+      "value": 283
+    },
+    {
+      "table": "armyUnits",
+      "id": 320000,
+      "name": "Army 320 (Quest 15: The Altar of Raze), Arzovy",
+      "field": "item7Uses",
+      "original": 0,
+      "value": 20
     },
     {
       "table": "armyUnits",
@@ -59220,6 +59404,22 @@
       "field": "item4Drop",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 320009,
+      "name": "Army 320 (Quest 15: The Altar of Raze), Nizal",
+      "field": "item5",
+      "original": 0,
+      "value": 283
+    },
+    {
+      "table": "armyUnits",
+      "id": 320009,
+      "name": "Army 320 (Quest 15: The Altar of Raze), Nizal",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 20
     },
     {
       "table": "armyUnits",
@@ -84784,7 +84984,7 @@
     {
       "name": "data3/14/helpmsg.ar:item272",
       "originalSha256": "3b6c689f0667807afc4abe4d05de147083b61badd85f5c76103e4a97e87fedae",
-      "glyphs": "MQA2AA=="
+      "glyphs": "MQA1AA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item273",
