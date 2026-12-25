@@ -7161,6 +7161,14 @@
       "table": "items",
       "id": 256,
       "name": "Pallas Leia",
+      "field": "agilityBonus",
+      "original": 2,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 256,
+      "name": "Pallas Leia",
       "field": "effect20",
       "original": 0,
       "value": 1
@@ -7481,6 +7489,14 @@
       "table": "items",
       "id": 264,
       "name": "Pallas Serenia",
+      "field": "agilityBonus",
+      "original": 2,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 264,
+      "name": "Pallas Serenia",
       "field": "effectAmount",
       "original": 16,
       "value": 24
@@ -7676,6 +7692,14 @@
       "field": "accuracy",
       "original": 60,
       "value": 70
+    },
+    {
+      "table": "items",
+      "id": 271,
+      "name": "Pallas Riana",
+      "field": "agilityBonus",
+      "original": 2,
+      "value": 4
     },
     {
       "table": "items",
@@ -7932,6 +7956,14 @@
       "field": "accuracy",
       "original": 60,
       "value": 80
+    },
+    {
+      "table": "items",
+      "id": 279,
+      "name": "Tumahann",
+      "field": "agilityBonus",
+      "original": 2,
+      "value": 4
     },
     {
       "table": "items",
@@ -8404,6 +8436,14 @@
       "field": "accuracy",
       "original": 60,
       "value": 80
+    },
+    {
+      "table": "items",
+      "id": 310,
+      "name": "Starlight",
+      "field": "agilityBonus",
+      "original": 2,
+      "value": 4
     },
     {
       "table": "items",
@@ -10801,17 +10841,17 @@
       "table": "items",
       "id": 412,
       "name": "Broadhead Arrow",
-      "field": "effect12",
-      "original": 1,
-      "value": 0
+      "field": "effect10",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "items",
       "id": 412,
       "name": "Broadhead Arrow",
-      "field": "effect13",
-      "original": 0,
-      "value": 1
+      "field": "effect12",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -85484,7 +85524,7 @@
     {
       "name": "data3/14/helpmsg.ar:item256",
       "originalSha256": "3b9fce9efad180af1fad9c7573d4ed6d2ace4657b68dc80eff59682d332bdc3d",
-      "glyphs": "EQAeACwALQAoACsAHgA="
+      "glyphs": "SgA3AFAAEgApAB0AAIMRAB4ALAAtACgAKwAeAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item257",
@@ -85514,7 +85554,7 @@
     {
       "name": "data3/14/helpmsg.ar:item264",
       "originalSha256": "3b9fce9efad180af1fad9c7573d4ed6d2ace4657b68dc80eff59682d332bdc3d",
-      "glyphs": "EQAeACwALQAoACsAHgA="
+      "glyphs": "SgA3AFAAEgApAB0AAIMRAB4ALAAtACgAKwAeAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item266",
@@ -85539,7 +85579,7 @@
     {
       "name": "data3/14/helpmsg.ar:item271",
       "originalSha256": "497f6f8c4a2a34cd62e0f928bc352cdf7c9c0d8707376cf4a5b4eaecbd9b5bce",
-      "glyphs": "MQA3AACDEQAeACwALQAoACsAHgA="
+      "glyphs": "MQA3AD4AUABKADcAUAASACkAHQAAgxEAHgAsAC0AKAArAB4A"
     },
     {
       "name": "data3/14/helpmsg.ar:item272",
@@ -85664,7 +85704,7 @@
     {
       "name": "data3/14/helpmsg.ar:item310",
       "originalSha256": "3b9fce9efad180af1fad9c7573d4ed6d2ace4657b68dc80eff59682d332bdc3d",
-      "glyphs": "EQAeACwALQAoACsAHgAAgwwAHgArABwAMgA="
+      "glyphs": "SgA3AFAAEgApAB0AAIMRAB4ALAAtACgAKwAeAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item319",
