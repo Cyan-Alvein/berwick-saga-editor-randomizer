@@ -217,14 +217,6 @@
       "table": "items",
       "id": 5,
       "name": "Crotalus",
-      "field": "accuracy",
-      "original": 50,
-      "value": 60
-    },
-    {
-      "table": "items",
-      "id": 5,
-      "name": "Crotalus",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -235,7 +227,7 @@
       "name": "Crotalus",
       "field": "might",
       "original": 6,
-      "value": 9
+      "value": 0
     },
     {
       "table": "items",
@@ -243,7 +235,7 @@
       "name": "Crotalus",
       "field": "price",
       "original": 6000,
-      "value": 6400
+      "value": 4000
     },
     {
       "table": "items",
@@ -251,7 +243,7 @@
       "name": "Crotalus",
       "field": "weight",
       "original": 5,
-      "value": 7
+      "value": 15
     },
     {
       "table": "items",
@@ -1105,6 +1097,22 @@
       "table": "items",
       "id": 20,
       "name": "Carnwenhau",
+      "field": "accuracy",
+      "original": 60,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 20,
+      "name": "Carnwenhau",
+      "field": "additionalStrikes",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 20,
+      "name": "Carnwenhau",
       "field": "effect10",
       "original": 1,
       "value": 0
@@ -1114,6 +1122,14 @@
       "id": 20,
       "name": "Carnwenhau",
       "field": "effect12",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 20,
+      "name": "Carnwenhau",
+      "field": "effect2",
       "original": 0,
       "value": 1
     },
@@ -1131,7 +1147,7 @@
       "name": "Carnwenhau",
       "field": "might",
       "original": 6,
-      "value": 9
+      "value": 0
     },
     {
       "table": "items",
@@ -1139,7 +1155,15 @@
       "name": "Carnwenhau",
       "field": "price",
       "original": 5000,
-      "value": 6400
+      "value": 4000
+    },
+    {
+      "table": "items",
+      "id": 20,
+      "name": "Carnwenhau",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -2
     },
     {
       "table": "items",
@@ -1147,7 +1171,7 @@
       "name": "Carnwenhau",
       "field": "weight",
       "original": 4,
-      "value": 7
+      "value": 15
     },
     {
       "table": "items",
@@ -1345,17 +1369,9 @@
       "table": "items",
       "id": 36,
       "name": "Knight Sword",
-      "field": "might",
-      "original": 13,
-      "value": 17
-    },
-    {
-      "table": "items",
-      "id": 36,
-      "name": "Knight Sword",
       "field": "price",
       "original": 2600,
-      "value": 4500
+      "value": 4000
     },
     {
       "table": "items",
@@ -1363,7 +1379,7 @@
       "name": "Knight Sword",
       "field": "weight",
       "original": 7,
-      "value": 9
+      "value": 13
     },
     {
       "table": "items",
@@ -1619,7 +1635,7 @@
       "name": "Estoc",
       "field": "might",
       "original": 3,
-      "value": 9
+      "value": 5
     },
     {
       "table": "items",
@@ -1627,7 +1643,7 @@
       "name": "Estoc",
       "field": "price",
       "original": 3000,
-      "value": 4500
+      "value": 4000
     },
     {
       "table": "items",
@@ -1635,7 +1651,7 @@
       "name": "Estoc",
       "field": "weight",
       "original": 7,
-      "value": 9
+      "value": 13
     },
     {
       "table": "items",
@@ -1777,17 +1793,9 @@
       "table": "items",
       "id": 46,
       "name": "Cutlass",
-      "field": "might",
-      "original": 11,
-      "value": 15
-    },
-    {
-      "table": "items",
-      "id": 46,
-      "name": "Cutlass",
       "field": "price",
       "original": 4000,
-      "value": 7000
+      "value": 5000
     },
     {
       "table": "items",
@@ -1795,7 +1803,7 @@
       "name": "Cutlass",
       "field": "weight",
       "original": 4,
-      "value": 3
+      "value": 7
     },
     {
       "table": "items",
@@ -2177,14 +2185,6 @@
       "table": "items",
       "id": 57,
       "name": "Gram",
-      "field": "might",
-      "original": 13,
-      "value": 8
-    },
-    {
-      "table": "items",
-      "id": 57,
-      "name": "Gram",
       "field": "price",
       "original": 5000,
       "value": 6000
@@ -2195,7 +2195,15 @@
       "name": "Gram",
       "field": "weight",
       "original": 4,
-      "value": 5
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 58,
+      "name": "Vritra",
+      "field": "accuracy",
+      "original": 80,
+      "value": 50
     },
     {
       "table": "items",
@@ -2235,7 +2243,7 @@
       "name": "Vritra",
       "field": "might",
       "original": 16,
-      "value": 8
+      "value": 5
     },
     {
       "table": "items",
@@ -2449,17 +2457,17 @@
       "table": "items",
       "id": 66,
       "name": "Cutlass\u002B",
-      "field": "might",
-      "original": 13,
-      "value": 17
+      "field": "price",
+      "original": 5000,
+      "value": 6000
     },
     {
       "table": "items",
       "id": 66,
       "name": "Cutlass\u002B",
-      "field": "price",
-      "original": 5000,
-      "value": 8000
+      "field": "weight",
+      "original": 5,
+      "value": 9
     },
     {
       "table": "items",
@@ -2523,7 +2531,7 @@
       "name": "Albatross",
       "field": "accuracy",
       "original": 60,
-      "value": 30
+      "value": 20
     },
     {
       "table": "items",
@@ -2563,7 +2571,7 @@
       "name": "Albatross",
       "field": "might",
       "original": 9,
-      "value": 7
+      "value": 2
     },
     {
       "table": "items",
@@ -2571,7 +2579,7 @@
       "name": "Albatross",
       "field": "price",
       "original": 3000,
-      "value": 5600
+      "value": 5000
     },
     {
       "table": "items",
@@ -2579,7 +2587,7 @@
       "name": "Albatross",
       "field": "weight",
       "original": 10,
-      "value": 9
+      "value": 13
     },
     {
       "table": "items",
@@ -2889,17 +2897,17 @@
       "table": "items",
       "id": 90,
       "name": "Colichemarde",
-      "field": "might",
-      "original": 5,
-      "value": 9
+      "field": "price",
+      "original": 5000,
+      "value": 6000
     },
     {
       "table": "items",
       "id": 90,
       "name": "Colichemarde",
-      "field": "price",
-      "original": 5000,
-      "value": 8000
+      "field": "weight",
+      "original": 5,
+      "value": 9
     },
     {
       "table": "items",
@@ -2907,7 +2915,7 @@
       "name": "Grimhild",
       "field": "accuracy",
       "original": 70,
-      "value": 50
+      "value": 40
     },
     {
       "table": "items",
@@ -2923,7 +2931,7 @@
       "name": "Grimhild",
       "field": "durability",
       "original": 2,
-      "value": 3
+      "value": 1
     },
     {
       "table": "items",
@@ -2947,7 +2955,7 @@
       "name": "Grimhild",
       "field": "might",
       "original": 8,
-      "value": 7
+      "value": 2
     },
     {
       "table": "items",
@@ -2955,7 +2963,7 @@
       "name": "Grimhild",
       "field": "price",
       "original": 5000,
-      "value": 6500
+      "value": 6000
     },
     {
       "table": "items",
@@ -2963,7 +2971,7 @@
       "name": "Grimhild",
       "field": "weight",
       "original": 8,
-      "value": 5
+      "value": 9
     },
     {
       "table": "items",
@@ -2977,17 +2985,17 @@
       "table": "items",
       "id": 92,
       "name": "Harperia",
-      "field": "might",
-      "original": 13,
-      "value": 17
+      "field": "price",
+      "original": 5000,
+      "value": 6000
     },
     {
       "table": "items",
       "id": 92,
       "name": "Harperia",
-      "field": "price",
-      "original": 5000,
-      "value": 8000
+      "field": "weight",
+      "original": 5,
+      "value": 9
     },
     {
       "table": "items",
@@ -3377,17 +3385,9 @@
       "table": "items",
       "id": 109,
       "name": "Fauchard",
-      "field": "might",
-      "original": 12,
-      "value": 16
-    },
-    {
-      "table": "items",
-      "id": 109,
-      "name": "Fauchard",
       "field": "price",
       "original": 4000,
-      "value": 7000
+      "value": 5000
     },
     {
       "table": "items",
@@ -3403,7 +3403,7 @@
       "name": "Fauchard",
       "field": "weight",
       "original": 6,
-      "value": 7
+      "value": 15
     },
     {
       "table": "items",
@@ -3651,15 +3651,7 @@
       "name": "Swift Spear",
       "field": "might",
       "original": 24,
-      "value": 16
-    },
-    {
-      "table": "items",
-      "id": 114,
-      "name": "Swift Spear",
-      "field": "price",
-      "original": 5000,
-      "value": 7000
+      "value": 12
     },
     {
       "table": "items",
@@ -3675,7 +3667,7 @@
       "name": "Swift Spear",
       "field": "weight",
       "original": 14,
-      "value": 7
+      "value": 15
     },
     {
       "table": "items",
@@ -3883,7 +3875,15 @@
       "name": "Pitchfork",
       "field": "effectAmount",
       "original": 6,
-      "value": 8
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 120,
+      "name": "Pitchfork",
+      "field": "effectKind",
+      "original": 121,
+      "value": 0
     },
     {
       "table": "items",
@@ -3931,7 +3931,15 @@
       "name": "Military Fork",
       "field": "effectAmount",
       "original": 8,
-      "value": 12
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 121,
+      "name": "Military Fork",
+      "field": "effectKind",
+      "original": 121,
+      "value": 0
     },
     {
       "table": "items",
@@ -3987,7 +3995,15 @@
       "name": "Firebrand",
       "field": "effectAmount",
       "original": 15,
-      "value": 16
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 122,
+      "name": "Firebrand",
+      "field": "effectKind",
+      "original": 106,
+      "value": 0
     },
     {
       "table": "items",
@@ -4091,13 +4107,21 @@
       "name": "Gore Fork",
       "field": "durability",
       "original": 3,
-      "value": 2
+      "value": 0
     },
     {
       "table": "items",
       "id": 125,
       "name": "Gore Fork",
       "field": "effect18",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 125,
+      "name": "Gore Fork",
+      "field": "effect19",
       "original": 0,
       "value": 1
     },
@@ -4123,7 +4147,15 @@
       "name": "Gore Fork",
       "field": "effectAmount",
       "original": 8,
-      "value": 16
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 125,
+      "name": "Gore Fork",
+      "field": "effectKind",
+      "original": 121,
+      "value": 0
     },
     {
       "table": "items",
@@ -4139,7 +4171,7 @@
       "name": "Gore Fork",
       "field": "might",
       "original": 8,
-      "value": 16
+      "value": 12
     },
     {
       "table": "items",
@@ -4147,7 +4179,15 @@
       "name": "Gore Fork",
       "field": "price",
       "original": 1600,
-      "value": 4000
+      "value": 3000
+    },
+    {
+      "table": "items",
+      "id": 125,
+      "name": "Gore Fork",
+      "field": "uses",
+      "original": 101,
+      "value": 42
     },
     {
       "table": "items",
@@ -4155,7 +4195,7 @@
       "name": "Gore Fork",
       "field": "weight",
       "original": 6,
-      "value": 11
+      "value": 15
     },
     {
       "table": "items",
@@ -4875,7 +4915,7 @@
       "name": "K\u00F6nigswolf",
       "field": "accuracy",
       "original": 60,
-      "value": 80
+      "value": 70
     },
     {
       "table": "items",
@@ -4915,7 +4955,7 @@
       "name": "K\u00F6nigswolf",
       "field": "might",
       "original": 14,
-      "value": 18
+      "value": 13
     },
     {
       "table": "items",
@@ -4923,7 +4963,7 @@
       "name": "K\u00F6nigswolf",
       "field": "price",
       "original": 6000,
-      "value": 7000
+      "value": 5000
     },
     {
       "table": "items",
@@ -4939,7 +4979,7 @@
       "name": "K\u00F6nigswolf",
       "field": "weight",
       "original": 5,
-      "value": 6
+      "value": 10
     },
     {
       "table": "items",
@@ -5163,7 +5203,7 @@
       "name": "Bhuj",
       "field": "accuracy",
       "original": 40,
-      "value": 80
+      "value": 70
     },
     {
       "table": "items",
@@ -5187,7 +5227,7 @@
       "name": "Bhuj",
       "field": "might",
       "original": 26,
-      "value": 18
+      "value": 13
     },
     {
       "table": "items",
@@ -5195,7 +5235,7 @@
       "name": "Bhuj",
       "field": "price",
       "original": 6000,
-      "value": 7000
+      "value": 5000
     },
     {
       "table": "items",
@@ -5211,7 +5251,7 @@
       "name": "Bhuj",
       "field": "weight",
       "original": 14,
-      "value": 6
+      "value": 10
     },
     {
       "table": "items",
@@ -5651,7 +5691,7 @@
       "name": "Killer Bow",
       "field": "accuracy",
       "original": 50,
-      "value": 30
+      "value": 40
     },
     {
       "table": "items",
@@ -5689,9 +5729,17 @@
       "table": "items",
       "id": 198,
       "name": "Killer Bow",
+      "field": "maxRange",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 198,
+      "name": "Killer Bow",
       "field": "might",
       "original": 5,
-      "value": 0
+      "value": 1
     },
     {
       "table": "items",
@@ -5707,7 +5755,7 @@
       "name": "Killer Bow",
       "field": "weight",
       "original": 9,
-      "value": 7
+      "value": 10
     },
     {
       "table": "items",
@@ -6257,6 +6305,14 @@
       "table": "items",
       "id": 221,
       "name": "Brave Crossbow",
+      "field": "level",
+      "original": 8,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 221,
+      "name": "Brave Crossbow",
       "field": "might",
       "original": 11,
       "value": 9
@@ -6353,14 +6409,6 @@
       "table": "items",
       "id": 222,
       "name": "Chu-ko-nu",
-      "field": "price",
-      "original": 3000,
-      "value": 3300
-    },
-    {
-      "table": "items",
-      "id": 222,
-      "name": "Chu-ko-nu",
       "field": "uses",
       "original": 101,
       "value": 78
@@ -6443,7 +6491,7 @@
       "name": "Killer Crossbow",
       "field": "accuracy",
       "original": 70,
-      "value": 20
+      "value": 30
     },
     {
       "table": "items",
@@ -85049,7 +85097,7 @@
     {
       "name": "data3/14/helpmsg.ar:item054",
       "originalSha256": "bf56b890179f6e24e12c69f8e7fae55d6a8a58b35be3a43e1ec3d778ead68893",
-      "glyphs": "NgA9AFAAAgArACIALQA="
+      "glyphs": "OgA9AFAAAgArACIALQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item056",
