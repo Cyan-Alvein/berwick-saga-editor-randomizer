@@ -1571,7 +1571,7 @@
       "name": "Mithril Sword",
       "field": "price",
       "original": 3000,
-      "value": 4300
+      "value": 4000
     },
     {
       "table": "items",
@@ -2363,7 +2363,7 @@
       "name": "Nothung",
       "field": "price",
       "original": 8000,
-      "value": 6400
+      "value": 6000
     },
     {
       "table": "items",
@@ -2537,16 +2537,16 @@
       "table": "items",
       "id": 69,
       "name": "Albatross",
-      "field": "additionalStrikes",
-      "original": 0,
+      "field": "durability",
+      "original": 3,
       "value": 1
     },
     {
       "table": "items",
       "id": 69,
       "name": "Albatross",
-      "field": "durability",
-      "original": 3,
+      "field": "effect2",
+      "original": 0,
       "value": 1
     },
     {
@@ -2579,7 +2579,7 @@
       "name": "Albatross",
       "field": "price",
       "original": 3000,
-      "value": 5000
+      "value": 4000
     },
     {
       "table": "items",
@@ -2915,15 +2915,7 @@
       "name": "Grimhild",
       "field": "accuracy",
       "original": 70,
-      "value": 40
-    },
-    {
-      "table": "items",
-      "id": 91,
-      "name": "Grimhild",
-      "field": "additionalStrikes",
-      "original": 0,
-      "value": 1
+      "value": 50
     },
     {
       "table": "items",
@@ -2931,6 +2923,14 @@
       "name": "Grimhild",
       "field": "durability",
       "original": 2,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 91,
+      "name": "Grimhild",
+      "field": "effect2",
+      "original": 0,
       "value": 1
     },
     {
@@ -3403,7 +3403,7 @@
       "name": "Fauchard",
       "field": "weight",
       "original": 6,
-      "value": 15
+      "value": 11
     },
     {
       "table": "items",
@@ -3467,7 +3467,7 @@
       "name": "Killer Spear",
       "field": "might",
       "original": 8,
-      "value": 6
+      "value": 2
     },
     {
       "table": "items",
@@ -3475,7 +3475,7 @@
       "name": "Killer Spear",
       "field": "price",
       "original": 1600,
-      "value": 5000
+      "value": 4000
     },
     {
       "table": "items",
@@ -3491,7 +3491,7 @@
       "name": "Killer Spear",
       "field": "weight",
       "original": 8,
-      "value": 11
+      "value": 15
     },
     {
       "table": "items",
@@ -3667,7 +3667,7 @@
       "name": "Swift Spear",
       "field": "weight",
       "original": 14,
-      "value": 15
+      "value": 11
     },
     {
       "table": "items",
@@ -3995,15 +3995,7 @@
       "name": "Firebrand",
       "field": "effectAmount",
       "original": 15,
-      "value": 0
-    },
-    {
-      "table": "items",
-      "id": 122,
-      "name": "Firebrand",
-      "field": "effectKind",
-      "original": 106,
-      "value": 0
+      "value": 16
     },
     {
       "table": "items",
@@ -4379,7 +4371,7 @@
       "name": "Brionac",
       "field": "might",
       "original": 8,
-      "value": 6
+      "value": 2
     },
     {
       "table": "items",
@@ -4403,7 +4395,7 @@
       "name": "Brionac",
       "field": "weight",
       "original": 9,
-      "value": 7
+      "value": 11
     },
     {
       "table": "items",
@@ -4923,7 +4915,7 @@
       "name": "K\u00F6nigswolf",
       "field": "additionalStrikes",
       "original": 2,
-      "value": 1
+      "value": 0
     },
     {
       "table": "items",
@@ -4938,6 +4930,14 @@
       "id": 162,
       "name": "K\u00F6nigswolf",
       "field": "effect19",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 162,
+      "name": "K\u00F6nigswolf",
+      "field": "effect2",
       "original": 0,
       "value": 1
     },
@@ -5137,14 +5137,6 @@
       "table": "items",
       "id": 168,
       "name": "Crooked Axe",
-      "field": "additionalStrikes",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 168,
-      "name": "Crooked Axe",
       "field": "durability",
       "original": 4,
       "value": 0
@@ -5154,6 +5146,14 @@
       "id": 168,
       "name": "Crooked Axe",
       "field": "effect19",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 168,
+      "name": "Crooked Axe",
+      "field": "effect2",
       "original": 0,
       "value": 1
     },
@@ -5171,7 +5171,7 @@
       "name": "Crooked Axe",
       "field": "might",
       "original": 10,
-      "value": 8
+      "value": 3
     },
     {
       "table": "items",
@@ -5209,6 +5209,14 @@
       "table": "items",
       "id": 169,
       "name": "Bhuj",
+      "field": "additionalStrikes",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 169,
+      "name": "Bhuj",
       "field": "durability",
       "original": 2,
       "value": 0
@@ -5218,6 +5226,14 @@
       "id": 169,
       "name": "Bhuj",
       "field": "effect19",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 169,
+      "name": "Bhuj",
+      "field": "effect2",
       "original": 0,
       "value": 1
     },
@@ -5579,7 +5595,7 @@
       "name": "Tabarzin",
       "field": "might",
       "original": 14,
-      "value": 18
+      "value": 13
     },
     {
       "table": "items",
@@ -5587,7 +5603,7 @@
       "name": "Tabarzin",
       "field": "price",
       "original": 4000,
-      "value": 6500
+      "value": 5000
     },
     {
       "table": "items",
@@ -5596,6 +5612,14 @@
       "field": "uses",
       "original": 101,
       "value": 42
+    },
+    {
+      "table": "items",
+      "id": 188,
+      "name": "Tabarzin",
+      "field": "weight",
+      "original": 6,
+      "value": 10
     },
     {
       "table": "items",
@@ -5691,7 +5715,7 @@
       "name": "Killer Bow",
       "field": "accuracy",
       "original": 50,
-      "value": 40
+      "value": 30
     },
     {
       "table": "items",
@@ -5699,7 +5723,7 @@
       "name": "Killer Bow",
       "field": "critical",
       "original": 30,
-      "value": 33
+      "value": 24
     },
     {
       "table": "items",
@@ -5713,7 +5737,7 @@
       "table": "items",
       "id": 198,
       "name": "Killer Bow",
-      "field": "effect2",
+      "field": "effect3",
       "original": 0,
       "value": 1
     },
@@ -5739,7 +5763,7 @@
       "name": "Killer Bow",
       "field": "might",
       "original": 5,
-      "value": 1
+      "value": 0
     },
     {
       "table": "items",
@@ -5819,7 +5843,7 @@
       "name": "Serenia Bow",
       "field": "critical",
       "original": 0,
-      "value": 33
+      "value": 24
     },
     {
       "table": "items",
@@ -5833,7 +5857,7 @@
       "table": "items",
       "id": 203,
       "name": "Serenia Bow",
-      "field": "effect2",
+      "field": "effect3",
       "original": 0,
       "value": 1
     },
@@ -5851,7 +5875,7 @@
       "name": "Serenia Bow",
       "field": "price",
       "original": 4600,
-      "value": 5700
+      "value": 6000
     },
     {
       "table": "items",
@@ -5859,7 +5883,7 @@
       "name": "Serenia Bow",
       "field": "weight",
       "original": 8,
-      "value": 3
+      "value": 6
     },
     {
       "table": "items",
@@ -5931,7 +5955,7 @@
       "name": "Swift Bow",
       "field": "might",
       "original": 1,
-      "value": 3
+      "value": 4
     },
     {
       "table": "items",
@@ -6027,7 +6051,7 @@
       "name": "Triple-Fire Bow",
       "field": "might",
       "original": 1,
-      "value": 3
+      "value": 4
     },
     {
       "table": "items",
@@ -6121,7 +6145,7 @@
       "table": "items",
       "id": 215,
       "name": "Rossweisse",
-      "field": "effect2",
+      "field": "effect3",
       "original": 0,
       "value": 1
     },
@@ -6131,7 +6155,7 @@
       "name": "Rossweisse",
       "field": "might",
       "original": 11,
-      "value": 5
+      "value": 4
     },
     {
       "table": "items",
@@ -85007,7 +85031,7 @@
     {
       "name": "data3/14/helpmsg.ar:item020",
       "originalSha256": "d280c06a49b0475158660dee9fb0429cdd8a956c74e237cbff926af25fea2f6d",
-      "glyphs": "SgA0AA=="
+      "glyphs": "MQA1AA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item021",
@@ -85197,7 +85221,7 @@
     {
       "name": "data3/14/helpmsg.ar:item091",
       "originalSha256": "e9668c270812dc39e4b0f7202d64d4b2fa37fd080d5369eb8f4407edfeb6e92d",
-      "glyphs": "OgA9AFAAAgArACIALQAAg0oANAA="
+      "glyphs": "OgA9AFAAAgArACIALQAAgzEANQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item092",
@@ -85397,7 +85421,7 @@
     {
       "name": "data3/14/helpmsg.ar:item162",
       "originalSha256": "0c73b18995ae3bd37ecdc5057f3ae650c5321e1da245b95fb7f18a18175a4610",
-      "glyphs": "SgA1AA=="
+      "glyphs": "MQA1AA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item163",
@@ -85412,12 +85436,12 @@
     {
       "name": "data3/14/helpmsg.ar:item168",
       "originalSha256": "23e9f02c6571c19109608cfed0bdf036b4c25e24d94af1214acd85dffe1fbe60",
-      "glyphs": "OgA9AFAAAgArACIALQAAg0oANAA="
+      "glyphs": "OgA9AFAAAgArACIALQAAgzEANQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item169",
       "originalSha256": "b0752460d2efe90de828b72eeb7d496c1cee6e23a48cb4e82bf3b780c824cc99",
-      "glyphs": "SgA0AA=="
+      "glyphs": "MQA1AA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item170",
@@ -85472,12 +85496,12 @@
     {
       "name": "data3/14/helpmsg.ar:item198",
       "originalSha256": "24811e977310babd9853628e5b72a875502cfde47fb102426c5f69946c2d0413",
-      "glyphs": "OgA9AFAAAgArACIALQAAgzEANQA="
+      "glyphs": "NQA3AFAAAgArACIALQAAgzEANgA="
     },
     {
       "name": "data3/14/helpmsg.ar:item203",
       "originalSha256": "c38d3f4a7c09ad51889b9150a8609e7d0721d5ffad04e9519db72d200ef2d8f2",
-      "glyphs": "OAA9AFAAAgArACIALQAAgzEANQA="
+      "glyphs": "NQA3AFAAAgArACIALQAAgzEANgA="
     },
     {
       "name": "data3/14/helpmsg.ar:item206",
@@ -85497,7 +85521,7 @@
     {
       "name": "data3/14/helpmsg.ar:item215",
       "originalSha256": "dcdf0b672aa18e5416cee0545bf8c496956461b8226216b1d388f7d0b26fcf17",
-      "glyphs": "MQA1AA=="
+      "glyphs": "MQA2AA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item221",
