@@ -241,6 +241,14 @@
       "table": "items",
       "id": 5,
       "name": "Crotalus",
+      "field": "strengthBonus",
+      "original": 0,
+      "value": -2
+    },
+    {
+      "table": "items",
+      "id": 5,
+      "name": "Crotalus",
       "field": "weight",
       "original": 5,
       "value": 15
@@ -52123,7 +52131,7 @@
       "name": "Army 211 (Story mission 5: Hold the Fort), Bowen",
       "field": "item1",
       "original": 100,
-      "value": 41
+      "value": 36
     },
     {
       "table": "armyUnits",
@@ -52139,7 +52147,7 @@
       "name": "Army 211 (Story mission 5: Hold the Fort), Bowen",
       "field": "item2",
       "original": 331,
-      "value": 334
+      "value": 360
     },
     {
       "table": "armyUnits",
@@ -52563,7 +52571,7 @@
       "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
       "field": "item1",
       "original": 117,
-      "value": 102
+      "value": 103
     },
     {
       "table": "armyUnits",
@@ -52579,7 +52587,7 @@
       "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 333
+      "value": 356
     },
     {
       "table": "armyUnits",
@@ -52627,7 +52635,7 @@
       "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
       "field": "item1",
       "original": 97,
-      "value": 102
+      "value": 104
     },
     {
       "table": "armyUnits",
@@ -52635,7 +52643,7 @@
       "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 333
+      "value": 356
     },
     {
       "table": "armyUnits",
@@ -54275,7 +54283,7 @@
       "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 334
+      "value": 356
     },
     {
       "table": "armyUnits",
@@ -54292,6 +54300,22 @@
       "field": "item3Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 222000,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 222000,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -54315,7 +54339,7 @@
       "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2Uses",
       "original": 101,
-      "value": 6
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -54355,7 +54379,7 @@
       "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
       "field": "item1",
       "original": 35,
-      "value": 42
+      "value": 43
     },
     {
       "table": "armyUnits",
@@ -54379,7 +54403,7 @@
       "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 336,
-      "value": 334
+      "value": 357
     },
     {
       "table": "armyUnits",
@@ -54435,7 +54459,7 @@
       "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
       "field": "item4Uses",
       "original": 0,
-      "value": 6
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -54451,7 +54475,7 @@
       "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
       "field": "item5Uses",
       "original": 0,
-      "value": 1
+      "value": 3
     },
     {
       "table": "armyUnits",
@@ -59387,7 +59411,7 @@
       "name": "Army 315 (Quest 17: Lumiere), Vall Pirate",
       "field": "item1",
       "original": 73,
-      "value": 44
+      "value": 36
     },
     {
       "table": "armyUnits",
@@ -60531,7 +60555,7 @@
       "name": "Army 322, Seamus\u0027s Goon",
       "field": "item2Uses",
       "original": 0,
-      "value": 101
+      "value": 42
     },
     {
       "table": "armyUnits",
@@ -84961,7 +84985,7 @@
     {
       "name": "data3/14/helpmsg.ar:item005",
       "originalSha256": "8710df47420dc6004063a682c9d6c9e34c83ce457bba15327fb2396a187f4271",
-      "glyphs": "MQA1AA=="
+      "glyphs": "MQA1AACDCwAoACwAHgBQADUAUAASAC0AKwA="
     },
     {
       "name": "data3/14/helpmsg.ar:item006",
@@ -85031,7 +85055,7 @@
     {
       "name": "data3/14/helpmsg.ar:item020",
       "originalSha256": "d280c06a49b0475158660dee9fb0429cdd8a956c74e237cbff926af25fea2f6d",
-      "glyphs": "MQA1AA=="
+      "glyphs": "MQA1AACDCwAoACwAHgBQADUAUAASAC0AKwA="
     },
     {
       "name": "data3/14/helpmsg.ar:item021",
