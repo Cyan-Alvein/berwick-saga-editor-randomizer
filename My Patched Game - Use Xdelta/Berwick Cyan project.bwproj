@@ -2539,7 +2539,7 @@
       "name": "Albatross",
       "field": "accuracy",
       "original": 60,
-      "value": 20
+      "value": 30
     },
     {
       "table": "items",
@@ -2684,6 +2684,14 @@
       "field": "price",
       "original": 1000,
       "value": 2400
+    },
+    {
+      "table": "items",
+      "id": 71,
+      "name": "Scimitar\u002B",
+      "field": "weight",
+      "original": 5,
+      "value": 9
     },
     {
       "table": "items",
@@ -2891,7 +2899,7 @@
       "name": "Colichemarde",
       "field": "accuracy",
       "original": 80,
-      "value": 70
+      "value": 60
     },
     {
       "table": "items",
@@ -3281,14 +3289,6 @@
       "table": "items",
       "id": 104,
       "name": "Doru",
-      "field": "chargeMight",
-      "original": 1,
-      "value": 2
-    },
-    {
-      "table": "items",
-      "id": 104,
-      "name": "Doru",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -3297,17 +3297,9 @@
       "table": "items",
       "id": 104,
       "name": "Doru",
-      "field": "might",
-      "original": 20,
-      "value": 12
-    },
-    {
-      "table": "items",
-      "id": 104,
-      "name": "Doru",
       "field": "weight",
       "original": 12,
-      "value": 11
+      "value": 13
     },
     {
       "table": "items",
@@ -3833,14 +3825,6 @@
       "table": "items",
       "id": 119,
       "name": "Partisan",
-      "field": "chargeMight",
-      "original": 1,
-      "value": 2
-    },
-    {
-      "table": "items",
-      "id": 119,
-      "name": "Partisan",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -3849,9 +3833,17 @@
       "table": "items",
       "id": 119,
       "name": "Partisan",
-      "field": "might",
-      "original": 24,
-      "value": 16
+      "field": "effectAmount",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 119,
+      "name": "Partisan",
+      "field": "effectKind",
+      "original": 121,
+      "value": 0
     },
     {
       "table": "items",
@@ -3859,7 +3851,7 @@
       "name": "Partisan",
       "field": "weight",
       "original": 14,
-      "value": 13
+      "value": 15
     },
     {
       "table": "items",
@@ -5979,7 +5971,7 @@
       "name": "Swift Bow",
       "field": "weight",
       "original": 6,
-      "value": 3
+      "value": 8
     },
     {
       "table": "items",
@@ -6075,7 +6067,7 @@
       "name": "Triple-Fire Bow",
       "field": "weight",
       "original": 7,
-      "value": 3
+      "value": 10
     },
     {
       "table": "items",
@@ -6187,7 +6179,7 @@
       "name": "Rossweisse",
       "field": "weight",
       "original": 8,
-      "value": 3
+      "value": 6
     },
     {
       "table": "items",
