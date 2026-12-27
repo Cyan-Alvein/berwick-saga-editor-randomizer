@@ -70753,6 +70753,14 @@
       "table": "classes",
       "id": 82,
       "name": "Ranger",
+      "field": "skill15",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
       "field": "skill21",
       "original": 0,
       "value": 1
