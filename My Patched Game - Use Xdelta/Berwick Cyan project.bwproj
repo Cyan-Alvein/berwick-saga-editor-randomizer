@@ -163,7 +163,7 @@
       "name": "Kris",
       "field": "weight",
       "original": 7,
-      "value": 15
+      "value": 16
     },
     {
       "table": "items",
@@ -225,6 +225,22 @@
       "table": "items",
       "id": 5,
       "name": "Crotalus",
+      "field": "effectAmount",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 5,
+      "name": "Crotalus",
+      "field": "effectKind",
+      "original": 0,
+      "value": 112
+    },
+    {
+      "table": "items",
+      "id": 5,
+      "name": "Crotalus",
       "field": "might",
       "original": 6,
       "value": 0
@@ -235,7 +251,7 @@
       "name": "Crotalus",
       "field": "price",
       "original": 6000,
-      "value": 4000
+      "value": 5000
     },
     {
       "table": "items",
@@ -251,23 +267,7 @@
       "name": "Crotalus",
       "field": "weight",
       "original": 5,
-      "value": 15
-    },
-    {
-      "table": "items",
-      "id": 6,
-      "name": "Tempest Knife",
-      "field": "accuracy",
-      "original": 50,
-      "value": 60
-    },
-    {
-      "table": "items",
-      "id": 6,
-      "name": "Tempest Knife",
-      "field": "durability",
-      "original": 3,
-      "value": 2
+      "value": 16
     },
     {
       "table": "items",
@@ -299,7 +299,7 @@
       "name": "Tempest Knife",
       "field": "price",
       "original": 8000,
-      "value": 5000
+      "value": 4000
     },
     {
       "table": "items",
@@ -315,7 +315,7 @@
       "name": "Tempest Knife",
       "field": "weight",
       "original": 3,
-      "value": 15
+      "value": 17
     },
     {
       "table": "items",
@@ -491,7 +491,7 @@
       "name": "Shieldknife",
       "field": "price",
       "original": 3000,
-      "value": 5000
+      "value": 6000
     },
     {
       "table": "items",
@@ -499,7 +499,7 @@
       "name": "Shieldknife",
       "field": "weight",
       "original": 8,
-      "value": 16
+      "value": 17
     },
     {
       "table": "items",
@@ -571,7 +571,7 @@
       "name": "Main Gauche",
       "field": "defenseBonus",
       "original": 6,
-      "value": 0
+      "value": 14
     },
     {
       "table": "items",
@@ -617,17 +617,9 @@
       "table": "items",
       "id": 12,
       "name": "Main Gauche",
-      "field": "might",
-      "original": 0,
-      "value": 7
-    },
-    {
-      "table": "items",
-      "id": 12,
-      "name": "Main Gauche",
       "field": "price",
       "original": 2800,
-      "value": 4000
+      "value": 5000
     },
     {
       "table": "items",
@@ -635,7 +627,7 @@
       "name": "Main Gauche",
       "field": "weight",
       "original": 7,
-      "value": 15
+      "value": 16
     },
     {
       "table": "items",
@@ -643,15 +635,7 @@
       "name": "Swordbreaker",
       "field": "accuracy",
       "original": 20,
-      "value": 60
-    },
-    {
-      "table": "items",
-      "id": 13,
-      "name": "Swordbreaker",
-      "field": "durability",
-      "original": 3,
-      "value": 4
+      "value": 50
     },
     {
       "table": "items",
@@ -715,7 +699,7 @@
       "name": "Swordbreaker",
       "field": "price",
       "original": 2800,
-      "value": 3630
+      "value": 2630
     },
     {
       "table": "items",
@@ -723,7 +707,7 @@
       "name": "Swordbreaker",
       "field": "weight",
       "original": 8,
-      "value": 12
+      "value": 14
     },
     {
       "table": "items",
@@ -785,14 +769,6 @@
       "table": "items",
       "id": 15,
       "name": "Throwing Knife",
-      "field": "accuracy",
-      "original": 50,
-      "value": 60
-    },
-    {
-      "table": "items",
-      "id": 15,
-      "name": "Throwing Knife",
       "field": "critical",
       "original": 0,
       "value": 70
@@ -827,7 +803,7 @@
       "name": "Throwing Knife",
       "field": "price",
       "original": 2800,
-      "value": 4000
+      "value": 3000
     },
     {
       "table": "items",
@@ -835,7 +811,7 @@
       "name": "Throwing Knife",
       "field": "weight",
       "original": 5,
-      "value": 14
+      "value": 16
     },
     {
       "table": "items",
@@ -1137,17 +1113,25 @@
       "table": "items",
       "id": 20,
       "name": "Carnwenhau",
-      "field": "might",
-      "original": 6,
-      "value": 0
+      "field": "effectAmount",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "items",
       "id": 20,
       "name": "Carnwenhau",
-      "field": "price",
-      "original": 5000,
-      "value": 4000
+      "field": "effectKind",
+      "original": 0,
+      "value": 112
+    },
+    {
+      "table": "items",
+      "id": 20,
+      "name": "Carnwenhau",
+      "field": "might",
+      "original": 6,
+      "value": 0
     },
     {
       "table": "items",
@@ -1163,7 +1147,7 @@
       "name": "Carnwenhau",
       "field": "weight",
       "original": 4,
-      "value": 15
+      "value": 16
     },
     {
       "table": "items",
@@ -1291,7 +1275,7 @@
       "name": "Assassin\u0027s Knife",
       "field": "price",
       "original": 2000,
-      "value": 4000
+      "value": 5000
     },
     {
       "table": "items",
@@ -1299,7 +1283,7 @@
       "name": "Assassin\u0027s Knife",
       "field": "weight",
       "original": 8,
-      "value": 15
+      "value": 16
     },
     {
       "table": "items",
@@ -1363,7 +1347,7 @@
       "name": "Knight Sword",
       "field": "price",
       "original": 2600,
-      "value": 4000
+      "value": 3400
     },
     {
       "table": "items",
@@ -1457,33 +1441,9 @@
       "table": "items",
       "id": 39,
       "name": "Lady Sword",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
-    },
-    {
-      "table": "items",
-      "id": 39,
-      "name": "Lady Sword",
       "field": "effect47",
       "original": 0,
       "value": 1
-    },
-    {
-      "table": "items",
-      "id": 39,
-      "name": "Lady Sword",
-      "field": "price",
-      "original": 2800,
-      "value": 3800
-    },
-    {
-      "table": "items",
-      "id": 39,
-      "name": "Lady Sword",
-      "field": "weight",
-      "original": 5,
-      "value": 3
     },
     {
       "table": "items",
@@ -1521,14 +1481,6 @@
       "table": "items",
       "id": 41,
       "name": "Mithril Sword",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
-    },
-    {
-      "table": "items",
-      "id": 41,
-      "name": "Mithril Sword",
       "field": "durability",
       "original": 2,
       "value": 3
@@ -1553,9 +1505,9 @@
       "table": "items",
       "id": 41,
       "name": "Mithril Sword",
-      "field": "price",
-      "original": 3000,
-      "value": 4000
+      "field": "weight",
+      "original": 5,
+      "value": 7
     },
     {
       "table": "items",
@@ -1745,6 +1697,14 @@
       "table": "items",
       "id": 46,
       "name": "Cutlass",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 46,
+      "name": "Cutlass",
       "field": "effect47",
       "original": 0,
       "value": 1
@@ -1771,7 +1731,7 @@
       "name": "Cutlass",
       "field": "weight",
       "original": 4,
-      "value": 7
+      "value": 8
     },
     {
       "table": "items",
@@ -1825,14 +1785,6 @@
       "table": "items",
       "id": 49,
       "name": "Holy Sword",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
-    },
-    {
-      "table": "items",
-      "id": 49,
-      "name": "Holy Sword",
       "field": "darkResist",
       "original": 5,
       "value": 10
@@ -1867,7 +1819,7 @@
       "name": "Holy Sword",
       "field": "price",
       "original": 4500,
-      "value": 6000
+      "value": 4000
     },
     {
       "table": "items",
@@ -1875,7 +1827,7 @@
       "name": "Holy Sword",
       "field": "weight",
       "original": 3,
-      "value": 9
+      "value": 11
     },
     {
       "table": "items",
@@ -1947,7 +1899,7 @@
       "name": "Zweihander",
       "field": "durability",
       "original": 1,
-      "value": 2
+      "value": 3
     },
     {
       "table": "items",
@@ -1987,7 +1939,7 @@
       "name": "Zweihander",
       "field": "price",
       "original": 5000,
-      "value": 7000
+      "value": 6000
     },
     {
       "table": "items",
@@ -1995,7 +1947,7 @@
       "name": "Zweihander",
       "field": "weight",
       "original": 13,
-      "value": 9
+      "value": 10
     },
     {
       "table": "items",
@@ -2083,7 +2035,7 @@
       "name": "Brymranger",
       "field": "durability",
       "original": 0,
-      "value": 2
+      "value": 3
     },
     {
       "table": "items",
@@ -2105,9 +2057,17 @@
       "table": "items",
       "id": 55,
       "name": "Brymranger",
+      "field": "price",
+      "original": 7000,
+      "value": 6000
+    },
+    {
+      "table": "items",
+      "id": 55,
+      "name": "Brymranger",
       "field": "weight",
       "original": 13,
-      "value": 11
+      "value": 12
     },
     {
       "table": "items",
@@ -2115,15 +2075,7 @@
       "name": "Vajra",
       "field": "critical",
       "original": 3,
-      "value": 0
-    },
-    {
-      "table": "items",
-      "id": 56,
-      "name": "Vajra",
-      "field": "might",
-      "original": 8,
-      "value": 5
+      "value": 2
     },
     {
       "table": "items",
@@ -2153,17 +2105,9 @@
       "table": "items",
       "id": 57,
       "name": "Gram",
-      "field": "price",
-      "original": 5000,
-      "value": 6000
-    },
-    {
-      "table": "items",
-      "id": 57,
-      "name": "Gram",
       "field": "weight",
       "original": 4,
-      "value": 9
+      "value": 10
     },
     {
       "table": "items",
@@ -2179,7 +2123,7 @@
       "name": "Vritra",
       "field": "critical",
       "original": 18,
-      "value": 0
+      "value": 2
     },
     {
       "table": "items",
@@ -2211,7 +2155,7 @@
       "name": "Vritra",
       "field": "might",
       "original": 16,
-      "value": 5
+      "value": 8
     },
     {
       "table": "items",
@@ -2233,9 +2177,17 @@
       "table": "items",
       "id": 59,
       "name": "Balmung",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 59,
+      "name": "Balmung",
       "field": "durability",
       "original": 1,
-      "value": 2
+      "value": 3
     },
     {
       "table": "items",
@@ -2259,15 +2211,15 @@
       "name": "Balmung",
       "field": "price",
       "original": 9000,
-      "value": 7000
+      "value": 6000
     },
     {
       "table": "items",
-      "id": 59,
-      "name": "Balmung",
-      "field": "weight",
-      "original": 10,
-      "value": 9
+      "id": 61,
+      "name": "Raze \u00C9toile",
+      "field": "durability",
+      "original": 2,
+      "value": 3
     },
     {
       "table": "items",
@@ -2283,7 +2235,23 @@
       "name": "Raze \u00C9toile",
       "field": "might",
       "original": 7,
-      "value": 9
+      "value": 13
+    },
+    {
+      "table": "items",
+      "id": 61,
+      "name": "Raze \u00C9toile",
+      "field": "price",
+      "original": 4000,
+      "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 61,
+      "name": "Raze \u00C9toile",
+      "field": "weight",
+      "original": 5,
+      "value": 10
     },
     {
       "table": "items",
@@ -2300,14 +2268,6 @@
       "field": "darkResist",
       "original": 5,
       "value": 15
-    },
-    {
-      "table": "items",
-      "id": 62,
-      "name": "Nothung",
-      "field": "durability",
-      "original": 3,
-      "value": 2
     },
     {
       "table": "items",
@@ -2425,17 +2385,9 @@
       "table": "items",
       "id": 66,
       "name": "Cutlass\u002B",
-      "field": "price",
-      "original": 5000,
-      "value": 6000
-    },
-    {
-      "table": "items",
-      "id": 66,
-      "name": "Cutlass\u002B",
       "field": "weight",
       "original": 5,
-      "value": 9
+      "value": 10
     },
     {
       "table": "items",
@@ -2657,9 +2609,25 @@
       "table": "items",
       "id": 72,
       "name": "Saber",
+      "field": "durability",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 72,
+      "name": "Saber",
       "field": "effect47",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 72,
+      "name": "Saber",
+      "field": "price",
+      "original": 2600,
+      "value": 2000
     },
     {
       "table": "items",
@@ -2753,6 +2721,22 @@
       "table": "items",
       "id": 75,
       "name": "Balmung (2)",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 75,
+      "name": "Balmung (2)",
+      "field": "durability",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 75,
+      "name": "Balmung (2)",
       "field": "effectAmount",
       "original": 0,
       "value": 10
@@ -2771,15 +2755,23 @@
       "name": "Balmung (2)",
       "field": "price",
       "original": 9000,
-      "value": 7000
+      "value": 6000
     },
     {
       "table": "items",
-      "id": 75,
-      "name": "Balmung (2)",
-      "field": "weight",
-      "original": 10,
-      "value": 9
+      "id": 76,
+      "name": "Balmung (3)",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 76,
+      "name": "Balmung (3)",
+      "field": "durability",
+      "original": 2,
+      "value": 3
     },
     {
       "table": "items",
@@ -2787,15 +2779,7 @@
       "name": "Balmung (3)",
       "field": "price",
       "original": 9000,
-      "value": 7000
-    },
-    {
-      "table": "items",
-      "id": 76,
-      "name": "Balmung (3)",
-      "field": "weight",
-      "original": 10,
-      "value": 9
+      "value": 6000
     },
     {
       "table": "items",
@@ -2819,7 +2803,7 @@
       "name": "Infernal Edge",
       "field": "price",
       "original": 4500,
-      "value": 6000
+      "value": 5000
     },
     {
       "table": "items",
@@ -2827,7 +2811,7 @@
       "name": "Infernal Edge",
       "field": "weight",
       "original": 3,
-      "value": 9
+      "value": 11
     },
     {
       "table": "items",
@@ -2859,7 +2843,7 @@
       "name": "Colichemarde",
       "field": "weight",
       "original": 5,
-      "value": 9
+      "value": 10
     },
     {
       "table": "items",
@@ -2923,7 +2907,7 @@
       "name": "Grimhild",
       "field": "weight",
       "original": 8,
-      "value": 9
+      "value": 10
     },
     {
       "table": "items",
@@ -2947,7 +2931,7 @@
       "name": "Harperia",
       "field": "weight",
       "original": 5,
-      "value": 9
+      "value": 10
     },
     {
       "table": "items",
@@ -2956,6 +2940,14 @@
       "field": "accuracy",
       "original": 60,
       "value": 80
+    },
+    {
+      "table": "items",
+      "id": 93,
+      "name": "Adrasteia",
+      "field": "durability",
+      "original": 2,
+      "value": 3
     },
     {
       "table": "items",
@@ -2977,17 +2969,9 @@
       "table": "items",
       "id": 93,
       "name": "Adrasteia",
-      "field": "price",
-      "original": 5000,
-      "value": 6000
-    },
-    {
-      "table": "items",
-      "id": 93,
-      "name": "Adrasteia",
       "field": "weight",
       "original": 11,
-      "value": 9
+      "value": 10
     },
     {
       "table": "items",
@@ -3177,17 +3161,9 @@
       "table": "items",
       "id": 103,
       "name": "Mithril Spear",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
-    },
-    {
-      "table": "items",
-      "id": 103,
-      "name": "Mithril Spear",
       "field": "durability",
       "original": 3,
-      "value": 2
+      "value": 4
     },
     {
       "table": "items",
@@ -3209,17 +3185,9 @@
       "table": "items",
       "id": 103,
       "name": "Mithril Spear",
-      "field": "price",
-      "original": 3000,
-      "value": 5000
-    },
-    {
-      "table": "items",
-      "id": 103,
-      "name": "Mithril Spear",
       "field": "weight",
       "original": 6,
-      "value": 7
+      "value": 9
     },
     {
       "table": "items",
@@ -3339,7 +3307,7 @@
       "name": "Fauchard",
       "field": "weight",
       "original": 6,
-      "value": 11
+      "value": 12
     },
     {
       "table": "items",
@@ -3467,7 +3435,7 @@
       "name": "Wind Spear",
       "field": "accuracy",
       "original": 60,
-      "value": 80
+      "value": 70
     },
     {
       "table": "items",
@@ -3475,7 +3443,7 @@
       "name": "Wind Spear",
       "field": "durability",
       "original": 5,
-      "value": 3
+      "value": 4
     },
     {
       "table": "items",
@@ -3507,7 +3475,7 @@
       "name": "Wind Spear",
       "field": "price",
       "original": 2600,
-      "value": 6000
+      "value": 5000
     },
     {
       "table": "items",
@@ -3515,7 +3483,7 @@
       "name": "Wind Spear",
       "field": "weight",
       "original": 6,
-      "value": 11
+      "value": 13
     },
     {
       "table": "items",
@@ -3595,7 +3563,7 @@
       "name": "Swift Spear",
       "field": "weight",
       "original": 14,
-      "value": 11
+      "value": 12
     },
     {
       "table": "items",
@@ -3603,14 +3571,6 @@
       "name": "Pike",
       "field": "chargeMight",
       "original": 2,
-      "value": 3
-    },
-    {
-      "table": "items",
-      "id": 115,
-      "name": "Pike",
-      "field": "durability",
-      "original": 4,
       "value": 3
     },
     {
@@ -3649,22 +3609,6 @@
       "table": "items",
       "id": 116,
       "name": "Euthyphro",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
-    },
-    {
-      "table": "items",
-      "id": 116,
-      "name": "Euthyphro",
-      "field": "durability",
-      "original": 4,
-      "value": 3
-    },
-    {
-      "table": "items",
-      "id": 116,
-      "name": "Euthyphro",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -3691,7 +3635,7 @@
       "name": "Euthyphro",
       "field": "price",
       "original": 4000,
-      "value": 6000
+      "value": 5000
     },
     {
       "table": "items",
@@ -3699,7 +3643,7 @@
       "name": "Euthyphro",
       "field": "weight",
       "original": 4,
-      "value": 11
+      "value": 13
     },
     {
       "table": "items",
@@ -4187,7 +4131,7 @@
       "name": "Angon",
       "field": "accuracy",
       "original": 60,
-      "value": 80
+      "value": 70
     },
     {
       "table": "items",
@@ -4227,7 +4171,7 @@
       "name": "Angon",
       "field": "price",
       "original": 3000,
-      "value": 5000
+      "value": 4000
     },
     {
       "table": "items",
@@ -4235,7 +4179,7 @@
       "name": "Angon",
       "field": "weight",
       "original": 12,
-      "value": 11
+      "value": 13
     },
     {
       "table": "items",
@@ -4307,7 +4251,7 @@
       "name": "Brionac",
       "field": "weight",
       "original": 9,
-      "value": 11
+      "value": 12
     },
     {
       "table": "items",
@@ -4395,7 +4339,7 @@
       "name": "Tomahawk",
       "field": "accuracy",
       "original": 60,
-      "value": 80
+      "value": 70
     },
     {
       "table": "items",
@@ -4419,7 +4363,7 @@
       "name": "Tomahawk",
       "field": "price",
       "original": 2500,
-      "value": 3450
+      "value": 2450
     },
     {
       "table": "items",
@@ -4427,7 +4371,7 @@
       "name": "Tomahawk",
       "field": "weight",
       "original": 9,
-      "value": 7
+      "value": 8
     },
     {
       "table": "items",
@@ -4691,7 +4635,15 @@
       "name": "Mithril Axe",
       "field": "accuracy",
       "original": 60,
-      "value": 80
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 157,
+      "name": "Mithril Axe",
+      "field": "durability",
+      "original": 3,
+      "value": 4
     },
     {
       "table": "items",
@@ -4707,7 +4659,15 @@
       "name": "Mithril Axe",
       "field": "price",
       "original": 1750,
-      "value": 4000
+      "value": 3000
+    },
+    {
+      "table": "items",
+      "id": 157,
+      "name": "Mithril Axe",
+      "field": "weight",
+      "original": 6,
+      "value": 7
     },
     {
       "table": "items",
@@ -4891,7 +4851,7 @@
       "name": "K\u00F6nigswolf",
       "field": "weight",
       "original": 5,
-      "value": 10
+      "value": 11
     },
     {
       "table": "items",
@@ -4955,7 +4915,7 @@
       "name": "Shieldaxe",
       "field": "weight",
       "original": 14,
-      "value": 10
+      "value": 11
     },
     {
       "table": "items",
@@ -4979,7 +4939,7 @@
       "name": "Gigas Axe",
       "field": "price",
       "original": 4000,
-      "value": 7000
+      "value": 5000
     },
     {
       "table": "items",
@@ -4987,7 +4947,7 @@
       "name": "Gigas Axe",
       "field": "weight",
       "original": 14,
-      "value": 15
+      "value": 11
     },
     {
       "table": "items",
@@ -5179,7 +5139,7 @@
       "name": "Bhuj",
       "field": "weight",
       "original": 14,
-      "value": 10
+      "value": 11
     },
     {
       "table": "items",
@@ -5499,7 +5459,7 @@
       "name": "Tabarzin",
       "field": "weight",
       "original": 6,
-      "value": 10
+      "value": 11
     },
     {
       "table": "items",
@@ -5507,15 +5467,7 @@
       "name": "Mj\u00F6llnir",
       "field": "accuracy",
       "original": 60,
-      "value": 80
-    },
-    {
-      "table": "items",
-      "id": 189,
-      "name": "Mj\u00F6llnir",
-      "field": "durability",
-      "original": 4,
-      "value": 3
+      "value": 70
     },
     {
       "table": "items",
@@ -5537,9 +5489,17 @@
       "table": "items",
       "id": 189,
       "name": "Mj\u00F6llnir",
+      "field": "price",
+      "original": 5000,
+      "value": 4000
+    },
+    {
+      "table": "items",
+      "id": 189,
+      "name": "Mj\u00F6llnir",
       "field": "weight",
       "original": 4,
-      "value": 10
+      "value": 13
     },
     {
       "table": "items",
@@ -5555,15 +5515,15 @@
       "name": "Gullveig",
       "field": "accuracy",
       "original": 50,
-      "value": 80
+      "value": 70
     },
     {
       "table": "items",
       "id": 191,
       "name": "Gullveig",
-      "field": "price",
-      "original": 4000,
-      "value": 5000
+      "field": "durability",
+      "original": 3,
+      "value": 4
     },
     {
       "table": "items",
@@ -5571,7 +5531,7 @@
       "name": "Gullveig",
       "field": "weight",
       "original": 8,
-      "value": 11
+      "value": 13
     },
     {
       "table": "items",
@@ -5580,6 +5540,22 @@
       "field": "durability",
       "original": 6,
       "value": 3
+    },
+    {
+      "table": "items",
+      "id": 197,
+      "name": "Strongbow",
+      "field": "durability",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 197,
+      "name": "Strongbow",
+      "field": "price",
+      "original": 3000,
+      "value": 2200
     },
     {
       "table": "items",
@@ -5673,6 +5649,14 @@
       "table": "items",
       "id": 200,
       "name": "Pascanion",
+      "field": "durability",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 200,
+      "name": "Pascanion",
       "field": "level",
       "original": 20,
       "value": 1
@@ -5699,7 +5683,7 @@
       "name": "Pascanion",
       "field": "weight",
       "original": 11,
-      "value": 8
+      "value": 9
     },
     {
       "table": "items",
@@ -5887,14 +5871,6 @@
     },
     {
       "table": "items",
-      "id": 207,
-      "name": "Apollyon",
-      "field": "weight",
-      "original": 5,
-      "value": 4
-    },
-    {
-      "table": "items",
       "id": 208,
       "name": "Triple-Fire Bow",
       "field": "accuracy",
@@ -5953,6 +5929,14 @@
       "table": "items",
       "id": 209,
       "name": "Pascanion (2)",
+      "field": "durability",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 209,
+      "name": "Pascanion (2)",
       "field": "level",
       "original": 1,
       "value": 20
@@ -5979,7 +5963,7 @@
       "name": "Pascanion (2)",
       "field": "weight",
       "original": 11,
-      "value": 8
+      "value": 9
     },
     {
       "table": "items",
@@ -5993,9 +5977,17 @@
       "table": "items",
       "id": 214,
       "name": "Apeiron",
+      "field": "durability",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 214,
+      "name": "Apeiron",
       "field": "weight",
       "original": 8,
-      "value": 6
+      "value": 7
     },
     {
       "table": "items",
@@ -6051,7 +6043,7 @@
       "name": "Rossweisse",
       "field": "weight",
       "original": 8,
-      "value": 6
+      "value": 7
     },
     {
       "table": "items",
@@ -6379,7 +6371,7 @@
       "name": "Rapid Crossbow",
       "field": "weight",
       "original": 11,
-      "value": 12
+      "value": 13
     },
     {
       "table": "items",
@@ -6649,6 +6641,14 @@
       "table": "items",
       "id": 229,
       "name": "Hawkeye",
+      "field": "durability",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 229,
+      "name": "Hawkeye",
       "field": "might",
       "original": 33,
       "value": 23
@@ -6663,22 +6663,6 @@
     },
     {
       "table": "items",
-      "id": 229,
-      "name": "Hawkeye",
-      "field": "price",
-      "original": 5000,
-      "value": 7000
-    },
-    {
-      "table": "items",
-      "id": 229,
-      "name": "Hawkeye",
-      "field": "weight",
-      "original": 13,
-      "value": 12
-    },
-    {
-      "table": "items",
       "id": 239,
       "name": "Ollerus",
       "field": "accuracy",
@@ -6689,25 +6673,17 @@
       "table": "items",
       "id": 239,
       "name": "Ollerus",
+      "field": "durability",
+      "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 239,
+      "name": "Ollerus",
       "field": "minRange",
       "original": 1,
       "value": 0
-    },
-    {
-      "table": "items",
-      "id": 239,
-      "name": "Ollerus",
-      "field": "price",
-      "original": 5000,
-      "value": 6000
-    },
-    {
-      "table": "items",
-      "id": 239,
-      "name": "Ollerus",
-      "field": "weight",
-      "original": 13,
-      "value": 12
     },
     {
       "table": "items",
@@ -7083,7 +7059,7 @@
       "name": "Pallas Leia",
       "field": "agilityBonus",
       "original": 2,
-      "value": 4
+      "value": 3
     },
     {
       "table": "items",
@@ -7363,7 +7339,7 @@
       "name": "Pallas Serenia",
       "field": "agilityBonus",
       "original": 2,
-      "value": 4
+      "value": 3
     },
     {
       "table": "items",
@@ -7555,7 +7531,7 @@
       "name": "Pallas Riana",
       "field": "agilityBonus",
       "original": 2,
-      "value": 4
+      "value": 3
     },
     {
       "table": "items",
@@ -7787,7 +7763,7 @@
       "name": "Tumahann",
       "field": "agilityBonus",
       "original": 2,
-      "value": 4
+      "value": 3
     },
     {
       "table": "items",
@@ -8219,7 +8195,7 @@
       "name": "Starlight",
       "field": "agilityBonus",
       "original": 2,
-      "value": 4
+      "value": 3
     },
     {
       "table": "items",
@@ -84687,7 +84663,7 @@
     {
       "name": "data3/14/helpmsg.ar:item003",
       "originalSha256": "f25a368cf17a5a2d488e9f2d30ee35dc15257f9f04f3310ce522fc9f1c4fd4a1",
-      "glyphs": "NAA6AFAADAAaACAAPgBQADoAPQBQAAIAKwAiAC0AAIM0AD0ATQBQAA8AGgArACsAMgA="
+      "glyphs": "NAA3AFAADAAaACAAPgBQADoAPQBQAAIAKwAiAC0AAIM0AD0ATQBQAA8AGgArACsAMgA="
     },
     {
       "name": "data3/14/helpmsg.ar:item004",
@@ -84697,7 +84673,7 @@
     {
       "name": "data3/14/helpmsg.ar:item005",
       "originalSha256": "8710df47420dc6004063a682c9d6c9e34c83ce457bba15327fb2396a187f4271",
-      "glyphs": "MQA1AACDCwAoACwAHgBQADUAUAASAC0AKwA="
+      "glyphs": "MQA1AD4AUAA0AD0ATQBQAA8AGgArACsAMgAAgwsAKAAsAB4AUAA1AFAAEgAtACsA"
     },
     {
       "name": "data3/14/helpmsg.ar:item006",
@@ -84732,7 +84708,7 @@
     {
       "name": "data3/14/helpmsg.ar:item012",
       "originalSha256": "66caba8dc6b3a946af311872ed969d6706aaf2b74218a12cf1b0824472b71b3a",
-      "glyphs": "SgA0AD0ATQBQAA8AGgArACsAMgA\u002BAFAAAIMCACsAIgAtAFAAOgA9AA=="
+      "glyphs": "SgA0AD0ATQBQAA8AGgArACsAMgA\u002BAFAANAA3AFAAAwAeAB8AAIMCACsAIgAtAFAAOgA9AA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item014",
@@ -84767,7 +84743,7 @@
     {
       "name": "data3/14/helpmsg.ar:item020",
       "originalSha256": "d280c06a49b0475158660dee9fb0429cdd8a956c74e237cbff926af25fea2f6d",
-      "glyphs": "MQA1AACDCwAoACwAHgBQADUAUAASAC0AKwA="
+      "glyphs": "MQA1AD4AUAA0AD0ATQBQAA8AGgArACsAMgAAgwsAKAAsAB4AUAA1AFAAEgAtACsA"
     },
     {
       "name": "data3/14/helpmsg.ar:item021",
@@ -84777,7 +84753,7 @@
     {
       "name": "data3/14/helpmsg.ar:item022",
       "originalSha256": "303d36cd5e52c28458ed64c6466ea1806e23efde4f0e7b19da562e4ce22b8de2",
-      "glyphs": "OgA9AFAAAgArACIALQAAg0oANAA9AE0AUAAPABoAKwArADIA"
+      "glyphs": "OgA9AFAAAgArACIALQAAgzQAPQBNAFAADwAaACsAKwAyAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item034",
@@ -85332,7 +85308,7 @@
     {
       "name": "data3/14/helpmsg.ar:item256",
       "originalSha256": "3b9fce9efad180af1fad9c7573d4ed6d2ace4657b68dc80eff59682d332bdc3d",
-      "glyphs": "SgA3AFAAEgApAB0AAIMRAB4ALAAtACgAKwAeAA=="
+      "glyphs": "SgA2AFAAEgApAB0AAIMRAB4ALAAtACgAKwAeAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item257",
@@ -85362,7 +85338,7 @@
     {
       "name": "data3/14/helpmsg.ar:item264",
       "originalSha256": "3b9fce9efad180af1fad9c7573d4ed6d2ace4657b68dc80eff59682d332bdc3d",
-      "glyphs": "SgA3AFAAEgApAB0AAIMRAB4ALAAtACgAKwAeAA=="
+      "glyphs": "SgA2AFAAEgApAB0AAIMRAB4ALAAtACgAKwAeAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item266",
@@ -85387,7 +85363,7 @@
     {
       "name": "data3/14/helpmsg.ar:item271",
       "originalSha256": "497f6f8c4a2a34cd62e0f928bc352cdf7c9c0d8707376cf4a5b4eaecbd9b5bce",
-      "glyphs": "MQA3AD4AUABKADcAUAASACkAHQAAgxEAHgAsAC0AKAArAB4A"
+      "glyphs": "MQA3AD4AUABKADYAUAASACkAHQAAgxEAHgAsAC0AKAArAB4A"
     },
     {
       "name": "data3/14/helpmsg.ar:item272",
@@ -85512,7 +85488,7 @@
     {
       "name": "data3/14/helpmsg.ar:item310",
       "originalSha256": "3b9fce9efad180af1fad9c7573d4ed6d2ace4657b68dc80eff59682d332bdc3d",
-      "glyphs": "SgA3AFAAEgApAB0AAIMRAB4ALAAtACgAKwAeAA=="
+      "glyphs": "SgA2AFAAEgApAB0AAIMRAB4ALAAtACgAKwAeAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item319",
