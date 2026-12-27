@@ -297,14 +297,6 @@
       "table": "items",
       "id": 6,
       "name": "Tempest Knife",
-      "field": "fireResist",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 6,
-      "name": "Tempest Knife",
       "field": "price",
       "original": 8000,
       "value": 5000
@@ -929,14 +921,6 @@
       "table": "items",
       "id": 17,
       "name": "Air Knife",
-      "field": "fireResist",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 17,
-      "name": "Air Knife",
       "field": "level",
       "original": 4,
       "value": 8
@@ -1425,14 +1409,6 @@
       "table": "items",
       "id": 38,
       "name": "Holy Mace",
-      "field": "darkResist",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 38,
-      "name": "Holy Mace",
       "field": "durability",
       "original": 4,
       "value": 3
@@ -1713,14 +1689,6 @@
       "table": "items",
       "id": 44,
       "name": "Flame Sword",
-      "field": "thunderResist",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 44,
-      "name": "Flame Sword",
       "field": "weight",
       "original": 4,
       "value": 11
@@ -1772,14 +1740,6 @@
       "field": "weight",
       "original": 4,
       "value": 9
-    },
-    {
-      "table": "items",
-      "id": 45,
-      "name": "Levin Sword",
-      "field": "windResist",
-      "original": 0,
-      "value": 10
     },
     {
       "table": "items",
@@ -2729,14 +2689,6 @@
       "table": "items",
       "id": 73,
       "name": "Wind Edge",
-      "field": "fireResist",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 73,
-      "name": "Wind Edge",
       "field": "might",
       "original": 1,
       "value": 0
@@ -2764,14 +2716,6 @@
       "field": "effectAmount",
       "original": 20,
       "value": 21
-    },
-    {
-      "table": "items",
-      "id": 74,
-      "name": "Dark Mace",
-      "field": "holyResist",
-      "original": 0,
-      "value": 10
     },
     {
       "table": "items",
@@ -2876,14 +2820,6 @@
       "field": "price",
       "original": 4500,
       "value": 6000
-    },
-    {
-      "table": "items",
-      "id": 89,
-      "name": "Infernal Edge",
-      "field": "thunderResist",
-      "original": 0,
-      "value": 10
     },
     {
       "table": "items",
@@ -3561,14 +3497,6 @@
       "table": "items",
       "id": 113,
       "name": "Wind Spear",
-      "field": "fireResist",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 113,
-      "name": "Wind Spear",
       "field": "level",
       "original": 12,
       "value": 20
@@ -3772,14 +3700,6 @@
       "field": "weight",
       "original": 4,
       "value": 11
-    },
-    {
-      "table": "items",
-      "id": 116,
-      "name": "Euthyphro",
-      "field": "windResist",
-      "original": 0,
-      "value": 10
     },
     {
       "table": "items",
@@ -4004,14 +3924,6 @@
       "field": "level",
       "original": 4,
       "value": 8
-    },
-    {
-      "table": "items",
-      "id": 122,
-      "name": "Firebrand",
-      "field": "thunderResist",
-      "original": 0,
-      "value": 10
     },
     {
       "table": "items",
@@ -5345,14 +5257,6 @@
       "table": "items",
       "id": 172,
       "name": "Dark Axe",
-      "field": "holyResist",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 172,
-      "name": "Dark Axe",
       "field": "level",
       "original": 4,
       "value": 8
@@ -5425,14 +5329,6 @@
       "table": "items",
       "id": 173,
       "name": "Volcano Axe",
-      "field": "thunderResist",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 173,
-      "name": "Volcano Axe",
       "field": "weight",
       "original": 4,
       "value": 8
@@ -5460,14 +5356,6 @@
       "field": "effectAmount",
       "original": 15,
       "value": 14
-    },
-    {
-      "table": "items",
-      "id": 174,
-      "name": "Glacier Axe",
-      "field": "fireResist",
-      "original": 0,
-      "value": 10
     },
     {
       "table": "items",
@@ -5540,14 +5428,6 @@
       "field": "weight",
       "original": 4,
       "value": 8
-    },
-    {
-      "table": "items",
-      "id": 175,
-      "name": "Nimbus Axe",
-      "field": "windResist",
-      "original": 0,
-      "value": 10
     },
     {
       "table": "items",
@@ -5659,14 +5539,6 @@
       "name": "Mj\u00F6llnir",
       "field": "weight",
       "original": 4,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 189,
-      "name": "Mj\u00F6llnir",
-      "field": "windResist",
-      "original": 0,
       "value": 10
     },
     {
@@ -7103,14 +6975,6 @@
     },
     {
       "table": "items",
-      "id": 253,
-      "name": "Fire",
-      "field": "thunderResist",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
       "id": 254,
       "name": "Hellfire",
       "field": "effect86",
@@ -7161,14 +7025,6 @@
       "table": "items",
       "id": 254,
       "name": "Hellfire",
-      "field": "thunderResist",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 254,
-      "name": "Hellfire",
       "field": "uses",
       "original": 14,
       "value": 20
@@ -7204,14 +7060,6 @@
       "field": "price",
       "original": 5400,
       "value": 2500
-    },
-    {
-      "table": "items",
-      "id": 255,
-      "name": "Earthblaze",
-      "field": "thunderResist",
-      "original": 0,
-      "value": 10
     },
     {
       "table": "items",
@@ -7297,14 +7145,6 @@
       "table": "items",
       "id": 256,
       "name": "Pallas Leia",
-      "field": "thunderResist",
-      "original": 0,
-      "value": 20
-    },
-    {
-      "table": "items",
-      "id": 256,
-      "name": "Pallas Leia",
       "field": "uses",
       "original": 10,
       "value": 20
@@ -7327,14 +7167,6 @@
     },
     {
       "table": "items",
-      "id": 257,
-      "name": "Flametongue",
-      "field": "thunderResist",
-      "original": 0,
-      "value": 20
-    },
-    {
-      "table": "items",
       "id": 258,
       "name": "Blazetongue",
       "field": "effectAmount",
@@ -7348,14 +7180,6 @@
       "field": "effectKind",
       "original": 0,
       "value": 121
-    },
-    {
-      "table": "items",
-      "id": 258,
-      "name": "Blazetongue",
-      "field": "thunderResist",
-      "original": 0,
-      "value": 20
     },
     {
       "table": "items",
@@ -7396,14 +7220,6 @@
       "field": "price",
       "original": 1500,
       "value": 1000
-    },
-    {
-      "table": "items",
-      "id": 261,
-      "name": "Thunder",
-      "field": "windResist",
-      "original": 0,
-      "value": 10
     },
     {
       "table": "items",
@@ -7460,14 +7276,6 @@
       "field": "uses",
       "original": 15,
       "value": 20
-    },
-    {
-      "table": "items",
-      "id": 262,
-      "name": "Lightning",
-      "field": "windResist",
-      "original": 0,
-      "value": 10
     },
     {
       "table": "items",
@@ -7543,14 +7351,6 @@
     },
     {
       "table": "items",
-      "id": 263,
-      "name": "Dire Thunder",
-      "field": "windResist",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
       "id": 264,
       "name": "Pallas Serenia",
       "field": "accuracy",
@@ -7623,14 +7423,6 @@
     },
     {
       "table": "items",
-      "id": 264,
-      "name": "Pallas Serenia",
-      "field": "windResist",
-      "original": 0,
-      "value": 20
-    },
-    {
-      "table": "items",
       "id": 267,
       "name": "Stormtongue",
       "field": "effectAmount",
@@ -7644,14 +7436,6 @@
       "field": "effectKind",
       "original": 0,
       "value": 121
-    },
-    {
-      "table": "items",
-      "id": 267,
-      "name": "Stormtongue",
-      "field": "windResist",
-      "original": 0,
-      "value": 20
     },
     {
       "table": "items",
@@ -7927,22 +7711,6 @@
     },
     {
       "table": "items",
-      "id": 273,
-      "name": "Icetongue",
-      "field": "fireResist",
-      "original": 0,
-      "value": 20
-    },
-    {
-      "table": "items",
-      "id": 274,
-      "name": "Windtongue",
-      "field": "fireResist",
-      "original": 0,
-      "value": 20
-    },
-    {
-      "table": "items",
       "id": 275,
       "name": "Sandstorm",
       "field": "fireResist",
@@ -7956,14 +7724,6 @@
       "field": "might",
       "original": 19,
       "value": 12
-    },
-    {
-      "table": "items",
-      "id": 277,
-      "name": "Scylla",
-      "field": "holyResist",
-      "original": 0,
-      "value": 10
     },
     {
       "table": "items",
@@ -8001,14 +7761,6 @@
       "table": "items",
       "id": 278,
       "name": "Nosferatu",
-      "field": "holyResist",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 278,
-      "name": "Nosferatu",
       "field": "level",
       "original": 3,
       "value": 12
@@ -8036,14 +7788,6 @@
       "field": "agilityBonus",
       "original": 2,
       "value": 4
-    },
-    {
-      "table": "items",
-      "id": 279,
-      "name": "Tumahann",
-      "field": "holyResist",
-      "original": 0,
-      "value": 20
     },
     {
       "table": "items",
@@ -8089,14 +7833,6 @@
       "table": "items",
       "id": 280,
       "name": "Swarm",
-      "field": "holyResist",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 280,
-      "name": "Swarm",
       "field": "might",
       "original": 15,
       "value": 8
@@ -8121,14 +7857,6 @@
       "table": "items",
       "id": 282,
       "name": "Kishar\u0027s Wrath",
-      "field": "holyResist",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 282,
-      "name": "Kishar\u0027s Wrath",
       "field": "minRange",
       "original": 1,
       "value": 0
@@ -8147,14 +7875,6 @@
       "name": "Wormwood",
       "field": "accuracy",
       "original": 60,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 283,
-      "name": "Wormwood",
-      "field": "holyResist",
-      "original": 0,
       "value": 10
     },
     {
@@ -8220,14 +7940,6 @@
       "field": "accuracy",
       "original": 60,
       "value": 50
-    },
-    {
-      "table": "items",
-      "id": 288,
-      "name": "Nosferatu\u002B",
-      "field": "holyResist",
-      "original": 0,
-      "value": 10
     },
     {
       "table": "items",
@@ -8441,14 +8153,6 @@
       "table": "items",
       "id": 306,
       "name": "Holy",
-      "field": "darkResist",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 306,
-      "name": "Holy",
       "field": "effect86",
       "original": 1,
       "value": 0
@@ -8491,7 +8195,7 @@
       "name": "Holy",
       "field": "might",
       "original": 15,
-      "value": 1
+      "value": 8
     },
     {
       "table": "items",
@@ -8516,14 +8220,6 @@
       "field": "agilityBonus",
       "original": 2,
       "value": 4
-    },
-    {
-      "table": "items",
-      "id": 310,
-      "name": "Starlight",
-      "field": "darkResist",
-      "original": 0,
-      "value": 20
     },
     {
       "table": "items",
@@ -72649,6 +72345,14 @@
       "table": "classes",
       "id": 150,
       "name": "Spear Knight (mounted)",
+      "field": "mediumshieldCap",
+      "original": 0,
+      "value": 50
+    },
+    {
+      "table": "classes",
+      "id": 150,
+      "name": "Spear Knight (mounted)",
       "field": "shieldMedium",
       "original": 0,
       "value": 1
@@ -72676,6 +72380,14 @@
       "field": "skill90",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 151,
+      "name": "Spear Knight",
+      "field": "mediumshieldCap",
+      "original": 0,
+      "value": 50
     },
     {
       "table": "classes",
