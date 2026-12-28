@@ -129,17 +129,9 @@
       "table": "items",
       "id": 3,
       "name": "Kris",
-      "field": "effectAmount",
+      "field": "might",
       "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 3,
-      "name": "Kris",
-      "field": "effectKind",
-      "original": 0,
-      "value": 112
+      "value": 2
     },
     {
       "table": "items",
@@ -147,7 +139,7 @@
       "name": "Kris",
       "field": "mindBonus",
       "original": 6,
-      "value": 14
+      "value": 10
     },
     {
       "table": "items",
@@ -155,7 +147,7 @@
       "name": "Kris",
       "field": "price",
       "original": 2800,
-      "value": 5000
+      "value": 4000
     },
     {
       "table": "items",
@@ -225,22 +217,6 @@
       "table": "items",
       "id": 5,
       "name": "Crotalus",
-      "field": "effectAmount",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 5,
-      "name": "Crotalus",
-      "field": "effectKind",
-      "original": 0,
-      "value": 112
-    },
-    {
-      "table": "items",
-      "id": 5,
-      "name": "Crotalus",
       "field": "might",
       "original": 6,
       "value": 0
@@ -251,7 +227,7 @@
       "name": "Crotalus",
       "field": "price",
       "original": 6000,
-      "value": 5000
+      "value": 4000
     },
     {
       "table": "items",
@@ -268,6 +244,14 @@
       "field": "weight",
       "original": 5,
       "value": 16
+    },
+    {
+      "table": "items",
+      "id": 6,
+      "name": "Tempest Knife",
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
     },
     {
       "table": "items",
@@ -315,7 +299,7 @@
       "name": "Tempest Knife",
       "field": "weight",
       "original": 3,
-      "value": 17
+      "value": 16
     },
     {
       "table": "items",
@@ -457,14 +441,6 @@
       "table": "items",
       "id": 10,
       "name": "Shieldknife",
-      "field": "accuracy",
-      "original": 30,
-      "value": 40
-    },
-    {
-      "table": "items",
-      "id": 10,
-      "name": "Shieldknife",
       "field": "critical",
       "original": 40,
       "value": 0
@@ -491,7 +467,7 @@
       "name": "Shieldknife",
       "field": "price",
       "original": 3000,
-      "value": 6000
+      "value": 4000
     },
     {
       "table": "items",
@@ -499,7 +475,7 @@
       "name": "Shieldknife",
       "field": "weight",
       "original": 8,
-      "value": 17
+      "value": 18
     },
     {
       "table": "items",
@@ -555,7 +531,7 @@
       "name": "Main Gauche",
       "field": "accuracy",
       "original": 30,
-      "value": 60
+      "value": 50
     },
     {
       "table": "items",
@@ -571,7 +547,7 @@
       "name": "Main Gauche",
       "field": "defenseBonus",
       "original": 6,
-      "value": 14
+      "value": 10
     },
     {
       "table": "items",
@@ -586,6 +562,14 @@
       "id": 12,
       "name": "Main Gauche",
       "field": "effect12",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 12,
+      "name": "Main Gauche",
+      "field": "effect24",
       "original": 0,
       "value": 1
     },
@@ -617,6 +601,14 @@
       "table": "items",
       "id": 12,
       "name": "Main Gauche",
+      "field": "might",
+      "original": 0,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 12,
+      "name": "Main Gauche",
       "field": "price",
       "original": 2800,
       "value": 5000
@@ -627,7 +619,7 @@
       "name": "Main Gauche",
       "field": "weight",
       "original": 7,
-      "value": 16
+      "value": 17
     },
     {
       "table": "items",
@@ -1113,25 +1105,17 @@
       "table": "items",
       "id": 20,
       "name": "Carnwenhau",
-      "field": "effectAmount",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 20,
-      "name": "Carnwenhau",
-      "field": "effectKind",
-      "original": 0,
-      "value": 112
-    },
-    {
-      "table": "items",
-      "id": 20,
-      "name": "Carnwenhau",
       "field": "might",
       "original": 6,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 20,
+      "name": "Carnwenhau",
+      "field": "price",
+      "original": 5000,
+      "value": 4000
     },
     {
       "table": "items",
@@ -1249,22 +1233,6 @@
       "table": "items",
       "id": 22,
       "name": "Assassin\u0027s Knife",
-      "field": "effectAmount",
-      "original": 0,
-      "value": 10
-    },
-    {
-      "table": "items",
-      "id": 22,
-      "name": "Assassin\u0027s Knife",
-      "field": "effectKind",
-      "original": 0,
-      "value": 112
-    },
-    {
-      "table": "items",
-      "id": 22,
-      "name": "Assassin\u0027s Knife",
       "field": "might",
       "original": 2,
       "value": 7
@@ -1275,7 +1243,7 @@
       "name": "Assassin\u0027s Knife",
       "field": "price",
       "original": 2000,
-      "value": 5000
+      "value": 4000
     },
     {
       "table": "items",
@@ -1785,6 +1753,14 @@
       "table": "items",
       "id": 49,
       "name": "Holy Sword",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 49,
+      "name": "Holy Sword",
       "field": "darkResist",
       "original": 5,
       "value": 10
@@ -1819,7 +1795,7 @@
       "name": "Holy Sword",
       "field": "price",
       "original": 4500,
-      "value": 4000
+      "value": 5000
     },
     {
       "table": "items",
@@ -1827,7 +1803,7 @@
       "name": "Holy Sword",
       "field": "weight",
       "original": 3,
-      "value": 11
+      "value": 10
     },
     {
       "table": "items",
@@ -1868,14 +1844,6 @@
       "field": "weight",
       "original": 11,
       "value": 13
-    },
-    {
-      "table": "items",
-      "id": 51,
-      "name": "Zweihander",
-      "field": "accuracy",
-      "original": 50,
-      "value": 60
     },
     {
       "table": "items",
@@ -1937,17 +1905,9 @@
       "table": "items",
       "id": 51,
       "name": "Zweihander",
-      "field": "price",
-      "original": 5000,
-      "value": 6000
-    },
-    {
-      "table": "items",
-      "id": 51,
-      "name": "Zweihander",
       "field": "weight",
       "original": 13,
-      "value": 10
+      "value": 11
     },
     {
       "table": "items",
@@ -1971,7 +1931,7 @@
       "name": "Killing Edge",
       "field": "accuracy",
       "original": 60,
-      "value": 30
+      "value": 40
     },
     {
       "table": "items",
@@ -2177,14 +2137,6 @@
       "table": "items",
       "id": 59,
       "name": "Balmung",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
-    },
-    {
-      "table": "items",
-      "id": 59,
-      "name": "Balmung",
       "field": "durability",
       "original": 1,
       "value": 3
@@ -2211,7 +2163,15 @@
       "name": "Balmung",
       "field": "price",
       "original": 9000,
-      "value": 6000
+      "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 59,
+      "name": "Balmung",
+      "field": "weight",
+      "original": 10,
+      "value": 11
     },
     {
       "table": "items",
@@ -2291,7 +2251,7 @@
       "name": "Nothung",
       "field": "price",
       "original": 8000,
-      "value": 6000
+      "value": 5000
     },
     {
       "table": "items",
@@ -2721,14 +2681,6 @@
       "table": "items",
       "id": 75,
       "name": "Balmung (2)",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
-    },
-    {
-      "table": "items",
-      "id": 75,
-      "name": "Balmung (2)",
       "field": "durability",
       "original": 2,
       "value": 3
@@ -2755,15 +2707,15 @@
       "name": "Balmung (2)",
       "field": "price",
       "original": 9000,
-      "value": 6000
+      "value": 5000
     },
     {
       "table": "items",
-      "id": 76,
-      "name": "Balmung (3)",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
+      "id": 75,
+      "name": "Balmung (2)",
+      "field": "weight",
+      "original": 10,
+      "value": 11
     },
     {
       "table": "items",
@@ -2779,7 +2731,23 @@
       "name": "Balmung (3)",
       "field": "price",
       "original": 9000,
-      "value": 6000
+      "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 76,
+      "name": "Balmung (3)",
+      "field": "weight",
+      "original": 10,
+      "value": 11
+    },
+    {
+      "table": "items",
+      "id": 89,
+      "name": "Infernal Edge",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
     },
     {
       "table": "items",
@@ -2811,7 +2779,7 @@
       "name": "Infernal Edge",
       "field": "weight",
       "original": 3,
-      "value": 11
+      "value": 10
     },
     {
       "table": "items",
@@ -2921,14 +2889,6 @@
       "table": "items",
       "id": 92,
       "name": "Harperia",
-      "field": "price",
-      "original": 5000,
-      "value": 6000
-    },
-    {
-      "table": "items",
-      "id": 92,
-      "name": "Harperia",
       "field": "weight",
       "original": 5,
       "value": 10
@@ -2939,7 +2899,15 @@
       "name": "Adrasteia",
       "field": "accuracy",
       "original": 60,
-      "value": 80
+      "value": 70
+    },
+    {
+      "table": "items",
+      "id": 93,
+      "name": "Adrasteia",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 10
     },
     {
       "table": "items",
@@ -2969,9 +2937,9 @@
       "table": "items",
       "id": 93,
       "name": "Adrasteia",
-      "field": "weight",
-      "original": 11,
-      "value": 10
+      "field": "might",
+      "original": 25,
+      "value": 20
     },
     {
       "table": "items",
@@ -3435,7 +3403,7 @@
       "name": "Wind Spear",
       "field": "accuracy",
       "original": 60,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -3483,7 +3451,7 @@
       "name": "Wind Spear",
       "field": "weight",
       "original": 6,
-      "value": 13
+      "value": 12
     },
     {
       "table": "items",
@@ -3491,7 +3459,7 @@
       "name": "Swift Spear",
       "field": "accuracy",
       "original": 50,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -3521,14 +3489,6 @@
       "table": "items",
       "id": 114,
       "name": "Swift Spear",
-      "field": "effect2",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 114,
-      "name": "Swift Spear",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -3540,14 +3500,6 @@
       "field": "level",
       "original": 1,
       "value": 20
-    },
-    {
-      "table": "items",
-      "id": 114,
-      "name": "Swift Spear",
-      "field": "might",
-      "original": 24,
-      "value": 12
     },
     {
       "table": "items",
@@ -3609,6 +3561,14 @@
       "table": "items",
       "id": 116,
       "name": "Euthyphro",
+      "field": "accuracy",
+      "original": 70,
+      "value": 80
+    },
+    {
+      "table": "items",
+      "id": 116,
+      "name": "Euthyphro",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -3643,7 +3603,7 @@
       "name": "Euthyphro",
       "field": "weight",
       "original": 4,
-      "value": 13
+      "value": 12
     },
     {
       "table": "items",
@@ -4065,14 +4025,6 @@
       "table": "items",
       "id": 127,
       "name": "Prototype Spear",
-      "field": "accuracy",
-      "original": 70,
-      "value": 80
-    },
-    {
-      "table": "items",
-      "id": 127,
-      "name": "Prototype Spear",
       "field": "level",
       "original": 6,
       "value": 8
@@ -4081,17 +4033,9 @@
       "table": "items",
       "id": 127,
       "name": "Prototype Spear",
-      "field": "price",
-      "original": 2500,
-      "value": 3500
-    },
-    {
-      "table": "items",
-      "id": 127,
-      "name": "Prototype Spear",
       "field": "weight",
       "original": 6,
-      "value": 5
+      "value": 7
     },
     {
       "table": "items",
@@ -4131,7 +4075,7 @@
       "name": "Angon",
       "field": "accuracy",
       "original": 60,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -4140,14 +4084,6 @@
       "field": "chargeMight",
       "original": 1,
       "value": 0
-    },
-    {
-      "table": "items",
-      "id": 141,
-      "name": "Angon",
-      "field": "durability",
-      "original": 4,
-      "value": 3
     },
     {
       "table": "items",
@@ -4171,15 +4107,7 @@
       "name": "Angon",
       "field": "price",
       "original": 3000,
-      "value": 4000
-    },
-    {
-      "table": "items",
-      "id": 141,
-      "name": "Angon",
-      "field": "weight",
-      "original": 12,
-      "value": 13
+      "value": 5000
     },
     {
       "table": "items",
@@ -4364,14 +4292,6 @@
       "field": "price",
       "original": 2500,
       "value": 2450
-    },
-    {
-      "table": "items",
-      "id": 148,
-      "name": "Tomahawk",
-      "field": "weight",
-      "original": 9,
-      "value": 8
     },
     {
       "table": "items",
@@ -4667,7 +4587,7 @@
       "name": "Mithril Axe",
       "field": "weight",
       "original": 6,
-      "value": 7
+      "value": 8
     },
     {
       "table": "items",
@@ -4771,7 +4691,7 @@
       "name": "Greataxe",
       "field": "accuracy",
       "original": 40,
-      "value": 50
+      "value": 60
     },
     {
       "table": "items",
@@ -4779,7 +4699,7 @@
       "name": "K\u00F6nigswolf",
       "field": "accuracy",
       "original": 60,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -4795,7 +4715,7 @@
       "name": "K\u00F6nigswolf",
       "field": "durability",
       "original": 2,
-      "value": 0
+      "value": 4
     },
     {
       "table": "items",
@@ -4809,25 +4729,9 @@
       "table": "items",
       "id": 162,
       "name": "K\u00F6nigswolf",
-      "field": "effect2",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 162,
-      "name": "K\u00F6nigswolf",
-      "field": "level",
-      "original": 1,
-      "value": 20
-    },
-    {
-      "table": "items",
-      "id": 162,
-      "name": "K\u00F6nigswolf",
       "field": "might",
       "original": 14,
-      "value": 13
+      "value": 26
     },
     {
       "table": "items",
@@ -4836,14 +4740,6 @@
       "field": "price",
       "original": 6000,
       "value": 5000
-    },
-    {
-      "table": "items",
-      "id": 162,
-      "name": "K\u00F6nigswolf",
-      "field": "uses",
-      "original": 101,
-      "value": 42
     },
     {
       "table": "items",
@@ -4859,7 +4755,7 @@
       "name": "Shieldaxe",
       "field": "accuracy",
       "original": 30,
-      "value": 60
+      "value": 50
     },
     {
       "table": "items",
@@ -4907,7 +4803,7 @@
       "name": "Shieldaxe",
       "field": "price",
       "original": 4000,
-      "value": 6000
+      "value": 5000
     },
     {
       "table": "items",
@@ -4915,7 +4811,7 @@
       "name": "Shieldaxe",
       "field": "weight",
       "original": 14,
-      "value": 11
+      "value": 12
     },
     {
       "table": "items",
@@ -4923,15 +4819,15 @@
       "name": "Gigas Axe",
       "field": "accuracy",
       "original": 30,
-      "value": 80
+      "value": 70
     },
     {
       "table": "items",
       "id": 164,
       "name": "Gigas Axe",
-      "field": "defenseBonus",
-      "original": 10,
-      "value": 20
+      "field": "might",
+      "original": 16,
+      "value": 21
     },
     {
       "table": "items",
@@ -4947,7 +4843,7 @@
       "name": "Gigas Axe",
       "field": "weight",
       "original": 14,
-      "value": 11
+      "value": 12
     },
     {
       "table": "items",
@@ -5467,7 +5363,7 @@
       "name": "Mj\u00F6llnir",
       "field": "accuracy",
       "original": 60,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -5489,17 +5385,9 @@
       "table": "items",
       "id": 189,
       "name": "Mj\u00F6llnir",
-      "field": "price",
-      "original": 5000,
-      "value": 4000
-    },
-    {
-      "table": "items",
-      "id": 189,
-      "name": "Mj\u00F6llnir",
       "field": "weight",
       "original": 4,
-      "value": 13
+      "value": 12
     },
     {
       "table": "items",
@@ -5515,7 +5403,7 @@
       "name": "Gullveig",
       "field": "accuracy",
       "original": 50,
-      "value": 70
+      "value": 80
     },
     {
       "table": "items",
@@ -5529,9 +5417,33 @@
       "table": "items",
       "id": 191,
       "name": "Gullveig",
+      "field": "price",
+      "original": 4000,
+      "value": 5000
+    },
+    {
+      "table": "items",
+      "id": 191,
+      "name": "Gullveig",
       "field": "weight",
       "original": 8,
-      "value": 13
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 193,
+      "name": "Iron Bow",
+      "field": "accuracy",
+      "original": 50,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 194,
+      "name": "Shortbow",
+      "field": "accuracy",
+      "original": 30,
+      "value": 20
     },
     {
       "table": "items",
@@ -5540,6 +5452,30 @@
       "field": "durability",
       "original": 6,
       "value": 3
+    },
+    {
+      "table": "items",
+      "id": 195,
+      "name": "Longbow",
+      "field": "accuracy",
+      "original": 50,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 196,
+      "name": "Composite Bow",
+      "field": "accuracy",
+      "original": 50,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 197,
+      "name": "Strongbow",
+      "field": "accuracy",
+      "original": 50,
+      "value": 40
     },
     {
       "table": "items",
@@ -5563,7 +5499,7 @@
       "name": "Killer Bow",
       "field": "accuracy",
       "original": 50,
-      "value": 30
+      "value": 20
     },
     {
       "table": "items",
@@ -5631,19 +5567,11 @@
     },
     {
       "table": "items",
-      "id": 199,
-      "name": "Greatbow",
-      "field": "accuracy",
-      "original": 40,
-      "value": 50
-    },
-    {
-      "table": "items",
       "id": 200,
       "name": "Pascanion",
       "field": "accuracy",
       "original": 50,
-      "value": 70
+      "value": 60
     },
     {
       "table": "items",
@@ -5687,11 +5615,35 @@
     },
     {
       "table": "items",
+      "id": 201,
+      "name": "Verian Bow",
+      "field": "accuracy",
+      "original": 50,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 202,
+      "name": "Imperial Bow",
+      "field": "accuracy",
+      "original": 50,
+      "value": 40
+    },
+    {
+      "table": "items",
       "id": 202,
       "name": "Imperial Bow",
       "field": "level",
       "original": 1,
       "value": 4
+    },
+    {
+      "table": "items",
+      "id": 203,
+      "name": "Serenia Bow",
+      "field": "accuracy",
+      "original": 50,
+      "value": 40
     },
     {
       "table": "items",
@@ -5743,11 +5695,11 @@
     },
     {
       "table": "items",
-      "id": 205,
-      "name": "Old Imp. Bow",
+      "id": 204,
+      "name": "Bronze Bow",
       "field": "accuracy",
-      "original": 40,
-      "value": 50
+      "original": 50,
+      "value": 40
     },
     {
       "table": "items",
@@ -5787,7 +5739,7 @@
       "name": "Swift Bow",
       "field": "accuracy",
       "original": 50,
-      "value": 40
+      "value": 30
     },
     {
       "table": "items",
@@ -5833,14 +5785,6 @@
       "table": "items",
       "id": 207,
       "name": "Apollyon",
-      "field": "accuracy",
-      "original": 60,
-      "value": 70
-    },
-    {
-      "table": "items",
-      "id": 207,
-      "name": "Apollyon",
       "field": "durability",
       "original": 2,
       "value": 3
@@ -5875,7 +5819,7 @@
       "name": "Triple-Fire Bow",
       "field": "accuracy",
       "original": 50,
-      "value": 40
+      "value": 30
     },
     {
       "table": "items",
@@ -5923,7 +5867,7 @@
       "name": "Pascanion (2)",
       "field": "accuracy",
       "original": 50,
-      "value": 70
+      "value": 60
     },
     {
       "table": "items",
@@ -5971,7 +5915,7 @@
       "name": "Apeiron",
       "field": "accuracy",
       "original": 50,
-      "value": 70
+      "value": 60
     },
     {
       "table": "items",
@@ -5988,14 +5932,6 @@
       "field": "weight",
       "original": 8,
       "value": 7
-    },
-    {
-      "table": "items",
-      "id": 215,
-      "name": "Rossweisse",
-      "field": "accuracy",
-      "original": 50,
-      "value": 60
     },
     {
       "table": "items",
@@ -6051,7 +5987,7 @@
       "name": "Iron Crossbow",
       "field": "accuracy",
       "original": 70,
-      "value": 50
+      "value": 40
     },
     {
       "table": "items",
@@ -6083,7 +6019,7 @@
       "name": "Gastraphetes",
       "field": "accuracy",
       "original": 70,
-      "value": 50
+      "value": 40
     },
     {
       "table": "items",
@@ -6107,7 +6043,7 @@
       "name": "Heavy Crossbow",
       "field": "accuracy",
       "original": 70,
-      "value": 50
+      "value": 40
     },
     {
       "table": "items",
@@ -6131,7 +6067,7 @@
       "name": "Arbalest",
       "field": "accuracy",
       "original": 60,
-      "value": 50
+      "value": 40
     },
     {
       "table": "items",
@@ -6155,7 +6091,7 @@
       "name": "Brave Crossbow",
       "field": "accuracy",
       "original": 70,
-      "value": 40
+      "value": 30
     },
     {
       "table": "items",
@@ -6235,7 +6171,7 @@
       "name": "Chu-ko-nu",
       "field": "accuracy",
       "original": 70,
-      "value": 40
+      "value": 30
     },
     {
       "table": "items",
@@ -6315,7 +6251,7 @@
       "name": "Rapid Crossbow",
       "field": "accuracy",
       "original": 80,
-      "value": 60
+      "value": 50
     },
     {
       "table": "items",
@@ -6379,7 +6315,7 @@
       "name": "Killer Crossbow",
       "field": "accuracy",
       "original": 70,
-      "value": 30
+      "value": 20
     },
     {
       "table": "items",
@@ -6475,7 +6411,7 @@
       "name": "Verian Crossbow",
       "field": "accuracy",
       "original": 70,
-      "value": 50
+      "value": 40
     },
     {
       "table": "items",
@@ -6507,7 +6443,7 @@
       "name": "Imperial Crossbow",
       "field": "accuracy",
       "original": 70,
-      "value": 50
+      "value": 40
     },
     {
       "table": "items",
@@ -6532,6 +6468,14 @@
       "field": "weight",
       "original": 12,
       "value": 7
+    },
+    {
+      "table": "items",
+      "id": 227,
+      "name": "Bowgun",
+      "field": "accuracy",
+      "original": 50,
+      "value": 40
     },
     {
       "table": "items",
@@ -6593,6 +6537,14 @@
       "table": "items",
       "id": 228,
       "name": "Old Imp. Crossbow",
+      "field": "accuracy",
+      "original": 60,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 228,
+      "name": "Old Imp. Crossbow",
       "field": "level",
       "original": 1,
       "value": 4
@@ -6633,6 +6585,14 @@
       "table": "items",
       "id": 229,
       "name": "Hawkeye",
+      "field": "accuracy",
+      "original": 70,
+      "value": 60
+    },
+    {
+      "table": "items",
+      "id": 229,
+      "name": "Hawkeye",
       "field": "critical",
       "original": 0,
       "value": 70
@@ -6667,7 +6627,7 @@
       "name": "Ollerus",
       "field": "accuracy",
       "original": 70,
-      "value": 60
+      "value": 50
     },
     {
       "table": "items",
@@ -10393,6 +10353,14 @@
       "table": "items",
       "id": 401,
       "name": "Wooden Arrow",
+      "field": "accuracy",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 401,
+      "name": "Wooden Arrow",
       "field": "might",
       "original": 1,
       "value": 6
@@ -10404,6 +10372,14 @@
       "field": "price",
       "original": 100,
       "value": 600
+    },
+    {
+      "table": "items",
+      "id": 402,
+      "name": "Bronze Arrow",
+      "field": "accuracy",
+      "original": 10,
+      "value": 20
     },
     {
       "table": "items",
@@ -10425,6 +10401,14 @@
       "table": "items",
       "id": 403,
       "name": "Iron Arrow",
+      "field": "accuracy",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 403,
+      "name": "Iron Arrow",
       "field": "might",
       "original": 8,
       "value": 10
@@ -10441,6 +10425,14 @@
       "table": "items",
       "id": 404,
       "name": "Imperial Arrow",
+      "field": "accuracy",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 404,
+      "name": "Imperial Arrow",
       "field": "might",
       "original": 8,
       "value": 10
@@ -10449,9 +10441,25 @@
       "table": "items",
       "id": 405,
       "name": "Imperial Arrow\u002B",
+      "field": "accuracy",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 405,
+      "name": "Imperial Arrow\u002B",
       "field": "might",
       "original": 8,
       "value": 10
+    },
+    {
+      "table": "items",
+      "id": 406,
+      "name": "Steel Arrow",
+      "field": "accuracy",
+      "original": 10,
+      "value": 20
     },
     {
       "table": "items",
@@ -10468,6 +10476,14 @@
       "field": "price",
       "original": 1100,
       "value": 1200
+    },
+    {
+      "table": "items",
+      "id": 407,
+      "name": "Mithril Arrow",
+      "field": "accuracy",
+      "original": 10,
+      "value": 20
     },
     {
       "table": "items",
@@ -10489,25 +10505,9 @@
       "table": "items",
       "id": 408,
       "name": "Killer Arrow",
-      "field": "hitBonus",
-      "original": 0,
-      "value": -10
-    },
-    {
-      "table": "items",
-      "id": 408,
-      "name": "Killer Arrow",
       "field": "price",
       "original": 800,
       "value": 2400
-    },
-    {
-      "table": "items",
-      "id": 409,
-      "name": "Sleep Arrow",
-      "field": "accuracy",
-      "original": 10,
-      "value": 0
     },
     {
       "table": "items",
@@ -10529,14 +10529,6 @@
       "table": "items",
       "id": 410,
       "name": "Poison Arrow",
-      "field": "accuracy",
-      "original": 10,
-      "value": 0
-    },
-    {
-      "table": "items",
-      "id": 410,
-      "name": "Poison Arrow",
       "field": "might",
       "original": 8,
       "value": 10
@@ -10548,6 +10540,14 @@
       "field": "price",
       "original": 200,
       "value": 1000
+    },
+    {
+      "table": "items",
+      "id": 411,
+      "name": "Raijin Arrow",
+      "field": "accuracy",
+      "original": 10,
+      "value": 20
     },
     {
       "table": "items",
@@ -10601,14 +10601,6 @@
       "table": "items",
       "id": 412,
       "name": "Broadhead Arrow",
-      "field": "hitBonus",
-      "original": 0,
-      "value": -10
-    },
-    {
-      "table": "items",
-      "id": 412,
-      "name": "Broadhead Arrow",
       "field": "might",
       "original": 0,
       "value": 1
@@ -10633,17 +10625,17 @@
       "table": "items",
       "id": 413,
       "name": "Sniper Arrow",
-      "field": "price",
-      "original": 1200,
-      "value": 1400
+      "field": "accuracy",
+      "original": 50,
+      "value": 60
     },
     {
       "table": "items",
-      "id": 414,
-      "name": "Bodkin Arrow",
-      "field": "accuracy",
-      "original": 10,
-      "value": 0
+      "id": 413,
+      "name": "Sniper Arrow",
+      "field": "price",
+      "original": 1200,
+      "value": 1400
     },
     {
       "table": "items",
@@ -10668,14 +10660,6 @@
       "field": "agilityBonus",
       "original": 0,
       "value": -3
-    },
-    {
-      "table": "items",
-      "id": 415,
-      "name": "Breaker Arrow",
-      "field": "hitBonus",
-      "original": 0,
-      "value": -10
     },
     {
       "table": "items",
@@ -10721,6 +10705,14 @@
       "table": "items",
       "id": 418,
       "name": "Stone Arrow",
+      "field": "accuracy",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 418,
+      "name": "Stone Arrow",
       "field": "might",
       "original": 3,
       "value": 6
@@ -10737,6 +10729,14 @@
       "table": "items",
       "id": 419,
       "name": "Ember Arrow",
+      "field": "accuracy",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 419,
+      "name": "Ember Arrow",
       "field": "effectAmount",
       "original": 15,
       "value": 20
@@ -10761,6 +10761,14 @@
       "table": "items",
       "id": 420,
       "name": "Freeze Arrow",
+      "field": "accuracy",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 420,
+      "name": "Freeze Arrow",
       "field": "effectAmount",
       "original": 15,
       "value": 20
@@ -10780,6 +10788,14 @@
       "field": "strengthBonus",
       "original": 0,
       "value": -10
+    },
+    {
+      "table": "items",
+      "id": 421,
+      "name": "Iron Arrow\u002B",
+      "field": "accuracy",
+      "original": 10,
+      "value": 20
     },
     {
       "table": "items",
@@ -10801,6 +10817,14 @@
       "table": "items",
       "id": 422,
       "name": "Steel Arrow\u002B",
+      "field": "accuracy",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "items",
+      "id": 422,
+      "name": "Steel Arrow\u002B",
       "field": "might",
       "original": 11,
       "value": 12
@@ -10812,6 +10836,14 @@
       "field": "price",
       "original": 1100,
       "value": 1200
+    },
+    {
+      "table": "items",
+      "id": 423,
+      "name": "Bronze Arrow\u002B",
+      "field": "accuracy",
+      "original": 10,
+      "value": 20
     },
     {
       "table": "items",
@@ -64369,9 +64401,33 @@
       "table": "armyUnits",
       "id": 354001,
       "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "agilityBonus",
+      "original": 4,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 354001,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "hpBonus",
+      "original": 3,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 354001,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
       "field": "item1",
       "original": 195,
-      "value": 197
+      "value": 208
+    },
+    {
+      "table": "armyUnits",
+      "id": 354001,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item2",
+      "original": 422,
+      "value": 413
     },
     {
       "table": "armyUnits",
@@ -64396,6 +64452,22 @@
       "field": "item3Uses",
       "original": 9,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 354001,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "level",
+      "original": 14,
+      "value": 16
+    },
+    {
+      "table": "armyUnits",
+      "id": 354001,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "strengthBonus",
+      "original": 2,
+      "value": 3
     },
     {
       "table": "armyUnits",
@@ -64473,6 +64545,14 @@
       "table": "armyUnits",
       "id": 354003,
       "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 354003,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
       "field": "item2Uses",
       "original": 32,
       "value": 101
@@ -64492,6 +64572,30 @@
       "field": "item3Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 354003,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item4",
+      "original": 0,
+      "value": 74
+    },
+    {
+      "table": "armyUnits",
+      "id": 354003,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 354003,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -64563,7 +64667,7 @@
       "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
       "field": "item2",
       "original": 354,
-      "value": 362
+      "value": 361
     },
     {
       "table": "armyUnits",
@@ -64745,9 +64849,25 @@
       "table": "armyUnits",
       "id": 355004,
       "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 355004,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
       "field": "item2",
       "original": 330,
-      "value": 119
+      "value": 114
+    },
+    {
+      "table": "armyUnits",
+      "id": 355004,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -64755,7 +64875,7 @@
       "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
       "field": "item3",
       "original": 0,
-      "value": 361
+      "value": 371
     },
     {
       "table": "armyUnits",
@@ -64785,6 +64905,14 @@
       "table": "armyUnits",
       "id": 355004,
       "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 355004,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
       "field": "item4Uses",
       "original": 0,
       "value": 10
@@ -64801,9 +64929,33 @@
       "table": "armyUnits",
       "id": 355004,
       "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item5Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 355004,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
       "field": "item5Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 355004,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item6",
+      "original": 0,
+      "value": 459
+    },
+    {
+      "table": "armyUnits",
+      "id": 355004,
+      "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
+      "field": "item6Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -84663,7 +84815,7 @@
     {
       "name": "data3/14/helpmsg.ar:item003",
       "originalSha256": "f25a368cf17a5a2d488e9f2d30ee35dc15257f9f04f3310ce522fc9f1c4fd4a1",
-      "glyphs": "NAA3AFAADAAaACAAPgBQADoAPQBQAAIAKwAiAC0AAIM0AD0ATQBQAA8AGgArACsAMgA="
+      "glyphs": "NAA9AFAADAAaACAAPgBQADoAPQBQAAIAKwAiAC0A"
     },
     {
       "name": "data3/14/helpmsg.ar:item004",
@@ -84708,7 +84860,7 @@
     {
       "name": "data3/14/helpmsg.ar:item012",
       "originalSha256": "66caba8dc6b3a946af311872ed969d6706aaf2b74218a12cf1b0824472b71b3a",
-      "glyphs": "SgA0AD0ATQBQAA8AGgArACsAMgA\u002BAFAANAA3AFAAAwAeAB8AAIMCACsAIgAtAFAAOgA9AA=="
+      "glyphs": "EgAhACIAHgAlAB0AGgAxAB4AUAAeAB8AHwA\u002BAFAANAA3AFAAAwAeAB8AAIM0AD0ATQBQAA8AGgArACsAMgA\u002BAFAAAgArACIALQBQADoAPQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item014",
@@ -84943,7 +85095,7 @@
     {
       "name": "data3/14/helpmsg.ar:item093",
       "originalSha256": "a9e8cb3749fb77c6248d6cd54123dbbdc852b63898f50e1c1cb37f172ee52cc7",
-      "glyphs": "NgA2AE0AUAACACEAGgAnABwAHgBQAC0AKABQACAAHgAtAFAANAA9AFAAAwAeAB8A"
+      "glyphs": "EgAhACIAHgAlAB0AGgAxAB4AUAAEAB8AHwAAg0oANAA9AFAAAwAeAB8A"
     },
     {
       "name": "data3/14/helpmsg.ar:item100",
@@ -85013,7 +85165,7 @@
     {
       "name": "data3/14/helpmsg.ar:item114",
       "originalSha256": "3dac0e7b1e504b7cfc24d0c5db33337acef27aa10afe89b6e86cdbb2ce870ffb",
-      "glyphs": "MQA1AA=="
+      "glyphs": ""
     },
     {
       "name": "data3/14/helpmsg.ar:item116",
@@ -85133,7 +85285,7 @@
     {
       "name": "data3/14/helpmsg.ar:item162",
       "originalSha256": "0c73b18995ae3bd37ecdc5057f3ae650c5321e1da245b95fb7f18a18175a4610",
-      "glyphs": "MQA1AA=="
+      "glyphs": ""
     },
     {
       "name": "data3/14/helpmsg.ar:item163",
@@ -85143,7 +85295,7 @@
     {
       "name": "data3/14/helpmsg.ar:item164",
       "originalSha256": "076644e5681ae559e11f16d526cfa80a6c1018e7e0805bb23f80cef364c97c17",
-      "glyphs": "NgA2AE0AUAACACEAGgAnABwAHgBQAC0AKABQACAAHgAtAFAANAA9AFAAAwAeAB8AAIM1AD0AUAADAB4AHwA="
+      "glyphs": "NgA2AE0AUAACACEAGgAnABwAHgBQAC0AKABQACAAHgAtAFAANAA9AFAAAwAeAB8AAIM0AD0AUAADAB4AHwA="
     },
     {
       "name": "data3/14/helpmsg.ar:item168",
