@@ -5599,6 +5599,14 @@
     },
     {
       "table": "items",
+      "id": 193,
+      "name": "Iron Bow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
       "id": 194,
       "name": "Shortbow",
       "field": "accuracy",
@@ -5615,6 +5623,14 @@
     },
     {
       "table": "items",
+      "id": 194,
+      "name": "Shortbow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
       "id": 195,
       "name": "Longbow",
       "field": "accuracy",
@@ -5623,11 +5639,27 @@
     },
     {
       "table": "items",
+      "id": 195,
+      "name": "Longbow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
       "id": 196,
       "name": "Composite Bow",
       "field": "accuracy",
       "original": 50,
       "value": 40
+    },
+    {
+      "table": "items",
+      "id": 196,
+      "name": "Composite Bow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -5644,6 +5676,14 @@
       "field": "durability",
       "original": 2,
       "value": 3
+    },
+    {
+      "table": "items",
+      "id": 197,
+      "name": "Strongbow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -5713,6 +5753,14 @@
       "table": "items",
       "id": 198,
       "name": "Killer Bow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 198,
+      "name": "Killer Bow",
       "field": "price",
       "original": 2000,
       "value": 3700
@@ -5724,6 +5772,14 @@
       "field": "weight",
       "original": 9,
       "value": 10
+    },
+    {
+      "table": "items",
+      "id": 199,
+      "name": "Greatbow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -5761,6 +5817,14 @@
       "table": "items",
       "id": 200,
       "name": "Pascanion",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 200,
+      "name": "Pascanion",
       "field": "price",
       "original": 12000,
       "value": 6000
@@ -5783,6 +5847,14 @@
     },
     {
       "table": "items",
+      "id": 201,
+      "name": "Verian Bow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
       "id": 202,
       "name": "Imperial Bow",
       "field": "accuracy",
@@ -5796,6 +5868,14 @@
       "field": "level",
       "original": 1,
       "value": 4
+    },
+    {
+      "table": "items",
+      "id": 202,
+      "name": "Imperial Bow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -5841,6 +5921,14 @@
       "table": "items",
       "id": 203,
       "name": "Serenia Bow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 203,
+      "name": "Serenia Bow",
       "field": "price",
       "original": 4600,
       "value": 6000
@@ -5863,11 +5951,27 @@
     },
     {
       "table": "items",
+      "id": 204,
+      "name": "Bronze Bow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
       "id": 205,
       "name": "Old Imp. Bow",
       "field": "might",
       "original": 3,
       "value": 5
+    },
+    {
+      "table": "items",
+      "id": 205,
+      "name": "Old Imp. Bow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -5929,6 +6033,14 @@
       "table": "items",
       "id": 206,
       "name": "Swift Bow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 206,
+      "name": "Swift Bow",
       "field": "price",
       "original": 1000,
       "value": 1440
@@ -5972,6 +6084,14 @@
       "field": "might",
       "original": 5,
       "value": 7
+    },
+    {
+      "table": "items",
+      "id": 207,
+      "name": "Apollyon",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -6025,6 +6145,14 @@
       "table": "items",
       "id": 208,
       "name": "Triple-Fire Bow",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 208,
+      "name": "Triple-Fire Bow",
       "field": "price",
       "original": 1000,
       "value": 2000
@@ -6073,6 +6201,14 @@
       "table": "items",
       "id": 209,
       "name": "Pascanion (2)",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 209,
+      "name": "Pascanion (2)",
       "field": "price",
       "original": 12000,
       "value": 6000
@@ -6105,6 +6241,14 @@
       "table": "items",
       "id": 214,
       "name": "Apeiron",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "items",
+      "id": 214,
+      "name": "Apeiron",
       "field": "weight",
       "original": 8,
       "value": 7
@@ -6132,6 +6276,14 @@
       "field": "might",
       "original": 11,
       "value": 4
+    },
+    {
+      "table": "items",
+      "id": 215,
+      "name": "Rossweisse",
+      "field": "minRange",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "items",
@@ -10513,6 +10665,14 @@
       "table": "items",
       "id": 401,
       "name": "Wooden Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 401,
+      "name": "Wooden Arrow",
       "field": "might",
       "original": 1,
       "value": 6
@@ -10561,6 +10721,14 @@
       "table": "items",
       "id": 403,
       "name": "Iron Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -1
+    },
+    {
+      "table": "items",
+      "id": 403,
+      "name": "Iron Arrow",
       "field": "might",
       "original": 8,
       "value": 10
@@ -10585,6 +10753,14 @@
       "table": "items",
       "id": 404,
       "name": "Imperial Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -1
+    },
+    {
+      "table": "items",
+      "id": 404,
+      "name": "Imperial Arrow",
       "field": "might",
       "original": 8,
       "value": 10
@@ -10596,6 +10772,14 @@
       "field": "accuracy",
       "original": 10,
       "value": 20
+    },
+    {
+      "table": "items",
+      "id": 405,
+      "name": "Imperial Arrow\u002B",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -1
     },
     {
       "table": "items",
@@ -10612,6 +10796,14 @@
       "field": "accuracy",
       "original": 10,
       "value": 20
+    },
+    {
+      "table": "items",
+      "id": 406,
+      "name": "Steel Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -2
     },
     {
       "table": "items",
@@ -10639,11 +10831,27 @@
     },
     {
       "table": "items",
+      "id": 407,
+      "name": "Mithril Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -3
+    },
+    {
+      "table": "items",
       "id": 408,
       "name": "Killer Arrow",
       "field": "accuracy",
       "original": 10,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 408,
+      "name": "Killer Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -3
     },
     {
       "table": "items",
@@ -10665,6 +10873,14 @@
       "table": "items",
       "id": 409,
       "name": "Sleep Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -1
+    },
+    {
+      "table": "items",
+      "id": 409,
+      "name": "Sleep Arrow",
       "field": "might",
       "original": 1,
       "value": 10
@@ -10676,6 +10892,14 @@
       "field": "price",
       "original": 1200,
       "value": 1000
+    },
+    {
+      "table": "items",
+      "id": 410,
+      "name": "Poison Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -1
     },
     {
       "table": "items",
@@ -10705,9 +10929,17 @@
       "table": "items",
       "id": 411,
       "name": "Raijin Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -3
+    },
+    {
+      "table": "items",
+      "id": 411,
+      "name": "Raijin Arrow",
       "field": "effectAmount",
       "original": 20,
-      "value": 25
+      "value": 24
     },
     {
       "table": "items",
@@ -10732,6 +10964,14 @@
       "field": "accuracy",
       "original": 10,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 412,
+      "name": "Broadhead Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -3
     },
     {
       "table": "items",
@@ -10785,9 +11025,25 @@
       "table": "items",
       "id": 413,
       "name": "Sniper Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -3
+    },
+    {
+      "table": "items",
+      "id": 413,
+      "name": "Sniper Arrow",
       "field": "price",
       "original": 1200,
       "value": 1400
+    },
+    {
+      "table": "items",
+      "id": 414,
+      "name": "Bodkin Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -3
     },
     {
       "table": "items",
@@ -10811,7 +11067,7 @@
       "name": "Breaker Arrow",
       "field": "agilityBonus",
       "original": 0,
-      "value": -3
+      "value": -1
     },
     {
       "table": "items",
@@ -10819,7 +11075,7 @@
       "name": "Breaker Arrow",
       "field": "might",
       "original": 8,
-      "value": 6
+      "value": 10
     },
     {
       "table": "items",
@@ -10865,6 +11121,14 @@
       "table": "items",
       "id": 418,
       "name": "Stone Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 418,
+      "name": "Stone Arrow",
       "field": "might",
       "original": 3,
       "value": 6
@@ -10889,6 +11153,14 @@
       "table": "items",
       "id": 419,
       "name": "Ember Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -1
+    },
+    {
+      "table": "items",
+      "id": 419,
+      "name": "Ember Arrow",
       "field": "effectAmount",
       "original": 15,
       "value": 20
@@ -10916,6 +11188,14 @@
       "field": "accuracy",
       "original": 10,
       "value": 20
+    },
+    {
+      "table": "items",
+      "id": 420,
+      "name": "Freeze Arrow",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -1
     },
     {
       "table": "items",
@@ -10948,6 +11228,14 @@
       "field": "accuracy",
       "original": 10,
       "value": 20
+    },
+    {
+      "table": "items",
+      "id": 421,
+      "name": "Iron Arrow\u002B",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -1
     },
     {
       "table": "items",
@@ -10972,6 +11260,14 @@
       "field": "accuracy",
       "original": 10,
       "value": 20
+    },
+    {
+      "table": "items",
+      "id": 422,
+      "name": "Steel Arrow\u002B",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -2
     },
     {
       "table": "items",
@@ -68847,6 +69143,14 @@
     },
     {
       "table": "classes",
+      "id": 1,
+      "name": "Lord (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 2,
       "name": "Lord",
       "field": "movementType",
@@ -68879,6 +69183,14 @@
     },
     {
       "table": "classes",
+      "id": 2,
+      "name": "Lord",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 3,
       "name": "Knight Lord (mounted)",
       "field": "skill49",
@@ -68903,6 +69215,14 @@
     },
     {
       "table": "classes",
+      "id": 3,
+      "name": "Knight Lord (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 4,
       "name": "Knight Lord",
       "field": "skill49",
@@ -68922,6 +69242,14 @@
       "id": 4,
       "name": "Knight Lord",
       "field": "skill88",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 4,
+      "name": "Knight Lord",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -69175,6 +69503,14 @@
     },
     {
       "table": "classes",
+      "id": 13,
+      "name": "Verian Knight (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 14,
       "name": "Verian Knight",
       "field": "movementType",
@@ -69207,6 +69543,14 @@
     },
     {
       "table": "classes",
+      "id": 14,
+      "name": "Verian Knight",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 15,
       "name": "Verian Knight (mounted) (2)",
       "field": "movementType",
@@ -69234,6 +69578,14 @@
       "id": 15,
       "name": "Verian Knight (mounted) (2)",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 15,
+      "name": "Verian Knight (mounted) (2)",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -69266,6 +69618,14 @@
       "id": 16,
       "name": "Verian Knight (2)",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 16,
+      "name": "Verian Knight (2)",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -69447,6 +69807,14 @@
     },
     {
       "table": "classes",
+      "id": 21,
+      "name": "Imp. Knight (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 22,
       "name": "Imp. Knight",
       "field": "shieldMedium",
@@ -69466,6 +69834,14 @@
       "id": 22,
       "name": "Imp. Knight",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 22,
+      "name": "Imp. Knight",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -69492,6 +69868,22 @@
       "field": "skill4",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 23,
+      "name": "Arrow Knight (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 23,
+      "name": "Arrow Knight (mounted)",
+      "field": "swordCap",
+      "original": 40,
+      "value": 50
     },
     {
       "table": "classes",
@@ -69527,9 +69919,33 @@
     },
     {
       "table": "classes",
+      "id": 24,
+      "name": "Arrow Knight",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 24,
+      "name": "Arrow Knight",
+      "field": "swordCap",
+      "original": 40,
+      "value": 50
+    },
+    {
+      "table": "classes",
       "id": 25,
       "name": "Lance Knight (mounted)",
       "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 25,
+      "name": "Lance Knight (mounted)",
+      "field": "skill5",
       "original": 0,
       "value": 1
     },
@@ -69546,6 +69962,14 @@
       "id": 26,
       "name": "Lance Knight",
       "field": "shieldMedium",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 26,
+      "name": "Lance Knight",
+      "field": "skill5",
       "original": 0,
       "value": 1
     },
@@ -69591,6 +70015,14 @@
     },
     {
       "table": "classes",
+      "id": 27,
+      "name": "Lance Knight (mounted) (2)",
+      "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 28,
       "name": "Lance Knight (2)",
       "field": "mediumshieldCap",
@@ -69620,6 +70052,14 @@
       "field": "skill49",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 28,
+      "name": "Lance Knight (2)",
+      "field": "skill5",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -69673,6 +70113,14 @@
       "table": "classes",
       "id": 29,
       "name": "Guardian",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 29,
+      "name": "Guardian",
       "field": "skill91",
       "original": 0,
       "value": 1
@@ -69687,6 +70135,14 @@
     },
     {
       "table": "classes",
+      "id": 29,
+      "name": "Guardian",
+      "field": "swordCap",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "classes",
       "id": 30,
       "name": "Veteran Knight (mounted)",
       "field": "agility",
@@ -69746,6 +70202,14 @@
       "id": 30,
       "name": "Veteran Knight (mounted)",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 30,
+      "name": "Veteran Knight (mounted)",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -69833,6 +70297,14 @@
       "table": "classes",
       "id": 31,
       "name": "Veteran Knight",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 31,
+      "name": "Veteran Knight",
       "field": "smallshieldCap",
       "original": 0,
       "value": 50
@@ -69863,9 +70335,9 @@
     },
     {
       "table": "classes",
-      "id": 33,
-      "name": "Imp. Paladin",
-      "field": "skill42",
+      "id": 32,
+      "name": "Imp. Paladin (mounted)",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -69873,7 +70345,23 @@
       "table": "classes",
       "id": 33,
       "name": "Imp. Paladin",
+      "field": "skill42",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 33,
+      "name": "Imp. Paladin",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 33,
+      "name": "Imp. Paladin",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -69903,6 +70391,14 @@
     },
     {
       "table": "classes",
+      "id": 34,
+      "name": "Paladin (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 35,
       "name": "Paladin",
       "field": "skill42",
@@ -69922,6 +70418,14 @@
       "id": 35,
       "name": "Paladin",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 35,
+      "name": "Paladin",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -69951,6 +70455,14 @@
     },
     {
       "table": "classes",
+      "id": 36,
+      "name": "Paladin (female) (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 37,
       "name": "Paladin (female)",
       "field": "skill42",
@@ -69970,6 +70482,14 @@
       "id": 37,
       "name": "Paladin (female)",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 37,
+      "name": "Paladin (female)",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -69999,6 +70519,14 @@
     },
     {
       "table": "classes",
+      "id": 38,
+      "name": "Duke Knight (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 39,
       "name": "Duke Knight",
       "field": "skill42",
@@ -70018,6 +70546,14 @@
       "id": 39,
       "name": "Duke Knight",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 39,
+      "name": "Duke Knight",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -70047,6 +70583,14 @@
     },
     {
       "table": "classes",
+      "id": 40,
+      "name": "Black Rider (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 41,
       "name": "Black Rider",
       "field": "skill5",
@@ -70060,6 +70604,14 @@
       "field": "skill8",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 41,
+      "name": "Black Rider",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -70068,6 +70620,22 @@
       "field": "skill9",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 48,
+      "name": "Fencer",
+      "field": "swordCap",
+      "original": 40,
+      "value": 50
+    },
+    {
+      "table": "classes",
+      "id": 48,
+      "name": "Fencer",
+      "field": "thunderCap",
+      "original": 50,
+      "value": 60
     },
     {
       "table": "classes",
@@ -70105,6 +70673,14 @@
       "table": "classes",
       "id": 49,
       "name": "General",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 49,
+      "name": "General",
       "field": "skill91",
       "original": 0,
       "value": 1
@@ -70115,7 +70691,7 @@
       "name": "General",
       "field": "swordCap",
       "original": 40,
-      "value": 50
+      "value": 60
     },
     {
       "table": "classes",
@@ -70143,6 +70719,14 @@
     },
     {
       "table": "classes",
+      "id": 50,
+      "name": "Wyvern Knight (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 51,
       "name": "Wyvern Knight",
       "field": "shieldMedium",
@@ -70162,6 +70746,14 @@
       "id": 51,
       "name": "Wyvern Knight",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 51,
+      "name": "Wyvern Knight",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -70202,6 +70794,14 @@
       "id": 52,
       "name": "Wyvern Knight (Larentia) (mounted)",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 52,
+      "name": "Wyvern Knight (Larentia) (mounted)",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -70257,6 +70857,14 @@
       "table": "classes",
       "id": 53,
       "name": "Wyvern Knight (Larentia)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 53,
+      "name": "Wyvern Knight (Larentia)",
       "field": "swordCap",
       "original": 50,
       "value": 40
@@ -70279,6 +70887,14 @@
     },
     {
       "table": "classes",
+      "id": 54,
+      "name": "Wyvern Lord (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 55,
       "name": "Wyvern Lord",
       "field": "skill42",
@@ -70290,6 +70906,14 @@
       "id": 55,
       "name": "Wyvern Lord",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 55,
+      "name": "Wyvern Lord",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -70319,6 +70943,14 @@
     },
     {
       "table": "classes",
+      "id": 60,
+      "name": "Axeman",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 61,
       "name": "Imp. Axeman",
       "field": "shieldMedium",
@@ -70343,6 +70975,14 @@
     },
     {
       "table": "classes",
+      "id": 61,
+      "name": "Imp. Axeman",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 62,
       "name": "Axe Guard",
       "field": "skill42",
@@ -70354,6 +70994,14 @@
       "id": 62,
       "name": "Axe Guard",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 62,
+      "name": "Axe Guard",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -70364,6 +71012,14 @@
       "field": "agility",
       "original": 4,
       "value": 7
+    },
+    {
+      "table": "classes",
+      "id": 63,
+      "name": "Armor Knight",
+      "field": "axeCap",
+      "original": 50,
+      "value": 60
     },
     {
       "table": "classes",
@@ -70409,6 +71065,14 @@
       "table": "classes",
       "id": 63,
       "name": "Armor Knight",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 63,
+      "name": "Armor Knight",
       "field": "strength",
       "original": 6,
       "value": 11
@@ -70426,6 +71090,14 @@
       "id": 64,
       "name": "Gigas Knight",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 64,
+      "name": "Gigas Knight",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -70463,6 +71135,14 @@
     },
     {
       "table": "classes",
+      "id": 65,
+      "name": "Bowman",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 66,
       "name": "Bow Rider (mounted)",
       "field": "defense",
@@ -70474,6 +71154,14 @@
       "id": 66,
       "name": "Bow Rider (mounted)",
       "field": "skill77",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 66,
+      "name": "Bow Rider (mounted)",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -70506,6 +71194,14 @@
       "id": 67,
       "name": "Bow Rider",
       "field": "skill77",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 67,
+      "name": "Bow Rider",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -70665,6 +71361,14 @@
       "table": "classes",
       "id": 70,
       "name": "Imp. Bowman",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 70,
+      "name": "Imp. Bowman",
       "field": "strength",
       "original": 8,
       "value": 9
@@ -70698,6 +71402,14 @@
       "id": 71,
       "name": "Imp. Bow Rider (mounted)",
       "field": "skill77",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 71,
+      "name": "Imp. Bow Rider (mounted)",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -70746,6 +71458,14 @@
       "id": 72,
       "name": "Imp. Bow Rider",
       "field": "skill77",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 72,
+      "name": "Imp. Bow Rider",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -71009,6 +71729,14 @@
       "table": "classes",
       "id": 79,
       "name": "Mercenary",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 79,
+      "name": "Mercenary",
       "field": "strength",
       "original": 7,
       "value": 8
@@ -71042,6 +71770,14 @@
       "id": 80,
       "name": "Highlander",
       "field": "skill53",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 80,
+      "name": "Highlander",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -71098,6 +71834,14 @@
       "id": 81,
       "name": "Hero",
       "field": "skill53",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 81,
+      "name": "Hero",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -71226,6 +71970,14 @@
       "id": 82,
       "name": "Ranger",
       "field": "skill86",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -72143,6 +72895,14 @@
     },
     {
       "table": "classes",
+      "id": 103,
+      "name": "Outlaw",
+      "field": "skill77",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 104,
       "name": "Assassin",
       "field": "agility",
@@ -72236,6 +72996,14 @@
       "field": "movementType",
       "original": 12,
       "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 110,
+      "name": "Friar",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -72423,6 +73191,22 @@
     },
     {
       "table": "classes",
+      "id": 116,
+      "name": "Thunder Mage",
+      "field": "windCap",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "classes",
+      "id": 117,
+      "name": "Wind Mage",
+      "field": "fireCap",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "classes",
       "id": 117,
       "name": "Wind Mage",
       "field": "skill65",
@@ -72503,6 +73287,22 @@
     },
     {
       "table": "classes",
+      "id": 118,
+      "name": "Thunder Sage",
+      "field": "windCap",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "classes",
+      "id": 119,
+      "name": "Wind Sage",
+      "field": "fireCap",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "classes",
       "id": 119,
       "name": "Wind Sage",
       "field": "skill19",
@@ -72578,6 +73378,30 @@
       "id": 121,
       "name": "Flame Fencer",
       "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 121,
+      "name": "Flame Fencer",
+      "field": "swordCap",
+      "original": 40,
+      "value": 50
+    },
+    {
+      "table": "classes",
+      "id": 121,
+      "name": "Flame Fencer",
+      "field": "thunderCap",
+      "original": 50,
+      "value": 60
+    },
+    {
+      "table": "classes",
+      "id": 122,
+      "name": "War Monk",
+      "field": "skill5",
       "original": 0,
       "value": 1
     },
@@ -72594,6 +73418,14 @@
       "id": 122,
       "name": "War Monk",
       "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 122,
+      "name": "War Monk",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -72761,7 +73593,7 @@
       "table": "classes",
       "id": 133,
       "name": "Dark Master",
-      "field": "skill53",
+      "field": "skill5",
       "original": 0,
       "value": 1
     },
@@ -72778,6 +73610,14 @@
       "id": 133,
       "name": "Dark Master",
       "field": "skill78",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 133,
+      "name": "Dark Master",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -72849,6 +73689,14 @@
       "table": "classes",
       "id": 135,
       "name": "Raze War Monk",
+      "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 135,
+      "name": "Raze War Monk",
       "field": "skill53",
       "original": 0,
       "value": 1
@@ -72866,6 +73714,14 @@
       "id": 135,
       "name": "Raze War Monk",
       "field": "skill89",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 135,
+      "name": "Raze War Monk",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -73071,6 +73927,14 @@
     },
     {
       "table": "classes",
+      "id": 140,
+      "name": "Snow Bandit",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 141,
       "name": "Barbarian",
       "field": "skill42",
@@ -73114,6 +73978,14 @@
       "id": 142,
       "name": "Duke",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 142,
+      "name": "Duke",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -73169,6 +74041,14 @@
       "table": "classes",
       "id": 148,
       "name": "Raze War Monk (2)",
+      "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 148,
+      "name": "Raze War Monk (2)",
       "field": "skill65",
       "original": 0,
       "value": 1
@@ -73178,6 +74058,14 @@
       "id": 148,
       "name": "Raze War Monk (2)",
       "field": "skill89",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 148,
+      "name": "Raze War Monk (2)",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -73329,6 +74217,14 @@
       "table": "classes",
       "id": 154,
       "name": "Berserker",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 154,
+      "name": "Berserker",
       "field": "strength",
       "original": 10,
       "value": 12
@@ -73354,6 +74250,14 @@
       "id": 155,
       "name": "Failed Poet",
       "field": "skill53",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 155,
+      "name": "Failed Poet",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -73394,6 +74298,14 @@
       "id": 157,
       "name": "Cavalier (mounted)",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 157,
+      "name": "Cavalier (mounted)",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -73439,6 +74351,14 @@
     },
     {
       "table": "classes",
+      "id": 158,
+      "name": "Cavalier",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 159,
       "name": "Paladin (male) (mounted)",
       "field": "skill42",
@@ -73463,6 +74383,14 @@
     },
     {
       "table": "classes",
+      "id": 159,
+      "name": "Paladin (male) (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 160,
       "name": "Paladin (male)",
       "field": "skill42",
@@ -73482,6 +74410,14 @@
       "id": 160,
       "name": "Paladin (male)",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 160,
+      "name": "Paladin (male)",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -73522,6 +74458,14 @@
       "id": 161,
       "name": "Chevali\u00E8re (mounted)",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 161,
+      "name": "Chevali\u00E8re (mounted)",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -73609,6 +74553,14 @@
       "table": "classes",
       "id": 163,
       "name": "Axe Soldier",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 163,
+      "name": "Axe Soldier",
       "field": "strength",
       "original": 7,
       "value": 11
@@ -73657,6 +74609,14 @@
       "table": "classes",
       "id": 164,
       "name": "Axe Sergeant",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 164,
+      "name": "Axe Sergeant",
       "field": "strength",
       "original": 10,
       "value": 14
@@ -73671,6 +74631,14 @@
     },
     {
       "table": "classes",
+      "id": 223,
+      "name": "Horseman (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 224,
       "name": "Horseman",
       "field": "skill49",
@@ -73682,6 +74650,14 @@
       "id": 224,
       "name": "Horseman",
       "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 224,
+      "name": "Horseman",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -73703,6 +74679,14 @@
     },
     {
       "table": "classes",
+      "id": 225,
+      "name": "Bow Knight (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 226,
       "name": "Bow Knight",
       "field": "skill49",
@@ -73724,6 +74708,14 @@
       "field": "skill77",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "classes",
+      "id": 226,
+      "name": "Bow Knight",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "classes",
@@ -74127,6 +75119,14 @@
     },
     {
       "table": "classes",
+      "id": 236,
+      "name": "Raze Monk (Owen)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 239,
       "name": "Captain",
       "field": "skill5",
@@ -74138,6 +75138,14 @@
       "id": 239,
       "name": "Captain",
       "field": "skill65",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 239,
+      "name": "Captain",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -74175,6 +75183,14 @@
     },
     {
       "table": "classes",
+      "id": 242,
+      "name": "Wyvern Knight (mounted) (2)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 243,
       "name": "Wyvern Knight (2)",
       "field": "skill42",
@@ -74186,6 +75202,14 @@
       "id": 243,
       "name": "Wyvern Knight (2)",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 243,
+      "name": "Wyvern Knight (2)",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
