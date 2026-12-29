@@ -2977,6 +2977,14 @@
       "table": "items",
       "id": 97,
       "name": "Pilum",
+      "field": "uses",
+      "original": 20,
+      "value": 26
+    },
+    {
+      "table": "items",
+      "id": 97,
+      "name": "Pilum",
       "field": "weight",
       "original": 8,
       "value": 7
@@ -3004,6 +3012,14 @@
       "field": "price",
       "original": 2400,
       "value": 1750
+    },
+    {
+      "table": "items",
+      "id": 98,
+      "name": "Verutum",
+      "field": "uses",
+      "original": 20,
+      "value": 26
     },
     {
       "table": "items",
@@ -3049,9 +3065,25 @@
       "table": "items",
       "id": 99,
       "name": "Javelin",
+      "field": "uses",
+      "original": 20,
+      "value": 26
+    },
+    {
+      "table": "items",
+      "id": 99,
+      "name": "Javelin",
       "field": "weight",
       "original": 14,
       "value": 15
+    },
+    {
+      "table": "items",
+      "id": 100,
+      "name": "Iron Spear",
+      "field": "durability",
+      "original": 4,
+      "value": 3
     },
     {
       "table": "items",
@@ -3068,6 +3100,14 @@
       "field": "weight",
       "original": 6,
       "value": 7
+    },
+    {
+      "table": "items",
+      "id": 101,
+      "name": "Steel Spear",
+      "field": "durability",
+      "original": 4,
+      "value": 3
     },
     {
       "table": "items",
@@ -3105,6 +3145,14 @@
       "table": "items",
       "id": 102,
       "name": "Longspear",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 102,
+      "name": "Longspear",
       "field": "might",
       "original": 12,
       "value": 16
@@ -3129,14 +3177,6 @@
       "table": "items",
       "id": 103,
       "name": "Mithril Spear",
-      "field": "durability",
-      "original": 3,
-      "value": 4
-    },
-    {
-      "table": "items",
-      "id": 103,
-      "name": "Mithril Spear",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -3156,6 +3196,14 @@
       "field": "weight",
       "original": 6,
       "value": 9
+    },
+    {
+      "table": "items",
+      "id": 104,
+      "name": "Doru",
+      "field": "durability",
+      "original": 4,
+      "value": 3
     },
     {
       "table": "items",
@@ -3227,14 +3275,6 @@
       "name": "Fauchard",
       "field": "durability",
       "original": 2,
-      "value": 0
-    },
-    {
-      "table": "items",
-      "id": 109,
-      "name": "Fauchard",
-      "field": "effect19",
-      "original": 0,
       "value": 1
     },
     {
@@ -3260,14 +3300,6 @@
       "field": "price",
       "original": 4000,
       "value": 5000
-    },
-    {
-      "table": "items",
-      "id": 109,
-      "name": "Fauchard",
-      "field": "uses",
-      "original": 101,
-      "value": 42
     },
     {
       "table": "items",
@@ -3299,14 +3331,6 @@
       "name": "Killer Spear",
       "field": "durability",
       "original": 4,
-      "value": 0
-    },
-    {
-      "table": "items",
-      "id": 110,
-      "name": "Killer Spear",
-      "field": "effect19",
-      "original": 0,
       "value": 1
     },
     {
@@ -3348,14 +3372,6 @@
       "field": "price",
       "original": 1600,
       "value": 4000
-    },
-    {
-      "table": "items",
-      "id": 110,
-      "name": "Killer Spear",
-      "field": "uses",
-      "original": 101,
-      "value": 42
     },
     {
       "table": "items",
@@ -3411,7 +3427,7 @@
       "name": "Wind Spear",
       "field": "durability",
       "original": 5,
-      "value": 4
+      "value": 3
     },
     {
       "table": "items",
@@ -3475,15 +3491,7 @@
       "name": "Swift Spear",
       "field": "durability",
       "original": 2,
-      "value": 0
-    },
-    {
-      "table": "items",
-      "id": 114,
-      "name": "Swift Spear",
-      "field": "effect19",
-      "original": 0,
-      "value": 1
+      "value": 3
     },
     {
       "table": "items",
@@ -3505,14 +3513,6 @@
       "table": "items",
       "id": 114,
       "name": "Swift Spear",
-      "field": "uses",
-      "original": 101,
-      "value": 42
-    },
-    {
-      "table": "items",
-      "id": 114,
-      "name": "Swift Spear",
       "field": "weight",
       "original": 14,
       "value": 12
@@ -3523,6 +3523,14 @@
       "name": "Pike",
       "field": "chargeMight",
       "original": 2,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 115,
+      "name": "Pike",
+      "field": "durability",
+      "original": 4,
       "value": 3
     },
     {
@@ -3569,6 +3577,14 @@
       "table": "items",
       "id": 116,
       "name": "Euthyphro",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 116,
+      "name": "Euthyphro",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -3609,9 +3625,25 @@
       "table": "items",
       "id": 117,
       "name": "Verian Spear",
+      "field": "durability",
+      "original": 5,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 117,
+      "name": "Verian Spear",
       "field": "effect83",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 117,
+      "name": "Verian Spear",
+      "field": "price",
+      "original": 800,
+      "value": 1000
     },
     {
       "table": "items",
@@ -3625,9 +3657,25 @@
       "table": "items",
       "id": 118,
       "name": "Imperial Spear",
+      "field": "durability",
+      "original": 5,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 118,
+      "name": "Imperial Spear",
       "field": "effect83",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 118,
+      "name": "Imperial Spear",
+      "field": "price",
+      "original": 800,
+      "value": 1000
     },
     {
       "table": "items",
@@ -3644,6 +3692,14 @@
       "field": "accuracy",
       "original": 50,
       "value": 60
+    },
+    {
+      "table": "items",
+      "id": 119,
+      "name": "Partisan",
+      "field": "durability",
+      "original": 4,
+      "value": 3
     },
     {
       "table": "items",
@@ -3843,7 +3899,7 @@
       "name": "Harpoon",
       "field": "durability",
       "original": 6,
-      "value": 4
+      "value": 3
     },
     {
       "table": "items",
@@ -4009,6 +4065,14 @@
       "table": "items",
       "id": 126,
       "name": "Slim Spear",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 126,
+      "name": "Slim Spear",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -4020,6 +4084,14 @@
       "field": "weight",
       "original": 5,
       "value": 6
+    },
+    {
+      "table": "items",
+      "id": 127,
+      "name": "Prototype Spear",
+      "field": "durability",
+      "original": 4,
+      "value": 3
     },
     {
       "table": "items",
@@ -4089,6 +4161,14 @@
       "table": "items",
       "id": 141,
       "name": "Angon",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 141,
+      "name": "Angon",
       "field": "effect83",
       "original": 0,
       "value": 1
@@ -4131,7 +4211,7 @@
       "name": "Brionac",
       "field": "durability",
       "original": 3,
-      "value": 0
+      "value": 1
     },
     {
       "table": "items",
@@ -4169,14 +4249,6 @@
       "table": "items",
       "id": 142,
       "name": "Brionac",
-      "field": "uses",
-      "original": 101,
-      "value": 42
-    },
-    {
-      "table": "items",
-      "id": 142,
-      "name": "Brionac",
       "field": "weight",
       "original": 9,
       "value": 12
@@ -4204,6 +4276,14 @@
       "field": "price",
       "original": 2000,
       "value": 1000
+    },
+    {
+      "table": "items",
+      "id": 145,
+      "name": "Hand Axe",
+      "field": "uses",
+      "original": 20,
+      "value": 26
     },
     {
       "table": "items",
@@ -4239,6 +4319,14 @@
     },
     {
       "table": "items",
+      "id": 146,
+      "name": "Francisca",
+      "field": "uses",
+      "original": 20,
+      "value": 26
+    },
+    {
+      "table": "items",
       "id": 147,
       "name": "Hatchet",
       "field": "accuracy",
@@ -4257,6 +4345,14 @@
       "table": "items",
       "id": 147,
       "name": "Hatchet",
+      "field": "uses",
+      "original": 20,
+      "value": 26
+    },
+    {
+      "table": "items",
+      "id": 147,
+      "name": "Hatchet",
       "field": "weight",
       "original": 14,
       "value": 15
@@ -4268,14 +4364,6 @@
       "field": "accuracy",
       "original": 60,
       "value": 70
-    },
-    {
-      "table": "items",
-      "id": 148,
-      "name": "Tomahawk",
-      "field": "durability",
-      "original": 3,
-      "value": 4
     },
     {
       "table": "items",
@@ -4307,7 +4395,7 @@
       "name": "Bolt Axe",
       "field": "durability",
       "original": 5,
-      "value": 4
+      "value": 3
     },
     {
       "table": "items",
@@ -4361,6 +4449,14 @@
       "table": "items",
       "id": 150,
       "name": "Iron Axe",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 150,
+      "name": "Iron Axe",
       "field": "price",
       "original": 600,
       "value": 1000
@@ -4379,7 +4475,7 @@
       "name": "Log Splitter",
       "field": "durability",
       "original": 6,
-      "value": 4
+      "value": 3
     },
     {
       "table": "items",
@@ -4388,6 +4484,14 @@
       "field": "accuracy",
       "original": 40,
       "value": 50
+    },
+    {
+      "table": "items",
+      "id": 152,
+      "name": "Bandit Axe",
+      "field": "durability",
+      "original": 4,
+      "value": 3
     },
     {
       "table": "items",
@@ -4425,6 +4529,14 @@
       "table": "items",
       "id": 153,
       "name": "Broadaxe",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 153,
+      "name": "Broadaxe",
       "field": "might",
       "original": 12,
       "value": 14
@@ -4452,6 +4564,14 @@
       "field": "accuracy",
       "original": 50,
       "value": 60
+    },
+    {
+      "table": "items",
+      "id": 154,
+      "name": "Battleaxe",
+      "field": "durability",
+      "original": 4,
+      "value": 3
     },
     {
       "table": "items",
@@ -4497,6 +4617,14 @@
       "table": "items",
       "id": 155,
       "name": "Killer Axe",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 155,
+      "name": "Killer Axe",
       "field": "might",
       "original": 10,
       "value": 8
@@ -4524,6 +4652,14 @@
       "field": "accuracy",
       "original": 60,
       "value": 50
+    },
+    {
+      "table": "items",
+      "id": 156,
+      "name": "War Pick",
+      "field": "durability",
+      "original": 4,
+      "value": 3
     },
     {
       "table": "items",
@@ -4561,14 +4697,6 @@
       "table": "items",
       "id": 157,
       "name": "Mithril Axe",
-      "field": "durability",
-      "original": 3,
-      "value": 4
-    },
-    {
-      "table": "items",
-      "id": 157,
-      "name": "Mithril Axe",
       "field": "might",
       "original": 14,
       "value": 18
@@ -4596,6 +4724,14 @@
       "field": "accuracy",
       "original": 60,
       "value": 50
+    },
+    {
+      "table": "items",
+      "id": 158,
+      "name": "Poleax",
+      "field": "durability",
+      "original": 4,
+      "value": 3
     },
     {
       "table": "items",
@@ -4633,6 +4769,14 @@
       "table": "items",
       "id": 159,
       "name": "Hammer",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 159,
+      "name": "Hammer",
       "field": "might",
       "original": 6,
       "value": 5
@@ -4660,6 +4804,14 @@
       "field": "accuracy",
       "original": 30,
       "value": 40
+    },
+    {
+      "table": "items",
+      "id": 160,
+      "name": "Breaker Axe",
+      "field": "durability",
+      "original": 4,
+      "value": 3
     },
     {
       "table": "items",
@@ -4695,6 +4847,14 @@
     },
     {
       "table": "items",
+      "id": 161,
+      "name": "Greataxe",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
       "id": 162,
       "name": "K\u00F6nigswolf",
       "field": "accuracy",
@@ -4715,7 +4875,7 @@
       "name": "K\u00F6nigswolf",
       "field": "durability",
       "original": 2,
-      "value": 4
+      "value": 3
     },
     {
       "table": "items",
@@ -4764,6 +4924,14 @@
       "field": "defenseBonus",
       "original": 10,
       "value": 0
+    },
+    {
+      "table": "items",
+      "id": 163,
+      "name": "Shieldaxe",
+      "field": "durability",
+      "original": 4,
+      "value": 3
     },
     {
       "table": "items",
@@ -4825,6 +4993,14 @@
       "table": "items",
       "id": 164,
       "name": "Gigas Axe",
+      "field": "durability",
+      "original": 4,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 164,
+      "name": "Gigas Axe",
       "field": "might",
       "original": 16,
       "value": 21
@@ -4857,9 +5033,17 @@
       "table": "items",
       "id": 165,
       "name": "Verian Axe",
+      "field": "durability",
+      "original": 5,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 165,
+      "name": "Verian Axe",
       "field": "price",
       "original": 500,
-      "value": 800
+      "value": 1000
     },
     {
       "table": "items",
@@ -4873,9 +5057,17 @@
       "table": "items",
       "id": 166,
       "name": "Imperial Axe",
+      "field": "durability",
+      "original": 5,
+      "value": 3
+    },
+    {
+      "table": "items",
+      "id": 166,
+      "name": "Imperial Axe",
       "field": "price",
       "original": 500,
-      "value": 800
+      "value": 1000
     },
     {
       "table": "items",
@@ -4884,6 +5076,14 @@
       "field": "accuracy",
       "original": 50,
       "value": 60
+    },
+    {
+      "table": "items",
+      "id": 167,
+      "name": "Barbaric Axe",
+      "field": "durability",
+      "original": 4,
+      "value": 3
     },
     {
       "table": "items",
@@ -4907,14 +5107,6 @@
       "name": "Crooked Axe",
       "field": "durability",
       "original": 4,
-      "value": 0
-    },
-    {
-      "table": "items",
-      "id": 168,
-      "name": "Crooked Axe",
-      "field": "effect19",
-      "original": 0,
       "value": 1
     },
     {
@@ -4953,14 +5145,6 @@
       "table": "items",
       "id": 168,
       "name": "Crooked Axe",
-      "field": "uses",
-      "original": 101,
-      "value": 42
-    },
-    {
-      "table": "items",
-      "id": 168,
-      "name": "Crooked Axe",
       "field": "weight",
       "original": 12,
       "value": 10
@@ -4987,14 +5171,6 @@
       "name": "Bhuj",
       "field": "durability",
       "original": 2,
-      "value": 0
-    },
-    {
-      "table": "items",
-      "id": 169,
-      "name": "Bhuj",
-      "field": "effect19",
-      "original": 0,
       "value": 1
     },
     {
@@ -5025,14 +5201,6 @@
       "table": "items",
       "id": 169,
       "name": "Bhuj",
-      "field": "uses",
-      "original": 101,
-      "value": 42
-    },
-    {
-      "table": "items",
-      "id": 169,
-      "name": "Bhuj",
       "field": "weight",
       "original": 14,
       "value": 11
@@ -5044,6 +5212,14 @@
       "field": "accuracy",
       "original": 60,
       "value": 70
+    },
+    {
+      "table": "items",
+      "id": 170,
+      "name": "Battle Saw",
+      "field": "durability",
+      "original": 4,
+      "value": 3
     },
     {
       "table": "items",
@@ -5099,7 +5275,7 @@
       "name": "Dark Axe",
       "field": "durability",
       "original": 5,
-      "value": 4
+      "value": 3
     },
     {
       "table": "items",
@@ -5155,7 +5331,7 @@
       "name": "Volcano Axe",
       "field": "durability",
       "original": 5,
-      "value": 4
+      "value": 3
     },
     {
       "table": "items",
@@ -5203,7 +5379,7 @@
       "name": "Glacier Axe",
       "field": "durability",
       "original": 5,
-      "value": 4
+      "value": 3
     },
     {
       "table": "items",
@@ -5251,7 +5427,7 @@
       "name": "Nimbus Axe",
       "field": "durability",
       "original": 5,
-      "value": 4
+      "value": 3
     },
     {
       "table": "items",
@@ -5315,14 +5491,6 @@
       "name": "Tabarzin",
       "field": "durability",
       "original": 2,
-      "value": 0
-    },
-    {
-      "table": "items",
-      "id": 188,
-      "name": "Tabarzin",
-      "field": "effect19",
-      "original": 0,
       "value": 1
     },
     {
@@ -5345,14 +5513,6 @@
       "table": "items",
       "id": 188,
       "name": "Tabarzin",
-      "field": "uses",
-      "original": 101,
-      "value": 42
-    },
-    {
-      "table": "items",
-      "id": 188,
-      "name": "Tabarzin",
       "field": "weight",
       "original": 6,
       "value": 11
@@ -5364,6 +5524,14 @@
       "field": "accuracy",
       "original": 60,
       "value": 80
+    },
+    {
+      "table": "items",
+      "id": 189,
+      "name": "Mj\u00F6llnir",
+      "field": "durability",
+      "original": 4,
+      "value": 3
     },
     {
       "table": "items",
@@ -5404,14 +5572,6 @@
       "field": "accuracy",
       "original": 50,
       "value": 80
-    },
-    {
-      "table": "items",
-      "id": 191,
-      "name": "Gullveig",
-      "field": "durability",
-      "original": 3,
-      "value": 4
     },
     {
       "table": "items",
@@ -5785,6 +5945,14 @@
       "table": "items",
       "id": 207,
       "name": "Apollyon",
+      "field": "accuracy",
+      "original": 60,
+      "value": 50
+    },
+    {
+      "table": "items",
+      "id": 207,
+      "name": "Apollyon",
       "field": "durability",
       "original": 2,
       "value": 3
@@ -5811,7 +5979,15 @@
       "name": "Apollyon",
       "field": "price",
       "original": 2600,
-      "value": 3700
+      "value": 2700
+    },
+    {
+      "table": "items",
+      "id": 207,
+      "name": "Apollyon",
+      "field": "weight",
+      "original": 5,
+      "value": 6
     },
     {
       "table": "items",
@@ -8601,6 +8777,14 @@
       "table": "items",
       "id": 334,
       "name": "Mithril Shield",
+      "field": "durability",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 334,
+      "name": "Mithril Shield",
       "field": "fireResist",
       "original": 5,
       "value": 6
@@ -8619,7 +8803,7 @@
       "name": "Mithril Shield",
       "field": "price",
       "original": 9000,
-      "value": 10000
+      "value": 5000
     },
     {
       "table": "items",
@@ -8628,14 +8812,6 @@
       "field": "thunderResist",
       "original": 5,
       "value": 6
-    },
-    {
-      "table": "items",
-      "id": 334,
-      "name": "Mithril Shield",
-      "field": "weight",
-      "original": 3,
-      "value": 1
     },
     {
       "table": "items",
@@ -8673,25 +8849,9 @@
       "table": "items",
       "id": 335,
       "name": "Lady Shield",
-      "field": "price",
-      "original": 5000,
-      "value": 6000
-    },
-    {
-      "table": "items",
-      "id": 335,
-      "name": "Lady Shield",
       "field": "thunderResist",
       "original": 5,
       "value": 6
-    },
-    {
-      "table": "items",
-      "id": 335,
-      "name": "Lady Shield",
-      "field": "weight",
-      "original": 3,
-      "value": 1
     },
     {
       "table": "items",
@@ -9339,15 +9499,15 @@
       "name": "(Lady MShd)",
       "field": "price",
       "original": 9000,
-      "value": 8000
+      "value": 7000
     },
     {
       "table": "items",
-      "id": 358,
-      "name": "(Lady MShd)",
-      "field": "weight",
-      "original": 7,
-      "value": 5
+      "id": 359,
+      "name": "Limit Shield",
+      "field": "durability",
+      "original": 2,
+      "value": 1
     },
     {
       "table": "items",
@@ -9361,9 +9521,9 @@
       "table": "items",
       "id": 359,
       "name": "Limit Shield",
-      "field": "weight",
-      "original": 7,
-      "value": 5
+      "field": "price",
+      "original": 6000,
+      "value": 7000
     },
     {
       "table": "items",
@@ -9611,7 +9771,7 @@
       "name": "Hestia",
       "field": "price",
       "original": 16000,
-      "value": 14000
+      "value": 12000
     },
     {
       "table": "items",
@@ -9619,7 +9779,7 @@
       "name": "Hestia",
       "field": "weight",
       "original": 7,
-      "value": 5
+      "value": 3
     },
     {
       "table": "items",
@@ -9945,14 +10105,6 @@
       "table": "items",
       "id": 384,
       "name": "General Shield",
-      "field": "effect16",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 384,
-      "name": "General Shield",
       "field": "effect17",
       "original": 0,
       "value": 1
@@ -10153,14 +10305,6 @@
       "table": "items",
       "id": 388,
       "name": "Amaterasu Shield",
-      "field": "effect16",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "items",
-      "id": 388,
-      "name": "Amaterasu Shield",
       "field": "effect17",
       "original": 0,
       "value": 1
@@ -10179,7 +10323,15 @@
       "name": "Amaterasu Shield",
       "field": "price",
       "original": 23000,
-      "value": 12000
+      "value": 13000
+    },
+    {
+      "table": "items",
+      "id": 388,
+      "name": "Amaterasu Shield",
+      "field": "weight",
+      "original": 9,
+      "value": 7
     },
     {
       "table": "items",
@@ -12159,6 +12311,22 @@
     },
     {
       "table": "characters",
+      "id": 87,
+      "name": "Adel",
+      "field": "mediumshieldLevel",
+      "original": 8,
+      "value": 260
+    },
+    {
+      "table": "characters",
+      "id": 88,
+      "name": "Leon",
+      "field": "mediumshieldLevel",
+      "original": 4,
+      "value": 240
+    },
+    {
+      "table": "characters",
       "id": 90,
       "name": "Esteban",
       "field": "agilityBonus",
@@ -12732,6 +12900,14 @@
       "field": "skill19",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 133,
+      "name": "Larentia",
+      "field": "mediumshieldLevel",
+      "original": 10,
+      "value": 300
     },
     {
       "table": "characters",
@@ -84860,7 +85036,7 @@
     {
       "name": "data3/14/helpmsg.ar:item012",
       "originalSha256": "66caba8dc6b3a946af311872ed969d6706aaf2b74218a12cf1b0824472b71b3a",
-      "glyphs": "EgAhACIAHgAlAB0AGgAxAB4AUAAeAB8AHwA\u002BAFAANAA3AFAAAwAeAB8AAIM0AD0ATQBQAA8AGgArACsAMgA\u002BAFAAAgArACIALQBQADoAPQA="
+      "glyphs": "EgAhACIAHgAlAB0AGgAxAB4AUAAeAB8AHwA\u002BAFAANAA9AFAAAwAeAB8AAIM0AD0ATQBQAA8AGgArACsAMgA\u002BAFAAAgArACIALQBQADoAPQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item014",
