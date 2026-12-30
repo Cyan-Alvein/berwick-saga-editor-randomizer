@@ -673,6 +673,14 @@
       "table": "items",
       "id": 13,
       "name": "Swordbreaker",
+      "field": "level",
+      "original": 12,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 13,
+      "name": "Swordbreaker",
       "field": "maxRange",
       "original": 0,
       "value": 1
