@@ -627,7 +627,7 @@
       "name": "Swordbreaker",
       "field": "accuracy",
       "original": 20,
-      "value": 50
+      "value": 40
     },
     {
       "table": "items",
@@ -691,7 +691,7 @@
       "name": "Swordbreaker",
       "field": "price",
       "original": 2800,
-      "value": 2630
+      "value": 1630
     },
     {
       "table": "items",
@@ -699,7 +699,7 @@
       "name": "Swordbreaker",
       "field": "weight",
       "original": 8,
-      "value": 14
+      "value": 16
     },
     {
       "table": "items",
@@ -761,6 +761,14 @@
       "table": "items",
       "id": 15,
       "name": "Throwing Knife",
+      "field": "accuracy",
+      "original": 50,
+      "value": 40
+    },
+    {
+      "table": "items",
+      "id": 15,
+      "name": "Throwing Knife",
       "field": "critical",
       "original": 0,
       "value": 70
@@ -787,7 +795,7 @@
       "name": "Throwing Knife",
       "field": "might",
       "original": 6,
-      "value": 3
+      "value": 7
     },
     {
       "table": "items",
@@ -795,7 +803,7 @@
       "name": "Throwing Knife",
       "field": "price",
       "original": 2800,
-      "value": 3000
+      "value": 2000
     },
     {
       "table": "items",
@@ -803,7 +811,7 @@
       "name": "Throwing Knife",
       "field": "weight",
       "original": 5,
-      "value": 16
+      "value": 19
     },
     {
       "table": "items",
@@ -12434,6 +12442,94 @@
       "id": 460,
       "name": "Thor\u0027s Scale",
       "field": "effect17",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 517,
+      "name": "Thin Horse",
+      "field": "effect81",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 518,
+      "name": "Plain Horse",
+      "field": "effect81",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 519,
+      "name": "Spry Horse",
+      "field": "effect81",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 520,
+      "name": "Tough Horse",
+      "field": "effect81",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 521,
+      "name": "Strong Horse",
+      "field": "effect81",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 522,
+      "name": "Ishs Stallion",
+      "field": "effect81",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 523,
+      "name": "Sinon Stallion",
+      "field": "effect81",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 524,
+      "name": "Liga Destrier",
+      "field": "effect81",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 525,
+      "name": "Liga Courser",
+      "field": "effect81",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 526,
+      "name": "Morach Horse",
+      "field": "effect81",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 527,
+      "name": "Ishs Courser",
+      "field": "effect81",
       "original": 0,
       "value": 1
     },
@@ -57593,6 +57689,14 @@
       "table": "armyUnits",
       "id": 302004,
       "name": "Army 302 (Quest 24: A Knight\u0027s Pride), Imperial Porter",
+      "field": "item1Uses",
+      "original": 20,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 302004,
+      "name": "Army 302 (Quest 24: A Knight\u0027s Pride), Imperial Porter",
       "field": "item2",
       "original": 404,
       "value": 407
@@ -72249,7 +72353,7 @@
       "table": "classes",
       "id": 87,
       "name": "Burglar (male)",
-      "field": "skill53",
+      "field": "skill5",
       "original": 0,
       "value": 1
     },
@@ -72337,7 +72441,7 @@
       "table": "classes",
       "id": 88,
       "name": "Thief (female)",
-      "field": "skill53",
+      "field": "skill5",
       "original": 0,
       "value": 1
     },
@@ -72449,7 +72553,7 @@
       "table": "classes",
       "id": 91,
       "name": "Grassrunner (mounted)",
-      "field": "skill53",
+      "field": "skill5",
       "original": 0,
       "value": 1
     },
@@ -72545,7 +72649,7 @@
       "table": "classes",
       "id": 92,
       "name": "Grassrunner",
-      "field": "skill53",
+      "field": "skill5",
       "original": 0,
       "value": 1
     },
@@ -72681,6 +72785,14 @@
       "table": "classes",
       "id": 95,
       "name": "Brigand",
+      "field": "skill10",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 95,
+      "name": "Brigand",
       "field": "skill42",
       "original": 0,
       "value": 1
@@ -72721,6 +72833,14 @@
       "table": "classes",
       "id": 97,
       "name": "Corsair",
+      "field": "skill10",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 97,
+      "name": "Corsair",
       "field": "skill42",
       "original": 0,
       "value": 1
@@ -72777,7 +72897,7 @@
       "table": "classes",
       "id": 99,
       "name": "Ruffian (mounted)",
-      "field": "skill53",
+      "field": "skill5",
       "original": 0,
       "value": 1
     },
@@ -72817,7 +72937,7 @@
       "table": "classes",
       "id": 100,
       "name": "Ruffian",
-      "field": "skill53",
+      "field": "skill5",
       "original": 0,
       "value": 1
     },
@@ -72857,7 +72977,7 @@
       "table": "classes",
       "id": 101,
       "name": "Pickpocket",
-      "field": "skill53",
+      "field": "skill5",
       "original": 0,
       "value": 1
     },
@@ -72903,6 +73023,14 @@
     },
     {
       "table": "classes",
+      "id": 103,
+      "name": "Outlaw",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 104,
       "name": "Assassin",
       "field": "agility",
@@ -72938,14 +73066,6 @@
       "id": 104,
       "name": "Assassin",
       "field": "skill5",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "classes",
-      "id": 104,
-      "name": "Assassin",
-      "field": "skill53",
       "original": 0,
       "value": 1
     },
@@ -73791,6 +73911,14 @@
     },
     {
       "table": "classes",
+      "id": 137,
+      "name": "Rogue Archer",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 138,
       "name": "Rogue Gunner",
       "field": "agility",
@@ -73905,6 +74033,14 @@
       "table": "classes",
       "id": 140,
       "name": "Snow Bandit",
+      "field": "skill10",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 140,
+      "name": "Snow Bandit",
       "field": "skill42",
       "original": 0,
       "value": 1
@@ -73930,6 +74066,14 @@
       "id": 140,
       "name": "Snow Bandit",
       "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 141,
+      "name": "Barbarian",
+      "field": "skill10",
       "original": 0,
       "value": 1
     },
@@ -74017,6 +74161,22 @@
       "table": "classes",
       "id": 145,
       "name": "Scoundrel",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 146,
+      "name": "Flamewyrm",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 147,
+      "name": "Icewyrm",
       "field": "skill9",
       "original": 0,
       "value": 1
@@ -74162,6 +74322,22 @@
       "id": 151,
       "name": "Spear Knight",
       "field": "skill90",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 152,
+      "name": "Levinwyrm",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 153,
+      "name": "Wyvern",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -74506,6 +74682,14 @@
       "id": 162,
       "name": "Chevali\u00E8re",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 162,
+      "name": "Chevali\u00E8re",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -74913,6 +75097,14 @@
       "table": "classes",
       "id": 229,
       "name": "Pirate",
+      "field": "skill10",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 229,
+      "name": "Pirate",
       "field": "skill19",
       "original": 1,
       "value": 0
@@ -74975,6 +75167,14 @@
     },
     {
       "table": "classes",
+      "id": 230,
+      "name": "Sword Knight (mounted)",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 231,
       "name": "Sword Knight",
       "field": "skill49",
@@ -74986,6 +75186,14 @@
       "id": 231,
       "name": "Sword Knight",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 231,
+      "name": "Sword Knight",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -75079,6 +75287,14 @@
     },
     {
       "table": "classes",
+      "id": 234,
+      "name": "King",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 235,
       "name": "Aristocrat",
       "field": "skill17",
@@ -75090,6 +75306,14 @@
       "id": 235,
       "name": "Aristocrat",
       "field": "skill78",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 235,
+      "name": "Aristocrat",
+      "field": "skill9",
       "original": 0,
       "value": 1
     },
@@ -75220,6 +75444,14 @@
       "field": "movementType",
       "original": 12,
       "value": 11
+    },
+    {
+      "table": "classes",
+      "id": 244,
+      "name": "Court Priest",
+      "field": "skill9",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "rules",
@@ -75655,14 +75887,6 @@
     },
     {
       "table": "rules",
-      "id": 169,
-      "name": "Vengeful chance",
-      "field": "vengefulChance",
-      "original": 2,
-      "value": 4
-    },
-    {
-      "table": "rules",
       "id": 180,
       "name": "Deadeye, Double-Shot and Triple-Shot weapon",
       "field": "bowShotsWeapon",
@@ -75687,19 +75911,19 @@
     },
     {
       "table": "rules",
-      "id": 186,
-      "name": "Iaido weapon",
-      "field": "iaidoWeapon",
-      "original": 0,
-      "value": 17
-    },
-    {
-      "table": "rules",
       "id": 202,
       "name": "Partner range",
       "field": "partnerRange",
       "original": 2,
       "value": 3
+    },
+    {
+      "table": "rules",
+      "id": 203,
+      "name": "Iaido counter trigger",
+      "field": "iaidoTrigger",
+      "original": 0,
+      "value": 2
     },
     {
       "table": "rules",
@@ -86529,7 +86753,7 @@
     {
       "name": "skill028_exp",
       "originalSha256": "1132edc5879159282f37f4f627ee2ac235ab8a65795115e69745478eaa9e4380",
-      "glyphs": "SgA2AFAABwAiAC0AUAAtACgAUAAaACUAJQAiAB4ALABQADAAIgAtACEAIgAnAFAANgAhAB4AMQA="
+      "glyphs": "SgA2AFAABwAiAC0AUAAtACgAUAAaACUAJQAiAB4ALABQADAAIgAtACEAIgAnAFAANgBQACEAHgAxAA=="
     },
     {
       "name": "skill030_exp",
@@ -86559,7 +86783,7 @@
     {
       "name": "skill052_exp",
       "originalSha256": "911a0a95b69a9c5c0c76ad2de93e52f74a6b4e575fc90c669dccc8e3e2d8ca0f",
-      "glyphs": "NgA2AFAABwAiAC0APwBQADYANgBQAAIAKwAiAC0AUAASADAAKAArAB0ASwAKACcAIgAfAB4AUAACACgALgAnAC0AHgArAA=="
+      "glyphs": "NgA2AFAABwAiAC0APwBQADYANgBQAAIAKwAiAC0AUAASADAAKAArAB0AUAACACgALgAnAC0AHgArAA=="
     },
     {
       "name": "skill053_exp",
@@ -87817,9 +88041,19 @@
       "glyphs": ""
     },
     {
+      "name": "data3/14/helpmsg.ar:item406",
+      "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "glyphs": "CwAoACwAHgBQADUAUAASACkAHQA="
+    },
+    {
+      "name": "data3/14/helpmsg.ar:item407",
+      "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "glyphs": "CwAoACwAHgBQADYAUAASACkAHQA="
+    },
+    {
       "name": "data3/14/helpmsg.ar:item408",
       "originalSha256": "001d8641005a217a078ea3122c9fe47a6969c61a3bffcb5f2479b7dfad79e756",
-      "glyphs": "OgA9AFAAAgArACIALQAAgwsAKAAsAB4AUAA0AD0AUAAHACIALQA="
+      "glyphs": "OgA9AFAAAgArACIALQAAgwsAKAAsAB4AUAA2AFAAEgApAB0APwBQADQAPQBQAAcAIgAtAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item409",
@@ -87834,27 +88068,27 @@
     {
       "name": "data3/14/helpmsg.ar:item411",
       "originalSha256": "a8c07de83d9dd23fa4038e2d4275734384a7409752ec4fb67fcd902cf0990d5f",
-      "glyphs": "NQA4AFAAEwAhACcAHQArAACDCwAoACwAHgBQADQAPQBQABIALQArAA=="
+      "glyphs": "NQA3AFAAEwAhACcAHQArAACDCwAoACwAHgBQADQAPQBQABIALQArAD8AUAA2AFAAEgApAB0A"
     },
     {
       "name": "data3/14/helpmsg.ar:item412",
       "originalSha256": "b438816542086f7b0aac672432ee9824b5cf958d40ebed9ed2e062da0aa8c598",
-      "glyphs": "CAAgACcAKAArAB4AUAAAACsAJgAoACsAAIMLACgALAAeAFAANgBQABIALQArAFAAGgAnAB0AUAA0AD0AUAAHACIALQA="
+      "glyphs": "CAAgACcAKAArAB4AUAADAB4AHwAAgwsAKAAsAB4AUAA7AFAAEgAtACsAPwBQADYAUAASACkAHQBQABoAJwAdAFAANQA9AFAABwAiAC0A"
     },
     {
       "name": "data3/14/helpmsg.ar:item413",
       "originalSha256": "292fad76c8eca667c0814d37fc023330fe6b7a58f7efa20b4b1467e931bccb38",
-      "glyphs": "OAA9AFAABwAiAC0A"
+      "glyphs": "OQA9AFAABwAiAC0AAIMLACgALAAeAFAANgBQABIAKQAdAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item414",
       "originalSha256": "364ffc25ffe385c29faee1e372a434d11d50b75decb69197f6948fab4ce16621",
-      "glyphs": "CAAgACcAKAArAB4AUAAsACEAIgAeACUAHQA="
+      "glyphs": "CAAgACcAKAArAB4AUAAsACEAIgAeACUAHQAAgwsAKAAsAB4AUAA2AFAAEgApAB0APwBQADQAPQBQAAcAIgAtAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item415",
       "originalSha256": "5ed6a62b2267da44a9d28ede7636ff0ad9b80704d8e76adcce3c55db3e23027e",
-      "glyphs": "NAA9AD0AUAADACIALAAaACsAJgAAgwsAKAAsAB4AUAA2AFAAEgApAB0APwBQADQAPQBQAAcAIgAtAA=="
+      "glyphs": "NAA9AD0AUAADACIALAAaACsAJgAAgwsAKAAsAB4AUAA0AFAAEgApAB0APwBQADQAPQBQAAcAIgAtAA=="
     },
     {
       "name": "data3/14/helpmsg.ar:item419",
@@ -87864,12 +88098,12 @@
     {
       "name": "data3/14/helpmsg.ar:item420",
       "originalSha256": "3b57baa04b3961c9fc4de250484246760599d191363580fc6dcbbf3df4e4c03d",
-      "glyphs": "NQA9AFAAFgAiACcAHQA/AACDCwAoACwAHgBQADQAPQBQABIALQArAA=="
+      "glyphs": "NQA9AFAAFgAiACcAHQA/AACDCwAoACwAHgBQADQAPQBQABIALQArAD8AUAA0AFAAEgApAB0A"
     },
     {
       "name": "data3/14/helpmsg.ar:item421",
       "originalSha256": "e0a81f85e1640faba793289ba8b14f313b463e6789606e028d381a712e14a5b7",
-      "glyphs": ""
+      "glyphs": "CwAoACwAHgBQADQAUAASACkAHQA="
     },
     {
       "name": "data3/14/helpmsg.ar:item422",
