@@ -9403,7 +9403,7 @@
       "name": "Prototype SShd",
       "field": "weight",
       "original": 3,
-      "value": 1
+      "value": 2
     },
     {
       "table": "items",
@@ -13345,6 +13345,14 @@
       "table": "characters",
       "id": 97,
       "name": "Daoud",
+      "field": "item6",
+      "original": 355,
+      "value": 336
+    },
+    {
+      "table": "characters",
+      "id": 97,
+      "name": "Daoud",
       "field": "mindBonus",
       "original": 4,
       "value": 0
@@ -16379,7 +16387,7 @@
       "name": "Army 020 (Quest 28: Exile Island), Jail Guard",
       "field": "item4",
       "original": 0,
-      "value": 334
+      "value": 370
     },
     {
       "table": "armyUnits",
@@ -16691,7 +16699,7 @@
       "name": "Army 022 (Quest 74: The Supply Base), Guard",
       "field": "item2",
       "original": 330,
-      "value": 333
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -16739,7 +16747,7 @@
       "name": "Army 022 (Quest 74: The Supply Base), Guard",
       "field": "item2",
       "original": 330,
-      "value": 334
+      "value": 370
     },
     {
       "table": "armyUnits",
@@ -16795,7 +16803,7 @@
       "name": "Army 022 (Quest 74: The Supply Base), Guard",
       "field": "item2",
       "original": 330,
-      "value": 334
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -16835,7 +16843,7 @@
       "name": "Army 022 (Quest 74: The Supply Base), Guard",
       "field": "item2",
       "original": 330,
-      "value": 333
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -16883,7 +16891,7 @@
       "name": "Army 022 (Quest 74: The Supply Base), Guard",
       "field": "item2",
       "original": 330,
-      "value": 333
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -16931,7 +16939,7 @@
       "name": "Army 022 (Quest 74: The Supply Base), Guard",
       "field": "item2",
       "original": 330,
-      "value": 333
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -16979,7 +16987,7 @@
       "name": "Army 022 (Quest 74: The Supply Base), Guard",
       "field": "item2",
       "original": 330,
-      "value": 334
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -21923,7 +21931,7 @@
       "name": "Army 050 (Story mission 3: The Three Priests), Agvan",
       "field": "item1",
       "original": 48,
-      "value": 36
+      "value": 44
     },
     {
       "table": "armyUnits",
@@ -22849,6 +22857,14 @@
       "table": "armyUnits",
       "id": 52019,
       "name": "Army 052 (Story mission 9: Breaking Bridges), Demias Bandit",
+      "field": "item1",
+      "original": 206,
+      "value": 195
+    },
+    {
+      "table": "armyUnits",
+      "id": 52019,
+      "name": "Army 052 (Story mission 9: Breaking Bridges), Demias Bandit",
       "field": "item3",
       "original": 0,
       "value": 4
@@ -22858,6 +22874,30 @@
       "id": 52019,
       "name": "Army 052 (Story mission 9: Breaking Bridges), Demias Bandit",
       "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 52019,
+      "name": "Army 052 (Story mission 9: Breaking Bridges), Demias Bandit",
+      "field": "item4",
+      "original": 0,
+      "value": 206
+    },
+    {
+      "table": "armyUnits",
+      "id": 52019,
+      "name": "Army 052 (Story mission 9: Breaking Bridges), Demias Bandit",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 52019,
+      "name": "Army 052 (Story mission 9: Breaking Bridges), Demias Bandit",
+      "field": "item4Uses",
       "original": 0,
       "value": 101
     },
@@ -23163,7 +23203,7 @@
       "name": "Army 052 (Story mission 9: Breaking Bridges), Garos",
       "field": "item2",
       "original": 0,
-      "value": 15
+      "value": 13
     },
     {
       "table": "armyUnits",
@@ -24059,7 +24099,7 @@
       "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
       "field": "item2",
       "original": 345,
-      "value": 370
+      "value": 371
     },
     {
       "table": "armyUnits",
@@ -24115,7 +24155,7 @@
       "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
       "field": "item2",
       "original": 346,
-      "value": 370
+      "value": 371
     },
     {
       "table": "armyUnits",
@@ -24315,7 +24355,7 @@
       "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
       "field": "item2",
       "original": 346,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -24411,7 +24451,7 @@
       "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
       "field": "item2",
       "original": 346,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -24545,9 +24585,33 @@
       "table": "armyUnits",
       "id": 65034,
       "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item2",
+      "original": 416,
+      "value": 425
+    },
+    {
+      "table": "armyUnits",
+      "id": 65034,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
       "field": "skill2",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 65035,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item1Uses",
+      "original": 51,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 65035,
+      "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
+      "field": "item2",
+      "original": 416,
+      "value": 425
     },
     {
       "table": "armyUnits",
@@ -24835,7 +24899,7 @@
       "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
       "field": "item1",
       "original": 118,
-      "value": 73
+      "value": 45
     },
     {
       "table": "armyUnits",
@@ -24843,7 +24907,7 @@
       "name": "Army 067 (Story mission 9: Breaking Bridges), Imperial Reserve",
       "field": "item2",
       "original": 348,
-      "value": 368
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -25379,7 +25443,7 @@
       "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
       "field": "item2",
       "original": 378,
-      "value": 262
+      "value": 387
     },
     {
       "table": "armyUnits",
@@ -25531,7 +25595,7 @@
       "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
       "field": "item1",
       "original": 64,
-      "value": 36
+      "value": 44
     },
     {
       "table": "armyUnits",
@@ -26259,7 +26323,7 @@
       "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
       "field": "item3Uses",
       "original": 0,
-      "value": 101
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -26427,7 +26491,7 @@
       "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
       "field": "item2",
       "original": 330,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -26467,7 +26531,7 @@
       "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
       "field": "item2",
       "original": 330,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -26507,7 +26571,7 @@
       "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
       "field": "item2",
       "original": 330,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -26555,7 +26619,7 @@
       "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
       "field": "item2",
       "original": 330,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -26587,7 +26651,7 @@
       "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
       "field": "item2",
       "original": 330,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -26627,7 +26691,7 @@
       "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
       "field": "item2",
       "original": 330,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -26649,6 +26713,182 @@
       "table": "armyUnits",
       "id": 73008,
       "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Soldier",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 73009,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 73009,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item1Uses",
+      "original": 75,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 73009,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item2",
+      "original": 0,
+      "value": 368
+    },
+    {
+      "table": "armyUnits",
+      "id": 73009,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 73009,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 73009,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 73010,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item1",
+      "original": 150,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 73010,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item2",
+      "original": 0,
+      "value": 368
+    },
+    {
+      "table": "armyUnits",
+      "id": 73010,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 73010,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 73010,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 73011,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item1",
+      "original": 118,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 73011,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item2",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 73011,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 73011,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 368
+    },
+    {
+      "table": "armyUnits",
+      "id": 73011,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 73012,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item1",
+      "original": 150,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 73012,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item1Uses",
+      "original": 58,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 73012,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item2",
+      "original": 0,
+      "value": 368
+    },
+    {
+      "table": "armyUnits",
+      "id": 73012,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 73012,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
+      "field": "item3",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 73012,
+      "name": "Army 073 (Quest 70: The Visitor and Quest 72: Devil in the Valley), Camp Guard",
       "field": "item3Uses",
       "original": 0,
       "value": 10
@@ -32939,7 +33179,7 @@
       "name": "Army 090 (Story mission 2: Bandit Suppression), Ortega",
       "field": "item1",
       "original": 152,
-      "value": 168
+      "value": 167
     },
     {
       "table": "armyUnits",
@@ -32971,7 +33211,23 @@
       "name": "Army 090 (Story mission 2: Bandit Suppression), Ortega",
       "field": "item3Uses",
       "original": 0,
-      "value": 6
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 90016,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Ortega",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 90016,
+      "name": "Army 090 (Story mission 2: Bandit Suppression), Ortega",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 3
     },
     {
       "table": "armyUnits",
@@ -33379,7 +33635,7 @@
       "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
       "field": "item2",
       "original": 330,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -33395,7 +33651,7 @@
       "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
       "field": "item2",
       "original": 330,
-      "value": 348
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -33491,7 +33747,7 @@
       "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
       "field": "item2",
       "original": 345,
-      "value": 348
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -33539,7 +33795,7 @@
       "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
       "field": "item2",
       "original": 330,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -33699,7 +33955,7 @@
       "name": "Army 100 (Story mission 11: Bloodstained Valley), Imperial",
       "field": "item2",
       "original": 330,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -34179,7 +34435,7 @@
       "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
       "field": "item2",
       "original": 330,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -35579,7 +35835,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 330,
-      "value": 356
+      "value": 370
     },
     {
       "table": "armyUnits",
@@ -35619,7 +35875,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 330,
-      "value": 355
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -35675,7 +35931,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 330,
-      "value": 336
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -35715,7 +35971,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 330,
-      "value": 356
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -35763,7 +36019,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 330,
-      "value": 333
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -35795,7 +36051,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 330,
-      "value": 336
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -35939,7 +36195,7 @@
       "name": "Army 110, Imperial",
       "field": "item3",
       "original": 330,
-      "value": 355
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -36003,7 +36259,7 @@
       "name": "Army 110, Imperial",
       "field": "item3",
       "original": 330,
-      "value": 355
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -36051,7 +36307,7 @@
       "name": "Army 110, Imperial",
       "field": "item3",
       "original": 330,
-      "value": 355
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -36131,7 +36387,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 146,
-      "value": 336
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -36275,7 +36531,7 @@
       "name": "Army 110, Imperial",
       "field": "item3",
       "original": 330,
-      "value": 355
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -36363,7 +36619,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 330,
-      "value": 336
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -36419,7 +36675,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 330,
-      "value": 355
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -36483,7 +36739,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 330,
-      "value": 336
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -36609,6 +36865,14 @@
       "table": "armyUnits",
       "id": 110025,
       "name": "Army 110, Imperial",
+      "field": "item2",
+      "original": 404,
+      "value": 420
+    },
+    {
+      "table": "armyUnits",
+      "id": 110025,
+      "name": "Army 110, Imperial",
       "field": "item2Uses",
       "original": 10,
       "value": 20
@@ -36668,6 +36932,14 @@
       "field": "item1",
       "original": 100,
       "value": 36
+    },
+    {
+      "table": "armyUnits",
+      "id": 110027,
+      "name": "Army 110, Imperial",
+      "field": "item2",
+      "original": 348,
+      "value": 371
     },
     {
       "table": "armyUnits",
@@ -36747,7 +37019,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 405,
-      "value": 406
+      "value": 419
     },
     {
       "table": "armyUnits",
@@ -36779,7 +37051,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 330,
-      "value": 368
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -36867,7 +37139,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 330,
-      "value": 333
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -37371,7 +37643,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 37,
-      "value": 43
+      "value": 42
     },
     {
       "table": "armyUnits",
@@ -37443,7 +37715,7 @@
       "name": "Army 110, Imperial",
       "field": "item3",
       "original": 330,
-      "value": 334
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -37467,7 +37739,7 @@
       "name": "Army 110, Imperial",
       "field": "item1",
       "original": 101,
-      "value": 71
+      "value": 73
     },
     {
       "table": "armyUnits",
@@ -37499,7 +37771,7 @@
       "name": "Army 110, Imperial",
       "field": "item3",
       "original": 348,
-      "value": 336
+      "value": 345
     },
     {
       "table": "armyUnits",
@@ -37547,7 +37819,7 @@
       "name": "Army 110, Imperial",
       "field": "item1",
       "original": 97,
-      "value": 36
+      "value": 44
     },
     {
       "table": "armyUnits",
@@ -37571,7 +37843,7 @@
       "name": "Army 110, Imperial",
       "field": "item3",
       "original": 348,
-      "value": 371
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -37635,7 +37907,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 345,
-      "value": 348
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -37676,6 +37948,14 @@
       "field": "item1",
       "original": 101,
       "value": 115
+    },
+    {
+      "table": "armyUnits",
+      "id": 110046,
+      "name": "Army 110, Imperial",
+      "field": "item2",
+      "original": 346,
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -37755,7 +38035,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 346,
-      "value": 334
+      "value": 370
     },
     {
       "table": "armyUnits",
@@ -37899,7 +38179,7 @@
       "name": "Army 110, Theodore",
       "field": "item2",
       "original": 336,
-      "value": 357
+      "value": 371
     },
     {
       "table": "armyUnits",
@@ -38075,7 +38355,7 @@
       "name": "Army 110, Imperial",
       "field": "item2",
       "original": 330,
-      "value": 348
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -38137,6 +38417,14 @@
       "table": "armyUnits",
       "id": 110055,
       "name": "Army 110, Imperial",
+      "field": "item2",
+      "original": 402,
+      "value": 419
+    },
+    {
+      "table": "armyUnits",
+      "id": 110055,
+      "name": "Army 110, Imperial",
       "field": "item3",
       "original": 0,
       "value": 462
@@ -38155,7 +38443,7 @@
       "name": "Army 132 (Story mission 4: Covering the Retreat), Laurus",
       "field": "item1",
       "original": 103,
-      "value": 41
+      "value": 36
     },
     {
       "table": "armyUnits",
@@ -38179,7 +38467,7 @@
       "name": "Army 132 (Story mission 4: Covering the Retreat), Laurus",
       "field": "item4",
       "original": 0,
-      "value": 103
+      "value": 119
     },
     {
       "table": "armyUnits",
@@ -38219,7 +38507,7 @@
       "name": "Army 132 (Story mission 4: Covering the Retreat), Laurus",
       "field": "item5Uses",
       "original": 0,
-      "value": 6
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -38283,7 +38571,7 @@
       "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item2",
       "original": 330,
-      "value": 345
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -38331,7 +38619,7 @@
       "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item2",
       "original": 339,
-      "value": 346
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -38395,7 +38683,7 @@
       "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item2",
       "original": 330,
-      "value": 346
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -38475,7 +38763,7 @@
       "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item2",
       "original": 339,
-      "value": 346
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -38691,7 +38979,7 @@
       "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item2",
       "original": 339,
-      "value": 346
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -38787,7 +39075,7 @@
       "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item1",
       "original": 166,
-      "value": 155
+      "value": 154
     },
     {
       "table": "armyUnits",
@@ -38796,14 +39084,6 @@
       "field": "item1Drop",
       "original": 0,
       "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 132012,
-      "name": "Army 132 (Story mission 4: Covering the Retreat), Imperial 4th",
-      "field": "item2",
-      "original": 354,
-      "value": 368
     },
     {
       "table": "armyUnits",
@@ -40535,6 +40815,22 @@
     },
     {
       "table": "armyUnits",
+      "id": 152010,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Yalong",
+      "field": "skill2",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152010,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Yalong",
+      "field": "skill33",
+      "original": 1,
+      "value": 0
+    },
+    {
+      "table": "armyUnits",
       "id": 152011,
       "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Bornian",
       "field": "item1",
@@ -41033,6 +41329,14 @@
       "table": "armyUnits",
       "id": 152025,
       "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Danfar",
+      "field": "skill24",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152025,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Danfar",
       "field": "skill45",
       "original": 0,
       "value": 1
@@ -41068,6 +41372,22 @@
       "field": "item4Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 152026,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Murin",
+      "field": "skill24",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 152026,
+      "name": "Army 152 (Story mission 10: A Paladin\u0027s Duty), Murin",
+      "field": "skill26",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "armyUnits",
@@ -41563,7 +41883,7 @@
       "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
       "field": "item3",
       "original": 0,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -41859,7 +42179,7 @@
       "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
       "field": "item2",
       "original": 330,
-      "value": 356
+      "value": 355
     },
     {
       "table": "armyUnits",
@@ -42051,7 +42371,7 @@
       "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
       "field": "item2",
       "original": 346,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -42451,7 +42771,7 @@
       "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
       "field": "item2",
       "original": 330,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -43499,7 +43819,7 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 356
+      "value": 355
     },
     {
       "table": "armyUnits",
@@ -43563,7 +43883,7 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
       "field": "item2",
       "original": 0,
-      "value": 356
+      "value": 355
     },
     {
       "table": "armyUnits",
@@ -43731,7 +44051,7 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 333
+      "value": 355
     },
     {
       "table": "armyUnits",
@@ -43771,7 +44091,7 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 157
+      "value": 355
     },
     {
       "table": "armyUnits",
@@ -43875,7 +44195,7 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
       "field": "item3",
       "original": 0,
-      "value": 356
+      "value": 355
     },
     {
       "table": "armyUnits",
@@ -43915,7 +44235,7 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
       "field": "item3",
       "original": 0,
-      "value": 333
+      "value": 353
     },
     {
       "table": "armyUnits",
@@ -44027,7 +44347,7 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
       "field": "item2",
       "original": 0,
-      "value": 356
+      "value": 355
     },
     {
       "table": "armyUnits",
@@ -44275,7 +44595,7 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 333
+      "value": 334
     },
     {
       "table": "armyUnits",
@@ -44403,7 +44723,7 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 356
+      "value": 355
     },
     {
       "table": "armyUnits",
@@ -44543,6 +44863,358 @@
     },
     {
       "table": "armyUnits",
+      "id": 157000,
+      "name": "Army 157, Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 355
+    },
+    {
+      "table": "armyUnits",
+      "id": 157000,
+      "name": "Army 157, Bornian",
+      "field": "item2Uses",
+      "original": 78,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 157001,
+      "name": "Army 157, Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 103
+    },
+    {
+      "table": "armyUnits",
+      "id": 157001,
+      "name": "Army 157, Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 356
+    },
+    {
+      "table": "armyUnits",
+      "id": 157001,
+      "name": "Army 157, Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 157001,
+      "name": "Army 157, Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 157002,
+      "name": "Army 157, Bornian",
+      "field": "item2",
+      "original": 404,
+      "value": 411
+    },
+    {
+      "table": "armyUnits",
+      "id": 157002,
+      "name": "Army 157, Bornian",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 157002,
+      "name": "Army 157, Bornian",
+      "field": "item3Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 157002,
+      "name": "Army 157, Bornian",
+      "field": "item4",
+      "original": 613,
+      "value": 618
+    },
+    {
+      "table": "armyUnits",
+      "id": 157003,
+      "name": "Army 157, Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 110
+    },
+    {
+      "table": "armyUnits",
+      "id": 157003,
+      "name": "Army 157, Bornian",
+      "field": "item1Uses",
+      "original": 77,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 157003,
+      "name": "Army 157, Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 157003,
+      "name": "Army 157, Bornian",
+      "field": "item2Uses",
+      "original": 47,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 157003,
+      "name": "Army 157, Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 157003,
+      "name": "Army 157, Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 157003,
+      "name": "Army 157, Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 157003,
+      "name": "Army 157, Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 157004,
+      "name": "Army 157, Bornian",
+      "field": "item1",
+      "original": 150,
+      "value": 161
+    },
+    {
+      "table": "armyUnits",
+      "id": 157004,
+      "name": "Army 157, Bornian",
+      "field": "item2",
+      "original": 355,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 157004,
+      "name": "Army 157, Bornian",
+      "field": "item2Uses",
+      "original": 42,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 157004,
+      "name": "Army 157, Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 147
+    },
+    {
+      "table": "armyUnits",
+      "id": 157004,
+      "name": "Army 157, Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 157004,
+      "name": "Army 157, Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 157004,
+      "name": "Army 157, Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 157005,
+      "name": "Army 157, Bornian",
+      "field": "item1",
+      "original": 97,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 157005,
+      "name": "Army 157, Bornian",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 157005,
+      "name": "Army 157, Bornian",
+      "field": "item2",
+      "original": 97,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 157005,
+      "name": "Army 157, Bornian",
+      "field": "item2Uses",
+      "original": 6,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 157005,
+      "name": "Army 157, Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 355
+    },
+    {
+      "table": "armyUnits",
+      "id": 157005,
+      "name": "Army 157, Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 157005,
+      "name": "Army 157, Bornian",
+      "field": "item4",
+      "original": 0,
+      "value": 462
+    },
+    {
+      "table": "armyUnits",
+      "id": 157005,
+      "name": "Army 157, Bornian",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 157006,
+      "name": "Army 157, Bornian",
+      "field": "item2",
+      "original": 402,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 157007,
+      "name": "Army 157, Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 157007,
+      "name": "Army 157, Bornian",
+      "field": "item1Uses",
+      "original": 71,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 157007,
+      "name": "Army 157, Bornian",
+      "field": "item2",
+      "original": 329,
+      "value": 355
+    },
+    {
+      "table": "armyUnits",
+      "id": 157007,
+      "name": "Army 157, Bornian",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 157007,
+      "name": "Army 157, Bornian",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 157009,
+      "name": "Army 157, Martin",
+      "field": "item1",
+      "original": 106,
+      "value": 108
+    },
+    {
+      "table": "armyUnits",
+      "id": 157009,
+      "name": "Army 157, Martin",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 157009,
+      "name": "Army 157, Martin",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 157009,
+      "name": "Army 157, Martin",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 157009,
+      "name": "Army 157, Martin",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
       "id": 158000,
       "name": "Army 158 (Story mission 1: A Reason to Fight), Ritchens",
       "field": "item1",
@@ -44555,7 +45227,7 @@
       "name": "Army 158 (Story mission 1: A Reason to Fight), Ritchens",
       "field": "item2",
       "original": 332,
-      "value": 391
+      "value": 333
     },
     {
       "table": "armyUnits",
@@ -44572,6 +45244,70 @@
       "field": "item4Uses",
       "original": 0,
       "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 158001,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item1",
+      "original": 145,
+      "value": 150
+    },
+    {
+      "table": "armyUnits",
+      "id": 158001,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 158001,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item2",
+      "original": 0,
+      "value": 331
+    },
+    {
+      "table": "armyUnits",
+      "id": 158001,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 158001,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item3",
+      "original": 0,
+      "value": 145
+    },
+    {
+      "table": "armyUnits",
+      "id": 158001,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 158001,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 158001,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -44603,7 +45339,15 @@
       "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
       "field": "item2",
       "original": 0,
-      "value": 345
+      "value": 332
+    },
+    {
+      "table": "armyUnits",
+      "id": 158004,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -44635,7 +45379,7 @@
       "name": "Army 158 (Story mission 1: A Reason to Fight), Benner",
       "field": "item2",
       "original": 353,
-      "value": 355
+      "value": 333
     },
     {
       "table": "armyUnits",
@@ -44652,6 +45396,30 @@
       "field": "item3Drop",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "armyUnits",
+      "id": 158005,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Benner",
+      "field": "item3Uses",
+      "original": 1,
+      "value": 3
+    },
+    {
+      "table": "armyUnits",
+      "id": 158005,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Benner",
+      "field": "item4",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 158005,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Benner",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -44695,11 +45463,67 @@
     },
     {
       "table": "armyUnits",
+      "id": 158007,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item3",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 158007,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 158007,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 158007,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 158008,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item1Uses",
+      "original": 58,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
       "id": 158008,
       "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
       "field": "item2",
       "original": 418,
       "value": 402
+    },
+    {
+      "table": "armyUnits",
+      "id": 158009,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item4",
+      "original": 0,
+      "value": 97
+    },
+    {
+      "table": "armyUnits",
+      "id": 158009,
+      "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -44915,7 +45739,7 @@
       "name": "Army 158 (Story mission 1: A Reason to Fight), Deserter",
       "field": "item2",
       "original": 329,
-      "value": 332
+      "value": 336
     },
     {
       "table": "armyUnits",
@@ -45195,7 +46019,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item3",
       "original": 332,
-      "value": 333
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -45267,7 +46091,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item3",
       "original": 332,
-      "value": 333
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -45339,7 +46163,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 332
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -45403,7 +46227,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 333
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -45459,7 +46283,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 332
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -45531,7 +46355,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 332
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -45595,7 +46419,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 331,
-      "value": 332
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -45683,7 +46507,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item4",
       "original": 0,
-      "value": 332
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -45947,7 +46771,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item4",
       "original": 0,
-      "value": 333
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -45979,7 +46803,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 333
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -46027,7 +46851,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 336
+      "value": 333
     },
     {
       "table": "armyUnits",
@@ -46075,7 +46899,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 336
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -46131,7 +46955,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 336
+      "value": 333
     },
     {
       "table": "armyUnits",
@@ -46187,7 +47011,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 331,
-      "value": 336
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -46251,7 +47075,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 331,
-      "value": 332
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -46459,7 +47283,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 331,
-      "value": 336
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -46507,7 +47331,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 331,
-      "value": 336
+      "value": 333
     },
     {
       "table": "armyUnits",
@@ -46633,6 +47457,14 @@
       "table": "armyUnits",
       "id": 164026,
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item2",
+      "original": 355,
+      "value": 333
+    },
+    {
+      "table": "armyUnits",
+      "id": 164026,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item3",
       "original": 461,
       "value": 462
@@ -46651,7 +47483,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 333
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -46715,7 +47547,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 336
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -46803,7 +47635,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item3",
       "original": 331,
-      "value": 336
+      "value": 333
     },
     {
       "table": "armyUnits",
@@ -49747,7 +50579,7 @@
       "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
       "field": "item1",
       "original": 122,
-      "value": 119
+      "value": 125
     },
     {
       "table": "armyUnits",
@@ -50001,9 +50833,41 @@
       "table": "armyUnits",
       "id": 194024,
       "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "agilityBonus",
+      "original": 3,
+      "value": 4
+    },
+    {
+      "table": "armyUnits",
+      "id": 194024,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "defenseBonus",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 194024,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "hpBonus",
+      "original": 3,
+      "value": 5
+    },
+    {
+      "table": "armyUnits",
+      "id": 194024,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
       "field": "item1",
       "original": 122,
       "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 194024,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
+      "field": "level",
+      "original": 14,
+      "value": 16
     },
     {
       "table": "armyUnits",
@@ -50715,7 +51579,7 @@
       "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item2",
       "original": 330,
-      "value": 345
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -50819,7 +51683,7 @@
       "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item2",
       "original": 339,
-      "value": 345
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -50979,7 +51843,7 @@
       "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item2",
       "original": 330,
-      "value": 346
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -51083,7 +51947,7 @@
       "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item2",
       "original": 339,
-      "value": 346
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -51251,7 +52115,7 @@
       "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item1",
       "original": 118,
-      "value": 40
+      "value": 45
     },
     {
       "table": "armyUnits",
@@ -51260,6 +52124,14 @@
       "field": "item1Drop",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 201004,
+      "name": "Army 201 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 348,
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -51371,7 +52243,7 @@
       "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item3",
       "original": 354,
-      "value": 368
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -51403,7 +52275,7 @@
       "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item3",
       "original": 0,
-      "value": 345
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -51460,6 +52332,14 @@
       "field": "item1Uses",
       "original": 29,
       "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 202002,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 345,
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -51523,7 +52403,7 @@
       "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item1",
       "original": 118,
-      "value": 102
+      "value": 45
     },
     {
       "table": "armyUnits",
@@ -51539,7 +52419,7 @@
       "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item2",
       "original": 332,
-      "value": 348
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -51583,6 +52463,22 @@
     },
     {
       "table": "armyUnits",
+      "id": 202004,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item6",
+      "original": 0,
+      "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 202004,
+      "name": "Army 202 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item6Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
       "id": 203000,
       "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item1",
@@ -51611,7 +52507,7 @@
       "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item2",
       "original": 339,
-      "value": 348
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -51753,6 +52649,14 @@
       "table": "armyUnits",
       "id": 203004,
       "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
+      "field": "item2",
+      "original": 348,
+      "value": 354
+    },
+    {
+      "table": "armyUnits",
+      "id": 203004,
+      "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item3",
       "original": 0,
       "value": 115
@@ -51811,7 +52715,7 @@
       "name": "Army 203 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item2",
       "original": 370,
-      "value": 368
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -51899,7 +52803,7 @@
       "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
       "field": "item1",
       "original": 145,
-      "value": 175
+      "value": 172
     },
     {
       "table": "armyUnits",
@@ -51963,7 +52867,7 @@
       "name": "Army 204 (Story mission 4: Covering the Retreat), Goran Bandit",
       "field": "item1",
       "original": 152,
-      "value": 155
+      "value": 172
     },
     {
       "table": "armyUnits",
@@ -52219,7 +53123,7 @@
       "name": "Army 206 (Story mission 4: Covering the Retreat), Pedro",
       "field": "item3",
       "original": 0,
-      "value": 17
+      "value": 19
     },
     {
       "table": "armyUnits",
@@ -52555,7 +53459,7 @@
       "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
       "field": "item2",
       "original": 332,
-      "value": 336
+      "value": 333
     },
     {
       "table": "armyUnits",
@@ -52675,7 +53579,7 @@
       "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
       "field": "item2",
       "original": 329,
-      "value": 332
+      "value": 345
     },
     {
       "table": "armyUnits",
@@ -52731,7 +53635,7 @@
       "name": "Army 211 (Story mission 5: Hold the Fort), Narvian",
       "field": "item2",
       "original": 329,
-      "value": 332
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -52779,7 +53683,7 @@
       "name": "Army 211 (Story mission 5: Hold the Fort), Erec",
       "field": "item2",
       "original": 329,
-      "value": 336
+      "value": 333
     },
     {
       "table": "armyUnits",
@@ -52979,7 +53883,7 @@
       "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 333
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -53027,7 +53931,7 @@
       "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 336
+      "value": 333
     },
     {
       "table": "armyUnits",
@@ -53203,7 +54107,7 @@
       "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 333
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -53267,7 +54171,7 @@
       "name": "Army 212 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 331,
-      "value": 333
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -53315,7 +54219,7 @@
       "name": "Army 212 (Story mission 5: Hold the Fort), Arnold",
       "field": "item2",
       "original": 329,
-      "value": 336
+      "value": 333
     },
     {
       "table": "armyUnits",
@@ -53371,7 +54275,7 @@
       "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 356
+      "value": 355
     },
     {
       "table": "armyUnits",
@@ -53427,7 +54331,7 @@
       "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 356
+      "value": 355
     },
     {
       "table": "armyUnits",
@@ -53483,7 +54387,7 @@
       "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 331,
-      "value": 333
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -53595,7 +54499,7 @@
       "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
       "field": "item3",
       "original": 0,
-      "value": 332
+      "value": 345
     },
     {
       "table": "armyUnits",
@@ -53643,7 +54547,7 @@
       "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 332
+      "value": 345
     },
     {
       "table": "armyUnits",
@@ -53691,7 +54595,7 @@
       "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 332
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -53795,7 +54699,7 @@
       "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
       "field": "item3",
       "original": 0,
-      "value": 332
+      "value": 345
     },
     {
       "table": "armyUnits",
@@ -53835,7 +54739,7 @@
       "name": "Army 214 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 331,
-      "value": 332
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -54483,7 +55387,7 @@
       "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
       "field": "item3",
       "original": 346,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -55067,7 +55971,7 @@
       "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 356
+      "value": 355
     },
     {
       "table": "armyUnits",
@@ -55131,7 +56035,7 @@
       "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
       "field": "item3",
       "original": 0,
-      "value": 333
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -57279,6 +58183,670 @@
     },
     {
       "table": "armyUnits",
+      "id": 296000,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 226,
+      "value": 219
+    },
+    {
+      "table": "armyUnits",
+      "id": 296000,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 296000,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 296001,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 102,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 296001,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 20,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 296001,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 296001,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 34,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 296001,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 296001,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 296002,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 226,
+      "value": 220
+    },
+    {
+      "table": "armyUnits",
+      "id": 296002,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 296002,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 296003,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 102,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 296003,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 330,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 296003,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 33,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 296003,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 296003,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 296004,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 296004,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 58,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 296004,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 296004,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 296005,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 226,
+      "value": 219
+    },
+    {
+      "table": "armyUnits",
+      "id": 296005,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 41,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 296005,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 296005,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 296006,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 296006,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 30,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 296006,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 296006,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 296007,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 153,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 296007,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 345,
+      "value": 370
+    },
+    {
+      "table": "armyUnits",
+      "id": 296007,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item4",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 296007,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 296008,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 153,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 296008,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 64,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 296008,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 345,
+      "value": 354
+    },
+    {
+      "table": "armyUnits",
+      "id": 296008,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item4",
+      "original": 0,
+      "value": 146
+    },
+    {
+      "table": "armyUnits",
+      "id": 296008,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 296009,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 296009,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 31,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 296009,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 296009,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 296010,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 226,
+      "value": 219
+    },
+    {
+      "table": "armyUnits",
+      "id": 296010,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 61,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 296010,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 296010,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 296011,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 202,
+      "value": 199
+    },
+    {
+      "table": "armyUnits",
+      "id": 296011,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 404,
+      "value": 407
+    },
+    {
+      "table": "armyUnits",
+      "id": 296011,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 296012,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 226,
+      "value": 219
+    },
+    {
+      "table": "armyUnits",
+      "id": 296012,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 296012,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 296013,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 100,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 296013,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 51,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 296013,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 332,
+      "value": 345
+    },
+    {
+      "table": "armyUnits",
+      "id": 296013,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 47,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 296013,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item3",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 296013,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 296014,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 296014,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 22,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 296014,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 296014,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 296015,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 226,
+      "value": 219
+    },
+    {
+      "table": "armyUnits",
+      "id": 296015,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 70,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 296015,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 296015,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 296016,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 202,
+      "value": 207
+    },
+    {
+      "table": "armyUnits",
+      "id": 296016,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 71,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 296016,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 296016,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 296016,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item3",
+      "original": 615,
+      "value": 622
+    },
+    {
+      "table": "armyUnits",
+      "id": 296017,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 102,
+      "value": 103
+    },
+    {
+      "table": "armyUnits",
+      "id": 296017,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 47,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 296017,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 332,
+      "value": 368
+    },
+    {
+      "table": "armyUnits",
+      "id": 296017,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 296017,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 296018,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 296018,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1Uses",
+      "original": 74,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 296018,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 296018,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
+      "id": 296019,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item1",
+      "original": 202,
+      "value": 197
+    },
+    {
+      "table": "armyUnits",
+      "id": 296019,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2",
+      "original": 404,
+      "value": 406
+    },
+    {
+      "table": "armyUnits",
+      "id": 296019,
+      "name": "Army 296 (Quest 29: Impossible Dream), Imperial Ranger",
+      "field": "item2Uses",
+      "original": 10,
+      "value": 20
+    },
+    {
+      "table": "armyUnits",
       "id": 298000,
       "name": "Army 298 (Quest 25: The Veterans), Funca",
       "field": "item1",
@@ -57427,7 +58995,7 @@
       "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
       "field": "item2",
       "original": 330,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -57475,7 +59043,7 @@
       "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
       "field": "item3",
       "original": 330,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -57523,7 +59091,7 @@
       "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
       "field": "item2",
       "original": 330,
-      "value": 368
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -57548,6 +59116,14 @@
       "field": "item1",
       "original": 100,
       "value": 102
+    },
+    {
+      "table": "armyUnits",
+      "id": 298006,
+      "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
+      "field": "item2",
+      "original": 333,
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -57587,7 +59163,7 @@
       "name": "Army 298 (Quest 25: The Veterans), Imperial Ranger",
       "field": "item2",
       "original": 333,
-      "value": 370
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -60451,7 +62027,7 @@
       "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
       "field": "item1",
       "original": 152,
-      "value": 174
+      "value": 172
     },
     {
       "table": "armyUnits",
@@ -60508,6 +62084,14 @@
       "field": "item4Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 316010,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item1",
+      "original": 160,
+      "value": 154
     },
     {
       "table": "armyUnits",
@@ -60588,6 +62172,30 @@
       "field": "item3Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 316011,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item4",
+      "original": 0,
+      "value": 160
+    },
+    {
+      "table": "armyUnits",
+      "id": 316011,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 316011,
+      "name": "Army 316 (Quest 17: Lumiere), Vall Pirate",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -60793,14 +62401,6 @@
       "table": "armyUnits",
       "id": 320006,
       "name": "Army 320 (Quest 15: The Altar of Raze), Razite",
-      "field": "item1",
-      "original": 122,
-      "value": 125
-    },
-    {
-      "table": "armyUnits",
-      "id": 320006,
-      "name": "Army 320 (Quest 15: The Altar of Raze), Razite",
       "field": "item3",
       "original": 0,
       "value": 462
@@ -60815,11 +62415,35 @@
     },
     {
       "table": "armyUnits",
+      "id": 320006,
+      "name": "Army 320 (Quest 15: The Altar of Raze), Razite",
+      "field": "item4",
+      "original": 0,
+      "value": 125
+    },
+    {
+      "table": "armyUnits",
+      "id": 320006,
+      "name": "Army 320 (Quest 15: The Altar of Raze), Razite",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 320006,
+      "name": "Army 320 (Quest 15: The Altar of Raze), Razite",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
       "id": 320007,
       "name": "Army 320 (Quest 15: The Altar of Raze), Razite",
       "field": "item1",
       "original": 121,
-      "value": 125
+      "value": 122
     },
     {
       "table": "armyUnits",
@@ -60913,6 +62537,14 @@
       "table": "armyUnits",
       "id": 320010,
       "name": "Army 320 (Quest 15: The Altar of Raze), Razite",
+      "field": "item1",
+      "original": 125,
+      "value": 122
+    },
+    {
+      "table": "armyUnits",
+      "id": 320010,
+      "name": "Army 320 (Quest 15: The Altar of Raze), Razite",
       "field": "item2Uses",
       "original": 1,
       "value": 6
@@ -60939,7 +62571,7 @@
       "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus",
       "field": "item1",
       "original": 43,
-      "value": 447
+      "value": 48
     },
     {
       "table": "armyUnits",
@@ -60948,14 +62580,6 @@
       "field": "item1Drop",
       "original": 0,
       "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 321000,
-      "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus",
-      "field": "item1Uses",
-      "original": 101,
-      "value": 0
     },
     {
       "table": "armyUnits",
@@ -60979,7 +62603,7 @@
       "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus",
       "field": "item4",
       "original": 0,
-      "value": 43
+      "value": 42
     },
     {
       "table": "armyUnits",
@@ -61171,15 +62795,7 @@
       "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus\u0027s Goon",
       "field": "item1",
       "original": 7,
-      "value": 17
-    },
-    {
-      "table": "armyUnits",
-      "id": 321004,
-      "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus\u0027s Goon",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
+      "value": 4
     },
     {
       "table": "armyUnits",
@@ -61188,6 +62804,14 @@
       "field": "item1Uses",
       "original": 6,
       "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 321004,
+      "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus\u0027s Goon",
+      "field": "item2Drop",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "armyUnits",
@@ -61204,6 +62828,30 @@
       "field": "item3Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 321004,
+      "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus\u0027s Goon",
+      "field": "item4",
+      "original": 0,
+      "value": 17
+    },
+    {
+      "table": "armyUnits",
+      "id": 321004,
+      "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus\u0027s Goon",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 321004,
+      "name": "Army 321 (Quest 31: Ponies and Thieves), Seamus\u0027s Goon",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -61547,7 +63195,7 @@
       "name": "Army 325 (Quest 14: Combat Training), Hamilton",
       "field": "item2",
       "original": 330,
-      "value": 334
+      "value": 370
     },
     {
       "table": "armyUnits",
@@ -61604,6 +63252,22 @@
       "field": "item5Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 325000,
+      "name": "Army 325 (Quest 14: Combat Training), Hamilton",
+      "field": "item6",
+      "original": 0,
+      "value": 104
+    },
+    {
+      "table": "armyUnits",
+      "id": 325000,
+      "name": "Army 325 (Quest 14: Combat Training), Hamilton",
+      "field": "item6Uses",
+      "original": 0,
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -61665,9 +63329,17 @@
       "table": "armyUnits",
       "id": 325003,
       "name": "Army 325 (Quest 14: Combat Training), Imperial 16th",
+      "field": "item1Uses",
+      "original": 50,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 325003,
+      "name": "Army 325 (Quest 14: Combat Training), Imperial 16th",
       "field": "item2",
       "original": 0,
-      "value": 346
+      "value": 345
     },
     {
       "table": "armyUnits",
@@ -61692,6 +63364,22 @@
       "field": "item3Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 325003,
+      "name": "Army 325 (Quest 14: Combat Training), Imperial 16th",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 325003,
+      "name": "Army 325 (Quest 14: Combat Training), Imperial 16th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -61849,9 +63537,25 @@
       "table": "armyUnits",
       "id": 325008,
       "name": "Army 325 (Quest 14: Combat Training), Imperial 16th",
+      "field": "item1Uses",
+      "original": 79,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 325008,
+      "name": "Army 325 (Quest 14: Combat Training), Imperial 16th",
       "field": "item2",
       "original": 339,
-      "value": 345
+      "value": 346
+    },
+    {
+      "table": "armyUnits",
+      "id": 325008,
+      "name": "Army 325 (Quest 14: Combat Training), Imperial 16th",
+      "field": "item2Uses",
+      "original": 65,
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -62035,7 +63739,7 @@
       "name": "Army 326 (Quest 14: Combat Training and Quest 15: The Altar of Raze), Imperial 15th",
       "field": "item3",
       "original": 0,
-      "value": 346
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -62075,7 +63779,7 @@
       "name": "Army 326 (Quest 14: Combat Training and Quest 15: The Altar of Raze), Imperial 15th",
       "field": "item3",
       "original": 0,
-      "value": 346
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -62123,7 +63827,7 @@
       "name": "Army 326 (Quest 14: Combat Training and Quest 15: The Altar of Raze), Imperial 15th",
       "field": "item2",
       "original": 339,
-      "value": 348
+      "value": 334
     },
     {
       "table": "armyUnits",
@@ -62171,7 +63875,7 @@
       "name": "Army 326 (Quest 14: Combat Training and Quest 15: The Altar of Raze), Imperial 15th",
       "field": "item3",
       "original": 0,
-      "value": 346
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -62209,9 +63913,25 @@
       "table": "armyUnits",
       "id": 326005,
       "name": "Army 326 (Quest 14: Combat Training and Quest 15: The Altar of Raze), Imperial 15th",
+      "field": "item1Uses",
+      "original": 50,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 326005,
+      "name": "Army 326 (Quest 14: Combat Training and Quest 15: The Altar of Raze), Imperial 15th",
       "field": "item2",
       "original": 339,
-      "value": 346
+      "value": 348
+    },
+    {
+      "table": "armyUnits",
+      "id": 326005,
+      "name": "Army 326 (Quest 14: Combat Training and Quest 15: The Altar of Raze), Imperial 15th",
+      "field": "item2Uses",
+      "original": 38,
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -62228,6 +63948,22 @@
       "field": "item3Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 326005,
+      "name": "Army 326 (Quest 14: Combat Training and Quest 15: The Altar of Raze), Imperial 15th",
+      "field": "item4",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 326005,
+      "name": "Army 326 (Quest 14: Combat Training and Quest 15: The Altar of Raze), Imperial 15th",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -63099,7 +64835,7 @@
       "name": "Army 338 (Quest 13: Color Chord and Quest 14: Combat Training), Vall Pirate",
       "field": "item1",
       "original": 151,
-      "value": 155
+      "value": 160
     },
     {
       "table": "armyUnits",
@@ -63115,7 +64851,7 @@
       "name": "Army 338 (Quest 13: Color Chord and Quest 14: Combat Training), Vall Pirate",
       "field": "item3Uses",
       "original": 0,
-      "value": 1
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -63508,6 +65244,14 @@
       "field": "item3Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 339011,
+      "name": "Army 339 (Quest 13: Color Chord), Vall Pirate",
+      "field": "item1",
+      "original": 172,
+      "value": 149
     },
     {
       "table": "armyUnits",
@@ -64203,7 +65947,7 @@
       "name": "Army 345 (Quest 32: Maiden and Mercenary), Lennox",
       "field": "item1",
       "original": 35,
-      "value": 41
+      "value": 44
     },
     {
       "table": "armyUnits",
@@ -64219,7 +65963,7 @@
       "name": "Army 345 (Quest 32: Maiden and Mercenary), Lennox",
       "field": "item2",
       "original": 346,
-      "value": 334
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -64555,7 +66299,7 @@
       "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
       "field": "item2",
       "original": 0,
-      "value": 345
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -64595,7 +66339,7 @@
       "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
       "field": "item2",
       "original": 339,
-      "value": 345
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -64771,7 +66515,7 @@
       "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
       "field": "item1",
       "original": 118,
-      "value": 110
+      "value": 115
     },
     {
       "table": "armyUnits",
@@ -64811,7 +66555,7 @@
       "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
       "field": "item3",
       "original": 0,
-      "value": 346
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -64835,7 +66579,7 @@
       "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
       "field": "item4",
       "original": 0,
-      "value": 97
+      "value": 98
     },
     {
       "table": "armyUnits",
@@ -64852,6 +66596,22 @@
       "field": "item4Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 347008,
+      "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item5",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 347008,
+      "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 3
     },
     {
       "table": "armyUnits",
@@ -64875,7 +66635,7 @@
       "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
       "field": "item2",
       "original": 0,
-      "value": 345
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -64923,7 +66683,7 @@
       "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
       "field": "item2",
       "original": 330,
-      "value": 345
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -64971,7 +66731,7 @@
       "name": "Army 347 (Quest 32: Maiden and Mercenary), 3rd Supply Corps",
       "field": "item2",
       "original": 330,
-      "value": 346
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -65003,7 +66763,7 @@
       "name": "Army 353 (Quest 34: Mountain Hunt), Helcut",
       "field": "item2",
       "original": 0,
-      "value": 334
+      "value": 370
     },
     {
       "table": "armyUnits",
@@ -65028,6 +66788,22 @@
       "field": "item3Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 353000,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Helcut",
+      "field": "item4",
+      "original": 0,
+      "value": 98
+    },
+    {
+      "table": "armyUnits",
+      "id": 353000,
+      "name": "Army 353 (Quest 34: Mountain Hunt), Helcut",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -65123,7 +66899,7 @@
       "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
       "field": "item2",
       "original": 0,
-      "value": 333
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -65179,7 +66955,7 @@
       "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
       "field": "item2",
       "original": 0,
-      "value": 334
+      "value": 370
     },
     {
       "table": "armyUnits",
@@ -65235,7 +67011,7 @@
       "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
       "field": "item2",
       "original": 0,
-      "value": 333
+      "value": 354
     },
     {
       "table": "armyUnits",
@@ -65291,7 +67067,7 @@
       "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
       "field": "item2",
       "original": 0,
-      "value": 342
+      "value": 370
     },
     {
       "table": "armyUnits",
@@ -65355,7 +67131,7 @@
       "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
       "field": "item2",
       "original": 0,
-      "value": 333
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -65419,7 +67195,7 @@
       "name": "Army 353 (Quest 34: Mountain Hunt), Fugitive",
       "field": "item2",
       "original": 0,
-      "value": 334
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -65465,6 +67241,14 @@
       "table": "armyUnits",
       "id": 354000,
       "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
+      "field": "item1",
+      "original": 168,
+      "value": 167
+    },
+    {
+      "table": "armyUnits",
+      "id": 354000,
+      "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
       "field": "item2",
       "original": 0,
       "value": 146
@@ -65475,7 +67259,7 @@
       "name": "Army 354 (Quest 34: Mountain Hunt), Morque Bandit",
       "field": "item2Uses",
       "original": 0,
-      "value": 6
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -66115,7 +67899,7 @@
       "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
       "field": "item2",
       "original": 330,
-      "value": 348
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -66291,7 +68075,7 @@
       "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
       "field": "item2",
       "original": 0,
-      "value": 348
+      "value": 368
     },
     {
       "table": "armyUnits",
@@ -66347,7 +68131,7 @@
       "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
       "field": "item3",
       "original": 330,
-      "value": 345
+      "value": 346
     },
     {
       "table": "armyUnits",
@@ -66403,7 +68187,7 @@
       "name": "Army 361 (Quest 21: The Phantom Corps and Quest 24: A Knight\u0027s Pride), Imperial 13th",
       "field": "item2",
       "original": 345,
-      "value": 346
+      "value": 348
     },
     {
       "table": "armyUnits",
@@ -66953,14 +68737,6 @@
       "table": "armyUnits",
       "id": 363003,
       "name": "Army 363 (Quest 9: Fledgling Knights), Razite",
-      "field": "item1",
-      "original": 120,
-      "value": 121
-    },
-    {
-      "table": "armyUnits",
-      "id": 363003,
-      "name": "Army 363 (Quest 9: Fledgling Knights), Razite",
       "field": "item1Drop",
       "original": 0,
       "value": 1
@@ -67059,7 +68835,7 @@
       "name": "Army 363 (Quest 9: Fledgling Knights), Razite",
       "field": "item1",
       "original": 120,
-      "value": 122
+      "value": 121
     },
     {
       "table": "armyUnits",
@@ -67073,41 +68849,65 @@
       "table": "armyUnits",
       "id": 363008,
       "name": "Army 363 (Quest 9: Fledgling Knights), Razite",
-      "field": "item1",
-      "original": 121,
-      "value": 122
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
       "id": 363008,
       "name": "Army 363 (Quest 9: Fledgling Knights), Razite",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
+      "field": "item1Uses",
+      "original": 33,
+      "value": 101
     },
     {
       "table": "armyUnits",
-      "id": 363010,
+      "id": 363009,
       "name": "Army 363 (Quest 9: Fledgling Knights), Razite",
       "field": "item1",
-      "original": 120,
-      "value": 122
+      "original": 122,
+      "value": 120
     },
     {
       "table": "armyUnits",
       "id": 363010,
-      "name": "Army 363 (Quest 9: Fledgling Knights), Razite",
-      "field": "item1Drop",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "armyUnits",
-      "id": 363011,
       "name": "Army 363 (Quest 9: Fledgling Knights), Razite",
       "field": "item1",
       "original": 120,
       "value": 121
+    },
+    {
+      "table": "armyUnits",
+      "id": 363010,
+      "name": "Army 363 (Quest 9: Fledgling Knights), Razite",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 363012,
+      "name": "Army 363 (Quest 9: Fledgling Knights), Razite",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 363012,
+      "name": "Army 363 (Quest 9: Fledgling Knights), Razite",
+      "field": "hpBonus",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "armyUnits",
+      "id": 363012,
+      "name": "Army 363 (Quest 9: Fledgling Knights), Razite",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -67119,11 +68919,43 @@
     },
     {
       "table": "armyUnits",
+      "id": 363012,
+      "name": "Army 363 (Quest 9: Fledgling Knights), Razite",
+      "field": "item2",
+      "original": 0,
+      "value": 122
+    },
+    {
+      "table": "armyUnits",
+      "id": 363012,
+      "name": "Army 363 (Quest 9: Fledgling Knights), Razite",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 363012,
+      "name": "Army 363 (Quest 9: Fledgling Knights), Razite",
+      "field": "item2Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 363012,
+      "name": "Army 363 (Quest 9: Fledgling Knights), Razite",
+      "field": "level",
+      "original": 7,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
       "id": 364000,
       "name": "Army 364 (Quest 9: Fledgling Knights and Quest 12: Armory Situation), Razite",
       "field": "item1",
       "original": 120,
-      "value": 122
+      "value": 121
     },
     {
       "table": "armyUnits",
@@ -67180,6 +69012,14 @@
       "field": "item3Uses",
       "original": 1,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 364003,
+      "name": "Army 364 (Quest 9: Fledgling Knights and Quest 12: Armory Situation), Razite",
+      "field": "item1",
+      "original": 122,
+      "value": 121
     },
     {
       "table": "armyUnits",
@@ -67543,35 +69383,11 @@
     },
     {
       "table": "armyUnits",
-      "id": 370000,
-      "name": "Army 370 (Quest 6: Cruel Brothers), Muthay Gang",
-      "field": "item1",
-      "original": 120,
-      "value": 121
-    },
-    {
-      "table": "armyUnits",
-      "id": 370001,
-      "name": "Army 370 (Quest 6: Cruel Brothers), Muthay Gang",
-      "field": "item1",
-      "original": 120,
-      "value": 121
-    },
-    {
-      "table": "armyUnits",
       "id": 370002,
       "name": "Army 370 (Quest 6: Cruel Brothers), Muthay Gang",
-      "field": "item1",
-      "original": 121,
+      "field": "item1Uses",
+      "original": 23,
       "value": 101
-    },
-    {
-      "table": "armyUnits",
-      "id": 370003,
-      "name": "Army 370 (Quest 6: Cruel Brothers), Muthay Gang",
-      "field": "item1",
-      "original": 121,
-      "value": 125
     },
     {
       "table": "armyUnits",
@@ -67587,7 +69403,7 @@
       "name": "Army 371 (Quest 6: Cruel Brothers), Griff",
       "field": "item1",
       "original": 47,
-      "value": 71
+      "value": 73
     },
     {
       "table": "armyUnits",
@@ -67607,11 +69423,19 @@
     },
     {
       "table": "armyUnits",
+      "id": 371000,
+      "name": "Army 371 (Quest 6: Cruel Brothers), Griff",
+      "field": "item2Uses",
+      "original": 1,
+      "value": 3
+    },
+    {
+      "table": "armyUnits",
       "id": 371001,
       "name": "Army 371 (Quest 6: Cruel Brothers), Graff",
       "field": "item1",
       "original": 47,
-      "value": 71
+      "value": 37
     },
     {
       "table": "armyUnits",
@@ -67641,6 +69465,14 @@
       "table": "armyUnits",
       "id": 371001,
       "name": "Army 371 (Quest 6: Cruel Brothers), Graff",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 3
+    },
+    {
+      "table": "armyUnits",
+      "id": 371001,
+      "name": "Army 371 (Quest 6: Cruel Brothers), Graff",
       "field": "skill45",
       "original": 0,
       "value": 1
@@ -67651,7 +69483,7 @@
       "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
       "field": "item1",
       "original": 120,
-      "value": 125
+      "value": 121
     },
     {
       "table": "armyUnits",
@@ -67668,14 +69500,6 @@
       "field": "item2Drop",
       "original": 1,
       "value": 0
-    },
-    {
-      "table": "armyUnits",
-      "id": 371003,
-      "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
-      "field": "item1",
-      "original": 120,
-      "value": 121
     },
     {
       "table": "armyUnits",
@@ -67751,22 +69575,6 @@
     },
     {
       "table": "armyUnits",
-      "id": 371008,
-      "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
-      "field": "item1",
-      "original": 120,
-      "value": 121
-    },
-    {
-      "table": "armyUnits",
-      "id": 371009,
-      "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
-      "field": "item1",
-      "original": 120,
-      "value": 121
-    },
-    {
-      "table": "armyUnits",
       "id": 371009,
       "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
       "field": "item1Uses",
@@ -67777,9 +69585,25 @@
       "table": "armyUnits",
       "id": 371010,
       "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
+      "field": "item1",
+      "original": 17,
+      "value": 4
+    },
+    {
+      "table": "armyUnits",
+      "id": 371010,
+      "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
       "field": "item1Drop",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 371010,
+      "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
+      "field": "item1Uses",
+      "original": 75,
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -67799,11 +69623,43 @@
     },
     {
       "table": "armyUnits",
-      "id": 371011,
+      "id": 371010,
       "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
-      "field": "item1",
-      "original": 121,
-      "value": 122
+      "field": "item4",
+      "original": 0,
+      "value": 17
+    },
+    {
+      "table": "armyUnits",
+      "id": 371010,
+      "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 371010,
+      "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
+      "field": "item4Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 371010,
+      "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
+      "field": "item5",
+      "original": 0,
+      "value": 461
+    },
+    {
+      "table": "armyUnits",
+      "id": 371010,
+      "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
+      "field": "item5Uses",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -67820,6 +69676,22 @@
       "field": "item2Uses",
       "original": 1,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 371012,
+      "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
+      "field": "item3",
+      "original": 0,
+      "value": 7
+    },
+    {
+      "table": "armyUnits",
+      "id": 371012,
+      "name": "Army 371 (Quest 6: Cruel Brothers), Muthay Gang",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
     },
     {
       "table": "armyUnits",
