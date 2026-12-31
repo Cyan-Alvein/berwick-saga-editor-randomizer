@@ -7593,14 +7593,6 @@
       "table": "items",
       "id": 263,
       "name": "Dire Thunder",
-      "field": "level",
-      "original": 1,
-      "value": 12
-    },
-    {
-      "table": "items",
-      "id": 263,
-      "name": "Dire Thunder",
       "field": "might",
       "original": 15,
       "value": 10
@@ -9279,6 +9271,30 @@
     },
     {
       "table": "items",
+      "id": 340,
+      "name": "Fire Shield",
+      "field": "windResist",
+      "original": 10,
+      "value": -10
+    },
+    {
+      "table": "items",
+      "id": 341,
+      "name": "Wind Shield",
+      "field": "thunderResist",
+      "original": 10,
+      "value": -10
+    },
+    {
+      "table": "items",
+      "id": 342,
+      "name": "Thunder Shield",
+      "field": "fireResist",
+      "original": 10,
+      "value": -10
+    },
+    {
+      "table": "items",
       "id": 345,
       "name": "Imp. Soldier SShd\u002B",
       "field": "darkResist",
@@ -9823,11 +9839,35 @@
     },
     {
       "table": "items",
+      "id": 363,
+      "name": "Blazing Shield",
+      "field": "windResist",
+      "original": 10,
+      "value": -10
+    },
+    {
+      "table": "items",
       "id": 364,
       "name": "Gale Shield",
       "field": "price",
       "original": 7000,
       "value": 5600
+    },
+    {
+      "table": "items",
+      "id": 364,
+      "name": "Gale Shield",
+      "field": "thunderResist",
+      "original": 10,
+      "value": -10
+    },
+    {
+      "table": "items",
+      "id": 365,
+      "name": "Lightning Shield",
+      "field": "fireResist",
+      "original": 10,
+      "value": -10
     },
     {
       "table": "items",
@@ -9948,6 +9988,14 @@
       "field": "weight",
       "original": 7,
       "value": 3
+    },
+    {
+      "table": "items",
+      "id": 376,
+      "name": "Hestia",
+      "field": "windResist",
+      "original": 10,
+      "value": -10
     },
     {
       "table": "items",
@@ -10331,7 +10379,7 @@
       "name": "Kojin Shield",
       "field": "darkResist",
       "original": 6,
-      "value": 2
+      "value": 10
     },
     {
       "table": "items",
@@ -10339,7 +10387,7 @@
       "name": "Kojin Shield",
       "field": "fireResist",
       "original": 26,
-      "value": 22
+      "value": 30
     },
     {
       "table": "items",
@@ -10347,6 +10395,14 @@
       "name": "Kojin Shield",
       "field": "holyResist",
       "original": 6,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 385,
+      "name": "Kojin Shield",
+      "field": "mindBonus",
+      "original": 10,
       "value": 2
     },
     {
@@ -10363,7 +10419,7 @@
       "name": "Kojin Shield",
       "field": "thunderResist",
       "original": 6,
-      "value": 2
+      "value": 10
     },
     {
       "table": "items",
@@ -10371,7 +10427,7 @@
       "name": "Kojin Shield",
       "field": "windResist",
       "original": 6,
-      "value": 2
+      "value": -10
     },
     {
       "table": "items",
@@ -10379,7 +10435,7 @@
       "name": "Fujin Shield",
       "field": "darkResist",
       "original": 6,
-      "value": 2
+      "value": 10
     },
     {
       "table": "items",
@@ -10387,7 +10443,7 @@
       "name": "Fujin Shield",
       "field": "fireResist",
       "original": 6,
-      "value": 2
+      "value": 10
     },
     {
       "table": "items",
@@ -10395,6 +10451,14 @@
       "name": "Fujin Shield",
       "field": "holyResist",
       "original": 6,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 386,
+      "name": "Fujin Shield",
+      "field": "mindBonus",
+      "original": 10,
       "value": 2
     },
     {
@@ -10411,7 +10475,7 @@
       "name": "Fujin Shield",
       "field": "thunderResist",
       "original": 6,
-      "value": 2
+      "value": -10
     },
     {
       "table": "items",
@@ -10419,7 +10483,7 @@
       "name": "Fujin Shield",
       "field": "windResist",
       "original": 26,
-      "value": 22
+      "value": 30
     },
     {
       "table": "items",
@@ -10427,7 +10491,7 @@
       "name": "Raijin Shield",
       "field": "darkResist",
       "original": 6,
-      "value": 2
+      "value": 10
     },
     {
       "table": "items",
@@ -10435,7 +10499,7 @@
       "name": "Raijin Shield",
       "field": "fireResist",
       "original": 6,
-      "value": 2
+      "value": -10
     },
     {
       "table": "items",
@@ -10443,6 +10507,14 @@
       "name": "Raijin Shield",
       "field": "holyResist",
       "original": 6,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 387,
+      "name": "Raijin Shield",
+      "field": "mindBonus",
+      "original": 10,
       "value": 2
     },
     {
@@ -10459,7 +10531,7 @@
       "name": "Raijin Shield",
       "field": "thunderResist",
       "original": 26,
-      "value": 22
+      "value": 30
     },
     {
       "table": "items",
@@ -10467,7 +10539,7 @@
       "name": "Raijin Shield",
       "field": "windResist",
       "original": 6,
-      "value": 2
+      "value": 10
     },
     {
       "table": "items",
@@ -12185,6 +12257,14 @@
       "table": "items",
       "id": 448,
       "name": "Gambler\u0027s Brace",
+      "field": "agilityBonus",
+      "original": 0,
+      "value": -1
+    },
+    {
+      "table": "items",
+      "id": 448,
+      "name": "Gambler\u0027s Brace",
       "field": "defenseBonus",
       "original": 2,
       "value": 3
@@ -12263,6 +12343,14 @@
     },
     {
       "table": "items",
+      "id": 451,
+      "name": "Fire Ring",
+      "field": "windResist",
+      "original": 10,
+      "value": -10
+    },
+    {
+      "table": "items",
       "id": 452,
       "name": "Wind Ring",
       "field": "effect16",
@@ -12279,6 +12367,14 @@
     },
     {
       "table": "items",
+      "id": 452,
+      "name": "Wind Ring",
+      "field": "thunderResist",
+      "original": 10,
+      "value": -10
+    },
+    {
+      "table": "items",
       "id": 453,
       "name": "Thunder Ring",
       "field": "effect16",
@@ -12292,6 +12388,14 @@
       "field": "effect17",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 453,
+      "name": "Thunder Ring",
+      "field": "fireResist",
+      "original": 10,
+      "value": -10
     },
     {
       "table": "items",
@@ -12415,11 +12519,35 @@
     },
     {
       "table": "items",
+      "id": 456,
+      "name": "Fire Scale",
+      "field": "windResist",
+      "original": 10,
+      "value": -10
+    },
+    {
+      "table": "items",
       "id": 457,
       "name": "Ice Scale",
       "field": "effect17",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 457,
+      "name": "Ice Scale",
+      "field": "holyResist",
+      "original": 30,
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 457,
+      "name": "Ice Scale",
+      "field": "thunderResist",
+      "original": 10,
+      "value": -10
     },
     {
       "table": "items",
@@ -12431,11 +12559,35 @@
     },
     {
       "table": "items",
+      "id": 458,
+      "name": "Thunder Scale",
+      "field": "fireResist",
+      "original": 10,
+      "value": -10
+    },
+    {
+      "table": "items",
       "id": 459,
       "name": "Wyvern Scale",
       "field": "effect17",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "items",
+      "id": 459,
+      "name": "Wyvern Scale",
+      "field": "thunderResist",
+      "original": 10,
+      "value": -10
+    },
+    {
+      "table": "items",
+      "id": 460,
+      "name": "Thor\u0027s Scale",
+      "field": "criticalEvade",
+      "original": 0,
+      "value": -10
     },
     {
       "table": "items",
@@ -13289,9 +13441,9 @@
       "table": "characters",
       "id": 132,
       "name": "Enid",
-      "field": "offhandSlot",
-      "original": 0,
-      "value": 5
+      "field": "mainhandSlot",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "characters",
@@ -69407,6 +69559,14 @@
     },
     {
       "table": "classes",
+      "id": 6,
+      "name": "Spearman",
+      "field": "skill90",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 7,
       "name": "Spear Rider (mounted)",
       "field": "shieldMedium",
@@ -69426,6 +69586,14 @@
       "id": 7,
       "name": "Spear Rider (mounted)",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 7,
+      "name": "Spear Rider (mounted)",
+      "field": "skill90",
       "original": 0,
       "value": 1
     },
@@ -69463,6 +69631,14 @@
     },
     {
       "table": "classes",
+      "id": 8,
+      "name": "Spear Rider",
+      "field": "skill90",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 9,
       "name": "Imp. Spearman",
       "field": "shieldMedium",
@@ -69482,6 +69658,14 @@
       "id": 9,
       "name": "Imp. Spearman",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 9,
+      "name": "Imp. Spearman",
+      "field": "skill90",
       "original": 0,
       "value": 1
     },
@@ -69511,6 +69695,14 @@
     },
     {
       "table": "classes",
+      "id": 10,
+      "name": "Imp. Spear Rider (mounted)",
+      "field": "skill90",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
       "id": 11,
       "name": "Imp. Spear Rider",
       "field": "shieldMedium",
@@ -69530,6 +69722,14 @@
       "id": 11,
       "name": "Imp. Spear Rider",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 11,
+      "name": "Imp. Spear Rider",
+      "field": "skill90",
       "original": 0,
       "value": 1
     },
@@ -69570,6 +69770,14 @@
       "id": 12,
       "name": "Farmer",
       "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 12,
+      "name": "Farmer",
+      "field": "skill90",
       "original": 0,
       "value": 1
     },
@@ -70225,6 +70433,14 @@
       "table": "classes",
       "id": 29,
       "name": "Guardian",
+      "field": "skill61",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 29,
+      "name": "Guardian",
       "field": "skill9",
       "original": 0,
       "value": 1
@@ -70722,6 +70938,14 @@
       "id": 41,
       "name": "Black Rider",
       "field": "skill9",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 48,
+      "name": "Fencer",
+      "field": "skill65",
       "original": 0,
       "value": 1
     },
@@ -71985,14 +72209,6 @@
       "table": "classes",
       "id": 82,
       "name": "Ranger",
-      "field": "skill15",
-      "original": 1,
-      "value": 0
-    },
-    {
-      "table": "classes",
-      "id": 82,
-      "name": "Ranger",
       "field": "skill21",
       "original": 0,
       "value": 1
@@ -72002,14 +72218,6 @@
       "id": 82,
       "name": "Ranger",
       "field": "skill24",
-      "original": 0,
-      "value": 1
-    },
-    {
-      "table": "classes",
-      "id": 82,
-      "name": "Ranger",
-      "field": "skill26",
       "original": 0,
       "value": 1
     },
@@ -72092,6 +72300,14 @@
       "field": "skill9",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 82,
+      "name": "Ranger",
+      "field": "skill90",
+      "original": 1,
+      "value": 0
     },
     {
       "table": "classes",
