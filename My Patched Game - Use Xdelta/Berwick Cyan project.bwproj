@@ -8521,6 +8521,14 @@
       "table": "items",
       "id": 332,
       "name": "Aspis",
+      "field": "durability",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 332,
+      "name": "Aspis",
       "field": "fireResist",
       "original": 3,
       "value": 4
@@ -8532,6 +8540,14 @@
       "field": "holyResist",
       "original": 3,
       "value": 4
+    },
+    {
+      "table": "items",
+      "id": 332,
+      "name": "Aspis",
+      "field": "price",
+      "original": 2000,
+      "value": 1300
     },
     {
       "table": "items",
@@ -8556,6 +8572,14 @@
       "field": "darkResist",
       "original": 5,
       "value": 6
+    },
+    {
+      "table": "items",
+      "id": 333,
+      "name": "Metal Shield",
+      "field": "durability",
+      "original": 1,
+      "value": 2
     },
     {
       "table": "items",
@@ -8587,7 +8611,7 @@
       "name": "Metal Shield",
       "field": "price",
       "original": 8000,
-      "value": 4000
+      "value": 2200
     },
     {
       "table": "items",
@@ -8721,6 +8745,14 @@
       "table": "items",
       "id": 336,
       "name": "Round Shield",
+      "field": "durability",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 336,
+      "name": "Round Shield",
       "field": "fireResist",
       "original": 4,
       "value": 5
@@ -8740,6 +8772,14 @@
       "field": "level",
       "original": 7,
       "value": 6
+    },
+    {
+      "table": "items",
+      "id": 336,
+      "name": "Round Shield",
+      "field": "price",
+      "original": 3000,
+      "value": 1700
     },
     {
       "table": "items",
@@ -8796,6 +8836,14 @@
       "field": "holyResist",
       "original": 4,
       "value": 30
+    },
+    {
+      "table": "items",
+      "id": 337,
+      "name": "Shining Shield",
+      "field": "price",
+      "original": 16000,
+      "value": 14000
     },
     {
       "table": "items",
@@ -8868,6 +8916,14 @@
       "field": "level",
       "original": 13,
       "value": 12
+    },
+    {
+      "table": "items",
+      "id": 338,
+      "name": "Perseid",
+      "field": "price",
+      "original": 10000,
+      "value": 9000
     },
     {
       "table": "items",
@@ -8991,6 +9047,14 @@
     },
     {
       "table": "items",
+      "id": 344,
+      "name": "Dark Shield",
+      "field": "price",
+      "original": 10000,
+      "value": 9000
+    },
+    {
+      "table": "items",
       "id": 345,
       "name": "Imp. Soldier SShd\u002B",
       "field": "darkResist",
@@ -9012,6 +9076,14 @@
       "field": "holyResist",
       "original": 3,
       "value": 4
+    },
+    {
+      "table": "items",
+      "id": 345,
+      "name": "Imp. Soldier SShd\u002B",
+      "field": "price",
+      "original": 1700,
+      "value": 1350
     },
     {
       "table": "items",
@@ -9060,6 +9132,14 @@
       "field": "level",
       "original": 7,
       "value": 6
+    },
+    {
+      "table": "items",
+      "id": 346,
+      "name": "Imp. Officer SShd",
+      "field": "price",
+      "original": 2300,
+      "value": 1800
     },
     {
       "table": "items",
@@ -9115,7 +9195,7 @@
       "name": "Leather SShd",
       "field": "price",
       "original": 540,
-      "value": 1000
+      "value": 900
     },
     {
       "table": "items",
@@ -9164,6 +9244,14 @@
       "field": "level",
       "original": 10,
       "value": 8
+    },
+    {
+      "table": "items",
+      "id": 348,
+      "name": "Imp. Knight SShd",
+      "field": "price",
+      "original": 3000,
+      "value": 2250
     },
     {
       "table": "items",
@@ -9220,6 +9308,14 @@
       "field": "holyResist",
       "original": 24,
       "value": 30
+    },
+    {
+      "table": "items",
+      "id": 349,
+      "name": "Vollenden",
+      "field": "price",
+      "original": 16000,
+      "value": 14000
     },
     {
       "table": "items",
@@ -9291,7 +9387,7 @@
       "name": "Prototype SShd",
       "field": "price",
       "original": 3000,
-      "value": 4000
+      "value": 2800
     },
     {
       "table": "items",
@@ -9335,11 +9431,107 @@
     },
     {
       "table": "items",
+      "id": 352,
+      "name": "Aiantos",
+      "field": "price",
+      "original": 17000,
+      "value": 14000
+    },
+    {
+      "table": "items",
+      "id": 353,
+      "name": "Verian MShd",
+      "field": "darkResist",
+      "original": 4,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 353,
+      "name": "Verian MShd",
+      "field": "fireResist",
+      "original": 4,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 353,
+      "name": "Verian MShd",
+      "field": "holyResist",
+      "original": 4,
+      "value": 7
+    },
+    {
+      "table": "items",
       "id": 353,
       "name": "Verian MShd",
       "field": "level",
       "original": 1,
-      "value": 4
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 353,
+      "name": "Verian MShd",
+      "field": "might",
+      "original": 6,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 353,
+      "name": "Verian MShd",
+      "field": "price",
+      "original": 1700,
+      "value": 2700
+    },
+    {
+      "table": "items",
+      "id": 353,
+      "name": "Verian MShd",
+      "field": "thunderResist",
+      "original": 4,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 353,
+      "name": "Verian MShd",
+      "field": "weight",
+      "original": 3,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 353,
+      "name": "Verian MShd",
+      "field": "windResist",
+      "original": 4,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 354,
+      "name": "Imp. Soldier MShd",
+      "field": "darkResist",
+      "original": 4,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 354,
+      "name": "Imp. Soldier MShd",
+      "field": "fireResist",
+      "original": 4,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 354,
+      "name": "Imp. Soldier MShd",
+      "field": "holyResist",
+      "original": 4,
+      "value": 7
     },
     {
       "table": "items",
@@ -9347,7 +9539,15 @@
       "name": "Imp. Soldier MShd",
       "field": "level",
       "original": 1,
-      "value": 4
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 354,
+      "name": "Imp. Soldier MShd",
+      "field": "might",
+      "original": 6,
+      "value": 12
     },
     {
       "table": "items",
@@ -9355,7 +9555,55 @@
       "name": "Imp. Soldier MShd",
       "field": "price",
       "original": 500,
-      "value": 1300
+      "value": 2700
+    },
+    {
+      "table": "items",
+      "id": 354,
+      "name": "Imp. Soldier MShd",
+      "field": "thunderResist",
+      "original": 4,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 354,
+      "name": "Imp. Soldier MShd",
+      "field": "weight",
+      "original": 3,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 354,
+      "name": "Imp. Soldier MShd",
+      "field": "windResist",
+      "original": 4,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 355,
+      "name": "Kiteshield",
+      "field": "darkResist",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 355,
+      "name": "Kiteshield",
+      "field": "fireResist",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 355,
+      "name": "Kiteshield",
+      "field": "holyResist",
+      "original": 6,
+      "value": 8
     },
     {
       "table": "items",
@@ -9363,15 +9611,71 @@
       "name": "Kiteshield",
       "field": "level",
       "original": 5,
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 355,
+      "name": "Kiteshield",
+      "field": "might",
+      "original": 10,
+      "value": 14
+    },
+    {
+      "table": "items",
+      "id": 355,
+      "name": "Kiteshield",
+      "field": "thunderResist",
+      "original": 6,
       "value": 8
     },
     {
       "table": "items",
       "id": 355,
       "name": "Kiteshield",
-      "field": "price",
-      "original": 3000,
-      "value": 4700
+      "field": "weight",
+      "original": 5,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 355,
+      "name": "Kiteshield",
+      "field": "windResist",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 356,
+      "name": "Square Shield",
+      "field": "darkResist",
+      "original": 8,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 356,
+      "name": "Square Shield",
+      "field": "durability",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 356,
+      "name": "Square Shield",
+      "field": "fireResist",
+      "original": 8,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 356,
+      "name": "Square Shield",
+      "field": "holyResist",
+      "original": 8,
+      "value": 9
     },
     {
       "table": "items",
@@ -9379,7 +9683,55 @@
       "name": "Square Shield",
       "field": "level",
       "original": 10,
-      "value": 12
+      "value": 14
+    },
+    {
+      "table": "items",
+      "id": 356,
+      "name": "Square Shield",
+      "field": "might",
+      "original": 14,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 356,
+      "name": "Square Shield",
+      "field": "price",
+      "original": 6000,
+      "value": 3500
+    },
+    {
+      "table": "items",
+      "id": 356,
+      "name": "Square Shield",
+      "field": "thunderResist",
+      "original": 8,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 356,
+      "name": "Square Shield",
+      "field": "weight",
+      "original": 7,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 356,
+      "name": "Square Shield",
+      "field": "windResist",
+      "original": 8,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 357,
+      "name": "Knight Shield",
+      "field": "durability",
+      "original": 1,
+      "value": 2
     },
     {
       "table": "items",
@@ -9395,7 +9747,7 @@
       "name": "Knight Shield",
       "field": "price",
       "original": 8000,
-      "value": 6000
+      "value": 4000
     },
     {
       "table": "items",
@@ -9419,7 +9771,7 @@
       "name": "Limit Shield",
       "field": "level",
       "original": 15,
-      "value": 10
+      "value": 18
     },
     {
       "table": "items",
@@ -9499,7 +9851,7 @@
       "name": "Wyrmskin Shield",
       "field": "price",
       "original": 17000,
-      "value": 12000
+      "value": 15000
     },
     {
       "table": "items",
@@ -9553,6 +9905,14 @@
       "table": "items",
       "id": 363,
       "name": "Blazing Shield",
+      "field": "might",
+      "original": 14,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 363,
+      "name": "Blazing Shield",
       "field": "price",
       "original": 7000,
       "value": 5600
@@ -9564,6 +9924,14 @@
       "field": "windResist",
       "original": 10,
       "value": -10
+    },
+    {
+      "table": "items",
+      "id": 364,
+      "name": "Gale Shield",
+      "field": "might",
+      "original": 14,
+      "value": 16
     },
     {
       "table": "items",
@@ -9593,9 +9961,25 @@
       "table": "items",
       "id": 365,
       "name": "Lightning Shield",
+      "field": "might",
+      "original": 14,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 365,
+      "name": "Lightning Shield",
       "field": "price",
       "original": 7000,
       "value": 5600
+    },
+    {
+      "table": "items",
+      "id": 366,
+      "name": "Radiant Shield",
+      "field": "might",
+      "original": 14,
+      "value": 16
     },
     {
       "table": "items",
@@ -9609,6 +9993,14 @@
       "table": "items",
       "id": 367,
       "name": "Shadow Shield",
+      "field": "might",
+      "original": 14,
+      "value": 16
+    },
+    {
+      "table": "items",
+      "id": 367,
+      "name": "Shadow Shield",
       "field": "price",
       "original": 7000,
       "value": 5600
@@ -9617,9 +10009,41 @@
       "table": "items",
       "id": 368,
       "name": "Imp. Soldier MShd\u002B",
+      "field": "darkResist",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 368,
+      "name": "Imp. Soldier MShd\u002B",
+      "field": "fireResist",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 368,
+      "name": "Imp. Soldier MShd\u002B",
+      "field": "holyResist",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 368,
+      "name": "Imp. Soldier MShd\u002B",
       "field": "level",
       "original": 5,
-      "value": 8
+      "value": 12
+    },
+    {
+      "table": "items",
+      "id": 368,
+      "name": "Imp. Soldier MShd\u002B",
+      "field": "might",
+      "original": 10,
+      "value": 14
     },
     {
       "table": "items",
@@ -9627,7 +10051,55 @@
       "name": "Imp. Soldier MShd\u002B",
       "field": "price",
       "original": 1000,
-      "value": 2000
+      "value": 3000
+    },
+    {
+      "table": "items",
+      "id": 368,
+      "name": "Imp. Soldier MShd\u002B",
+      "field": "thunderResist",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 368,
+      "name": "Imp. Soldier MShd\u002B",
+      "field": "weight",
+      "original": 5,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 368,
+      "name": "Imp. Soldier MShd\u002B",
+      "field": "windResist",
+      "original": 6,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 369,
+      "name": "Leather MShd",
+      "field": "darkResist",
+      "original": 4,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 369,
+      "name": "Leather MShd",
+      "field": "fireResist",
+      "original": 4,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 369,
+      "name": "Leather MShd",
+      "field": "holyResist",
+      "original": 4,
+      "value": 7
     },
     {
       "table": "items",
@@ -9635,7 +10107,15 @@
       "name": "Leather MShd",
       "field": "level",
       "original": 1,
-      "value": 4
+      "value": 10
+    },
+    {
+      "table": "items",
+      "id": 369,
+      "name": "Leather MShd",
+      "field": "might",
+      "original": 6,
+      "value": 12
     },
     {
       "table": "items",
@@ -9643,7 +10123,55 @@
       "name": "Leather MShd",
       "field": "price",
       "original": 1700,
-      "value": 1600
+      "value": 2700
+    },
+    {
+      "table": "items",
+      "id": 369,
+      "name": "Leather MShd",
+      "field": "thunderResist",
+      "original": 4,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 369,
+      "name": "Leather MShd",
+      "field": "weight",
+      "original": 3,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 369,
+      "name": "Leather MShd",
+      "field": "windResist",
+      "original": 4,
+      "value": 7
+    },
+    {
+      "table": "items",
+      "id": 370,
+      "name": "Imp. Officer MShd",
+      "field": "darkResist",
+      "original": 8,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 370,
+      "name": "Imp. Officer MShd",
+      "field": "fireResist",
+      "original": 8,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 370,
+      "name": "Imp. Officer MShd",
+      "field": "holyResist",
+      "original": 8,
+      "value": 9
     },
     {
       "table": "items",
@@ -9651,7 +10179,15 @@
       "name": "Imp. Officer MShd",
       "field": "level",
       "original": 10,
-      "value": 12
+      "value": 14
+    },
+    {
+      "table": "items",
+      "id": 370,
+      "name": "Imp. Officer MShd",
+      "field": "might",
+      "original": 14,
+      "value": 16
     },
     {
       "table": "items",
@@ -9659,7 +10195,31 @@
       "name": "Imp. Officer MShd",
       "field": "price",
       "original": 1000,
-      "value": 3000
+      "value": 3500
+    },
+    {
+      "table": "items",
+      "id": 370,
+      "name": "Imp. Officer MShd",
+      "field": "thunderResist",
+      "original": 8,
+      "value": 9
+    },
+    {
+      "table": "items",
+      "id": 370,
+      "name": "Imp. Officer MShd",
+      "field": "weight",
+      "original": 7,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 370,
+      "name": "Imp. Officer MShd",
+      "field": "windResist",
+      "original": 8,
+      "value": 9
     },
     {
       "table": "items",
@@ -9699,7 +10259,7 @@
       "name": "Hestia",
       "field": "price",
       "original": 16000,
-      "value": 12000
+      "value": 15000
     },
     {
       "table": "items",
@@ -9881,6 +10441,14 @@
       "table": "items",
       "id": 380,
       "name": "Iron Shield",
+      "field": "durability",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 380,
+      "name": "Iron Shield",
       "field": "fireResist",
       "original": 16,
       "value": 12
@@ -9907,7 +10475,7 @@
       "name": "Iron Shield",
       "field": "price",
       "original": 9000,
-      "value": 7000
+      "value": 4700
     },
     {
       "table": "items",
@@ -9985,6 +10553,14 @@
       "table": "items",
       "id": 383,
       "name": "Greatshield",
+      "field": "durability",
+      "original": 1,
+      "value": 2
+    },
+    {
+      "table": "items",
+      "id": 383,
+      "name": "Greatshield",
       "field": "fireResist",
       "original": 19,
       "value": 15
@@ -10011,7 +10587,7 @@
       "name": "Greatshield",
       "field": "price",
       "original": 11000,
-      "value": 9000
+      "value": 6000
     },
     {
       "table": "items",
@@ -10067,7 +10643,7 @@
       "name": "General Shield",
       "field": "price",
       "original": 23000,
-      "value": 12000
+      "value": 19000
     },
     {
       "table": "items",
@@ -10131,7 +10707,7 @@
       "name": "Kojin Shield",
       "field": "price",
       "original": 10000,
-      "value": 5000
+      "value": 8000
     },
     {
       "table": "items",
@@ -10187,7 +10763,7 @@
       "name": "Fujin Shield",
       "field": "price",
       "original": 10000,
-      "value": 5000
+      "value": 8000
     },
     {
       "table": "items",
@@ -10243,7 +10819,7 @@
       "name": "Raijin Shield",
       "field": "price",
       "original": 10000,
-      "value": 5000
+      "value": 8000
     },
     {
       "table": "items",
@@ -10283,7 +10859,7 @@
       "name": "Amaterasu Shield",
       "field": "price",
       "original": 23000,
-      "value": 13000
+      "value": 19000
     },
     {
       "table": "items",
