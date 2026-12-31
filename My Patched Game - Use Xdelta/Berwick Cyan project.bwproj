@@ -8577,6 +8577,14 @@
       "table": "items",
       "id": 333,
       "name": "Metal Shield",
+      "field": "level",
+      "original": 10,
+      "value": 8
+    },
+    {
+      "table": "items",
+      "id": 333,
+      "name": "Metal Shield",
       "field": "price",
       "original": 8000,
       "value": 4000
@@ -8628,6 +8636,14 @@
       "field": "holyResist",
       "original": 5,
       "value": 6
+    },
+    {
+      "table": "items",
+      "id": 334,
+      "name": "Mithril Shield",
+      "field": "level",
+      "original": 13,
+      "value": 10
     },
     {
       "table": "items",
@@ -8716,6 +8732,14 @@
       "field": "holyResist",
       "original": 4,
       "value": 5
+    },
+    {
+      "table": "items",
+      "id": 336,
+      "name": "Round Shield",
+      "field": "level",
+      "original": 7,
+      "value": 6
     },
     {
       "table": "items",
@@ -8843,7 +8867,7 @@
       "name": "Perseid",
       "field": "level",
       "original": 13,
-      "value": 16
+      "value": 12
     },
     {
       "table": "items",
@@ -9033,6 +9057,14 @@
       "table": "items",
       "id": 346,
       "name": "Imp. Officer SShd",
+      "field": "level",
+      "original": 7,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 346,
+      "name": "Imp. Officer SShd",
       "field": "thunderResist",
       "original": 4,
       "value": 5
@@ -9124,6 +9156,14 @@
       "field": "holyResist",
       "original": 5,
       "value": 6
+    },
+    {
+      "table": "items",
+      "id": 348,
+      "name": "Imp. Knight SShd",
+      "field": "level",
+      "original": 10,
+      "value": 8
     },
     {
       "table": "items",
@@ -9227,6 +9267,14 @@
       "name": "Prototype SShd",
       "field": "holyResist",
       "original": 5,
+      "value": 6
+    },
+    {
+      "table": "items",
+      "id": 350,
+      "name": "Prototype SShd",
+      "field": "level",
+      "original": 7,
       "value": 6
     },
     {
