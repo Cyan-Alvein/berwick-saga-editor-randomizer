@@ -39511,6 +39511,14 @@
     },
     {
       "table": "armyUnits",
+      "id": 133001,
+      "name": "Army 133, Imperial 4th",
+      "field": "spearLevel",
+      "original": 60,
+      "value": 400
+    },
+    {
+      "table": "armyUnits",
       "id": 149000,
       "name": "Army 149 (Story mission 12: The Dark Cardinal), Imperial",
       "field": "item1",
@@ -45019,7 +45027,7 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
       "field": "item1",
       "original": 100,
-      "value": 104
+      "value": 108
     },
     {
       "table": "armyUnits",
@@ -45060,6 +45068,14 @@
       "field": "item3Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 156022,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "spearLevel",
+      "original": 122,
+      "value": 500
     },
     {
       "table": "armyUnits",
@@ -45115,7 +45131,7 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
       "field": "item1",
       "original": 117,
-      "value": 127
+      "value": 107
     },
     {
       "table": "armyUnits",
@@ -45156,6 +45172,14 @@
       "field": "item4Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 156024,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "spearLevel",
+      "original": 114,
+      "value": 500
     },
     {
       "table": "armyUnits",
@@ -45265,6 +45289,14 @@
       "table": "armyUnits",
       "id": 157000,
       "name": "Army 157, Bornian",
+      "field": "item1",
+      "original": 117,
+      "value": 107
+    },
+    {
+      "table": "armyUnits",
+      "id": 157000,
+      "name": "Army 157, Bornian",
       "field": "item2",
       "original": 329,
       "value": 355
@@ -45279,11 +45311,19 @@
     },
     {
       "table": "armyUnits",
+      "id": 157000,
+      "name": "Army 157, Bornian",
+      "field": "spearLevel",
+      "original": 114,
+      "value": 500
+    },
+    {
+      "table": "armyUnits",
       "id": 157001,
       "name": "Army 157, Bornian",
       "field": "item1",
       "original": 117,
-      "value": 103
+      "value": 108
     },
     {
       "table": "armyUnits",
@@ -45308,6 +45348,14 @@
       "field": "item4Uses",
       "original": 0,
       "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 157001,
+      "name": "Army 157, Bornian",
+      "field": "spearLevel",
+      "original": 122,
+      "value": 500
     },
     {
       "table": "armyUnits",
@@ -45407,6 +45455,14 @@
     },
     {
       "table": "armyUnits",
+      "id": 157003,
+      "name": "Army 157, Bornian",
+      "field": "spearLevel",
+      "original": 138,
+      "value": 500
+    },
+    {
+      "table": "armyUnits",
       "id": 157004,
       "name": "Army 157, Bornian",
       "field": "item1",
@@ -45467,7 +45523,7 @@
       "name": "Army 157, Bornian",
       "field": "item1",
       "original": 97,
-      "value": 104
+      "value": 107
     },
     {
       "table": "armyUnits",
@@ -45527,6 +45583,14 @@
     },
     {
       "table": "armyUnits",
+      "id": 157005,
+      "name": "Army 157, Bornian",
+      "field": "spearLevel",
+      "original": 114,
+      "value": 500
+    },
+    {
+      "table": "armyUnits",
       "id": 157006,
       "name": "Army 157, Bornian",
       "field": "item2",
@@ -45539,7 +45603,7 @@
       "name": "Army 157, Bornian",
       "field": "item1",
       "original": 117,
-      "value": 104
+      "value": 107
     },
     {
       "table": "armyUnits",
@@ -45572,6 +45636,14 @@
       "field": "item3Uses",
       "original": 0,
       "value": 10
+    },
+    {
+      "table": "armyUnits",
+      "id": 157007,
+      "name": "Army 157, Bornian",
+      "field": "spearLevel",
+      "original": 106,
+      "value": 500
     },
     {
       "table": "armyUnits",
@@ -46615,11 +46687,19 @@
     },
     {
       "table": "armyUnits",
+      "id": 164004,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "spearLevel",
+      "original": 58,
+      "value": 400
+    },
+    {
+      "table": "armyUnits",
       "id": 164005,
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item1",
       "original": 117,
-      "value": 102
+      "value": 106
     },
     {
       "table": "armyUnits",
@@ -46668,6 +46748,14 @@
       "field": "item4Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 164005,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "spearLevel",
+      "original": 90,
+      "value": 600
     },
     {
       "table": "armyUnits",
@@ -46732,6 +46820,14 @@
       "field": "item4Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164006,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "spearLevel",
+      "original": 58,
+      "value": 400
     },
     {
       "table": "armyUnits",
@@ -46807,6 +46903,14 @@
     },
     {
       "table": "armyUnits",
+      "id": 164007,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "spearLevel",
+      "original": 42,
+      "value": 400
+    },
+    {
+      "table": "armyUnits",
       "id": 164008,
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "defenseBonus",
@@ -46876,6 +46980,14 @@
       "field": "level",
       "original": 5,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 164008,
+      "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
+      "field": "spearLevel",
+      "original": 50,
+      "value": 400
     },
     {
       "table": "armyUnits",
@@ -52039,6 +52151,54 @@
     },
     {
       "table": "armyUnits",
+      "id": 198003,
+      "name": "Army 198 (Quest 71: Scorpion\u0027s Sting), Rescue Corps",
+      "field": "item1",
+      "original": 117,
+      "value": 111
+    },
+    {
+      "table": "armyUnits",
+      "id": 198003,
+      "name": "Army 198 (Quest 71: Scorpion\u0027s Sting), Rescue Corps",
+      "field": "item1Uses",
+      "original": 73,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 198003,
+      "name": "Army 198 (Quest 71: Scorpion\u0027s Sting), Rescue Corps",
+      "field": "item2",
+      "original": 332,
+      "value": 357
+    },
+    {
+      "table": "armyUnits",
+      "id": 198003,
+      "name": "Army 198 (Quest 71: Scorpion\u0027s Sting), Rescue Corps",
+      "field": "item2Uses",
+      "original": 72,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 198003,
+      "name": "Army 198 (Quest 71: Scorpion\u0027s Sting), Rescue Corps",
+      "field": "item3",
+      "original": 0,
+      "value": 99
+    },
+    {
+      "table": "armyUnits",
+      "id": 198003,
+      "name": "Army 198 (Quest 71: Scorpion\u0027s Sting), Rescue Corps",
+      "field": "item3Uses",
+      "original": 0,
+      "value": 10
+    },
+    {
+      "table": "armyUnits",
       "id": 200000,
       "name": "Army 200 (Story mission 4: Covering the Retreat), Imperial 4th",
       "field": "item1",
@@ -54739,7 +54899,7 @@
       "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
       "field": "item1",
       "original": 117,
-      "value": 103
+      "value": 107
     },
     {
       "table": "armyUnits",
@@ -54799,11 +54959,27 @@
     },
     {
       "table": "armyUnits",
+      "id": 213000,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "spearLevel",
+      "original": 106,
+      "value": 500
+    },
+    {
+      "table": "armyUnits",
       "id": 213001,
       "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
       "field": "item1",
       "original": 97,
-      "value": 104
+      "value": 107
+    },
+    {
+      "table": "armyUnits",
+      "id": 213001,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "item1Uses",
+      "original": 6,
+      "value": 101
     },
     {
       "table": "armyUnits",
@@ -54827,7 +55003,7 @@
       "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
       "field": "item3Uses",
       "original": 0,
-      "value": 6
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -54847,11 +55023,19 @@
     },
     {
       "table": "armyUnits",
+      "id": 213001,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "spearLevel",
+      "original": 106,
+      "value": 500
+    },
+    {
+      "table": "armyUnits",
       "id": 213002,
       "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
       "field": "item1",
       "original": 100,
-      "value": 102
+      "value": 106
     },
     {
       "table": "armyUnits",
@@ -54900,6 +55084,14 @@
       "field": "item4Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 213002,
+      "name": "Army 213 (Story mission 5: Hold the Fort), Bornian",
+      "field": "spearLevel",
+      "original": 98,
+      "value": 500
     },
     {
       "table": "armyUnits",
@@ -56635,7 +56827,7 @@
       "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
       "field": "item1",
       "original": 117,
-      "value": 103
+      "value": 107
     },
     {
       "table": "armyUnits",
@@ -56679,11 +56871,19 @@
     },
     {
       "table": "armyUnits",
+      "id": 222000,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "spearLevel",
+      "original": 114,
+      "value": 500
+    },
+    {
+      "table": "armyUnits",
       "id": 222001,
       "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
       "field": "item1",
       "original": 117,
-      "value": 102
+      "value": 106
     },
     {
       "table": "armyUnits",
@@ -56732,6 +56932,14 @@
       "field": "item4Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 222001,
+      "name": "Army 222 (Story mission 5: Hold the Fort), Bornian",
+      "field": "spearLevel",
+      "original": 98,
+      "value": 500
     },
     {
       "table": "armyUnits",
@@ -68676,6 +68884,46 @@
       "field": "skill45",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 359000,
+      "name": "Army 359, Allied 1st",
+      "field": "item1",
+      "original": 101,
+      "value": 106
+    },
+    {
+      "table": "armyUnits",
+      "id": 359000,
+      "name": "Army 359, Allied 1st",
+      "field": "item1Uses",
+      "original": 37,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 359000,
+      "name": "Army 359, Allied 1st",
+      "field": "item2",
+      "original": 331,
+      "value": 353
+    },
+    {
+      "table": "armyUnits",
+      "id": 359000,
+      "name": "Army 359, Allied 1st",
+      "field": "item2Uses",
+      "original": 24,
+      "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 359000,
+      "name": "Army 359, Allied 1st",
+      "field": "spearLevel",
+      "original": 120,
+      "value": 500
     },
     {
       "table": "armyUnits",
