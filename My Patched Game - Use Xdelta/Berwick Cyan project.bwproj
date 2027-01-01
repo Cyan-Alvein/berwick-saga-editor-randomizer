@@ -74177,14 +74177,6 @@
       "table": "classes",
       "id": 25,
       "name": "Lance Knight (mounted)",
-      "field": "skill8",
-      "original": 1,
-      "value": 0
-    },
-    {
-      "table": "classes",
-      "id": 25,
-      "name": "Lance Knight (mounted)",
       "field": "smallshieldCap",
       "original": 30,
       "value": 50
@@ -74228,14 +74220,6 @@
       "field": "skill5",
       "original": 0,
       "value": 1
-    },
-    {
-      "table": "classes",
-      "id": 26,
-      "name": "Lance Knight",
-      "field": "skill8",
-      "original": 1,
-      "value": 0
     },
     {
       "table": "classes",
@@ -75193,14 +75177,6 @@
       "table": "classes",
       "id": 40,
       "name": "Black Rider (mounted)",
-      "field": "skill8",
-      "original": 1,
-      "value": 0
-    },
-    {
-      "table": "classes",
-      "id": 40,
-      "name": "Black Rider (mounted)",
       "field": "skill9",
       "original": 0,
       "value": 1
@@ -75228,14 +75204,6 @@
       "field": "skill61",
       "original": 0,
       "value": 1
-    },
-    {
-      "table": "classes",
-      "id": 41,
-      "name": "Black Rider",
-      "field": "skill8",
-      "original": 1,
-      "value": 0
     },
     {
       "table": "classes",
