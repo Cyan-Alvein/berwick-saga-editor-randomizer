@@ -3433,6 +3433,14 @@
       "table": "items",
       "id": 111,
       "name": "Drakelance",
+      "field": "durability",
+      "original": 3,
+      "value": 4
+    },
+    {
+      "table": "items",
+      "id": 111,
+      "name": "Drakelance",
       "field": "level",
       "original": 16,
       "value": 20
@@ -4156,6 +4164,14 @@
       "field": "accuracy",
       "original": 70,
       "value": 80
+    },
+    {
+      "table": "items",
+      "id": 139,
+      "name": "Greatlance",
+      "field": "durability",
+      "original": 3,
+      "value": 4
     },
     {
       "table": "items",
@@ -13145,6 +13161,38 @@
       "table": "characters",
       "id": 84,
       "name": "Ward",
+      "field": "item7",
+      "original": 0,
+      "value": 139
+    },
+    {
+      "table": "characters",
+      "id": 84,
+      "name": "Ward",
+      "field": "item7Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "characters",
+      "id": 84,
+      "name": "Ward",
+      "field": "item8",
+      "original": 0,
+      "value": 108
+    },
+    {
+      "table": "characters",
+      "id": 84,
+      "name": "Ward",
+      "field": "item8Uses",
+      "original": 0,
+      "value": 101
+    },
+    {
+      "table": "characters",
+      "id": 84,
+      "name": "Ward",
       "field": "largeshieldLevel",
       "original": 66,
       "value": 450
@@ -13225,9 +13273,73 @@
       "table": "characters",
       "id": 87,
       "name": "Adel",
+      "field": "item6",
+      "original": 106,
+      "value": 471
+    },
+    {
+      "table": "characters",
+      "id": 87,
+      "name": "Adel",
+      "field": "item6Uses",
+      "original": 101,
+      "value": 6
+    },
+    {
+      "table": "characters",
+      "id": 87,
+      "name": "Adel",
+      "field": "item8",
+      "original": 107,
+      "value": 461
+    },
+    {
+      "table": "characters",
+      "id": 87,
+      "name": "Adel",
+      "field": "item8Uses",
+      "original": 101,
+      "value": 6
+    },
+    {
+      "table": "characters",
+      "id": 87,
+      "name": "Adel",
       "field": "mediumshieldLevel",
       "original": 8,
       "value": 260
+    },
+    {
+      "table": "characters",
+      "id": 88,
+      "name": "Leon",
+      "field": "item4",
+      "original": 106,
+      "value": 471
+    },
+    {
+      "table": "characters",
+      "id": 88,
+      "name": "Leon",
+      "field": "item4Uses",
+      "original": 101,
+      "value": 6
+    },
+    {
+      "table": "characters",
+      "id": 88,
+      "name": "Leon",
+      "field": "item8",
+      "original": 107,
+      "value": 461
+    },
+    {
+      "table": "characters",
+      "id": 88,
+      "name": "Leon",
+      "field": "item8Uses",
+      "original": 101,
+      "value": 6
     },
     {
       "table": "characters",
@@ -14044,6 +14156,14 @@
       "field": "skill70",
       "original": 1,
       "value": 0
+    },
+    {
+      "table": "characters",
+      "id": 152,
+      "name": "Clifford",
+      "field": "item4",
+      "original": 108,
+      "value": 139
     },
     {
       "table": "characters",
@@ -51423,6 +51543,14 @@
     },
     {
       "table": "armyUnits",
+      "id": 194023,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Friz",
+      "field": "swordLevel",
+      "original": 383,
+      "value": 600
+    },
+    {
+      "table": "armyUnits",
       "id": 194024,
       "name": "Army 194 (Quest 72: Devil in the Valley), Volpoz Bandit",
       "field": "agilityBonus",
@@ -58055,6 +58183,14 @@
     },
     {
       "table": "armyUnits",
+      "id": 250030,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Mercenary",
+      "field": "swordLevel",
+      "original": 302,
+      "value": 600
+    },
+    {
+      "table": "armyUnits",
       "id": 250031,
       "name": "Army 250 (Story mission 15: Hero of the Sagas), Mercenary",
       "field": "item1",
@@ -58076,6 +58212,14 @@
       "field": "item1Uses",
       "original": 38,
       "value": 101
+    },
+    {
+      "table": "armyUnits",
+      "id": 250031,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Mercenary",
+      "field": "swordLevel",
+      "original": 316,
+      "value": 600
     },
     {
       "table": "armyUnits",
@@ -72628,6 +72772,14 @@
       "field": "item3Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 377009,
+      "name": "Army 377 (Quest 3: Stolen Sword and battle 9999), Ent Bandit",
+      "field": "swordLevel",
+      "original": 250,
+      "value": 600
     },
     {
       "table": "armyUnits",
