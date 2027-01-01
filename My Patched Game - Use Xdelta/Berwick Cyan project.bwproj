@@ -2057,6 +2057,14 @@
       "table": "items",
       "id": 56,
       "name": "Vajra",
+      "field": "effect47",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "items",
+      "id": 56,
+      "name": "Vajra",
       "field": "weight",
       "original": 10,
       "value": 9
@@ -75313,6 +75321,14 @@
       "table": "classes",
       "id": 34,
       "name": "Paladin (mounted)",
+      "field": "skill75",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 34,
+      "name": "Paladin (mounted)",
       "field": "skill9",
       "original": 0,
       "value": 1
@@ -75377,6 +75393,14 @@
       "table": "classes",
       "id": 35,
       "name": "Paladin",
+      "field": "skill75",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 35,
+      "name": "Paladin",
       "field": "skill9",
       "original": 0,
       "value": 1
@@ -75441,6 +75465,14 @@
       "table": "classes",
       "id": 36,
       "name": "Paladin (female) (mounted)",
+      "field": "skill75",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 36,
+      "name": "Paladin (female) (mounted)",
       "field": "skill9",
       "original": 0,
       "value": 1
@@ -75505,6 +75537,14 @@
       "table": "classes",
       "id": 37,
       "name": "Paladin (female)",
+      "field": "skill75",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 37,
+      "name": "Paladin (female)",
       "field": "skill9",
       "original": 0,
       "value": 1
@@ -75561,6 +75601,14 @@
       "table": "classes",
       "id": 38,
       "name": "Duke Knight (mounted)",
+      "field": "skill75",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 38,
+      "name": "Duke Knight (mounted)",
       "field": "skill9",
       "original": 0,
       "value": 1
@@ -75610,6 +75658,14 @@
       "id": 39,
       "name": "Duke Knight",
       "field": "skill61",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 39,
+      "name": "Duke Knight",
+      "field": "skill75",
       "original": 0,
       "value": 1
     },
@@ -76057,6 +76113,14 @@
       "table": "classes",
       "id": 52,
       "name": "Wyvern Knight (Larentia) (mounted)",
+      "field": "skill75",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 52,
+      "name": "Wyvern Knight (Larentia) (mounted)",
       "field": "skill9",
       "original": 0,
       "value": 1
@@ -76130,6 +76194,14 @@
       "id": 53,
       "name": "Wyvern Knight (Larentia)",
       "field": "skill61",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 53,
+      "name": "Wyvern Knight (Larentia)",
+      "field": "skill75",
       "original": 0,
       "value": 1
     },
@@ -80481,6 +80553,14 @@
       "table": "classes",
       "id": 159,
       "name": "Paladin (male) (mounted)",
+      "field": "skill75",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 159,
+      "name": "Paladin (male) (mounted)",
       "field": "skill9",
       "original": 0,
       "value": 1
@@ -80545,6 +80625,14 @@
       "table": "classes",
       "id": 160,
       "name": "Paladin (male)",
+      "field": "skill75",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 160,
+      "name": "Paladin (male)",
       "field": "skill9",
       "original": 0,
       "value": 1
@@ -80601,6 +80689,14 @@
       "table": "classes",
       "id": 161,
       "name": "Chevali\u00E8re (mounted)",
+      "field": "skill75",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 161,
+      "name": "Chevali\u00E8re (mounted)",
       "field": "skill9",
       "original": 0,
       "value": 1
@@ -80650,6 +80746,14 @@
       "id": 162,
       "name": "Chevali\u00E8re",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 162,
+      "name": "Chevali\u00E8re",
+      "field": "skill75",
       "original": 0,
       "value": 1
     },
@@ -81321,6 +81425,14 @@
       "table": "classes",
       "id": 230,
       "name": "Sword Knight (mounted)",
+      "field": "skill75",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 230,
+      "name": "Sword Knight (mounted)",
       "field": "skill9",
       "original": 0,
       "value": 1
@@ -81346,6 +81458,14 @@
       "id": 231,
       "name": "Sword Knight",
       "field": "skill5",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "classes",
+      "id": 231,
+      "name": "Sword Knight",
+      "field": "skill75",
       "original": 0,
       "value": 1
     },
