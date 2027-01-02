@@ -20307,7 +20307,7 @@
       "name": "Army 026, Guard",
       "field": "item2",
       "original": 330,
-      "value": 363
+      "value": 334
     },
     {
       "table": "armyUnits",
@@ -26227,7 +26227,7 @@
       "name": "Army 065 (Story mission 9: Breaking Bridges), Border Guard",
       "field": "item3",
       "original": 346,
-      "value": 370
+      "value": 340
     },
     {
       "table": "armyUnits",
@@ -26499,7 +26499,15 @@
       "name": "Army 071 (Quest 70: The Visitor), Dallas",
       "field": "item4",
       "original": 332,
-      "value": 371
+      "value": 361
+    },
+    {
+      "table": "armyUnits",
+      "id": 71000,
+      "name": "Army 071 (Quest 70: The Visitor), Dallas",
+      "field": "item4Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -27523,7 +27531,7 @@
       "name": "Army 071 (Quest 70: The Visitor), Camp Guard",
       "field": "item2",
       "original": 0,
-      "value": 356
+      "value": 341
     },
     {
       "table": "armyUnits",
@@ -29827,7 +29835,7 @@
       "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Imperial",
       "field": "item2",
       "original": 378,
-      "value": 388
+      "value": 384
     },
     {
       "table": "armyUnits",
@@ -30915,7 +30923,15 @@
       "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
       "field": "item2",
       "original": 334,
-      "value": 360
+      "value": 365
+    },
+    {
+      "table": "armyUnits",
+      "id": 76028,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -30963,7 +30979,15 @@
       "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Richthofen",
       "field": "item2",
       "original": 334,
-      "value": 360
+      "value": 363
+    },
+    {
+      "table": "armyUnits",
+      "id": 76029,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Richthofen",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -31121,6 +31145,14 @@
       "table": "armyUnits",
       "id": 76031,
       "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 76031,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
       "field": "item1Uses",
       "original": 36,
       "value": 101
@@ -31131,7 +31163,15 @@
       "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
       "field": "item2",
       "original": 334,
-      "value": 357
+      "value": 367
+    },
+    {
+      "table": "armyUnits",
+      "id": 76031,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -31203,7 +31243,15 @@
       "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
       "field": "item2",
       "original": 334,
-      "value": 360
+      "value": 366
+    },
+    {
+      "table": "armyUnits",
+      "id": 76032,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -31283,7 +31331,15 @@
       "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
       "field": "item2",
       "original": 334,
-      "value": 360
+      "value": 364
+    },
+    {
+      "table": "armyUnits",
+      "id": 76033,
+      "name": "Army 076 (Story mission 13: Silent City and Story mission 14: The Gathering), Pesil Army",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -31795,7 +31851,7 @@
       "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
       "field": "item2",
       "original": 333,
-      "value": 361
+      "value": 364
     },
     {
       "table": "armyUnits",
@@ -32931,7 +32987,15 @@
       "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
       "field": "item3",
       "original": 348,
-      "value": 371
+      "value": 367
+    },
+    {
+      "table": "armyUnits",
+      "id": 80032,
+      "name": "Army 080 (Story mission 14: The Gathering), Fort Guard",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -36651,7 +36715,15 @@
       "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
       "field": "item2",
       "original": 348,
-      "value": 371
+      "value": 366
+    },
+    {
+      "table": "armyUnits",
+      "id": 101025,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -36931,7 +37003,15 @@
       "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
       "field": "item3",
       "original": 348,
-      "value": 371
+      "value": 365
+    },
+    {
+      "table": "armyUnits",
+      "id": 101032,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -36995,7 +37075,15 @@
       "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
       "field": "item3",
       "original": 348,
-      "value": 360
+      "value": 363
+    },
+    {
+      "table": "armyUnits",
+      "id": 101033,
+      "name": "Army 101 (Story mission 11: Bloodstained Valley), Imperial",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -39849,6 +39937,22 @@
       "table": "armyUnits",
       "id": 110051,
       "name": "Army 110, Theodore",
+      "field": "defenseBonus",
+      "original": 5,
+      "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 110051,
+      "name": "Army 110, Theodore",
+      "field": "hpBonus",
+      "original": 17,
+      "value": 18
+    },
+    {
+      "table": "armyUnits",
+      "id": 110051,
+      "name": "Army 110, Theodore",
       "field": "item1",
       "original": 106,
       "value": 139
@@ -39857,9 +39961,17 @@
       "table": "armyUnits",
       "id": 110051,
       "name": "Army 110, Theodore",
+      "field": "item1Drop",
+      "original": 0,
+      "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 110051,
+      "name": "Army 110, Theodore",
       "field": "item2",
       "original": 336,
-      "value": 371
+      "value": 360
     },
     {
       "table": "armyUnits",
@@ -39876,6 +39988,14 @@
       "field": "item4Uses",
       "original": 0,
       "value": 3
+    },
+    {
+      "table": "armyUnits",
+      "id": 110051,
+      "name": "Army 110, Theodore",
+      "field": "level",
+      "original": 19,
+      "value": 20
     },
     {
       "table": "armyUnits",
@@ -43563,7 +43683,15 @@
       "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
       "field": "item3",
       "original": 0,
-      "value": 370
+      "value": 341
+    },
+    {
+      "table": "armyUnits",
+      "id": 153003,
+      "name": "Army 153 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -44027,7 +44155,15 @@
       "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
       "field": "item3",
       "original": 346,
-      "value": 370
+      "value": 343
+    },
+    {
+      "table": "armyUnits",
+      "id": 154012,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item3Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -44731,7 +44867,15 @@
       "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
       "field": "item2",
       "original": 346,
-      "value": 370
+      "value": 344
+    },
+    {
+      "table": "armyUnits",
+      "id": 154031,
+      "name": "Army 154 (Story mission 8: The Wooden Cavalry), Imperial",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -45283,7 +45427,7 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
       "field": "item2",
       "original": 332,
-      "value": 356
+      "value": 342
     },
     {
       "table": "armyUnits",
@@ -45347,7 +45491,7 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
       "field": "item5",
       "original": 0,
-      "value": 127
+      "value": 498
     },
     {
       "table": "armyUnits",
@@ -45363,7 +45507,7 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Qadi",
       "field": "item5Uses",
       "original": 0,
-      "value": 101
+      "value": 6
     },
     {
       "table": "armyUnits",
@@ -45395,7 +45539,7 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
       "field": "item2",
       "original": 331,
-      "value": 356
+      "value": 343
     },
     {
       "table": "armyUnits",
@@ -46027,7 +46171,15 @@
       "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
       "field": "item2",
       "original": 329,
-      "value": 356
+      "value": 344
+    },
+    {
+      "table": "armyUnits",
+      "id": 156015,
+      "name": "Army 156 (Story mission 7: Rescue Mission), Bornian",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -49003,7 +49155,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 345,
-      "value": 342
+      "value": 334
     },
     {
       "table": "armyUnits",
@@ -49067,7 +49219,7 @@
       "name": "Army 164 (Story mission 5: Hold the Fort), Bornian",
       "field": "item2",
       "original": 331,
-      "value": 340
+      "value": 334
     },
     {
       "table": "armyUnits",
@@ -52697,9 +52849,17 @@
       "table": "armyUnits",
       "id": 194023,
       "name": "Army 194 (Quest 72: Devil in the Valley), Friz",
+      "field": "agilityBonus",
+      "original": 7,
+      "value": 8
+    },
+    {
+      "table": "armyUnits",
+      "id": 194023,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Friz",
       "field": "hpBonus",
       "original": 14,
-      "value": 12
+      "value": 13
     },
     {
       "table": "armyUnits",
@@ -52707,7 +52867,7 @@
       "name": "Army 194 (Quest 72: Devil in the Valley), Friz",
       "field": "item1",
       "original": 48,
-      "value": 59
+      "value": 55
     },
     {
       "table": "armyUnits",
@@ -52748,6 +52908,14 @@
       "field": "item3Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 194023,
+      "name": "Army 194 (Quest 72: Devil in the Valley), Friz",
+      "field": "level",
+      "original": 23,
+      "value": 24
     },
     {
       "table": "armyUnits",
@@ -57841,6 +58009,14 @@
       "table": "armyUnits",
       "id": 220011,
       "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "hpBonus",
+      "original": 8,
+      "value": 12
+    },
+    {
+      "table": "armyUnits",
+      "id": 220011,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
       "field": "item1",
       "original": 154,
       "value": 159
@@ -57851,7 +58027,15 @@
       "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
       "field": "item2",
       "original": 378,
-      "value": 384
+      "value": 386
+    },
+    {
+      "table": "armyUnits",
+      "id": 220011,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -57884,6 +58068,14 @@
       "field": "item5Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 220011,
+      "name": "Army 220 (Story mission 12: The Dark Cardinal), Imperial",
+      "field": "level",
+      "original": 20,
+      "value": 24
     },
     {
       "table": "armyUnits",
@@ -58763,7 +58955,7 @@
       "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
       "field": "item2",
       "original": 392,
-      "value": 388
+      "value": 384
     },
     {
       "table": "armyUnits",
@@ -58849,6 +59041,14 @@
       "table": "armyUnits",
       "id": 250016,
       "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "hpBonus",
+      "original": 8,
+      "value": 14
+    },
+    {
+      "table": "armyUnits",
+      "id": 250016,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
       "field": "item1",
       "original": 149,
       "value": 189
@@ -58892,6 +59092,22 @@
       "field": "item4Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250016,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "level",
+      "original": 21,
+      "value": 24
+    },
+    {
+      "table": "armyUnits",
+      "id": 250017,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "hpBonus",
+      "original": 8,
+      "value": 10
     },
     {
       "table": "armyUnits",
@@ -58951,6 +59167,14 @@
     },
     {
       "table": "armyUnits",
+      "id": 250017,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "level",
+      "original": 23,
+      "value": 24
+    },
+    {
+      "table": "armyUnits",
       "id": 250018,
       "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
       "field": "item1",
@@ -59001,6 +59225,14 @@
       "table": "armyUnits",
       "id": 250019,
       "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "hpBonus",
+      "original": 9,
+      "value": 15
+    },
+    {
+      "table": "armyUnits",
+      "id": 250019,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
       "field": "item1",
       "original": 156,
       "value": 158
@@ -59011,7 +59243,15 @@
       "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
       "field": "item2",
       "original": 392,
-      "value": 388
+      "value": 387
+    },
+    {
+      "table": "armyUnits",
+      "id": 250019,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item2Drop",
+      "original": 0,
+      "value": 1
     },
     {
       "table": "armyUnits",
@@ -59044,6 +59284,14 @@
       "field": "item5Uses",
       "original": 0,
       "value": 6
+    },
+    {
+      "table": "armyUnits",
+      "id": 250019,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "level",
+      "original": 21,
+      "value": 24
     },
     {
       "table": "armyUnits",
@@ -59108,6 +59356,14 @@
       "field": "item1",
       "original": 158,
       "value": 169
+    },
+    {
+      "table": "armyUnits",
+      "id": 250022,
+      "name": "Army 250 (Story mission 15: Hero of the Sagas), Imperial",
+      "field": "item2",
+      "original": 392,
+      "value": 385
     },
     {
       "table": "armyUnits",
@@ -59387,7 +59643,7 @@
       "name": "Army 250 (Story mission 15: Hero of the Sagas), Mercenary",
       "field": "item1",
       "original": 71,
-      "value": 93
+      "value": 51
     },
     {
       "table": "armyUnits",
@@ -70155,7 +70411,7 @@
       "name": "Army 355 (Quest 34: Mountain Hunt and Quest 37: In Pursuit of Thieves), Rescue Corps",
       "field": "item3",
       "original": 0,
-      "value": 371
+      "value": 366
     },
     {
       "table": "armyUnits",
@@ -72681,6 +72937,14 @@
       "table": "armyUnits",
       "id": 372007,
       "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "hpBonus",
+      "original": 9,
+      "value": 14
+    },
+    {
+      "table": "armyUnits",
+      "id": 372007,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
       "field": "item1",
       "original": 161,
       "value": 159
@@ -72699,7 +72963,7 @@
       "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
       "field": "item2",
       "original": 378,
-      "value": 388
+      "value": 385
     },
     {
       "table": "armyUnits",
@@ -72764,6 +73028,14 @@
       "field": "item4Uses",
       "original": 0,
       "value": 1
+    },
+    {
+      "table": "armyUnits",
+      "id": 372007,
+      "name": "Army 372 (Quest 5: Children\u0027s Hero), Imperial Garrison",
+      "field": "level",
+      "original": 22,
+      "value": 24
     },
     {
       "table": "armyUnits",
